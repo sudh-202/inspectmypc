@@ -1,0 +1,412 @@
+{
+  "generated": "2026-12-05",
+  "licence": "Data derived from Wikipedia GPU comparison tables (CC BY-SA 4.0) via voidful/gpu-info-api",
+  "sources": {
+    "dataset": "https://github.com/voidful/gpu-info-api",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+      "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+      "https://en.wikipedia.org/wiki/Intel_Arc"
+    ]
+  },
+  "notes": [
+    "Values are parsed from the source dataset; null means missing or unparseable in the source.",
+    "fp32Gflops uses the boost-clock figure where the source gives base and boost. RDNA 3 figures in the source count dual-issue FP32.",
+    "When a model has several memory-size rows, the earliest-launched (then largest) is the unsuffixed slug; other sizes get a '-<n>gb' slug.",
+    "memoryOptionsGB lists sizes the source gives for a single row (e.g. RX 480 4/8 GB); memoryGB is the largest and bandwidthGBs is the matching (last) figure.",
+    "Architecture is from the source's architecture column (AMD) or derived from the codename prefix; null when not determinable (e.g. Intel BMG).",
+    "Not present in the source dataset at generation time: Radeon RX Vega 56/64, Radeon VII, RX 5000 series, RX 9000 series."
+  ],
+  "counts": {
+    "total": 95,
+    "NVIDIA": 58,
+    "AMD": 29,
+    "Intel": 8
+  },
+  "sourceRows": {
+    "geforce-gtx-980": "NVIDIA_GM204-400-A1",
+    "geforce-gtx-970": "NVIDIA_GM204-200-A1",
+    "geforce-gtx-960": "NVIDIA_GM206-300-A1",
+    "geforce-gtx-980-ti": "NVIDIA_GM200-310-A1",
+    "geforce-gtx-950": "NVIDIA_GM206-250-A1",
+    "geforce-gtx-1080": "NVIDIA_GP104-400-A1",
+    "geforce-gtx-1070": "NVIDIA_GP104-200-A1",
+    "geforce-gtx-1060": "NVIDIA_GP106-400-A1",
+    "geforce-gtx-1060-3gb": "NVIDIA_GP106-300-A1",
+    "geforce-gtx-1050": "NVIDIA_GP107-300-A1",
+    "geforce-gtx-1050-ti": "NVIDIA_GP107-400-A1",
+    "geforce-gtx-1080-ti": "NVIDIA_GP102-350-K1-A1",
+    "geforce-gtx-1070-ti": "NVIDIA_GP104-300-A1",
+    "geforce-gtx-1050-3gb": "NVIDIA_GP107-301-K1-A1",
+    "geforce-rtx-2080": "NVIDIA_TU104-400A-A1",
+    "geforce-rtx-2080-ti": "NVIDIA_TU102-300A-K1-A1",
+    "geforce-rtx-2070": "NVIDIA_TU106-400A-A1",
+    "geforce-rtx-2060": "NVIDIA_TU106-200A-KA-A1",
+    "geforce-gtx-1660-ti": "NVIDIA_TU116-400-A1",
+    "geforce-gtx-1660": "NVIDIA_TU116-300-A1",
+    "geforce-gtx-1650": "NVIDIA_TU117-300-A1",
+    "geforce-rtx-2060-super": "NVIDIA_TU106-410-A1",
+    "geforce-rtx-2070-super": "NVIDIA_TU104-410-A1",
+    "geforce-rtx-2080-super": "NVIDIA_TU104-450-A1",
+    "geforce-gtx-1660-super": "NVIDIA_TU116-300-A1_2",
+    "geforce-gtx-1650-super": "NVIDIA_TU116-250-KA-A1",
+    "geforce-rtx-3080": "NVIDIA_GA102-200-KD-A1",
+    "geforce-rtx-3090": "NVIDIA_GA102-300-A1",
+    "geforce-rtx-3070": "NVIDIA_GA104-300-A1",
+    "geforce-rtx-3060-ti": "NVIDIA_GA104-200-A1",
+    "geforce-rtx-3060": "NVIDIA_GA106-300-A1",
+    "geforce-rtx-3080-ti": "NVIDIA_GA102-225-A1",
+    "geforce-rtx-3070-ti": "NVIDIA_GA104-400-A1",
+    "geforce-rtx-2060-12gb": "NVIDIA_TU106-300-KA-A1",
+    "geforce-rtx-3050": "NVIDIA_GA106-150-KA-A1",
+    "geforce-rtx-3080-12gb": "NVIDIA_GA102-220-A1",
+    "geforce-rtx-3090-ti": "NVIDIA_GA102-350-A1",
+    "geforce-gtx-1630": "NVIDIA_TU117-150-KA-A1",
+    "geforce-rtx-3060-8gb": "NVIDIA_GA106-302-A1",
+    "geforce-rtx-4090": "NVIDIA_AD102-300-A1",
+    "geforce-rtx-4080": "NVIDIA_AD103-300-A1",
+    "geforce-rtx-4070-ti": "NVIDIA_AD104-400-A1",
+    "geforce-rtx-4070": "NVIDIA_AD104-250-A1",
+    "geforce-rtx-4060-ti": "NVIDIA_AD106-350-A1",
+    "geforce-rtx-4060": "NVIDIA_AD107-400-A1",
+    "geforce-rtx-4060-ti-16gb": "NVIDIA_AD106-351-A1",
+    "geforce-rtx-4070-super": "NVIDIA_AD104-350-A1",
+    "geforce-rtx-4070-ti-super": "NVIDIA_AD103-275-A1",
+    "geforce-rtx-4080-super": "NVIDIA_AD103-400-A1",
+    "geforce-rtx-3050-6gb": "NVIDIA_GA107-325-K2-A1",
+    "geforce-rtx-5080": "NVIDIA_GeForce_RTX_5080",
+    "geforce-rtx-5090": "NVIDIA_GeForce_RTX_5090",
+    "geforce-rtx-5070-ti": "NVIDIA_GeForce_RTX_5070_Ti",
+    "geforce-rtx-5070": "NVIDIA_GeForce_RTX_5070",
+    "geforce-rtx-5060-ti": "NVIDIA_GeForce_RTX_5060_Ti_16_GB",
+    "geforce-rtx-5060-ti-8gb": "NVIDIA_GeForce_RTX_5060_Ti",
+    "geforce-rtx-5060": "NVIDIA_GeForce_RTX_5060",
+    "geforce-rtx-5050": "NVIDIA_GeForce_RTX_5050",
+    "radeon-rx-480": "AMD_UnknownModel_108",
+    "radeon-rx-470": "AMD_UnknownModel_107",
+    "radeon-rx-460": "AMD_UnknownModel_105",
+    "radeon-rx-540": "AMD_UnknownModel_112",
+    "radeon-rx-560": "AMD_UnknownModel_119",
+    "radeon-rx-570": "AMD_UnknownModel_121",
+    "radeon-rx-580": "AMD_UnknownModel_123",
+    "radeon-rx-550": "AMD_UnknownModel_113",
+    "radeon-rx-590": "AMD_UnknownModel_125",
+    "radeon-rx-560-xt": "AMD_UnknownModel_120",
+    "radeon-rx-6800": "AMD_UnknownModel_140",
+    "radeon-rx-6800-xt": "AMD_UnknownModel_141",
+    "radeon-rx-6900-xt": "AMD_UnknownModel_142",
+    "radeon-rx-6700-xt": "AMD_UnknownModel_137",
+    "radeon-rx-6700": "AMD_UnknownModel_135",
+    "radeon-rx-6600-xt": "AMD_UnknownModel_133",
+    "radeon-rx-6600": "AMD_UnknownModel_132",
+    "radeon-rx-6300": "AMD_UnknownModel_129",
+    "radeon-rx-6400": "AMD_UnknownModel_130",
+    "radeon-rx-6500-xt": "AMD_UnknownModel_131",
+    "radeon-rx-7900-xt": "AMD_UnknownModel_154",
+    "radeon-rx-7900-xtx": "AMD_UnknownModel_155",
+    "radeon-rx-7600": "AMD_UnknownModel_147",
+    "radeon-rx-7900-gre": "AMD_UnknownModel_153",
+    "radeon-rx-7700-xt": "AMD_UnknownModel_151",
+    "radeon-rx-7800-xt": "AMD_UnknownModel_152",
+    "radeon-rx-7600-xt": "AMD_UnknownModel_149",
+    "radeon-rx-7400": "AMD_UnknownModel_145",
+    "radeon-rx-7700": "AMD_UnknownModel_150",
+    "arc-a380": "Intel_ACM-G11 (DG2-128)_2",
+    "arc-a310": "Intel_ACM-G11 (DG2-128)",
+    "arc-a750": "Intel_ACM-G10 (DG2-512)_2",
+    "arc-a770": "Intel_ACM-G10 (DG2-512)_4",
+    "arc-a770-8gb": "Intel_ACM-G10 (DG2-512)_3",
+    "arc-a580": "Intel_ACM-G10 (DG2-512)",
+    "arc-b580": "Intel_BMG-G21_2",
+    "arc-b570": "Intel_BMG-G21"
+  },
+  "excluded": [
+    {
+      "row": "NVIDIA_GM206-251-A1",
+      "name": "GeForce GTX 950 Low Power",
+      "reason": "low-power variant"
+    },
+    {
+      "row": "NVIDIA_GM206S",
+      "name": "GeForce GTX 950 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GM206_2",
+      "name": "GeForce GTX 960 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GM204",
+      "name": "GeForce GTX 960 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GP106-350-K3-A1",
+      "name": "GeForce GTX 1060 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GP104-150-KA-A1_2",
+      "name": "GeForce GTX 1060 6 GB GDDR5X",
+      "reason": "memory-type re-release of an existing model"
+    },
+    {
+      "row": "NVIDIA_GP104-200-A1_2",
+      "name": "GeForce GTX 1070 GDDR5X",
+      "reason": "memory-type re-release of an existing model"
+    },
+    {
+      "row": "NVIDIA_GA106-150-KA-A1_2",
+      "name": "GeForce RTX 3050 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GA104",
+      "name": "GeForce RTX 3060",
+      "reason": "no launch date (unreleased or alternate die)"
+    },
+    {
+      "row": "NVIDIA_GA106-400-A1",
+      "name": "GeForce RTX 3060 OEM",
+      "reason": "OEM-only variant"
+    },
+    {
+      "row": "NVIDIA_GA104-202-A1",
+      "name": "GeForce RTX 3060 Ti GDDR6X",
+      "reason": "memory-type re-release of an existing model"
+    },
+    {
+      "row": "NVIDIA_GA102-150-KCD",
+      "name": "GeForce RTX 3070 Ti",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_GA102-250-KD-A1",
+      "name": "GeForce RTX 3080 Ti 20 GB",
+      "reason": "no launch date (unreleased or alternate die)"
+    },
+    {
+      "row": "NVIDIA_AD106-155-A1",
+      "name": "GeForce RTX 4060",
+      "reason": "no launch date (unreleased or alternate die)"
+    },
+    {
+      "row": "NVIDIA_AD104-150-K1-A1",
+      "name": "GeForce RTX 4060 Ti",
+      "reason": "no launch date (unreleased or alternate die)"
+    },
+    {
+      "row": "NVIDIA_AD104-2??-A1",
+      "name": "GeForce RTX 4070 GDDR6",
+      "reason": "memory-type re-release of an existing model"
+    },
+    {
+      "row": "NVIDIA_AD103-175-K1-A1",
+      "name": "GeForce RTX 4070",
+      "reason": "no launch date (unreleased or alternate die)"
+    },
+    {
+      "row": "NVIDIA_AD102-250-A1",
+      "name": "GeForce RTX 4090 D",
+      "reason": "China-market 'D' variant"
+    },
+    {
+      "row": "NVIDIA_GeForce_RTX_5090_D",
+      "name": "GeForce RTX 5090 D",
+      "reason": "China-market 'D' variant"
+    },
+    {
+      "row": "NVIDIA_GeForce_RTX_5090_D_V2",
+      "name": "GeForce RTX 5090 D V2",
+      "reason": "China-market 'D' variant"
+    },
+    {
+      "row": "NVIDIA_GM204_5",
+      "name": "GeForce GTX 980",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU117",
+      "name": "GeForce GTX 1630",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU117_2",
+      "name": "GeForce GTX 1650 (Laptop)",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU117(N18P-G0-MP-A1)",
+      "name": "GeForce GTX 1650 Max-Q",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU117_3",
+      "name": "GeForce GTX 1650 Ti Max-Q",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU117(N18P-G62-A1)",
+      "name": "GeForce GTX 1650 Ti",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU116",
+      "name": "GeForce GTX 1660 (Laptop)",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU116_2",
+      "name": "GeForce GTX 1660 Ti Max-Q",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "NVIDIA_TU116_3",
+      "name": "GeForce GTX 1660 Ti (Laptop)",
+      "reason": "row from laptop/secondary table (no launch-date column)"
+    },
+    {
+      "row": "AMD_UnknownModel_114",
+      "name": "Radeon RX 550 640SP",
+      "reason": "regional/cut-down variant"
+    },
+    {
+      "row": "AMD_UnknownModel_122",
+      "name": "Radeon RX 580 2048SP",
+      "reason": "regional/cut-down variant"
+    },
+    {
+      "row": "AMD_UnknownModel_124",
+      "name": "Radeon RX 590 GME",
+      "reason": "regional/cut-down variant"
+    },
+    {
+      "row": "AMD_UnknownModel_227",
+      "name": "Radeon RX 460",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_232",
+      "name": "Radeon RX 470",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_239",
+      "name": "Radeon RX 540",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_241",
+      "name": "Radeon RX 550",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_243",
+      "name": "Radeon RX 560",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_244",
+      "name": "Radeon RX 560",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_245",
+      "name": "Radeon RX 560",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_247",
+      "name": "Radeon RX 570",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "AMD_UnknownModel_248",
+      "name": "Radeon RX 580",
+      "reason": "laptop GPU table (generic dates, no release info)"
+    },
+    {
+      "row": "NVIDIA_GP104-140-KA-A1",
+      "name": "GeForce GTX 1060",
+      "reason": "duplicate row for GeForce GTX 1060 3 GB (kept earliest launch: NVIDIA_GP106-300-A1)"
+    },
+    {
+      "row": "NVIDIA_GP106-410-A1",
+      "name": "GeForce GTX 1060",
+      "reason": "duplicate row for GeForce GTX 1060 6 GB (kept earliest launch: NVIDIA_GP106-400-A1)"
+    },
+    {
+      "row": "NVIDIA_GP104-150-KA-A1",
+      "name": "GeForce GTX 1060 6 GB",
+      "reason": "duplicate row for GeForce GTX 1060 6 GB (kept earliest launch: NVIDIA_GP106-400-A1)"
+    },
+    {
+      "row": "NVIDIA_GP104-410-A1",
+      "name": "GeForce GTX 1080",
+      "reason": "duplicate row for GeForce GTX 1080 8 GB (kept earliest launch: NVIDIA_GP104-400-A1)"
+    },
+    {
+      "row": "NVIDIA_TU117-300-A1_2",
+      "name": "GeForce GTX 1650",
+      "reason": "duplicate row for GeForce GTX 1650 4 GB (kept earliest launch: NVIDIA_TU117-300-A1)"
+    },
+    {
+      "row": "NVIDIA_TU106-125-KAB-A1",
+      "name": "GeForce GTX 1650",
+      "reason": "duplicate row for GeForce GTX 1650 4 GB (kept earliest launch: NVIDIA_TU117-300-A1)"
+    },
+    {
+      "row": "NVIDIA_TU116-150-KA-A1",
+      "name": "GeForce GTX 1650",
+      "reason": "duplicate row for GeForce GTX 1650 4 GB (kept earliest launch: NVIDIA_TU117-300-A1)"
+    },
+    {
+      "row": "NVIDIA_TU104-150-KC-A1",
+      "name": "GeForce RTX 2060",
+      "reason": "duplicate row for GeForce RTX 2060 6 GB (kept earliest launch: NVIDIA_TU106-200A-KA-A1)"
+    },
+    {
+      "row": "NVIDIA_GA107-350-A1",
+      "name": "GeForce RTX 3050",
+      "reason": "duplicate row for GeForce RTX 3050 8 GB (kept earliest launch: NVIDIA_GA106-150-KA-A1)"
+    },
+    {
+      "row": "NVIDIA_GA104-150-KC-A1",
+      "name": "GeForce RTX 3060 12 GB",
+      "reason": "duplicate row for GeForce RTX 3060 12 GB (kept earliest launch: NVIDIA_GA106-300-A1)"
+    },
+    {
+      "row": "NVIDIA_GA103-200-A1",
+      "name": "GeForce RTX 3060 Ti",
+      "reason": "duplicate row for GeForce RTX 3060 Ti 8 GB (kept earliest launch: NVIDIA_GA104-200-A1)"
+    },
+    {
+      "row": "NVIDIA_GA102-150-A1",
+      "name": "GeForce RTX 3070 Ti",
+      "reason": "duplicate row for GeForce RTX 3070 Ti 8 GB (kept earliest launch: NVIDIA_GA104-400-A1)"
+    },
+    {
+      "row": "NVIDIA_AD102-175-KEF-A1",
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "reason": "duplicate row for GeForce RTX 4070 Ti SUPER 16 GB (kept earliest launch: NVIDIA_AD103-275-A1)"
+    },
+    {
+      "row": "AMD_UnknownModel_118",
+      "name": "Radeon RX 560",
+      "reason": "duplicate row for Radeon RX 560 4 GB (kept earliest launch: AMD_UnknownModel_119)"
+    }
+  ],
+  "warnings": [
+    "geforce-rtx-3060: bandwidthGBs 336 disagrees with source memory rate 15.0 GT/s x 192-bit = 360 GB/s",
+    "geforce-rtx-3060-8gb: bandwidthGBs 224 disagrees with source memory rate 15.0 GT/s x 128-bit = 240 GB/s",
+    "radeon-rx-460: tdpW missing",
+    "radeon-rx-540: tdpW missing",
+    "radeon-rx-560: tdpW missing",
+    "arc-b580: architecture missing",
+    "arc-b570: architecture missing"
+  ],
+  "manualCorrections": [
+    "geforce-rtx-3060 and geforce-rtx-3060-8gb bandwidthGBs set to 360 and 240: the source row lists 336/224, which contradicts its own 15 Gbps memory speed x 192/128-bit bus width."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "generated": "2026-12-05",
+ "source": "Steam store API appdetails (pc_requirements), https://store.steampowered.com/api/appdetails",
+ "notes": [
+  "text lines are the publisher's requirement lines with HTML removed.",
+  "gpus lists every specific GPU model named in the Graphics line ('GTX 600 series' style ranges are skipped); gpuSlug is null when the model is not in data/gpus.json. A missing GTX/RTX prefix (e.g. 'GeForce 1080 Ti') is filled from GeForce numbering.",
+  "recommended is null when Steam lists no recommended section or it has no labelled requirement lines.",
+  "ramGB / vramGB are set only when stated explicitly; vramGB comes only from explicit VRAM/video-memory wording anywhere in the section (smallest value if several). A model name with a memory size (e.g. GTX 1060 6GB) is not treated as a VRAM statement."
+ ],
+ "counts": {
+  "games": 27,
+  "dropped": 5
+ },
+ "dropped": [
+  {
+   "appid": 730,
+   "name": "Counter-Strike 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Video card must be 1 GB or more and should be a DirectX 11-compatible with support for Shader Model 5.0'"
+  },
+  {
+   "appid": 413150,
+   "name": "Stardew Valley",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256 mb video memory, shader model 3.0+'"
+  },
+  {
+   "appid": 230410,
+   "name": "Warframe",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video:DirectX 11+ capable Graphics Card'"
+  },
+  {
+   "appid": 2357570,
+   "name": "Overwatch®",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA® GeForce® GTX 600 series, AMD Radeon™ HD 7000 series'"
+  },
+  {
+   "appid": 440,
+   "name": "Team Fortress 2",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  }
+ ],
+ "unresolvedGpus": [
+  "Dota 2 [minimum]: GeForce 8600",
+  "Dota 2 [minimum]: GeForce 9600 GT",
+  "Dota 2 [minimum]: Radeon HD 2600",
+  "Apex Legends™ [minimum]: Radeon HD 7790 2GB",
+  "Apex Legends™ [recommended]: Radeon R9 290",
+  "Cyberpunk 2077 [recommended]: Radeon RX 5700 XT",
+  "ELDEN RING [recommended]: Radeon RX Vega 56 8GB",
+  "Grand Theft Auto V Legacy [minimum]: GeForce 9800 GT 1GB",
+  "Grand Theft Auto V Legacy [minimum]: Radeon HD 4870 1GB",
+  "Grand Theft Auto V Legacy [recommended]: GeForce GTX 660 2GB",
+  "Grand Theft Auto V Legacy [recommended]: Radeon HD 7870 2GB",
+  "Red Dead Redemption 2 [minimum]: GeForce GTX 770 2GB",
+  "Red Dead Redemption 2 [minimum]: Radeon R9 280 3GB",
+  "Baldur's Gate 3 [recommended]: Radeon RX 5700 XT",
+  "PUBG: BATTLEGROUNDS [minimum]: Radeon R7 370 2GB",
+  "Hogwarts Legacy [recommended]: Radeon RX 5700 XT",
+  "Black Myth: Wukong [recommended]: Radeon RX 5700 XT",
+  "Marvel Rivals [recommended]: Radeon RX 5700 XT",
+  "Monster Hunter Wilds [minimum]: Radeon RX 5500 XT",
+  "Starfield [minimum]: Radeon RX 5700",
+  "The Witcher 3: Wild Hunt — Remastered [minimum]: Radeon RX 5500 XT 8GB",
+  "Tom Clancy's Rainbow Six Siege [minimum]: Radeon RX 5500 XT 4GB",
+  "Sons Of The Forest [recommended]: Radeon RX 5700 XT",
+  "Valheim [minimum]: Radeon HD 7970",
+  "Destiny 2 [minimum]: GeForce GTX 660 2GB",
+  "Destiny 2 [minimum]: Radeon HD 7850 2GB",
+  "Destiny 2 [recommended]: Radeon R9 390 8GB",
+  "Path of Exile 2 [recommended]: Radeon RX 5600 XT",
+  "Battlefield™ 6 [minimum]: Radeon RX 5600 XT 6GB"
+ ]
+}

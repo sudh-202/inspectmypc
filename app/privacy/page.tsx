@@ -1,0 +1,61 @@
+import SimplePage from "@/components/SimplePage";
+import { pageMeta } from "@/lib/seo";
+import { CONTACT_EMAIL } from "@/lib/site";
+
+export const metadata = pageMeta({
+  title: "Privacy Policy",
+  description: "How InspectMyPC handles data: device readings stay in your browser, camera and mic never leave your device, Google Analytics counts visits, and the speed test uses Cloudflare.",
+  path: "/privacy/",
+});
+
+export default function Page() {
+  return (
+    <SimplePage title="Privacy policy" path="/privacy/" updated="December 5, 2026">
+      <p>This policy explains what happens to your data when you use inspectmypc.com. The short version: device readings stay on your device; we use Google Analytics to count visits.</p>
+      <h2>Device readings</h2>
+      <p>
+        The tools read information your browser makes available to every website, such as your operating system, screen
+        size, graphics card name and CPU thread count. This happens in your browser tab. We don&apos;t upload these
+        readings to our servers or store them. If you press Copy report, the text goes to your clipboard only.
+      </p>
+      <h2>Camera, microphone and controllers</h2>
+      <p>
+        The webcam and mic tests only start after you allow access in your browser. Video and audio are processed in
+        the page and are never uploaded or recorded by us. Snapshots and recordings exist only in your browser until you
+        save or discard them. Gamepad, keyboard and mouse tests read input events locally.
+      </p>
+      <h2>Speed test</h2>
+      <p>
+        When you press Start on the internet speed test, your browser downloads and uploads test data to Cloudflare&apos;s
+        speed-test service (speed.cloudflare.com). Like any web request, this shares your IP address with Cloudflare,
+        under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&apos;s privacy policy</a>. We don&apos;t
+        receive or store your results.
+      </p>
+      <h2>Analytics</h2>
+      <p>
+        We use Google Analytics 4 to understand how many people visit and which pages are useful. Google Analytics sets
+        cookies and collects information such as pages viewed, approximate location, device type and how you arrived
+        at the site. It does not receive the readings from our tools. Google&apos;s use of this data is described in{" "}
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites that use its services</a>.
+        You can block analytics with a browser extension or opt out with Google&apos;s{" "}
+        <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>.
+      </p>
+      <h2>Hosting</h2>
+      <p>
+        The site is served through Cloudflare, which processes standard request information (IP address, browser,
+        requested page) to deliver and protect the site.
+      </p>
+      <h2>Local storage</h2>
+      <p>
+        The performance test keeps your last ten results in your browser&apos;s local storage so you can compare runs.
+        You can clear them with the Clear button or by clearing site data in your browser.
+      </p>
+      <h2>Advertising</h2>
+      <p>The site doesn&apos;t show ads at the moment. If that changes, we&apos;ll update this policy, and any consent options required in your region, before ads go live.</p>
+      <h2>Children</h2>
+      <p>The site isn&apos;t directed at children under 13 and we don&apos;t knowingly collect their personal information.</p>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    </SimplePage>
+  );
+}
