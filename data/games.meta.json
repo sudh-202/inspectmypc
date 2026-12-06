@@ -9,14 +9,15 @@
   "text lines are the publisher's requirement lines with HTML removed.",
   "gpus lists every specific GPU model named in the Graphics line ('GTX 600 series' style ranges are skipped); gpuSlug is null when the model is not in data/gpus.json. A missing GTX/RTX prefix (e.g. 'GeForce 1080 Ti') is filled from GeForce numbering.",
   "recommended is null when Steam lists no recommended section or it has no labelled requirement lines.",
+  "Second batch (2026-12-06): further candidates from SteamSpy's keyless API (top100in2weeks, top100forever, top100owned, request=all pages 0-2) and Steam's most-played chart, ranked by CCU, recent playtime, owners and review count; only appdetails type 'game' with usable minimum requirements was kept. Cached under /Volumes/External Storage/Downloads/inspectmypc-data/steamspy/.",
   "Candidate games were picked from Steam's own most-played chart (ISteamChartsService/GetMostPlayedGames) and top-sellers store listing on 2026-12-06, plus long-running favourites; requirements come only from the appdetails API, one request per game with a delay. Each game's `fetched` date is when its raw response was downloaded (see fetchDates).",
   "dropped lists every game tried and left out, with the reason: the Steam page has no PC requirements, the minimum Graphics line names no specific GPU model, the API call failed, or the game is not on Steam. A game stays in the dataset when its GPU is named but missing from data/gpus.json (see unresolvedGpus).",
   "ramGB / vramGB are set only when stated explicitly; vramGB comes only from explicit VRAM/video-memory wording anywhere in the section (smallest value if several). A model name with a memory size (e.g. GTX 1060 6GB) is not treated as a VRAM statement."
  ],
  "counts": {
-  "games": 127,
-  "dropped": 85,
-  "tried": 206
+  "games": 412,
+  "dropped": 520,
+  "tried": 926
  },
  "dropped": [
   {
@@ -415,6 +416,2181 @@
    "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 470; Radeon HD 6970), so the page could not compare a card"
   },
   {
+   "appid": 1366800,
+   "name": "Crosshair X",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 4348910,
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650 Ti), so the page could not compare a card"
+  },
+  {
+   "appid": 3218350,
+   "name": "Melvor Idle 2: A RuneScape Adventure",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics'"
+  },
+  {
+   "appid": 304930,
+   "name": "Unturned",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 629520,
+   "name": "Soundpad",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 8930,
+   "name": "Sid Meier's Civilization® V",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 2600; GeForce 7900), so the page could not compare a card"
+  },
+  {
+   "appid": 291550,
+   "name": "Brawlhalla",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 365670,
+   "name": "Blender",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2GB RAM, OpenGL 4.3'"
+  },
+  {
+   "appid": 602960,
+   "name": "Barotrauma",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2 GB memory (dedicated VRAM or shared RAM), Shader Model 2.0+'"
+  },
+  {
+   "appid": 10,
+   "name": "Counter-Strike",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 457140,
+   "name": "Oxygen Not Included",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4600), so the page could not compare a card"
+  },
+  {
+   "appid": 1973530,
+   "name": "Limbus Company",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 1030; GeForce GT 1030), so the page could not compare a card"
+  },
+  {
+   "appid": 1905180,
+   "name": "OBS Studio",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: GeForce GTX 900 Series, Radeon RX 400 Series, Intel HD Graphics 500'"
+  },
+  {
+   "appid": 3419430,
+   "name": "Bongo Cat",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any'"
+  },
+  {
+   "appid": 1281930,
+   "name": "tModLoader",
+   "reason": "Steam type is 'mod', not a game"
+  },
+  {
+   "appid": 4019220,
+   "name": "Dressmaker",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel UHD 630 or Better'"
+  },
+  {
+   "appid": 714010,
+   "name": "Aimlabs",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 560; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 3224770,
+   "name": "Umamusume: Pretty Derby",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 750 Ti; Radeon R7 250X), so the page could not compare a card"
+  },
+  {
+   "appid": 236850,
+   "name": "Europa Universalis IV",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 560 Ti), so the page could not compare a card"
+  },
+  {
+   "appid": 583950,
+   "name": "Artifact",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated HD Graphics 520 w/128 MB or better'"
+  },
+  {
+   "appid": 1476970,
+   "name": "IdleOn - The Incremental MMO",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Hardware Accelerated Graphics with dedicated memory'"
+  },
+  {
+   "appid": 648800,
+   "name": "Raft",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: GeForce GTX 700 series or similar'"
+  },
+  {
+   "appid": 12210,
+   "name": "Grand Theft Auto IV: The Complete Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7900), so the page could not compare a card"
+  },
+  {
+   "appid": 646570,
+   "name": "Slay the Spire",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)'"
+  },
+  {
+   "appid": 444200,
+   "name": "World of Tanks Blitz",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11 compliant graphics card with 256 MB of VRAM'"
+  },
+  {
+   "appid": 1454400,
+   "name": "Cookie Clicker",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 286160,
+   "name": "Tabletop Simulator",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DX10 (shader model 4.0) capabilities.'"
+  },
+  {
+   "appid": 518790,
+   "name": "theHunter: Call of the Wild™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon HD 7870; GeForce GTX 760; Radeon R9 270x), so the page could not compare a card"
+  },
+  {
+   "appid": 993090,
+   "name": "Lossless Scaling",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Modern integrated graphics'"
+  },
+  {
+   "appid": 761890,
+   "name": "Albion Online",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DirectX 10 support or better'"
+  },
+  {
+   "appid": 728880,
+   "name": "Overcooked! 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 630; Radeon HD 6570; GeForce GTX 650; Radeon HD 7510), so the page could not compare a card"
+  },
+  {
+   "appid": 435150,
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 550; GeForce GTX 770; Radeon R9 280), so the page could not compare a card"
+  },
+  {
+   "appid": 641990,
+   "name": "The Escapists 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 8800; Radeon HD 4650; GeForce GTX 750; Radeon R7 370), so the page could not compare a card"
+  },
+  {
+   "appid": 701160,
+   "name": "Kingdom Two Crowns",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Nvida GTX Series 8'"
+  },
+  {
+   "appid": 544810,
+   "name": "KARDS - The WW2 Card Game",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000), so the page could not compare a card"
+  },
+  {
+   "appid": 977400,
+   "name": "Cell to Singularity - Evolution Never Ends",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Low budget 3D graphics card'"
+  },
+  {
+   "appid": 239140,
+   "name": "Dying Light",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 560; Radeon HD 6870; GeForce GTX 780; Radeon R9 290), so the page could not compare a card"
+  },
+  {
+   "appid": 214950,
+   "name": "Total War: ROME II - Emperor Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:512 MB DirectX 9.0c compatible card (shader model 3, vertex texture fetch support).'"
+  },
+  {
+   "appid": 1145360,
+   "name": "Hades",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1GB VRAM / DirectX 10+ support'"
+  },
+  {
+   "appid": 262060,
+   "name": "Darkest Dungeon®",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Open GL 3.2+ Compliant'"
+  },
+  {
+   "appid": 359320,
+   "name": "Elite Dangerous",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 470; Radeon R7 240; GeForce GTX 770; Radeon R9 280X), so the page could not compare a card"
+  },
+  {
+   "appid": 431730,
+   "name": "Aseprite",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 784150,
+   "name": "Workers & Resources: Soviet Republic",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650 2GB; Radeon HD 7770 2GB; GeForce GTX 760 2GB; Radeon HD 7870 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 976730,
+   "name": "Halo: The Master Chief Collection",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6850), so the page could not compare a card"
+  },
+  {
+   "appid": 686060,
+   "name": "Mewgenics",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2GB VRAM, OpenGL 4.4 or better'"
+  },
+  {
+   "appid": 4700,
+   "name": "Total War: MEDIEVAL II – Definitive Edition",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 233860,
+   "name": "Kenshi",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:Pixel shader 5.0 capable card'"
+  },
+  {
+   "appid": 880940,
+   "name": "Pummel Party",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 6850), so the page could not compare a card"
+  },
+  {
+   "appid": 219990,
+   "name": "Grim Dawn",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or better'"
+  },
+  {
+   "appid": 1366540,
+   "name": "Dyson Sphere Program",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 750 Ti 2GB; GeForce GTX 2070), so the page could not compare a card"
+  },
+  {
+   "appid": 1286830,
+   "name": "STAR WARS™: The Old Republic™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3000; Radeon HD 7450; GeForce GTX 610), so the page could not compare a card"
+  },
+  {
+   "appid": 1284190,
+   "name": "The Planet Crafter",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 3GB VRAM'"
+  },
+  {
+   "appid": 48700,
+   "name": "Mount & Blade: Warband",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 3D graphics card with 64MB RAM'"
+  },
+  {
+   "appid": 305620,
+   "name": "The Long Dark",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel 4xxx Series w/ 512MB VRAM or better'"
+  },
+  {
+   "appid": 1468810,
+   "name": "鬼谷八荒 Tale of Immortal",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4400), so the page could not compare a card"
+  },
+  {
+   "appid": 1284210,
+   "name": "Guild Wars 2®",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 680; Radeon HD 7970), so the page could not compare a card"
+  },
+  {
+   "appid": 3590,
+   "name": "Plants vs. Zombies GOTY Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128MB of video memory, 16-bit or 32-bit color quality'"
+  },
+  {
+   "appid": 220200,
+   "name": "Kerbal Space Program",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:DX10 (SM 4.0) capable, 512MB VRAM'"
+  },
+  {
+   "appid": 698780,
+   "name": "Doki Doki Literature Club!",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated graphics'"
+  },
+  {
+   "appid": 240,
+   "name": "Counter-Strike: Source",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 824270,
+   "name": "KovaaK's",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 4850; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 588650,
+   "name": "Dead Cells",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 450 GTS; Radeon HD 5750; GeForce GTX 460; Radeon HD 7800), so the page could not compare a card"
+  },
+  {
+   "appid": 477160,
+   "name": "Human Fall Flat",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 740; Radeon HD 5770; GeForce GTX 460; Radeon HD 7770), so the page could not compare a card"
+  },
+  {
+   "appid": 3669620,
+   "name": "Warhammer Survivors",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 750), so the page could not compare a card"
+  },
+  {
+   "appid": 447040,
+   "name": "Watch_Dogs® 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon HD 7870; GeForce GTX 780; Radeon R9 290), so the page could not compare a card"
+  },
+  {
+   "appid": 268910,
+   "name": "Cuphead",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9600 GT; Radeon HD 3870), so the page could not compare a card"
+  },
+  {
+   "appid": 325610,
+   "name": "Total War: ATTILA",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 2900; Radeon HD 4000; GeForce GTX 560 Ti; Radeon HD 5870), so the page could not compare a card"
+  },
+  {
+   "appid": 231430,
+   "name": "Company of Heroes 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 2900; GeForce GTX 470; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 335300,
+   "name": "DARK SOULS™ II: Scholar of the First Sin",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 465; Radeon HD 6870; GeForce GTX 750; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 49520,
+   "name": "Borderlands 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8500; Radeon HD 2600; GeForce GTX 560; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 644930,
+   "name": "They Are Billions",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3000; GeForce GTX 670), so the page could not compare a card"
+  },
+  {
+   "appid": 221380,
+   "name": "Age of Empires II (Retired)",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:Direct X 9.0c Capable GPU'"
+  },
+  {
+   "appid": 568220,
+   "name": "Lobotomy Corporation | Monster Management Simulation",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 550 Ti; Radeon HD 6570), so the page could not compare a card"
+  },
+  {
+   "appid": 4574820,
+   "name": "Rejected Draft",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any integrated graphics card with WebGL support'"
+  },
+  {
+   "appid": 268500,
+   "name": "XCOM® 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5770; GeForce GTX 460; Radeon HD 7970; GeForce GTX 770), so the page could not compare a card"
+  },
+  {
+   "appid": 977950,
+   "name": "A Dance of Fire and Ice",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel Graphics 4000, 2GB VRAM'"
+  },
+  {
+   "appid": 10500,
+   "name": "Total War: EMPIRE – Definitive Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 100% DirectX 9.0c compatible hardware accelerated video card with shader version 2.0 support, 256 MB video memory'"
+  },
+  {
+   "appid": 4576490,
+   "name": "Casualties: Unknown",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1267910,
+   "name": "Melvor Idle",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel Integrated Graphics'"
+  },
+  {
+   "appid": 1343400,
+   "name": "RuneScape ®",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1118200,
+   "name": "People Playground",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DX10 (shader model 4.0) capabilities'"
+  },
+  {
+   "appid": 412220,
+   "name": "DDNet",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.1 capable'"
+  },
+  {
+   "appid": 208650,
+   "name": "Batman™: Arkham Knight",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660 2GB; Radeon HD 7870 2GB; GeForce GTX 760 3GB; Radeon HD 7950 3GB), so the page could not compare a card"
+  },
+  {
+   "appid": 1256670,
+   "name": "Library Of Ruina",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 560; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 232090,
+   "name": "Killing Floor 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4830; GeForce GTX 560; Radeon HD 6950), so the page could not compare a card"
+  },
+  {
+   "appid": 1147690,
+   "name": "NGU IDLE",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Probably everything works, even integrated ( but you might have slideshow FPS)'"
+  },
+  {
+   "appid": 2835570,
+   "name": "Buckshot Roulette",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Relatively modern dedicated graphics card (Vulkan support required)'"
+  },
+  {
+   "appid": 1258080,
+   "name": "Shop Titans",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1128810,
+   "name": "RISK: Global Domination",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11'"
+  },
+  {
+   "appid": 1483870,
+   "name": "Draw & Guess",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DX10 (shader model 4.0) capabilities'"
+  },
+  {
+   "appid": 365360,
+   "name": "Battle Brothers",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460 1GB; Radeon HD 5770 1GB; GeForce GT 630 1GB; Radeon HD 6670 1GB), so the page could not compare a card"
+  },
+  {
+   "appid": 387990,
+   "name": "Scrap Mechanic",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel Iris Xe Graphics or equivalent'"
+  },
+  {
+   "appid": 881100,
+   "name": "Noita",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512MB VRAM, OpenGL 3.0 support'"
+  },
+  {
+   "appid": 219740,
+   "name": "Don't Starve",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5450), so the page could not compare a card"
+  },
+  {
+   "appid": 391540,
+   "name": "Undertale",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128MB'"
+  },
+  {
+   "appid": 433340,
+   "name": "Slime Rancher",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512MB VRAM'"
+  },
+  {
+   "appid": 2784470,
+   "name": "9 Kings",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 630 2GB; Radeon HD 6670 2GB; GeForce GTX 650 2GB; Radeon HD 7750 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 627690,
+   "name": "Idle Champions of the Forgotten Realms",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10 compatible graphics card'"
+  },
+  {
+   "appid": 1029690,
+   "name": "Sniper Elite 5",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX12 capable GPU with 4GB VRAM'"
+  },
+  {
+   "appid": 32470,
+   "name": "STAR WARS™ Empire at War - Gold Pack",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7200; GeForce 8600), so the page could not compare a card"
+  },
+  {
+   "appid": 72850,
+   "name": "The Elder Scrolls V: Skyrim",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: Direct X 9.0c compliant video card with 512 MB of RAM'"
+  },
+  {
+   "appid": 767560,
+   "name": "War Robots",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Video Card with DX11 support, 2GB VRAM'"
+  },
+  {
+   "appid": 1384160,
+   "name": "GUILTY GEAR -STRIVE-",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6870; GeForce GTX 650 Ti; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 1206560,
+   "name": "WorldBox - God Simulator",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128mb Video Memory, capable of Shader Model 2.0+'"
+  },
+  {
+   "appid": 632470,
+   "name": "Disco Elysium - The Final Cut",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11 compatible video card (integrated or dedicated with min 512MB memory)'"
+  },
+  {
+   "appid": 601510,
+   "name": "Yu-Gi-Oh! Duel Links",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel(R) HD Graphics 4000'"
+  },
+  {
+   "appid": 582160,
+   "name": "Assassin's Creed® Origins",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon R9 270; GeForce GTX 760; Radeon R9 280X), so the page could not compare a card"
+  },
+  {
+   "appid": 787860,
+   "name": "Farming Simulator 19",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650; Radeon HD 7770), so the page could not compare a card"
+  },
+  {
+   "appid": 1119730,
+   "name": "Ranch Simulator: Build, Hunt, Farm",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA GeForce RTX series / Radeon 500 series or above'"
+  },
+  {
+   "appid": 363970,
+   "name": "Clicker Heroes",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics'"
+  },
+  {
+   "appid": 212500,
+   "name": "The Lord of the Rings Online™",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: GeForce 7XXX / ATI Radeon HD 3000 series with 512MB or more of dedicated video memory'"
+  },
+  {
+   "appid": 438040,
+   "name": "Shakes and Fidget",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX capable GPU'"
+  },
+  {
+   "appid": 466560,
+   "name": "Northgard: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 450 GTS; Radeon HD 5750; GeForce GTX 660; Radeon HD 7800), so the page could not compare a card"
+  },
+  {
+   "appid": 1238860,
+   "name": "Battlefield 4™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3870; GeForce 8800 GT; Radeon HD 7870; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 787480,
+   "name": "Phoenix Wright: Ace Attorney Trilogy",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel® HD Graphics 4400'"
+  },
+  {
+   "appid": 203160,
+   "name": "Tomb Raider Game of the Year",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 2600; GeForce 8600; Radeon HD 5870; GeForce GTX 480), so the page could not compare a card"
+  },
+  {
+   "appid": 203770,
+   "name": "Crusader Kings II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800), so the page could not compare a card"
+  },
+  {
+   "appid": 312520,
+   "name": "Rain World",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD (Integrated), GeForce 6 Series / Radeon R7 Series'"
+  },
+  {
+   "appid": 298110,
+   "name": "Far Cry® 4",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 680; Radeon R9 290X), so the page could not compare a card"
+  },
+  {
+   "appid": 1189490,
+   "name": "觅长生",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: UHD 630（使用核显需要双通道内存）'"
+  },
+  {
+   "appid": 287700,
+   "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650 2GB; GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 221040,
+   "name": "Resident Evil 6",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GTS; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 625960,
+   "name": "Stoneshard",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 430; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 21690,
+   "name": "Resident Evil 5",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 7770; GeForce GTX 650; Radeon HD 7770), so the page could not compare a card"
+  },
+  {
+   "appid": 234140,
+   "name": "Mad Max",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660 Ti 2GB; Radeon HD 7870 2GB; GeForce GTX 760 3GB; Radeon HD 7970 3GB), so the page could not compare a card"
+  },
+  {
+   "appid": 361420,
+   "name": "ASTRONEER",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Discrete Non Mobile GPU with 1 GB Ram'"
+  },
+  {
+   "appid": 960170,
+   "name": "DJMAX RESPECT V",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 730; Radeon HD 5670; Radeon HD 5750), so the page could not compare a card"
+  },
+  {
+   "appid": 588430,
+   "name": "Fallout Shelter",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6970), so the page could not compare a card"
+  },
+  {
+   "appid": 1169040,
+   "name": "Necesse",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 440 1GB; Radeon HD 6570 1GB; GeForce GTX 650 2GB; Radeon HD 7750 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 335240,
+   "name": "Transformice",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 920210,
+   "name": "LEGO® Star Wars™: The Skywalker Saga",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 750 Ti; Radeon HD 7850; GeForce GTX 780; Radeon R9 290), so the page could not compare a card"
+  },
+  {
+   "appid": 386360,
+   "name": "SMITE®",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 362890,
+   "name": "Black Mesa",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2 GB Dedicated Video Card or Greater'"
+  },
+  {
+   "appid": 47890,
+   "name": "The Sims™ 3",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128 MB Video Card with support for Pixel Shader 2.0'"
+  },
+  {
+   "appid": 297000,
+   "name": "Heroes® of Might & Magic® III - HD Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 2900; GeForce 9800 GT; Radeon HD 3870), so the page could not compare a card"
+  },
+  {
+   "appid": 1449690,
+   "name": "The Walking Dead: The Telltale Definitive Series",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Nvidia GeForce GTS 450 2GB'"
+  },
+  {
+   "appid": 1030830,
+   "name": "Mafia II: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon HD 7870; GeForce GTX 780; Radeon R9 290X), so the page could not compare a card"
+  },
+  {
+   "appid": 637090,
+   "name": "BATTLETECH",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 560 Ti; Radeon HD 5870; GeForce GTX 670; Radeon R9 285), so the page could not compare a card"
+  },
+  {
+   "appid": 599140,
+   "name": "Graveyard Keeper",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 Gb dedicated video card, shader model 3.0+'"
+  },
+  {
+   "appid": 307690,
+   "name": "Sleeping Dogs: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 241930,
+   "name": "Middle-earth™: Shadow of Mordor™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 1419170,
+   "name": "My Singing Monsters",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.0 Compatible'"
+  },
+  {
+   "appid": 373420,
+   "name": "Divinity: Original Sin - Enhanced Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11 Compatible GPU'"
+  },
+  {
+   "appid": 346900,
+   "name": "AdVenture Capitalist",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 200260,
+   "name": "Batman: Arkham City - Game of the Year Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 225540,
+   "name": "Just Cause™ 3",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 670 2GB; Radeon HD 7870 2GB; GeForce GTX 780 3GB; Radeon R9 290 4GB), so the page could not compare a card"
+  },
+  {
+   "appid": 220240,
+   "name": "Far Cry 3",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:512MB Video RAM (1GB Video RAM), DirectX9c (DirectX11) Shader Model 3.0 (Shader Model 5.0)'"
+  },
+  {
+   "appid": 246420,
+   "name": "Kingdom Rush  - Tower Defense",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.0 compliant with 512MB of video RAM.'"
+  },
+  {
+   "appid": 774801,
+   "name": "Crab Champions",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000), so the page could not compare a card"
+  },
+  {
+   "appid": 1127400,
+   "name": "Mindustry",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any card with OpenGL 2.0 support and the framebuffer_object extension'"
+  },
+  {
+   "appid": 774171,
+   "name": "Muse Dash",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX® 9 Compatible Graphics Card'"
+  },
+  {
+   "appid": 1332010,
+   "name": "Stray",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650 Ti; Radeon R7 360; GeForce GTX 780; Radeon R9 290X), so the page could not compare a card"
+  },
+  {
+   "appid": 35140,
+   "name": "Batman: Arkham Asylum Game of the Year Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600), so the page could not compare a card"
+  },
+  {
+   "appid": 70,
+   "name": "Half-Life",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1840,
+   "name": "Source Filmmaker",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA GeForce 200 series card or better, or AMD Radeon 3000 series or better (NVIDIA GeForce 400 series or AMD Radeon 5000 series preferred)'"
+  },
+  {
+   "appid": 413410,
+   "name": "Danganronpa: Trigger Happy Havoc",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.2 or DirectX 9.0c compatible GPU with at least 1GB of VRAM'"
+  },
+  {
+   "appid": 594570,
+   "name": "Total War: WARHAMMER II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460 1GB; Radeon HD 5770 1GB; Radeon HD 4000; GeForce GTX 770 4GB; Radeon R9 290X 4GB), so the page could not compare a card"
+  },
+  {
+   "appid": 1113000,
+   "name": "Persona 4 Golden",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5770; GeForce GTX 460; Radeon HD 6870), so the page could not compare a card"
+  },
+  {
+   "appid": 397900,
+   "name": "Business Tour - Board Game with Online Multiplayer",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 3285880,
+   "name": "MONOMOON",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Relatively modern dedicated graphics card'"
+  },
+  {
+   "appid": 209000,
+   "name": "Batman™: Arkham Origins",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GTS; Radeon HD 3850; GeForce GTX 560; Radeon HD 6950), so the page could not compare a card"
+  },
+  {
+   "appid": 212680,
+   "name": "FTL: Faster Than Light",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:1280x720 minimum resolution, OpenGL 2.0 Support, and recommended dedicated graphics card with 128 MB of RAM'"
+  },
+  {
+   "appid": 1213210,
+   "name": "Command & Conquer™ Remastered Collection",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 420; Radeon HD 5570; GeForce GTX 660; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 249130,
+   "name": "LEGO® Marvel™ Super Heroes",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600; GeForce GTX 480; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 1022450,
+   "name": "War Selection",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2 GB'"
+  },
+  {
+   "appid": 254700,
+   "name": "Resident Evil 4 (2005)",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GTS; Radeon HD 4850; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 204360,
+   "name": "Castle Crashers®",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:2GB RAM'"
+  },
+  {
+   "appid": 223750,
+   "name": "DCS World Steam Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Discrete AMD or NVIDIA 8GB+'"
+  },
+  {
+   "appid": 109600,
+   "name": "Neverwinter",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 8570; Radeon HD 4600), so the page could not compare a card"
+  },
+  {
+   "appid": 527230,
+   "name": "For The King",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GTX; Radeon HD 4600; Radeon HD 3850; GeForce GTX 750 Ti; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 413420,
+   "name": "Danganronpa 2: Goodbye Despair",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.2 compatible GPU with at least 1GB of VRAM'"
+  },
+  {
+   "appid": 17390,
+   "name": "SPORE™",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128 MB Video Card, with support for Pixel Shader 2.0'"
+  },
+  {
+   "appid": 333420,
+   "name": "Cossacks 3",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9600 GT; Radeon HD 4830; Radeon HD 5000; GeForce 560), so the page could not compare a card"
+  },
+  {
+   "appid": 282070,
+   "name": "This War of Mine",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 5770; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 675010,
+   "name": "MudRunner",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9600 GT; GeForce GTX 470), so the page could not compare a card"
+  },
+  {
+   "appid": 228200,
+   "name": "Company of Heroes",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 9.0c compatible 64MB video card with Pixel Shader 1.1 support or equivalent and latest manufacturer drivers'"
+  },
+  {
+   "appid": 848450,
+   "name": "Subnautica: Below Zero",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD 530 or better'"
+  },
+  {
+   "appid": 243470,
+   "name": "Watch_Dogs™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5770; GeForce GTX 560 Ti; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 1046930,
+   "name": "Dota Underlords",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated HD Graphics 520 w/128 MB or better'"
+  },
+  {
+   "appid": 244450,
+   "name": "Men of War: Assault Squad 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11 compatible'"
+  },
+  {
+   "appid": 3816120,
+   "name": "Re2 I Rise Alone",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: integrated graphics'"
+  },
+  {
+   "appid": 307780,
+   "name": "Mortal Kombat X",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 386940,
+   "name": "Ultimate Chicken Horse",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000), so the page could not compare a card"
+  },
+  {
+   "appid": 621830,
+   "name": "WRC 7 FIA World Rally Championship",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 730; Radeon HD 5600; GeForce GTX 780; Radeon R9 290), so the page could not compare a card"
+  },
+  {
+   "appid": 311690,
+   "name": "Enter the Gungeon",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600), so the page could not compare a card"
+  },
+  {
+   "appid": 1147560,
+   "name": "Skul: The Hero Slayer",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 450 GTS; Radeon HD 5750; GeForce GTX 460; Radeon HD 7800), so the page could not compare a card"
+  },
+  {
+   "appid": 20900,
+   "name": "The Witcher: Enhanced Edition Director's Cut",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600; GeForce 7800 GTX), so the page could not compare a card"
+  },
+  {
+   "appid": 285900,
+   "name": "Gang Beasts",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 3000), so the page could not compare a card"
+  },
+  {
+   "appid": 233450,
+   "name": "Prison Architect",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600), so the page could not compare a card"
+  },
+  {
+   "appid": 1290000,
+   "name": "PowerWash Simulator",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 213670,
+   "name": "South Park™: The Stick of Truth™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 2600; GeForce 9800 GT; Radeon HD 4870), so the page could not compare a card"
+  },
+  {
+   "appid": 266840,
+   "name": "Age of Mythology: Extended Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Direct X 10+ Capable GPU'"
+  },
+  {
+   "appid": 459820,
+   "name": "Crush Crush",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DX10 capabilities. Anything made since 2009 should work.'"
+  },
+  {
+   "appid": 371660,
+   "name": "Far Cry® Primal",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5770; GeForce GTX 780; Radeon R9 280X), so the page could not compare a card"
+  },
+  {
+   "appid": 34030,
+   "name": "Total War: NAPOLEON – Definitive Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256 MB DirectX® 9.0c shader model 2b compatible GPU'"
+  },
+  {
+   "appid": 640820,
+   "name": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 3000'"
+  },
+  {
+   "appid": 972660,
+   "name": "Spiritfarer®: Farewell Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10-compatible graphics card with at least 1GB of video memory'"
+  },
+  {
+   "appid": 975370,
+   "name": "Dwarf Fortress",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3000; Radeon HD 5450; GeForce 9400 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 1468260,
+   "name": "Leaf Blower Revolution - Idle Game",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1343370,
+   "name": "Old School RuneScape",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:'"
+  },
+  {
+   "appid": 636480,
+   "name": "Ravenfield",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000; GeForce GTX 750), so the page could not compare a card"
+  },
+  {
+   "appid": 4521650,
+   "name": "Farm & Feast",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel UHD 630 or Better'"
+  },
+  {
+   "appid": 3739580,
+   "name": "KORRIDOR",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DX10'"
+  },
+  {
+   "appid": 224260,
+   "name": "No More Room in Hell",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Radeon HD 5000 Series or nVidia GeForce 200 series or better'"
+  },
+  {
+   "appid": 4618570,
+   "name": "Booster Pack Heroes",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any graphics card'"
+  },
+  {
+   "appid": 2212330,
+   "name": "Your Only Move Is HUSTLE",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics'"
+  },
+  {
+   "appid": 223710,
+   "name": "Cry of Fear",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:128MB Video Card with OpenGL support'"
+  },
+  {
+   "appid": 678950,
+   "name": "DRAGON BALL FighterZ",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6870; GeForce GTX 650 Ti; Radeon HD 7870; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 681280,
+   "name": "Descenders",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 550; GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 211820,
+   "name": "Starbound",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256 MB graphics memory and directx 9.0c compatible gpu'"
+  },
+  {
+   "appid": 774361,
+   "name": "Blasphemous",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 4850; GeForce GTX 650; Radeon HD 5770), so the page could not compare a card"
+  },
+  {
+   "appid": 475150,
+   "name": "Titan Quest Anniversary Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128 MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or equivalent'"
+  },
+  {
+   "appid": 1432860,
+   "name": "Sun Haven",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 3GB Video Memory'"
+  },
+  {
+   "appid": 493490,
+   "name": "City Car Driving",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon R7 240; GeForce GT 740; Radeon R7 250X; GeForce GTX 750), so the page could not compare a card"
+  },
+  {
+   "appid": 200510,
+   "name": "XCOM: Enemy Unknown",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT; Radeon HD 2600), so the page could not compare a card"
+  },
+  {
+   "appid": 1335200,
+   "name": "Action Taimanin",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: GeForce GTX 500 series or similar'"
+  },
+  {
+   "appid": 1201240,
+   "name": "BLEACH Brave Souls",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel(R) HD Graphics'"
+  },
+  {
+   "appid": 1017900,
+   "name": "Age of Empires: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000; GeForce GT 430; GeForce GT 425M; Radeon HD 5500; GeForce GTX 650; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 20920,
+   "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800; Radeon HD 3850; GeForce 260 1GB; Radeon HD 4850 1GB), so the page could not compare a card"
+  },
+  {
+   "appid": 597170,
+   "name": "Clone Drone in the Danger Zone",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5770; GeForce GT 640), so the page could not compare a card"
+  },
+  {
+   "appid": 359870,
+   "name": "FINAL FANTASY X/X-2 HD Remaster",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9600 GT; Radeon HD 2600; GeForce GTX 450; Radeon HD 5750), so the page could not compare a card"
+  },
+  {
+   "appid": 1239080,
+   "name": "Door Kickers 2: Task Force North",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Intel HD 630 or better (OpenGL 3.1 / DirectX 10 compatible video card)'"
+  },
+  {
+   "appid": 47810,
+   "name": "Dragon Age: Origins - Ultimate Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600 GT; GeForce 7600 GT; GeForce 8800 GTS), so the page could not compare a card"
+  },
+  {
+   "appid": 319630,
+   "name": "Life is Strange - Episode 1",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: ATI or NVidia card w/ 512 MB RAM (not recommended for Intel HD Graphics cards)'"
+  },
+  {
+   "appid": 1284410,
+   "name": "GWENT: The Witcher Card Game",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 730; Radeon R7 240; GeForce GTX 660; Radeon R7 265), so the page could not compare a card"
+  },
+  {
+   "appid": 603850,
+   "name": "Age of History II",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Hardware Accelerated Graphics with dedicated memory'"
+  },
+  {
+   "appid": 736190,
+   "name": "Chinese Parents",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1024x768 High Color +'"
+  },
+  {
+   "appid": 22330,
+   "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128 MB Direct3D compatible video card and DirectX 9.0 compatible driver'"
+  },
+  {
+   "appid": 1388880,
+   "name": "Doki Doki Literature Club Plus!",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics'"
+  },
+  {
+   "appid": 674940,
+   "name": "Stick Fight: The Game",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 289650,
+   "name": "Assassin's Creed® Unity",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 680; Radeon HD 7970; GeForce GTX 780; Radeon R9 290X), so the page could not compare a card"
+  },
+  {
+   "appid": 24200,
+   "name": "DC Universe™ Online",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7800 GTX), so the page could not compare a card"
+  },
+  {
+   "appid": 274170,
+   "name": "Hotline Miami 2: Wrong Number",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.2 compatible GPU with at least 256MB of VRAM'"
+  },
+  {
+   "appid": 287450,
+   "name": "Rise of Nations: Extended Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Direct X 10+ Capable GPU'"
+  },
+  {
+   "appid": 400,
+   "name": "Portal",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 223470,
+   "name": "POSTAL 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:32MB GeForce 2 or Radeon Video Card'"
+  },
+  {
+   "appid": 201810,
+   "name": "Wolfenstein: The New Order",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 460; Radeon HD 6850), so the page could not compare a card"
+  },
+  {
+   "appid": 242920,
+   "name": "Banished",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512 MB DirectX 9.0c compatible card (shader model 2)'"
+  },
+  {
+   "appid": 387290,
+   "name": "Ori and the Blind Forest: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 240 GT; Radeon HD 6570; GeForce GTX 550 Ti; Radeon HD 6770), so the page could not compare a card"
+  },
+  {
+   "appid": 50130,
+   "name": "Mafia II (Classic)",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600; Radeon HD 2600; GeForce 9800 GTX; Radeon HD 3870), so the page could not compare a card"
+  },
+  {
+   "appid": 80,
+   "name": "Counter-Strike: Condition Zero",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 19680,
+   "name": "Alice: Madness Returns",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600), so the page could not compare a card"
+  },
+  {
+   "appid": 1488200,
+   "name": "Symphony of War: The Nephilim Saga",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 205100,
+   "name": "Dishonored",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 460; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 500,
+   "name": "Left 4 Dead",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600; GeForce 7600), so the page could not compare a card"
+  },
+  {
+   "appid": 238320,
+   "name": "Outlast",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9800 GTX; GeForce GTX 460; Radeon HD 6850), so the page could not compare a card"
+  },
+  {
+   "appid": 12200,
+   "name": "Bully: Scholarship Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6800), so the page could not compare a card"
+  },
+  {
+   "appid": 9900,
+   "name": "Star Trek Online",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 8570; Radeon HD 4600), so the page could not compare a card"
+  },
+  {
+   "appid": 843380,
+   "name": "Super Animal Royale",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256mb video memory, DX11'"
+  },
+  {
+   "appid": 331470,
+   "name": "Everlasting Summer",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX® 9.0c compatible'"
+  },
+  {
+   "appid": 729040,
+   "name": "Borderlands Game of the Year Enhanced",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon HD 6970; GeForce GTX 760; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 304050,
+   "name": "Trove",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 3000 or better'"
+  },
+  {
+   "appid": 314160,
+   "name": "Microsoft Flight Simulator X: Steam Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX®9 compliant video card or greater, 256 MB video RAM or higher, Shader Model 1.1 or higher (Laptop versions of these chipsets may work but are not supported. Updates to your video and sound card drivers may be required)'"
+  },
+  {
+   "appid": 1210320,
+   "name": "Potion Craft: Alchemist Simulator",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 670; Radeon HD 7970), so the page could not compare a card"
+  },
+  {
+   "appid": 1222690,
+   "name": "Dragon Age™ Inquisition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4870; GeForce 8800 GT; Radeon HD 7870; Radeon R9 270; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 246620,
+   "name": "Plague Inc: Evolved",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics (512MB)'"
+  },
+  {
+   "appid": 751780,
+   "name": "Forager",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512MB'"
+  },
+  {
+   "appid": 1150690,
+   "name": "OMORI",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 9/OpenGL 4.1 capable GPU'"
+  },
+  {
+   "appid": 204100,
+   "name": "Max Payne 3",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT; GeForce GTX 680; Radeon HD 3400; Radeon HD 7970), so the page could not compare a card"
+  },
+  {
+   "appid": 371970,
+   "name": "Barony",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 630 (OpenGL 3.2+)'"
+  },
+  {
+   "appid": 410900,
+   "name": "Forts",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 520'"
+  },
+  {
+   "appid": 40970,
+   "name": "Stronghold Crusader HD (2012)",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 64MB DirectX 8.1 Compatible'"
+  },
+  {
+   "appid": 10180,
+   "name": "Call of Duty®: Modern Warfare® 2 (2009)",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 203140,
+   "name": "Hitman: Absolution™",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: NV8600 512 Mb RAM, or AMD equivalent'"
+  },
+  {
+   "appid": 1397920,
+   "name": "Mr.Mine",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 219150,
+   "name": "Hotline Miami",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics:DirectX 8-compatible graphics card with at least 32MB of video memory'"
+  },
+  {
+   "appid": 383980,
+   "name": "Rivals of Aether",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX Compatible graphics card with at least 32MB of video memory'"
+  },
+  {
+   "appid": 1118310,
+   "name": "RetroArch",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any compliant OpenGL 2.x or Direct3D11 GPU. For shaders to work properly, should support at least Shader Model 2.0.'"
+  },
+  {
+   "appid": 571740,
+   "name": "Golf It!",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1024 MB'"
+  },
+  {
+   "appid": 1262560,
+   "name": "Need for Speed™ Most Wanted",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10.1 compatible with 512 MB RAM (ATI RADEON 3000, 4000, 5000 OR 6000 series, with ATI RADEON 3870 or higher performance)'"
+  },
+  {
+   "appid": 367500,
+   "name": "Dragon's Dogma: Dark Arisen",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5870; GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 349040,
+   "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1024 MB video card'"
+  },
+  {
+   "appid": 42700,
+   "name": "Call of Duty®: Black Ops",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 1144400,
+   "name": "Senren＊Banka",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256M'"
+  },
+  {
+   "appid": 3546610,
+   "name": "Wielders of the Essence",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated graphics card'"
+  },
+  {
+   "appid": 22320,
+   "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 32MB Direct3D Compatible video card with 32-bit color support and DirectX 8.1'"
+  },
+  {
+   "appid": 33230,
+   "name": "Assassin's Creed 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256 MB DirectX® 9.0–compliant card with Shader Model 3.0 or higher (see supported list)'"
+  },
+  {
+   "appid": 1509960,
+   "name": "PICO PARK",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2nd Generation Intel Core HD Graphics (2000/3000), 512MB'"
+  },
+  {
+   "appid": 39510,
+   "name": "Gothic II: Gold Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 3D graphics card with 32 MB Ram'"
+  },
+  {
+   "appid": 1520370,
+   "name": "Mon Bazou",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: GeForce GTX 500 series or better'"
+  },
+  {
+   "appid": 1127500,
+   "name": "Mini Motorways",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Shader Model 4.0'"
+  },
+  {
+   "appid": 55230,
+   "name": "Saints Row: The Third",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 320MB Video RAM GPU w/ Shader Model 3.0 support. NVIDIA® GeForce® 8800 series or better. ATI Radeon™ HD3800 series or better'"
+  },
+  {
+   "appid": 41700,
+   "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce RTX 5700; GeForce 8800 GT; Radeon HD 2900), so the page could not compare a card"
+  },
+  {
+   "appid": 1455840,
+   "name": "Dorfromantik",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 550M; Radeon HD 5650; GeForce GT 740M), so the page could not compare a card"
+  },
+  {
+   "appid": 269950,
+   "name": "X-Plane 11",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 11-capable video card from NVIDIA or AMD w/512 MB VRAM'"
+  },
+  {
+   "appid": 291650,
+   "name": "Pillars of Eternity",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4850; GeForce 9600 GT; Radeon HD 7700; GeForce GTX 570), so the page could not compare a card"
+  },
+  {
+   "appid": 447020,
+   "name": "Farming Simulator 17",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6770), so the page could not compare a card"
+  },
+  {
+   "appid": 261640,
+   "name": "Borderlands: The Pre-Sequel",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8500; Radeon HD 2600; GeForce GTX 560; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 368230,
+   "name": "Kingdom: Classic",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 248390,
+   "name": "Craft The World",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel Graphics'"
+  },
+  {
+   "appid": 313120,
+   "name": "Stranded Deep",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2GB VRAM'"
+  },
+  {
+   "appid": 463530,
+   "name": "Empires of the Undergrowth",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 440 1GB; Radeon HD 6750 1GB; GeForce GTX 550 Ti 1GB; Radeon HD 7750 1GB), so the page could not compare a card"
+  },
+  {
+   "appid": 269210,
+   "name": "Hero Siege",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: GeForce 8 Series 2 GB+'"
+  },
+  {
+   "appid": 409710,
+   "name": "BioShock™ Remastered",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 7770; GeForce GTX 670; Radeon HD 7970; GeForce GTX 770), so the page could not compare a card"
+  },
+  {
+   "appid": 1139980,
+   "name": "Travellers Rest",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 GB dedicated video card with shader model 4.0+'"
+  },
+  {
+   "appid": 2231450,
+   "name": "Pizza Tower",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 1030 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 10090,
+   "name": "Call of Duty: World at War",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600), so the page could not compare a card"
+  },
+  {
+   "appid": 200710,
+   "name": "Torchlight II",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: DirectX compatible 3D graphics card with at least 256MB of addressable memory.'"
+  },
+  {
+   "appid": 274520,
+   "name": "Darkwood",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460 1GB; Radeon HD 5770 1GB; GeForce GT 660 2GB; Radeon HD 7870 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 470220,
+   "name": "UNO",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5670; GeForce GTX 560 Ti), so the page could not compare a card"
+  },
+  {
+   "appid": 274190,
+   "name": "Broforce",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.0 compliant video card'"
+  },
+  {
+   "appid": 670290,
+   "name": "Real Pool 3D - Poolians",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 230290,
+   "name": "Universe Sandbox",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 4 GB Video Memory†, Shader Model 6.0'"
+  },
+  {
+   "appid": 504370,
+   "name": "Battlerite",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3000), so the page could not compare a card"
+  },
+  {
+   "appid": 569480,
+   "name": "Kingdoms and Castles",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 5670; GeForce GTX 660; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 7940,
+   "name": "Call of Duty® 4: Modern Warfare® (2007)",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600), so the page could not compare a card"
+  },
+  {
+   "appid": 214490,
+   "name": "Alien: Isolation",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5550; GeForce GT 430; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 110800,
+   "name": "L.A. Noire",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT; GeForce GTX 580; Radeon HD 3000; Radeon HD 6850), so the page could not compare a card"
+  },
+  {
+   "appid": 860510,
+   "name": "Little Nightmares II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 570; Radeon HD 7850; GeForce GTX 760; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 222880,
+   "name": "Insurgency",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader 3.0'"
+  },
+  {
+   "appid": 1016920,
+   "name": "Unrailed!",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 520'"
+  },
+  {
+   "appid": 285920,
+   "name": "TerraTech",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 520M; Radeon HD 4000; GeForce GTX 260; Radeon HD 5670), so the page could not compare a card"
+  },
+  {
+   "appid": 8870,
+   "name": "BioShock Infinite",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3870; GeForce 8800 GT; Radeon HD 3000; Radeon HD 6950; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 955900,
+   "name": "Amazing Cultivation Simulator",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Not specified'"
+  },
+  {
+   "appid": 22370,
+   "name": "Fallout 3: Game of the Year Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6800), so the page could not compare a card"
+  },
+  {
+   "appid": 550650,
+   "name": "Black Squad",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600; GeForce GT 630; Radeon HD 6750; GeForce GTX 760; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 278080,
+   "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600; GeForce GTX 460), so the page could not compare a card"
+  },
+  {
+   "appid": 326460,
+   "name": "ShellShock Live",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DX9 (shader model 2.0) capabilities; generally everything made since 2004 should work'"
+  },
+  {
+   "appid": 394510,
+   "name": "HELLDIVERS™ Dive Harder Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9800; Radeon HD 2600; GeForce 460), so the page could not compare a card"
+  },
+  {
+   "appid": 225840,
+   "name": "Sven Co-op",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 64MB video card capable of using OpenGL 2.1 in immediate mode'"
+  },
+  {
+   "appid": 239030,
+   "name": "Papers, Please",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 1.4 or better'"
+  },
+  {
+   "appid": 2638080,
+   "name": "Annihilated",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: AMD Radeon Graphics (integrated) or equivalent'"
+  },
+  {
+   "appid": 563560,
+   "name": "Alien Swarm: Reactive Drop",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600), so the page could not compare a card"
+  },
+  {
+   "appid": 221680,
+   "name": "Rocksmith® 2014 Edition REMASTERED LEARN & PLAY",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT; Radeon HD 2600; GeForce GT 240; Radeon HD 5670), so the page could not compare a card"
+  },
+  {
+   "appid": 418460,
+   "name": "Rising Storm 2: Vietnam",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; GeForce GTX 760; Radeon R9 270X), so the page could not compare a card"
+  },
+  {
+   "appid": 208580,
+   "name": "STAR WARS™ Knights of the Old Republic™ II - The Sith Lords™",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 235460,
+   "name": "METAL GEAR RISING: REVENGEANCE",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Nvidia Geforce GTS 450'"
+  },
+  {
+   "appid": 342200,
+   "name": "MechWarrior Online™ Legends",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5670; GeForce GTX 660; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 458710,
+   "name": "Kingdom Rush Frontiers - Tower Defense",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.0 compliant with 512MB of video RAM.'"
+  },
+  {
+   "appid": 418530,
+   "name": "Spelunky 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 750), so the page could not compare a card"
+  },
+  {
+   "appid": 1451940,
+   "name": "NEEDY STREAMER OVERLOAD",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 4.5 or better'"
+  },
+  {
+   "appid": 364360,
+   "name": "Total War: WARHAMMER",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5770; Radeon HD 4000; Radeon R9 270X; GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 108710,
+   "name": "Alan Wake",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10 compatible with 512MB RAM'"
+  },
+  {
+   "appid": 799600,
+   "name": "Cosmoteer: Starship Architect & Commander",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1GB DirectX 10 Graphics Card or better'"
+  },
+  {
+   "appid": 414700,
+   "name": "Outlast 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 4870; GeForce GTX 660; Radeon HD 7850), so the page could not compare a card"
+  },
+  {
+   "appid": 4399360,
+   "name": "时光餐厅",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 710; Radeon R5 240), so the page could not compare a card"
+  },
+  {
+   "appid": 2990,
+   "name": "FlatOut 2",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 2420510,
+   "name": "HoloCure - Save the Fans!",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 489520,
+   "name": "Minion Masters",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 240), so the page could not compare a card"
+  },
+  {
+   "appid": 32370,
+   "name": "STAR WARS™ Knights of the Old Republic™",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 32 MB with Hardware T&L'"
+  },
+  {
+   "appid": 228280,
+   "name": "Baldur's Gate: Enhanced Edition",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.0 compatible'"
+  },
+  {
+   "appid": 48190,
+   "name": "Assassin’s Creed® Brotherhood",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 256 MB DirectX® 9.0–compliant card with Shader Model 3.0 or higher (see supported list*)'"
+  },
+  {
+   "appid": 837470,
+   "name": "Untitled Goose Game",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 383150,
+   "name": "Dead Island Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 560 Ti; Radeon HD 6870; GeForce GTX 780; Radeon R9 290), so the page could not compare a card"
+  },
+  {
+   "appid": 418240,
+   "name": "Shadow Tactics: Blades of the Shogun",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 640; Radeon HD 7750; GeForce GTX 570; Radeon HD 6950), so the page could not compare a card"
+  },
+  {
+   "appid": 346010,
+   "name": "Besiege",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 GB Dedicated VRAM'"
+  },
+  {
+   "appid": 2768430,
+   "name": "ATLYSS",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 206420,
+   "name": "Saints Row IV: Re-Elected",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 1296610,
+   "name": "Peglin",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Integrated Graphics'"
+  },
+  {
+   "appid": 377840,
+   "name": "FINAL FANTASY IX",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GTS; Radeon HD 4650), so the page could not compare a card"
+  },
+  {
+   "appid": 392110,
+   "name": "ENDLESS Space™ 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000; GeForce 550 Ti; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 1250,
+   "name": "Killing Floor",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 64 MB DX9 Compliant'"
+  },
+  {
+   "appid": 648100,
+   "name": "Raging Loop",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1.5 GB VRAM'"
+  },
+  {
+   "appid": 337320,
+   "name": "Paint the Town Red",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10.1, Shader Model 4 GPU with 1024MB VRAM'"
+  },
+  {
+   "appid": 213610,
+   "name": "Sonic Adventure 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600; Radeon HD 3650; Radeon HD 4850), so the page could not compare a card"
+  },
+  {
+   "appid": 238010,
+   "name": "Deus Ex: Human Revolution - Director's Cut",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA GeForce 8000 series or ATI Radeon HD 2000 series or better'"
+  },
+  {
+   "appid": 1106840,
+   "name": "Hydroneer",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 GB DirectX 11 dedicated video card'"
+  },
+  {
+   "appid": 412830,
+   "name": "STEINS;GATE",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics Series (It needs 1GB memory allocation)'"
+  },
+  {
+   "appid": 871720,
+   "name": "Ultimate Custom Night",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 GB'"
+  },
+  {
+   "appid": 268050,
+   "name": "The Evil Within",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; GeForce GTX 670), so the page could not compare a card"
+  },
+  {
+   "appid": 1369630,
+   "name": "ENDER LILIES: Quietus of the Knights",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1GB of video RAM'"
+  },
+  {
+   "appid": 292730,
+   "name": "Call of Duty®: Infinite Warfare",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660 2GB; Radeon HD 7850 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 4500,
+   "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce RTX 5700; GeForce 8800 GT; Radeon HD 2900), so the page could not compare a card"
+  },
+  {
+   "appid": 541570,
+   "name": "Sally Face - Episode One",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DX11 or higher capable GPUs'"
+  },
+  {
+   "appid": 460790,
+   "name": "Bayonetta",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 6950; GeForce GTX 570; Radeon HD 7870; GeForce GTX 760), so the page could not compare a card"
+  },
+  {
+   "appid": 2378900,
+   "name": "The Coffin of Andy and Leyley",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 9/OpenGL 4.1 capable GPU'"
+  },
+  {
+   "appid": 942970,
+   "name": "Unheard - Voices of Crime",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 610; GeForce GT 630), so the page could not compare a card"
+  },
+  {
+   "appid": 287290,
+   "name": "Resident Evil Revelations 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GTS; Radeon HD 3850; GeForce GTX 560; Radeon HD 6950), so the page could not compare a card"
+  },
+  {
+   "appid": 47780,
+   "name": "Dead Space™ 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6800; Radeon HD 2400), so the page could not compare a card"
+  },
+  {
+   "appid": 1227890,
+   "name": "Summer Memories",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 9/OpenGL 4.1 capable GPU'"
+  },
+  {
+   "appid": 113400,
+   "name": "APB Reloaded",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7800; GeForce 8800 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 1318690,
+   "name": "shapez",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Any'"
+  },
+  {
+   "appid": 4780870,
+   "name": "Aleef: Desktop Pet Collector",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 240720,
+   "name": "Getting Over It with Bennett Foddy",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 4000 or better'"
+  },
+  {
+   "appid": 4223760,
+   "name": "Foundation: Galactic Frontier",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 4400), so the page could not compare a card"
+  },
+  {
+   "appid": 424840,
+   "name": "Little Nightmares",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 6060,
+   "name": "STAR WARS™ Battlefront II (Classic, 2005)",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 64MB 3d Graphics card with Vertex Shader and Pixel Shader (VS/PS) Capability'"
+  },
+  {
+   "appid": 3146520,
+   "name": "WEBFISHING",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 580), so the page could not compare a card"
+  },
+  {
+   "appid": 671860,
+   "name": "BattleBit Remastered",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Geforce GTS 450 or equivalent or better'"
+  },
+  {
+   "appid": 1435790,
+   "name": "Escape Simulator",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DX10-capable GPU'"
+  },
+  {
+   "appid": 251060,
+   "name": "Wargame: Red Dragon",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600 GT; Radeon HD 3000), so the page could not compare a card"
+  },
+  {
+   "appid": 239820,
+   "name": "Game Dev Tycoon",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Hardware Accelerated Graphics with dedicated memory'"
+  },
+  {
+   "appid": 4178790,
+   "name": "Clicky Islands",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 4000 and higher'"
+  },
+  {
+   "appid": 292120,
+   "name": "FINAL FANTASY® XIII",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA® Geforce® 8 Series/ ATI Radeon™ HD 2000 series VRAM 256MB or later'"
+  },
+  {
+   "appid": 1105670,
+   "name": "The Last Spell",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 650; Radeon HD 7770; GeForce GTX 660; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 311560,
+   "name": "Assassin’s Creed® Rogue",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5670; Radeon HD 4600; GeForce GTX 560 Ti; Radeon HD 6870), so the page could not compare a card"
+  },
+  {
+   "appid": 32440,
+   "name": "LEGO® Star Wars™ - The Complete Saga",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128MB Graphics card with Shader Model 2.0 Capability'"
+  },
+  {
+   "appid": 731490,
+   "name": "Crash Bandicoot™ N. Sane Trilogy",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660 2GB; Radeon HD 7850 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 238460,
+   "name": "BattleBlock Theater®",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512 MB'"
+  },
+  {
+   "appid": 99900,
+   "name": "Spiral Knights",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 64MB Video Memory. GeForce 5 series, ATI Radeon 8500. Latest video driver.'"
+  },
+  {
+   "appid": 1089980,
+   "name": "The Henry Stickmin Collection",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000), so the page could not compare a card"
+  },
+  {
+   "appid": 3456950,
+   "name": "Pixel Gun 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel Iris Xe or AMD Radeon Vega 8 or equivalent'"
+  },
+  {
+   "appid": 2483700,
+   "name": "HARMA",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)'"
+  },
+  {
+   "appid": 42680,
+   "name": "Call of Duty®: Modern Warfare® 3 (2011)",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8600 GT), so the page could not compare a card"
+  },
+  {
+   "appid": 207610,
+   "name": "The Walking Dead",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: ATI or nVidia card with 512 MB RAM (not supported on Intel integrated graphics)'"
+  },
+  {
+   "appid": 288470,
+   "name": "Fable Anniversary",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600 GT; GeForce GTX 260), so the page could not compare a card"
+  },
+  {
+   "appid": 590380,
+   "name": "Into the Breach",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3000), so the page could not compare a card"
+  },
+  {
+   "appid": 253230,
+   "name": "A Hat in Time",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 673950,
+   "name": "Farm Together",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 10 capable hardware'"
+  },
+  {
+   "appid": 113200,
+   "name": "The Binding of Isaac",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: Direct X9.0c Compatible Card'"
+  },
+  {
+   "appid": 1134700,
+   "name": "Wild Terra 2: New Lands",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 460; Radeon HD 5850; Radeon HD 4600; GeForce GTX 660; Radeon HD 6970), so the page could not compare a card"
+  },
+  {
+   "appid": 1282730,
+   "name": "Loop Hero",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7300 GT; GeForce 8600 GT; Radeon HD 4650), so the page could not compare a card"
+  },
+  {
+   "appid": 333640,
+   "name": "Caves of Qud",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card: DX10, DX11, DX12 capable'"
+  },
+  {
+   "appid": 633230,
+   "name": "NARUTO TO BORUTO: SHINOBI STRIKER",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 640; Radeon R9 270X; Radeon R7 265 2GB; GeForce GTX 660 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 236430,
+   "name": "DARK SOULS™ II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 9600 GT; Radeon HD 5870; GeForce GTX 750; Radeon HD 6870), so the page could not compare a card"
+  },
+  {
+   "appid": 736260,
+   "name": "Baba Is You",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600 GT; Radeon HD 3000), so the page could not compare a card"
+  },
+  {
+   "appid": 202970,
+   "name": "Call of Duty®: Black Ops II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; Radeon HD 3870), so the page could not compare a card"
+  },
+  {
+   "appid": 1421250,
+   "name": "Tiny Bunny",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512 MB display memory'"
+  },
+  {
+   "appid": 8190,
+   "name": "Just Cause 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 2600), so the page could not compare a card"
+  },
+  {
+   "appid": 282140,
+   "name": "SOMA",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 5750; GeForce GTX 480; Radeon HD 5970), so the page could not compare a card"
+  },
+  {
+   "appid": 238090,
+   "name": "Sniper Elite 3",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 3870), so the page could not compare a card"
+  },
+  {
+   "appid": 247080,
+   "name": "Crypt of the NecroDancer",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 512MB VRAM'"
+  },
+  {
+   "appid": 444640,
+   "name": "Bloons TD Battles",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.0'"
+  },
+  {
+   "appid": 1382330,
+   "name": "Persona® 5 Strikers",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660 2GB; Radeon HD 7870 2GB; GeForce GTX 680 2GB; Radeon HD 7970 3GB), so the page could not compare a card"
+  },
+  {
+   "appid": 409720,
+   "name": "BioShock™ 2 Remastered",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 7770; GeForce GTX 670; Radeon HD 7970; GeForce GTX 770), so the page could not compare a card"
+  },
+  {
+   "appid": 2772750,
+   "name": "Age of History 3",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Hardware Accelerated Graphics with dedicated memory'"
+  },
+  {
+   "appid": 2411200,
+   "name": "Underkeep",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 3.2 compatible'"
+  },
+  {
+   "appid": 606150,
+   "name": "Moonlighter",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 260; Radeon HD 5770; GeForce GTX 660), so the page could not compare a card"
+  },
+  {
+   "appid": 40800,
+   "name": "Super Meat Boy",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics Card made within the last 4 years (Pixel Shader 3.0, Vertex Shader 3.0)'"
+  },
+  {
+   "appid": 341940,
+   "name": "Hatred",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5850; Radeon R9 285; GeForce GTX 670), so the page could not compare a card"
+  },
+  {
+   "appid": 236110,
+   "name": "Dungeon Defenders II",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 2600; GeForce 8600; GeForce GTX 260; Radeon HD 4770), so the page could not compare a card"
+  },
+  {
+   "appid": 1337520,
+   "name": "Risk of Rain Returns",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 710; Radeon R7 240), so the page could not compare a card"
+  },
+  {
+   "appid": 846770,
+   "name": "DYSMANTLE",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: SM 4.0+'"
+  },
+  {
+   "appid": 1253920,
+   "name": "Rogue Legacy 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 680; Radeon R9 280X; GeForce GTX 680; Radeon R9 280X), so the page could not compare a card"
+  },
+  {
+   "appid": 2666510,
+   "name": "Rusty's Retirement",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Graphics card with DX9'"
+  },
+  {
+   "appid": 1238820,
+   "name": "Battlefield 3™",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 35450,
+   "name": "Red Orchestra 2: Heroes of Stalingrad with Rising Storm",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7800 GTX; Radeon HD 2900; GeForce GTX 260; Radeon HD 5750), so the page could not compare a card"
+  },
+  {
+   "appid": 415200,
+   "name": "Motorsport Manager",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 335M; Radeon HD 4670; GeForce GTX 660; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 939400,
+   "name": "LoveChoice",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Which supports DirectX9 or DirectX11'"
+  },
+  {
+   "appid": 1134710,
+   "name": "NIMBY Rails",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5000), so the page could not compare a card"
+  },
+  {
+   "appid": 319510,
+   "name": "Five Nights at Freddy's",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1 GB'"
+  },
+  {
+   "appid": 40700,
+   "name": "Machinarium",
+   "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 460950,
+   "name": "Katana ZERO",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600 GT; GeForce 8800 GTS), so the page could not compare a card"
+  },
+  {
+   "appid": 584400,
+   "name": "Sonic Mania",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 9.0c compliant video card 256MB'"
+  },
+  {
+   "appid": 41070,
+   "name": "Serious Sam 3: BFE",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7800; GeForce 7900; Radeon HD 2600; GeForce 480; GeForce 580 GTX; Radeon HD 5870), so the page could not compare a card"
+  },
+  {
    "name": "Minecraft: Java Edition",
    "reason": "not sold on Steam (Minecraft launcher only); Steam's store search returns only spin-offs (Dungeons, Legends)"
   },
@@ -574,6 +2750,435 @@
   "It Takes Two [minimum]: GeForce GTX 660",
   "It Takes Two [minimum]: Radeon R7 260x",
   "It Takes Two [recommended]: Radeon R9 290X",
-  "DAVE THE DIVER [minimum]: Radeon HD 5570"
+  "DAVE THE DIVER [minimum]: Radeon HD 5570",
+  "ROB RUN [recommended]: Radeon RX 5700 XT",
+  "Street Fighter™ 6 [recommended]: Radeon RX 5700 XT",
+  "Eternal Return [minimum]: GeForce GTX 650 Ti",
+  "Eternal Return [minimum]: Radeon HD 7770",
+  "Age of Empires IV: Anniversary Edition [minimum]: Radeon RX Vega 11",
+  "Russian Fishing 4 [minimum]: GeForce GTX 760",
+  "Battlefield™ 1 [minimum]: Radeon HD 7850 2GB",
+  "Battlefield™ 1 [minimum]: GeForce GTX 660 2GB",
+  "Battlefield™ V [minimum]: GeForce GTX 660 2GB",
+  "Battlefield™ V [minimum]: Radeon HD 7850 2GB",
+  "Aniimo [minimum]: Radeon RX 5600",
+  "TBH: Task Bar Hero [minimum]: GeForce GTX 750 Ti 2GB",
+  "SCUM [recommended]: Radeon RX 5700",
+  "The Outlast Trials [minimum]: GeForce GTX 650 Ti",
+  "The Outlast Trials [minimum]: Radeon R7 360",
+  "The Outlast Trials [recommended]: Radeon RX Vega 56",
+  "MONSTER HUNTER RISE [minimum]: GeForce GT 1030",
+  "Cities: Skylines [minimum]: Radeon R7 250 2GB",
+  "Cities: Skylines [recommended]: GeForce GTX 580",
+  "Slotbound [minimum]: GeForce GTX 750 Ti",
+  "Slotbound [minimum]: Radeon HD 7850",
+  "Gray Zone Warfare [minimum]: Radeon RX 5700 8GB",
+  "Hollow Knight [minimum]: GeForce GTX 560 Ti 1GB",
+  "Hollow Knight [minimum]: Radeon HD 7750 1GB",
+  "Hollow Knight [recommended]: Radeon R9 380 2GB",
+  "Detroit: Become Human [minimum]: GeForce GTX 780",
+  "Detroit: Become Human [minimum]: Radeon HD 7950",
+  "Total War: THREE KINGDOMS [minimum]: GeForce GTX 650 Ti 1GB",
+  "Total War: THREE KINGDOMS [minimum]: Radeon HD 7850 1GB",
+  "Sea of Thieves: 2026 Edition [minimum]: GeForce GTX 660",
+  "Sea of Thieves: 2026 Edition [minimum]: Radeon R9 270",
+  "Sea of Thieves: 2026 Edition [recommended]: Radeon RX Vega 64",
+  "Party Animals [minimum]: GeForce GTX 750 Ti",
+  "SnowRunner [minimum]: GeForce GTX 660",
+  "SnowRunner [minimum]: Radeon R9 270",
+  "Tom Clancy’s The Division® 2 [minimum]: Radeon R9 280X 3GB",
+  "Tom Clancy’s The Division® 2 [minimum]: GeForce GTX 780 3GB",
+  "inZOI [minimum]: Radeon RX 5600 XT",
+  "Farming Simulator 22 [minimum]: GeForce GTX 660",
+  "Farming Simulator 22 [minimum]: Radeon R7 265",
+  "Disney Dreamlight Valley [minimum]: GeForce 9600 GT",
+  "Disney Dreamlight Valley [minimum]: Radeon HD 6570",
+  "Disney Dreamlight Valley [recommended]: Radeon R9 380",
+  "Need for Speed™ Heat [minimum]: Radeon R9 280x",
+  "Need for Speed™ Heat [minimum]: GeForce GTX 760",
+  "Kingdom Come: Deliverance [minimum]: GeForce GTX 660",
+  "Kingdom Come: Deliverance [minimum]: Radeon HD 7870",
+  "Call to Arms - Gates of Hell: Ostfront [minimum]: Radeon RX 5600",
+  "EVE Online [minimum]: GeForce 420",
+  "Space Engineers [minimum]: GeForce GTX 750",
+  "Space Engineers [minimum]: Radeon R9 270X",
+  "Space Engineers [recommended]: Radeon RX Vega 56",
+  "Bodycam [minimum]: Radeon RX 5700 8GB",
+  "Mass Effect™ Legendary Edition [minimum]: GeForce GTX 760",
+  "Mass Effect™ Legendary Edition [minimum]: Radeon R9 280X",
+  "Mass Effect™ Legendary Edition [recommended]: GeForce RTX 200",
+  "Mass Effect™ Legendary Edition [recommended]: Radeon Vega 56",
+  "ULTRAKILL [minimum]: GeForce GTX 560",
+  "Atomic Heart [minimum]: Radeon R9 380",
+  "Assassin's Creed® Odyssey [minimum]: Radeon R9 285",
+  "Assassin's Creed® Odyssey [minimum]: GeForce GTX 660",
+  "Assassin's Creed® Odyssey [recommended]: Radeon R9 290",
+  "Days Gone [minimum]: GeForce GTX 780 3GB",
+  "Days Gone [minimum]: Radeon R9 290 4GB",
+  "Timberborn [minimum]: Radeon R9 380",
+  "Timberborn [recommended]: Radeon RX 5700",
+  "World War Z [minimum]: GeForce GTX 650 Ti",
+  "World War Z [recommended]: Radeon R9 280",
+  "Age of Empires III: Definitive Edition [minimum]: GeForce GT 430",
+  "Age of Empires III: Definitive Edition [minimum]: Radeon HD 5570",
+  "Age of Empires III: Definitive Edition [minimum]: Radeon HD 4400",
+  "Far Cry® 5 [minimum]: GeForce GTX 670",
+  "Far Cry® 5 [minimum]: Radeon R9 270",
+  "Far Cry® 5 [recommended]: Radeon R9 290X",
+  "FOR HONOR™ [minimum]: Radeon R9 270",
+  "FOR HONOR™ [minimum]: Radeon R9 370",
+  "The Last of Us™ Part II Remastered [minimum]: Radeon RX 5500 XT",
+  "The Last of Us™ Part II Remastered [recommended]: Radeon RX 5700",
+  "Hell Let Loose [minimum]: Radeon R9 380 4GB",
+  "Ori and the Will of the Wisps [minimum]: Radeon R7 370",
+  "Middle-earth™: Shadow of War™ [minimum]: Radeon HD 7870",
+  "Middle-earth™: Shadow of War™ [minimum]: GeForce GTX 660",
+  "Microsoft Flight Simulator (2020) 40th Anniversary Edition [minimum]: GeForce GTX 770",
+  "Pathfinder: Wrath of the Righteous - Enhanced Edition [minimum]: GeForce GTX 940M",
+  "Anno 1800 [minimum]: GeForce GTX 670",
+  "Anno 1800 [minimum]: Radeon R9 285",
+  "MX Bikes [minimum]: Radeon R9 290",
+  "X4: Foundations [minimum]: Radeon RX 5300",
+  "Marvel's Spider-Man 2 [minimum]: Radeon RX 5500 XT",
+  "Marvel's Spider-Man 2 [recommended]: Radeon RX 5700",
+  "Warhammer: Vermintide 2 [minimum]: GeForce GTX 460",
+  "Warhammer: Vermintide 2 [minimum]: Radeon HD 5870",
+  "Totally Accurate Battle Simulator [minimum]: GeForce GTX 670",
+  "Totally Accurate Battle Simulator [minimum]: Radeon R9 270",
+  "Totally Accurate Battle Simulator [recommended]: Radeon R9 290X",
+  "Horizon Forbidden West™ Complete Edition [minimum]: Radeon RX 5500 XT 4GB",
+  "Horizon Forbidden West™ Complete Edition [recommended]: Radeon RX 5700",
+  "Borderlands 3 [minimum]: Radeon HD 7970",
+  "Borderlands 3 [minimum]: GeForce GTX 680 2GB",
+  "Tom Clancy's Ghost Recon® Breakpoint [minimum]: Radeon R9 280X",
+  "Frostpunk [minimum]: GeForce GTX 660",
+  "Frostpunk [minimum]: Radeon R7 370",
+  "Rise of the Tomb Raider™ [minimum]: GeForce GTX 650 2GB",
+  "Rise of the Tomb Raider™ [minimum]: Radeon HD 7770 2GB",
+  "Transport Fever 2 [minimum]: GeForce GTX 560",
+  "Transport Fever 2 [minimum]: Radeon HD 7850",
+  "Resident Evil Village [recommended]: Radeon RX 5700",
+  "Supermarket Simulator [minimum]: Radeon R9 270X",
+  "Supermarket Simulator [recommended]: GeForce GTX 2070",
+  "Tom Clancy's Ghost Recon® Wildlands [minimum]: GeForce GTX 660",
+  "Tom Clancy's Ghost Recon® Wildlands [minimum]: Radeon R9 270X",
+  "Tom Clancy's Ghost Recon® Wildlands [recommended]: Radeon R9 390",
+  "Metro Exodus [minimum]: GeForce GTX 670",
+  "Metro Exodus [minimum]: Radeon HD 7870",
+  "Metro Exodus [recommended]: Radeon RX Vega 56",
+  "Dead Island 2 [minimum]: Radeon R9 390X",
+  "Golf With Your Friends [minimum]: GeForce GTX 460",
+  "Golf With Your Friends [recommended]: Radeon R9 280",
+  "Planet Zoo [minimum]: GeForce GTX 770 2GB",
+  "Planet Zoo [minimum]: Radeon R9 270X 2GB",
+  "Coral Island [minimum]: GeForce GTX 660 2GB",
+  "Cult of the Lamb [minimum]: GeForce GTX 560 Ti",
+  "Cult of the Lamb [minimum]: Radeon HD 7750",
+  "Cult of the Lamb [recommended]: Radeon R9 380",
+  "Against the Storm [minimum]: Radeon HD 7750 1GB",
+  "Against the Storm [recommended]: Radeon R9 290X 4GB",
+  "Trailmakers [minimum]: GeForce GTX 660",
+  "Mortal Kombat 11 [minimum]: GeForce GTX 670",
+  "Mortal Kombat 11 [minimum]: Radeon HD 7950",
+  "Mortal Kombat 11 [minimum]: Radeon R9 270",
+  "Mortal Kombat 11 [recommended]: GeForce GTX 780",
+  "Mortal Kombat 11 [recommended]: Radeon R9 290",
+  "No Rest for the Wicked [recommended]: Radeon RX 5700 XT",
+  "House Flipper [minimum]: GeForce GTX 560",
+  "House Flipper 2 [recommended]: Radeon RX 5700 XT 8GB",
+  "Farthest Frontier [minimum]: GeForce GTX 780",
+  "Farthest Frontier [minimum]: Radeon R9 290",
+  "Devil May Cry 5 [minimum]: GeForce GTX 760",
+  "Devil May Cry 5 [minimum]: Radeon R7 260x",
+  "Crossout Remastered [recommended]: Radeon RX 5700 XT",
+  "STAR WARS™ Battlefront™ II [minimum]: Radeon HD 7850 2GB",
+  "STAR WARS™ Battlefront™ II [minimum]: GeForce GTX 660 2GB",
+  "Outer Wilds [minimum]: GeForce GTX 660",
+  "Outer Wilds [minimum]: Radeon HD 7870",
+  "REMNANT II® [recommended]: Radeon RX 5700",
+  "Foundation [minimum]: Radeon R9 290 3GB",
+  "Brick Rigs [minimum]: Radeon R9 280",
+  "Mafia III: Definitive Edition [minimum]: GeForce GTX 660",
+  "Mafia III: Definitive Edition [minimum]: Radeon HD 7870",
+  "Mafia III: Definitive Edition [recommended]: GeForce GTX 780",
+  "Mafia III: Definitive Edition [recommended]: Radeon R9 290X",
+  "Sultan's Game [minimum]: GeForce GTX 560",
+  "Shadow of the Tomb Raider: Definitive Edition [minimum]: GeForce GTX 660",
+  "Shadow of the Tomb Raider: Definitive Edition [minimum]: Radeon HD 7770",
+  "Stormworks: Build and Rescue [minimum]: Radeon HD 6000",
+  "Stormworks: Build and Rescue [minimum]: GeForce 550",
+  "Stormworks: Build and Rescue [minimum]: Radeon R7 250",
+  "Stormworks: Build and Rescue [minimum]: Radeon HD 7750",
+  "Stormworks: Build and Rescue [recommended]: GeForce GTX 750 Ti",
+  "MechWarrior 5: Mercenaries [minimum]: GeForce GTX 770",
+  "MechWarrior 5: Mercenaries [minimum]: Radeon R9 280X",
+  "MechWarrior 5: Mercenaries [recommended]: Radeon RX Vega 56",
+  "METRO 2033 Redux [minimum]: GeForce GTX 750 Ti 2GB",
+  "METRO 2033 Redux [minimum]: Radeon R7 260X 2GB",
+  "State of Decay 2: Juggernaut Edition [minimum]: GeForce GTX 760 2GB",
+  "State of Decay 2: Juggernaut Edition [minimum]: Radeon HD 7870",
+  "State of Decay 2: Juggernaut Edition [recommended]: Radeon R9 380",
+  "Mafia: Definitive Edition [minimum]: GeForce GTX 660",
+  "Mafia: Definitive Edition [minimum]: Radeon HD 7870",
+  "Mafia: Definitive Edition [recommended]: Radeon RX 5700",
+  "Metaphor: ReFantazio [minimum]: GeForce GTX 750 Ti",
+  "Metaphor: ReFantazio [minimum]: Radeon R7 360",
+  "Mechabellum [minimum]: Radeon HD 7730",
+  "Mechabellum [minimum]: GeForce GT 640",
+  "Car Mechanic Simulator 2021 [minimum]: GeForce GTX 760 2GB",
+  "Inscryption [minimum]: GeForce GTX 550 Ti",
+  "Inscryption [minimum]: Radeon HD 6850",
+  "DYNASTY WARRIORS: ORIGINS [recommended]: Radeon RX 5700 XT",
+  "NieR:Automata™ [minimum]: GeForce GTX 770",
+  "NieR:Automata™ [minimum]: Radeon R9 270X",
+  "NieR:Automata™ [recommended]: Radeon R9 380X",
+  "ZED ZONE [minimum]: GeForce GTX 660",
+  "Realm of the Mad God Exalt [minimum]: GeForce GTX 650",
+  "Realm of the Mad God Exalt [minimum]: Radeon HD 7750",
+  "DEVOUR [minimum]: Radeon R9 290",
+  "DEVOUR [recommended]: Radeon R9 290",
+  "One-armed robber [minimum]: GeForce GTX 760",
+  "A Way Out [minimum]: GeForce GTX 650 Ti 2GB",
+  "A Way Out [minimum]: Radeon HD 7750 2GB",
+  "A Way Out [recommended]: Radeon R9 290",
+  "The Riftbreaker [minimum]: GeForce GTX 750 2GB",
+  "The Riftbreaker [minimum]: Radeon R7 265 2GB",
+  "Gunfire Reborn [minimum]: Radeon R9 280",
+  "Gunfire Reborn [recommended]: Radeon R9 390",
+  "Insurgency: Sandstorm [minimum]: GeForce GTX 760",
+  "Insurgency: Sandstorm [minimum]: Radeon HD 7970",
+  "Insurgency: Sandstorm [recommended]: Radeon R9 390X",
+  "FINAL FANTASY XVI [minimum]: Radeon RX 5700",
+  "Dead Frontier 2 [minimum]: Radeon HD 8550",
+  "My Time at Sandrock [minimum]: GeForce GTX 760",
+  "GTFO [minimum]: GeForce GT 1030",
+  "GTFO [minimum]: Radeon HD 7850",
+  "GTFO [recommended]: Radeon RX 5500 XT",
+  "Empyrion - Galactic Survival [recommended]: Radeon Vega 56",
+  "STAR WARS Jedi: Fallen Order™ [minimum]: Radeon HD 7750",
+  "STAR WARS Jedi: Fallen Order™ [minimum]: GeForce GTX 650",
+  "STAR WARS Jedi: Fallen Order™ [recommended]: Radeon RX Vega 56",
+  "Red Dead Online [minimum]: GeForce GTX 770 2GB",
+  "Red Dead Online [minimum]: Radeon R9 280 3GB",
+  "Sniper Elite 4 [minimum]: Radeon HD 7870 2GB",
+  "Sniper Elite 4 [minimum]: GeForce GTX 660 2GB",
+  "Yakuza: Like a Dragon [minimum]: GeForce GTX 660",
+  "Yakuza: Like a Dragon [minimum]: Radeon HD 7870",
+  "DiRT Rally 2.0 [minimum]: Radeon HD 7750",
+  "DiRT Rally 2.0 [minimum]: GeForce GTX 650 Ti",
+  "DiRT Rally 2.0 [recommended]: Radeon RX Vega 56",
+  "Infection Free Zone [minimum]: GeForce GTX 680",
+  "Infection Free Zone [minimum]: Radeon HD 7970",
+  "South Park™: The Fractured But Whole™ [minimum]: GeForce GTX 560 Ti",
+  "South Park™: The Fractured But Whole™ [minimum]: GeForce GTX 650",
+  "South Park™: The Fractured But Whole™ [minimum]: GeForce GTX 750",
+  "South Park™: The Fractured But Whole™ [minimum]: Radeon HD 7850",
+  "South Park™: The Fractured But Whole™ [minimum]: Radeon R9 270",
+  "South Park™: The Fractured But Whole™ [minimum]: Radeon R9 370",
+  "South Park™: The Fractured But Whole™ [recommended]: GeForce GTX 670",
+  "South Park™: The Fractured But Whole™ [recommended]: GeForce GTX 750 Ti",
+  "South Park™: The Fractured But Whole™ [recommended]: Radeon R9 280X",
+  "South Park™: The Fractured But Whole™ [recommended]: Radeon R9 380",
+  "Automobilista 2 [minimum]: GeForce GTX 680",
+  "DOOM [minimum]: GeForce GTX 670 2GB",
+  "DOOM [minimum]: Radeon HD 7870 2GB",
+  "DOOM [recommended]: Radeon R9 290 4GB",
+  "DRAGON BALL XENOVERSE 2 [minimum]: GeForce GTX 1030",
+  "DRAGON BALL XENOVERSE 2 [minimum]: Radeon HD 7770",
+  "DRAGON BALL XENOVERSE 2 [recommended]: GeForce GTX 750 Ti",
+  "DRAGON BALL XENOVERSE 2 [recommended]: Radeon HD 7850",
+  "FINAL FANTASY XV WINDOWS EDITION [minimum]: GeForce GTX 760",
+  "FINAL FANTASY XV WINDOWS EDITION [minimum]: Radeon R9 280",
+  "Liar's Bar [recommended]: GeForce GTX 2060 6GB",
+  "The Scroll of Taiwu : Beyond The Dome [minimum]: GeForce GTX 750 Ti",
+  "METRO Last Light Redux [minimum]: GeForce GTX 750 Ti 2GB",
+  "METRO Last Light Redux [minimum]: Radeon R7 260X 2GB",
+  "Deadside [minimum]: GeForce GT 1030",
+  "Foxhole [minimum]: Radeon R9 380",
+  "Foxhole [recommended]: Radeon RX 5700",
+  "The First Berserker: Khazan [recommended]: Radeon RX 5700 XT",
+  "暖雪 Warm Snow [minimum]: GeForce GTX 750",
+  "Two Point Hospital [minimum]: GeForce GT 1030",
+  "Two Point Hospital [minimum]: GeForce GTX 460",
+  "Two Point Hospital [minimum]: Radeon HD 6850",
+  "Two Point Hospital [recommended]: GeForce GTX 780",
+  "Two Point Hospital [recommended]: Radeon R9 290X",
+  "Phantasy Star Online 2 New Genesis [minimum]: GeForce GT 430",
+  "ACE COMBAT™ 7: SKIES UNKNOWN [minimum]: GeForce GTX 750 Ti 2GB",
+  "MiSide [minimum]: GeForce GT 630",
+  "MiSide [minimum]: GeForce GTX 650M",
+  "MiSide [minimum]: Radeon HD 6570",
+  "Tom Clancy’s The Division™ [minimum]: GeForce GTX 560",
+  "Tom Clancy’s The Division™ [minimum]: GeForce GTX 760",
+  "Tom Clancy’s The Division™ [minimum]: Radeon HD 7770",
+  "Tom Clancy’s The Division™ [recommended]: Radeon R9 290",
+  "Holdfast: Nations At War [minimum]: GeForce GT 1030",
+  "TEKKEN 7 [minimum]: GeForce GTX 660 2GB",
+  "TEKKEN 7 [minimum]: GeForce GTX 750 Ti 2GB",
+  "Space Engineers 2 [minimum]: Radeon RX 5600 XT",
+  "Danganronpa V3: Killing Harmony [minimum]: GeForce GTX 460",
+  "Myth of Empires [minimum]: Radeon R7 370 2GB",
+  "UBOAT [minimum]: GeForce GTX 750 Ti 2GB",
+  "Need for Speed™ Payback [minimum]: GeForce GTX 750 Ti",
+  "Need for Speed™ Payback [minimum]: Radeon HD 7850",
+  "Dishonored 2 [minimum]: GeForce GTX 660 2GB",
+  "Dishonored 2 [minimum]: Radeon HD 7970 3GB",
+  "The Crew™ 2 [minimum]: GeForce GTX 660",
+  "The Crew™ 2 [minimum]: Radeon HD 7870",
+  "Soul Dossier [recommended]: GeForce GTX 2060",
+  "Soul Dossier [recommended]: Radeon RX 5600 XT",
+  "Predecessor [minimum]: GeForce GT 1030 2GB",
+  "Predecessor [recommended]: Radeon RX 5600 XT",
+  "Devil May Cry HD Collection [minimum]: GeForce GTX 760",
+  "Devil May Cry HD Collection [minimum]: Radeon R7 260x",
+  "Beyond: Two Souls [minimum]: GeForce GTX 660",
+  "Beyond: Two Souls [minimum]: Radeon HD 7870",
+  "Beyond: Two Souls [recommended]: Radeon R9 390",
+  "Jagged Alliance 3 [minimum]: Radeon R7 370",
+  "Call of Duty®: WWII [minimum]: GeForce GTX 660",
+  "Call of Duty®: WWII [minimum]: Radeon HD 7850",
+  "PlanetSide 2 [minimum]: GeForce GTX 480",
+  "PlanetSide 2 [recommended]: Radeon R9 280X",
+  "MORDHAU [minimum]: GeForce GTX 680",
+  "Need for Speed™ [minimum]: GeForce GTX 750 Ti 2GB",
+  "Need for Speed™ [minimum]: Radeon HD 7850 2GB",
+  "Need for Speed™ [recommended]: Radeon R9 290 4GB",
+  "No More Room in Hell 2 [recommended]: Radeon RX 5700 XT 8GB",
+  "Planet Coaster [minimum]: GeForce GTX 560 2GB",
+  "Planet Coaster [recommended]: Radeon R9 380 4GB",
+  "Wolfenstein II: The New Colossus [minimum]: GeForce GTX 770 4GB",
+  "Wolfenstein II: The New Colossus [minimum]: Radeon R9 290 4GB",
+  "Steep™ [minimum]: GeForce GTX 560 Ti",
+  "Steep™ [minimum]: Radeon R7 260X",
+  "Steep™ [recommended]: Radeon R9 390",
+  "IXION [recommended]: Radeon RX 5700",
+  "Resident Evil [minimum]: GeForce GTX 260",
+  "Resident Evil [minimum]: Radeon HD 6790",
+  "Resident Evil [recommended]: GeForce GTX 560",
+  "Resident Evil [recommended]: Radeon HD 6950",
+  "Nioh: Complete Edition [minimum]: GeForce GTX 780",
+  "Nioh: Complete Edition [minimum]: Radeon R9 280",
+  "Nioh: Complete Edition [recommended]: Radeon R9 380X",
+  "HUMANKIND™ [minimum]: GeForce GTX 770",
+  "HUMANKIND™ [minimum]: Radeon R9 290",
+  "HUMANKIND™ [recommended]: Radeon RX 5500 XT",
+  "Car Mechanic Simulator 2018 [minimum]: GeForce GTX 660 2GB",
+  "Solasta: Crown of the Magister [minimum]: Radeon R9 285",
+  "Blacksmith Master [minimum]: GeForce GTX 650 1GB",
+  "Blacksmith Master [minimum]: Radeon HD 7770 1GB",
+  "Blacksmith Master [recommended]: GeForce GTX 760 2GB",
+  "My Time at Portia [minimum]: GeForce GTX 660 2GB",
+  "AI LIMIT [recommended]: Radeon RX 5700 XT",
+  "Far Cry® New Dawn [minimum]: GeForce GTX 670 2GB",
+  "Far Cry® New Dawn [minimum]: Radeon R9 270X 2GB",
+  "Far Cry® New Dawn [recommended]: Radeon R9 290X 4GB",
+  "A Plague Tale: Innocence [minimum]: GeForce GTX 660",
+  "A Plague Tale: Innocence [minimum]: Radeon HD 7870",
+  "OCTOPATH TRAVELER™ [minimum]: Radeon R7 260X",
+  "OCTOPATH TRAVELER™ [minimum]: GeForce GTX 750",
+  "Life is Strange 2 [minimum]: GeForce GTX 650 2GB",
+  "Life is Strange 2 [minimum]: Radeon HD 7770 2GB",
+  "Life is Strange 2 [recommended]: Radeon R9 280X 3GB",
+  "JoJo's Bizarre Adventure: All-Star Battle R [minimum]: GeForce GTX 770",
+  "JoJo's Bizarre Adventure: All-Star Battle R [minimum]: Radeon HD 7950",
+  "JoJo's Bizarre Adventure: All-Star Battle R [recommended]: Radeon R9 390",
+  "Train Simulator Classic [minimum]: GeForce GTX 750 Ti",
+  "CarX Street [recommended]: Radeon RX 5700 XT 8GB",
+  "Undisputed [recommended]: Radeon RX 5700 XT",
+  "CODE VEIN [minimum]: GeForce GTX 760",
+  "CODE VEIN [minimum]: Radeon HD 7850",
+  "CODE VEIN [recommended]: Radeon R9 380X",
+  "Heavy Rain [minimum]: GeForce GTX 660",
+  "Heavy Rain [minimum]: Radeon HD 7870",
+  "Heavy Rain [recommended]: Radeon R9 390",
+  "Outward Definitive Edition [minimum]: GeForce GTX 660",
+  "Hello Neighbor [minimum]: GeForce GTX 770",
+  "Assassin's Creed® Syndicate [minimum]: GeForce GTX 660",
+  "Assassin's Creed® Syndicate [minimum]: Radeon R9 270",
+  "Assassin's Creed® Syndicate [recommended]: GeForce GTX 760 4GB",
+  "Assassin's Creed® Syndicate [recommended]: Radeon R9 280X",
+  "Prey [minimum]: GeForce GTX 660 2GB",
+  "Prey [recommended]: Radeon R9 290 4GB",
+  "Automation - The Car Company Tycoon Game [minimum]: Radeon HD 4000",
+  "Project Wingman [minimum]: GeForce GTX 660 Ti",
+  "Project Wingman [minimum]: Radeon R9 270",
+  "Generation Zero® [minimum]: GeForce GTX 660",
+  "Generation Zero® [minimum]: Radeon HD 7870",
+  "Generation Zero® [recommended]: Radeon R9 280",
+  "Sonic Frontiers [minimum]: GeForce GTX 660",
+  "Sonic Frontiers [minimum]: Radeon HD 7870",
+  "Sonic Frontiers [recommended]: Radeon RX Vega 56",
+  "Tropico 6 [minimum]: Radeon HD 7870",
+  "Tropico 6 [minimum]: GeForce GTX 750",
+  "Tropico 6 [recommended]: Radeon R9 380",
+  "Avorion [minimum]: GeForce 550",
+  "Maneater [minimum]: Radeon HD 5500",
+  "Maneater [recommended]: Radeon R9 390",
+  "DRAGON BALL Z: KAKAROT [minimum]: GeForce GTX 750 Ti",
+  "DRAGON BALL Z: KAKAROT [minimum]: Radeon HD 7950",
+  "DRAGON BALL Z: KAKAROT [recommended]: Radeon R9 280X",
+  "Thief Simulator [minimum]: GeForce GTX 750",
+  "Gotham Knights [recommended]: Radeon RX 5700 XT",
+  "Ghostrunner [recommended]: Radeon RX 5700",
+  "Legion TD 2 - Multiplayer Tower Defense [minimum]: Radeon R9 280X",
+  "Marvel's Midnight Suns [recommended]: Radeon RX 5700",
+  "OUTRIDERS [minimum]: GeForce GTX 750 Ti",
+  "OUTRIDERS [minimum]: Radeon R9 270x",
+  "OUTRIDERS [recommended]: Radeon RX Vega 56",
+  "DOOM + DOOM II [minimum]: GeForce GTX 650 Ti 2GB",
+  "DOOM + DOOM II [minimum]: Radeon HD 7750 1GB",
+  "DOOM + DOOM II [recommended]: Radeon RX Vega 56 8GB",
+  "The Long Drive [minimum]: GeForce GTX 650 Ti",
+  "Deus Ex: Mankind Divided [minimum]: Radeon HD 7870 2GB",
+  "Deus Ex: Mankind Divided [minimum]: GeForce GTX 660 2GB",
+  "Wasteland 3 [minimum]: GeForce GTX 760",
+  "Arkheron [minimum]: Radeon RX 5500 XT 8GB",
+  "NieR Replicant™ ver.1.22474487139... [minimum]: Radeon R9 270X",
+  "NieR Replicant™ ver.1.22474487139... [recommended]: Radeon RX Vega 56",
+  "Liftoff®: FPV Drone Racing [minimum]: Radeon RX Vega 56",
+  "Liftoff®: FPV Drone Racing [recommended]: Radeon RX Vega 56",
+  "Contraband Police [recommended]: Radeon RX 5700",
+  "Jurassic World Evolution [minimum]: GeForce GTX 660",
+  "Sniper Ghost Warrior 3 [minimum]: GeForce GTX 660 2GB",
+  "Sniper Ghost Warrior 3 [minimum]: Radeon HD 7850 2GB",
+  "Gears 5 [minimum]: Radeon R9 280",
+  "Gears 5 [minimum]: GeForce GTX 760",
+  "Tales of ARISE [minimum]: GeForce GTX 760",
+  "Tales of ARISE [minimum]: Radeon HD 7950",
+  "Tales of ARISE [recommended]: Radeon R9 390",
+  "Mass Effect™: Andromeda Deluxe Edition [minimum]: GeForce GTX 660 2GB",
+  "We Were Here Forever [minimum]: GeForce GTX 750 Ti",
+  "Death's Door [minimum]: Radeon R7 260X",
+  "Gloomhaven [minimum]: GeForce GTX 760",
+  "Gloomhaven [minimum]: Radeon R9 280",
+  "Gloomhaven [recommended]: Radeon RX Vega 64",
+  "SONIC X SHADOW GENERATIONS [minimum]: GeForce GTX 550 Ti",
+  "SONIC X SHADOW GENERATIONS [minimum]: Radeon HD 5770",
+  "SONIC X SHADOW GENERATIONS [recommended]: GeForce GTX 780",
+  "Police Simulator: Patrol Officers [minimum]: GeForce GTX 760",
+  "Infestation: The New Z [minimum]: GeForce GTX 465",
+  "Infestation: The New Z [minimum]: Radeon HD 6870",
+  "Infestation: The New Z [recommended]: Radeon R7 360",
+  "Injustice™ 2 [minimum]: GeForce GTX 670",
+  "Injustice™ 2 [minimum]: Radeon HD 7950",
+  "Injustice™ 2 [minimum]: Radeon R9 270",
+  "Injustice™ 2 [recommended]: GeForce GTX 780",
+  "Injustice™ 2 [recommended]: Radeon R9 290",
+  "Hot Dogs, Horseshoes & Hand Grenades [minimum]: Radeon R9 290",
+  "Hardspace: Shipbreaker [minimum]: GeForce GTX 770",
+  "Hardspace: Shipbreaker [minimum]: Radeon R9 380",
+  "Hardspace: Shipbreaker [recommended]: Radeon RX Vega 56",
+  "Dark Deception [minimum]: Radeon R7 370 2GB",
+  "Dark Deception [recommended]: GeForce GTX 2070 8GB",
+  "Dark Deception [recommended]: Radeon RX 5700 XT 8GB",
+  "Roboquest [minimum]: GeForce GTX 660",
+  "HANDS OVER [minimum]: Radeon R9 280",
+  "Funeral for the Sun [minimum]: Radeon HD 4000",
+  "Bloodstained: Ritual of the Night [minimum]: Radeon R9 280X",
+  "Bloodstained: Ritual of the Night [minimum]: GeForce GTX 760",
+  "Bloodstained: Ritual of the Night [recommended]: Radeon R9 290",
+  "Devil May Cry 4 Special Edition [minimum]: Radeon HD 3850",
+  "Devil May Cry 4 Special Edition [recommended]: GeForce GTX 570",
+  "Devil May Cry 4 Special Edition [recommended]: Radeon HD 7790"
  ]
 }

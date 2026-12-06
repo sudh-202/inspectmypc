@@ -244,6 +244,16 @@ GAMES = [
     (311210, "Black Ops III"),
 ]
 
+# --- SteamSpy expansion (2026-12-06) ---
+# Extra candidates from SteamSpy's free keyless API (top100in2weeks, top100forever, top100owned, request=all pages 0-2)
+# plus Steam's ISteamChartsService most-played chart, ranked by CCU / recent playtime / owners / review count, deduplicated
+# against GAMES above and written to CANDIDATES (a cached JSON list of {"appid", "name"}). Their expected-name check is
+# skipped (SteamSpy names are not authoritative); appdetails `type == "game"` and the usual requirement filters still apply.
+CANDIDATES = "/Volumes/External Storage/Downloads/inspectmypc-data/steamspy/candidates.json"
+if os.path.exists(CANDIDATES):
+    _have = {a for a, _ in GAMES}
+    GAMES += [(c["appid"], "") for c in json.load(open(CANDIDATES)) if c["appid"] not in _have]
+
 # Fetched and parseable, but left out so the dataset stays at about 120 games: lower in Steam's
 # most-played / top-seller charts than the games kept, or a near-duplicate of a kept title (ratings are by judgment, not a metric).
 TRIMMED = {
@@ -569,6 +579,7 @@ def main():
             "text lines are the publisher's requirement lines with HTML removed.",
             "gpus lists every specific GPU model named in the Graphics line ('GTX 600 series' style ranges are skipped); gpuSlug is null when the model is not in data/gpus.json. A missing GTX/RTX prefix (e.g. 'GeForce 1080 Ti') is filled from GeForce numbering.",
             "recommended is null when Steam lists no recommended section or it has no labelled requirement lines.",
+            "Second batch (2026-12-06): further candidates from SteamSpy's keyless API (top100in2weeks, top100forever, top100owned, request=all pages 0-2) and Steam's most-played chart, ranked by CCU, recent playtime, owners and review count; only appdetails type 'game' with usable minimum requirements was kept. Cached under /Volumes/External Storage/Downloads/inspectmypc-data/steamspy/.",
             "Candidate games were picked from Steam's own most-played chart (ISteamChartsService/GetMostPlayedGames) and top-sellers store listing on 2026-12-06, plus long-running favourites; requirements come only from the appdetails API, one request per game with a delay. Each game's `fetched` date is when its raw response was downloaded (see fetchDates).",
             "dropped lists every game tried and left out, with the reason: the Steam page has no PC requirements, the minimum Graphics line names no specific GPU model, the API call failed, or the game is not on Steam. A game stays in the dataset when its GPU is named but missing from data/gpus.json (see unresolvedGpus).",
             "ramGB / vramGB are set only when stated explicitly; vramGB comes only from explicit VRAM/video-memory wording anywhere in the section (smallest value if several). A model name with a memory size (e.g. GTX 1060 6GB) is not treated as a VRAM statement.",
