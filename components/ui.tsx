@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 
 export function Panel({ title, children, className = "", actions }: { title?: ReactNode; children: ReactNode; className?: string; actions?: ReactNode }) {
   return (
-    <div className={`rounded-2xl border border-line bg-surface p-4 sm:p-5 ${className}`}>
+    <div className={`rounded-xl border border-line bg-surface p-4 sm:p-5 ${className}`}>
       {(title || actions) && (
         <div className="mb-3 flex items-center justify-between gap-3">
-          {title && <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">{title}</h2>}
+          {title && <h2 className="text-[0.95rem] font-semibold leading-tight">{title}</h2>}
           {actions}
         </div>
       )}
@@ -16,9 +16,9 @@ export function Panel({ title, children, className = "", actions }: { title?: Re
 
 export function Stat({ label, value, sub, mono = true }: { label: ReactNode; value: ReactNode; sub?: ReactNode; mono?: boolean }) {
   return (
-    <div className="min-w-0 rounded-xl border border-line bg-bg/60 px-3.5 py-3">
+    <div className="min-w-0 rounded-lg border border-line bg-bg/60 px-3.5 py-3">
       <p className="text-xs text-muted">{label}</p>
-      <p className={`mt-1 break-words text-[1.05rem] font-semibold leading-snug ${mono ? "font-mono" : ""}`}>{value ?? "—"}</p>
+      <p className={`mt-1 break-words text-[1.05rem] font-medium leading-snug ${mono ? "font-mono tabular" : ""}`}>{value ?? "—"}</p>
       {sub && <p className="mt-0.5 text-xs text-muted">{sub}</p>}
     </div>
   );
@@ -59,7 +59,7 @@ export function Button({
 }) {
   const v =
     variant === "primary"
-      ? "bg-accent text-on-accent hover:opacity-90"
+      ? "bg-accent text-on-accent hover:brightness-110"
       : variant === "danger"
         ? "bg-bad text-white hover:opacity-90"
         : "border border-line bg-surface hover:bg-surface-2";
@@ -68,7 +68,7 @@ export function Button({
       type={type}
       onClick={onClick}
       disabled={disabled}
-      className={`inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50 ${v} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 ${v} ${className}`}
     >
       {children}
     </button>

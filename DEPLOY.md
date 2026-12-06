@@ -69,3 +69,38 @@ If Cloudflare has a dashboard redirect rule or "Always use HTTPS / trailing slas
 - The old site's language selector was not carried over; the site is English only.
 - GA4 per-page data wasn't available to the rebuild (no GA4 property ID set for the analytics tool), so merge decisions used the top-page list only.
 - Game requirements were fetched from Steam on 2026-12-05. Re-run `scripts/fetch-game-reqs.py` to refresh or add games.
+
+---
+
+# Scheduled publishing (phase 2)
+
+Every post in `content/blog/` has a `publishDate`. A production build includes only posts whose date is today (UTC) or earlier, and future posts never appear in the sitemap, feed, listings, related links or search. Because the site is a static export, a post only goes live when the site is rebuilt and redeployed, so a daily job does that.
+
+## How it works
+
+1. `npm run build` runs `scripts/blog-covers.mjs` (makes any missing cover image), builds the site, and writes `out/sitemap.xml`.
+2. The workflow (stored at `ops/publish.workflow.yml` until installed, see step 0 below) runs every day at 00:10 UTC (and on demand). It builds from `main`, compares the new sitemap with the live one, and deploys with `wrangler pages deploy out --project-name inspectmypc --branch main` only when URLs changed.
+3. After deploying it sends the new URLs to IndexNow (Bing, Yandex), so Bing hears about them straight away.
+
+Posts dated today go live at 00:10 UTC (about 5:40 AM India time, 7:10 PM US Eastern the day before, 11:10 AM Australian Eastern).
+
+Dates are assigned with `node scripts/schedule-posts.mjs --start YYYY-MM-DD --per-day 3` (add `--dry-run` to preview). It only touches posts still dated `2099-01-01`.
+
+## What the owner must set up (once)
+
+I can't create credentials. These take about ten minutes.
+
+0. **Install the workflow file.** GitHub refuses pushes that add `.github/workflows/` unless the token has the `workflow` scope, and the token used to push this branch doesn't have it. The file is therefore kept at `ops/publish.workflow.yml`. Either run `gh auth refresh -h github.com -s workflow` once (it opens a browser to approve), then `mkdir -p .github/workflows && git mv ops/publish.workflow.yml .github/workflows/publish.yml`, commit and push; or add the file in the GitHub web UI (Add file > Create new file, path `.github/workflows/publish.yml`, paste the contents).
+
+1. **Cloudflare API token.** Cloudflare dashboard → My Profile → API Tokens → Create Token → Create Custom Token. Permission: Account / Cloudflare Pages / Edit. Account resources: include your account. Copy the token once.
+2. **Account ID.** Cloudflare dashboard → Workers & Pages → the right-hand sidebar shows "Account ID".
+3. **IndexNow key (optional but recommended).** Any 32 random hex characters, for example from `openssl rand -hex 16`. IndexNow has no sign-up; the key just has to match the file the build publishes at `https://inspectmypc.com/<key>.txt`.
+4. **Add them to GitHub.** Repo `sudh-202/inspectmypc` → Settings → Secrets and variables → Actions → New repository secret: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, and `INDEXNOW_KEY`.
+5. **Turn the schedule on.** Same page → Variables tab → New repository variable: `AUTO_PUBLISH` = `true`. Until this exists the daily job does nothing, so merging the code doesn't start publishing by accident.
+6. **Test it once.** Actions tab → "Publish scheduled posts" → Run workflow. It should build, deploy and print the new URLs.
+
+To pause publishing: delete the `AUTO_PUBLISH` variable (or set it to anything other than `true`).
+
+## Alternative without GitHub Actions
+
+Connect the Pages project to the GitHub repo (Pages → Settings → Builds), set build command `npm run build` and output `out`, then create a Deploy Hook and call it daily from any scheduler (a cron-job.org job is enough). The IndexNow step wouldn't run in that setup.

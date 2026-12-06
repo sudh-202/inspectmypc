@@ -1,0 +1,552 @@
+[
+  {
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "shortName": "PS5",
+    "maker": "Sony",
+    "group": "current",
+    "formFactor": "Home console",
+    "models": "Original (2020) and slim (2023) models, each sold with or without a disc drive",
+    "launch": "2020-11-12",
+    "launchNote": "12 November 2020 in the first regions and 19 November 2020 in most others. The slim model followed in November 2023.",
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Zen 2",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": 16,
+      "clockGHz": 3.5,
+      "clockText": "Variable frequency, up to 3.5 GHz",
+      "notes": null
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "Custom AMD Radeon RDNA 2-based graphics engine with ray tracing acceleration",
+      "family": "RDNA 2",
+      "familySource": "Sony",
+      "tflops": 10.3,
+      "tflopsSource": "Sony",
+      "detail": "Variable frequency, up to 2.23 GHz",
+      "notes": "Sony's spec list says 10.3 TFLOPS. Wikipedia lists 10.28 TFLOPS from 36 compute units at 2.23 GHz. We use Sony's published figure."
+    },
+    "memory": {
+      "sizeGB": 16,
+      "type": "GDDR6",
+      "detail": "448 GB/s bandwidth, shared between the system and graphics",
+      "notes": null
+    },
+    "storage": "825 GB or 1 TB SSD, depending on model. The original has 825 GB and the slim model launched with 1 TB; Wikipedia notes the slim Digital Edition later moved to 825 GB.",
+    "storageShort": "825 GB or 1 TB SSD",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "text": "4K at up to 120 Hz over HDMI 2.1, with variable refresh rate",
+      "short": "4K, up to 120 Hz",
+      "notes": "Sony's spec list also mentions support for 8K TVs."
+    },
+    "display": null,
+    "opticalDrive": "Ultra HD Blu-ray on disc models. The Digital Edition has none; the slim Digital Edition accepts an add-on drive.",
+    "opticalShort": "UHD Blu-ray (disc models)",
+    "notes": [],
+    "sources": [
+      { "label": "PlayStation Blog: PS5 hardware technical specs (March 2020)", "url": "https://blog.playstation.com/2020/03/18/unveiling-new-details-of-playstation-5-hardware-technical-specs/" },
+      { "label": "PlayStation Blog: new PS5 model with 1 TB storage (October 2023)", "url": "https://blog.playstation.com/2023/10/10/new-look-for-ps5-console-this-holiday-season/" },
+      { "label": "Wikipedia: PlayStation 5 (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_5" }
+    ]
+  },
+  {
+    "slug": "ps5-pro",
+    "name": "PlayStation 5 Pro",
+    "shortName": "PS5 Pro",
+    "maker": "Sony",
+    "group": "current",
+    "formFactor": "Home console",
+    "models": "One model, sold without a disc drive",
+    "launch": "2024-11-07",
+    "launchNote": null,
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Zen 2",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": null,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Sony's launch announcement doesn't describe the CPU. The 8-core Zen 2 design is from Wikipedia, which lists a 3.85 GHz maximum clock for the Pro. Sony hasn't published a clock speed or thread count in its announcement, so we store neither."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "Custom AMD Radeon GPU. Sony says it has 67% more compute units than the PS5's GPU and 28% faster memory.",
+      "family": null,
+      "familySource": null,
+      "tflops": null,
+      "tflopsSource": null,
+      "detail": null,
+      "notes": "Sony's launch announcement gives no TFLOPS figure. Wikipedia notes that Sony advertised 16.7 TFLOPS, but itself lists an 18.05 TFLOPS peak calculated from 60 compute units at 2.35 GHz. Wikipedia also describes the GPU as a mix of RDNA 2 and RDNA 3 technology with RDNA 4-era ray tracing, so it doesn't sit in a single desktop GPU generation. Because the figures differ, we store no compute figure."
+    },
+    "memory": {
+      "sizeGB": 16,
+      "type": "GDDR6",
+      "detail": "Plus 2 GB of DDR5 for system tasks, per Wikipedia",
+      "notes": "Sony's launch announcement doesn't list memory. Figures are from Wikipedia."
+    },
+    "storage": "2 TB SSD",
+    "storageShort": "2 TB SSD",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "text": "4K output with support for 60 Hz and 120 Hz displays",
+      "short": "4K, up to 120 Hz",
+      "notes": "Wikipedia also lists 8K output for the Pro."
+    },
+    "display": null,
+    "opticalDrive": "None built in. Sony sells an attachable Ultra HD Blu-ray disc drive separately.",
+    "opticalShort": "None (add-on drive sold separately)",
+    "notes": [],
+    "sources": [
+      { "label": "PlayStation Blog: PS5 Pro announcement (September 2024)", "url": "https://blog.playstation.com/2024/09/10/welcome-playstation-5-pro-the-most-visually-impressive-way-to-play-games-on-playstation/" },
+      { "label": "PlayStation: PS5 Pro product page", "url": "https://www.playstation.com/en-us/ps5/ps5-pro/" },
+      { "label": "Wikipedia: PlayStation 5 (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_5" }
+    ]
+  },
+  {
+    "slug": "xbox-series-x",
+    "name": "Xbox Series X",
+    "shortName": "Xbox Series X",
+    "maker": "Microsoft",
+    "group": "current",
+    "formFactor": "Home console",
+    "models": "Disc model, 1 TB Digital Edition and 2 TB Galaxy Black special edition",
+    "launch": "2020-11-10",
+    "launchNote": null,
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Zen 2",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": 16,
+      "clockGHz": 3.8,
+      "clockText": "3.8 GHz (3.6 GHz with SMT)",
+      "notes": "Thread count follows from Microsoft's SMT mode (two threads per core). Wikipedia lists 3.66 GHz with SMT; Xbox's own pages say 3.6 GHz."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "Custom AMD RDNA 2 GPU",
+      "family": "RDNA 2",
+      "familySource": "Microsoft",
+      "tflops": 12,
+      "tflopsSource": "Microsoft",
+      "detail": "52 compute units at 1.825 GHz",
+      "notes": "Microsoft rounds to 12 TFLOPS. Wikipedia lists 12.155 TFLOPS."
+    },
+    "memory": {
+      "sizeGB": 16,
+      "type": "GDDR6",
+      "detail": "320-bit bus; 10 GB at 560 GB/s and 6 GB at 336 GB/s",
+      "notes": null
+    },
+    "storage": "1 TB custom NVMe SSD (2 TB on the Galaxy Black special edition)",
+    "storageShort": "1 TB or 2 TB NVMe SSD",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "text": "4K gaming at up to 120 FPS over HDMI 2.1, with variable refresh rate",
+      "short": "4K, up to 120 Hz",
+      "notes": "Xbox's spec list also says \"Up to 8K HDR\"."
+    },
+    "display": null,
+    "opticalDrive": "4K UHD Blu-ray on disc models. The Digital Edition has none.",
+    "opticalShort": "4K UHD Blu-ray (disc models)",
+    "notes": [],
+    "sources": [
+      { "label": "Xbox: Series X tech specs", "url": "https://www.xbox.com/en-US/consoles/xbox-series-x" },
+      { "label": "Xbox Wire: Xbox Series X technology (March 2020)", "url": "https://news.xbox.com/en-us/2020/03/16/xbox-series-x-tech/" },
+      { "label": "Wikipedia: Xbox Series X and Series S (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S" }
+    ]
+  },
+  {
+    "slug": "xbox-series-s",
+    "name": "Xbox Series S",
+    "shortName": "Xbox Series S",
+    "maker": "Microsoft",
+    "group": "current",
+    "formFactor": "Home console",
+    "models": "512 GB and 1 TB models, all digital",
+    "launch": "2020-11-10",
+    "launchNote": null,
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Zen 2",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": 16,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Sources conflict on the clock speed. Xbox's current Series S product page lists 3.8 GHz (3.6 GHz with SMT), the same line as the Series X, while Wikipedia lists 3.6 GHz (3.4 GHz with SMT) for the Series S. We store none. Thread count follows from the SMT mode both sources mention."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "Custom AMD RDNA 2 GPU",
+      "family": "RDNA 2",
+      "familySource": "Microsoft",
+      "tflops": 4,
+      "tflopsSource": "Microsoft",
+      "detail": "20 compute units at 1.565 GHz",
+      "notes": "Microsoft rounds to 4 TFLOPS. Wikipedia lists 4.006 TFLOPS."
+    },
+    "memory": {
+      "sizeGB": 10,
+      "type": "GDDR6",
+      "detail": "128-bit bus; 8 GB at 224 GB/s and 2 GB at 56 GB/s",
+      "notes": null
+    },
+    "storage": "512 GB or 1 TB custom NVMe SSD",
+    "storageShort": "512 GB or 1 TB NVMe SSD",
+    "output": {
+      "maxResolution": "1440p",
+      "maxRefreshHz": 120,
+      "text": "1440p gaming resolution at up to 120 FPS over HDMI 2.1, with variable refresh rate",
+      "short": "1440p, up to 120 Hz",
+      "notes": "Wikipedia notes the console can also upscale its output to 4K."
+    },
+    "display": null,
+    "opticalDrive": "None. The Series S is all digital.",
+    "opticalShort": "None",
+    "notes": [],
+    "sources": [
+      { "label": "Xbox: Series S tech specs", "url": "https://www.xbox.com/en-US/consoles/xbox-series-s" },
+      { "label": "Xbox Wire: introducing Xbox Series S (September 2020)", "url": "https://news.xbox.com/en-us/2020/09/09/introducing-xbox-series-s/" },
+      { "label": "Wikipedia: Xbox Series X and Series S (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S" }
+    ]
+  },
+  {
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "shortName": "Switch 2",
+    "maker": "Nintendo",
+    "group": "current",
+    "formFactor": "Hybrid handheld and TV console",
+    "models": "One model",
+    "launch": "2025-06-05",
+    "launchNote": "5 June 2025 in most regions, per Wikipedia.",
+    "cpu": {
+      "vendor": "NVIDIA",
+      "architecture": "ARM Cortex-A78C",
+      "isa": "ARM",
+      "cores": 8,
+      "threads": null,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Nintendo only says \"Custom processor made by NVIDIA\". The core type and count are from Wikipedia, which identifies the chip as a custom Tegra T239. Wikipedia lists 998 MHz docked and 1,101 MHz handheld, but Nintendo hasn't published clock speeds, so we store none."
+    },
+    "gpu": {
+      "vendor": "NVIDIA",
+      "description": "NVIDIA GPU with dedicated RT Cores and Tensor Cores, used for ray tracing and DLSS upscaling",
+      "family": "Ampere",
+      "familySource": "Wikipedia",
+      "tflops": null,
+      "tflopsSource": null,
+      "detail": "1,536 Ampere-based CUDA cores, per Wikipedia",
+      "notes": "Neither Nintendo nor NVIDIA has published a compute figure. Wikipedia lists 3.07 TFLOPS docked and 1.71 TFLOPS handheld, derived from reported clock speeds rather than a vendor statement, so we store none."
+    },
+    "memory": {
+      "sizeGB": 12,
+      "type": "LPDDR5X",
+      "detail": "Shared between the system and graphics",
+      "notes": "Nintendo's tech specs page doesn't list memory. The figure is from Wikipedia."
+    },
+    "storage": "256 GB UFS, expandable with microSD Express cards up to 2 TB",
+    "storageShort": "256 GB UFS",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "text": "Up to 4K at 60 fps in TV mode, or 120 fps at 1080p and 1440p, with HDR10 and variable refresh rate",
+      "short": "4K at 60 Hz; 120 Hz at 1440p",
+      "notes": null
+    },
+    "display": "7.9-inch LCD, 1920 × 1080, HDR10, variable refresh rate up to 120 Hz",
+    "opticalDrive": "None. Games come on game cards or as downloads.",
+    "opticalShort": "None (game cards)",
+    "notes": [],
+    "sources": [
+      { "label": "Nintendo: Switch 2 tech specs", "url": "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/" },
+      { "label": "NVIDIA Blog: Nintendo Switch 2 (April 2025)", "url": "https://blogs.nvidia.com/blog/nintendo-switch-2-leveled-up-with-nvidia-ai-powered-dlss-and-4k-gaming/" },
+      { "label": "Wikipedia: Nintendo Switch 2 (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2" }
+    ]
+  },
+  {
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "shortName": "Switch",
+    "maker": "Nintendo",
+    "group": "current",
+    "formFactor": "Hybrid handheld and TV console",
+    "models": "Original (2017) and OLED model (2021). The handheld-only Switch Lite shares the same processor.",
+    "launch": "2017-03-03",
+    "launchNote": "The OLED model followed on 8 October 2021, per Wikipedia.",
+    "cpu": {
+      "vendor": "NVIDIA",
+      "architecture": "ARM Cortex-A57",
+      "isa": "ARM",
+      "cores": 4,
+      "threads": null,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Nintendo only says \"NVIDIA Custom Tegra processor\". Wikipedia identifies it as a Tegra X1 using four Cortex-A57 cores, normally clocked at 1.02 GHz. Nintendo hasn't published a clock speed, so we store none."
+    },
+    "gpu": {
+      "vendor": "NVIDIA",
+      "description": "NVIDIA Maxwell-based GPU built into the Tegra X1 chip",
+      "family": "Maxwell",
+      "familySource": "Wikipedia",
+      "tflops": null,
+      "tflopsSource": null,
+      "detail": "256 Maxwell-based CUDA cores, per Wikipedia",
+      "notes": "No vendor compute figure is published for the Switch. Wikipedia lists 393 GFLOPS docked (768 MHz) and 197 GFLOPS handheld (384 MHz), derived from clock speeds rather than a vendor statement, so we store none."
+    },
+    "memory": {
+      "sizeGB": 4,
+      "type": "LPDDR4",
+      "detail": "Shared between the system and graphics",
+      "notes": "Nintendo's tech specs page doesn't list memory. The figure is from Wikipedia."
+    },
+    "storage": "32 GB (64 GB on the OLED model), expandable with microSD cards",
+    "storageShort": "32 GB or 64 GB",
+    "output": {
+      "maxResolution": "1080p",
+      "maxRefreshHz": 60,
+      "text": "Up to 1080p over HDMI in TV mode, at up to 60 frames per second",
+      "short": "1080p, up to 60 Hz",
+      "notes": "Nintendo's page gives the resolution; the 60 fps ceiling is from Wikipedia."
+    },
+    "display": "6.2-inch LCD (7.0-inch OLED on the OLED model), 1280 × 720",
+    "opticalDrive": "None. Games come on game cards or as downloads.",
+    "opticalShort": "None (game cards)",
+    "notes": [],
+    "sources": [
+      { "label": "Nintendo: Switch tech specs", "url": "https://www.nintendo.com/us/gaming-systems/switch/tech-specs/" },
+      { "label": "Wikipedia: Nintendo Switch (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Nintendo_Switch" }
+    ]
+  },
+  {
+    "slug": "steam-deck",
+    "name": "Steam Deck",
+    "shortName": "Steam Deck",
+    "maker": "Valve",
+    "group": "current",
+    "formFactor": "Handheld PC",
+    "models": "LCD model (2022) and OLED model (2023)",
+    "launch": "2022-02-25",
+    "launchNote": "The OLED model followed on 16 November 2023, per Wikipedia.",
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Zen 2",
+      "isa": "x86-64",
+      "cores": 4,
+      "threads": 8,
+      "clockGHz": 3.5,
+      "clockText": "2.4–3.5 GHz",
+      "notes": null
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "AMD RDNA 2 graphics built into the Steam Deck's AMD APU",
+      "family": "RDNA 2",
+      "familySource": "Valve",
+      "tflops": 1.6,
+      "tflopsSource": "Valve",
+      "detail": "8 RDNA 2 compute units at 1.6 GHz",
+      "notes": null
+    },
+    "memory": {
+      "sizeGB": 16,
+      "type": "LPDDR5",
+      "detail": "5500 MT/s on the LCD model, 6400 MT/s on the OLED model; shared between the system and graphics",
+      "notes": null
+    },
+    "storage": "LCD model: 64 GB, 256 GB or 512 GB. OLED model: 512 GB or 1 TB NVMe SSD. All have a microSD slot.",
+    "storageShort": "64 GB to 1 TB",
+    "output": {
+      "maxResolution": "8K",
+      "maxRefreshHz": 120,
+      "text": "External displays over USB-C DisplayPort at up to 8K at 60 Hz or 4K at 120 Hz",
+      "short": "8K at 60 Hz or 4K at 120 Hz (USB-C)",
+      "notes": "This is the limit of the video output, not a resolution games are expected to run at. The built-in screen is 1280 × 800."
+    },
+    "display": "LCD model: 7-inch IPS LCD, 1280 × 800, 60 Hz. OLED model: 7.4-inch HDR OLED, 1280 × 800, up to 90 Hz.",
+    "opticalDrive": "None.",
+    "opticalShort": "None",
+    "notes": [],
+    "sources": [
+      { "label": "Valve: Steam Deck OLED tech specs", "url": "https://www.steamdeck.com/en/tech" },
+      { "label": "Valve: Steam Deck LCD tech specs", "url": "https://www.steamdeck.com/en/tech/deck" },
+      { "label": "Wikipedia: Steam Deck (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Steam_Deck" }
+    ]
+  },
+  {
+    "slug": "ps4",
+    "name": "PlayStation 4",
+    "shortName": "PS4",
+    "maker": "Sony",
+    "group": "previous",
+    "formFactor": "Home console",
+    "models": "Original (2013) and slim (2016) models",
+    "launch": "2013-11-15",
+    "launchNote": "15 November 2013 in North America and 29 November 2013 in Europe, per Wikipedia.",
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Jaguar",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": null,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Sony's spec sheet says \"x86-64 AMD Jaguar, 8 cores\" and gives no clock speed or thread count. Wikipedia lists 1.6 GHz, and flags its own source for that figure as needing improvement, so we store none."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "AMD Radeon-based graphics engine",
+      "family": "GCN 2",
+      "familySource": "Wikipedia",
+      "tflops": 1.84,
+      "tflopsSource": "Sony",
+      "detail": "18 compute units at 800 MHz, per Wikipedia",
+      "notes": "Sony doesn't name the GPU generation. Wikipedia identifies it as second-generation Graphics Core Next (GCN)."
+    },
+    "memory": {
+      "sizeGB": 8,
+      "type": "GDDR5",
+      "detail": "176 GB/s bandwidth, shared between the system and graphics",
+      "notes": null
+    },
+    "storage": "500 GB or 1 TB hard drive",
+    "storageShort": "500 GB or 1 TB HDD",
+    "output": {
+      "maxResolution": "1080p",
+      "maxRefreshHz": null,
+      "text": "Up to 1080p over HDMI",
+      "short": "1080p",
+      "notes": "The resolution is from Wikipedia. Our sources don't state a maximum refresh rate, so we store none."
+    },
+    "display": null,
+    "opticalDrive": "Blu-ray and DVD (read only).",
+    "opticalShort": "Blu-ray",
+    "notes": [],
+    "sources": [
+      { "label": "Sony Interactive Entertainment: PS4 announcement and spec sheet (February 2013)", "url": "https://www.sie.com/en/corporate/release/2013/130221a.html" },
+      { "label": "Sony Interactive Entertainment: new slimmer PS4 spec sheet (September 2016)", "url": "https://www.sie.com/en/corporate/release/2016/160908b.html" },
+      { "label": "Wikipedia: PlayStation 4 (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_4" },
+      { "label": "Wikipedia: PlayStation 4 technical specifications (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_4_technical_specifications" }
+    ]
+  },
+  {
+    "slug": "ps4-pro",
+    "name": "PlayStation 4 Pro",
+    "shortName": "PS4 Pro",
+    "maker": "Sony",
+    "group": "previous",
+    "formFactor": "Home console",
+    "models": "One model line (CUH-7000 series)",
+    "launch": "2016-11-10",
+    "launchNote": null,
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "Jaguar",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": null,
+      "clockGHz": null,
+      "clockText": null,
+      "notes": "Sony's spec sheet says \"x86-64 AMD Jaguar, 8 cores\" and gives no clock speed or thread count. Wikipedia lists 2.13 GHz; without a Sony figure we store none."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "AMD Radeon-based graphics engine",
+      "family": "GCN 4",
+      "familySource": "Wikipedia",
+      "tflops": 4.2,
+      "tflopsSource": "Sony",
+      "detail": "36 compute units at 911 MHz, per Wikipedia",
+      "notes": "Sony's spec sheet says 4.20 TFLOPS and doesn't name the GPU generation. Wikipedia identifies it as fourth-generation Graphics Core Next (GCN), with some elements derived from AMD's Polaris and newer designs."
+    },
+    "memory": {
+      "sizeGB": 8,
+      "type": "GDDR5",
+      "detail": "Plus 1 GB of DDR3 for background tasks, per Wikipedia",
+      "notes": null
+    },
+    "storage": "1 TB hard drive",
+    "storageShort": "1 TB HDD",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": null,
+      "text": "Up to 4K over HDMI 2.0b, with HDR",
+      "short": "4K",
+      "notes": "The HDMI version is from Wikipedia. Our sources don't state a maximum refresh rate, so we store none."
+    },
+    "display": null,
+    "opticalDrive": "Blu-ray and DVD (read only).",
+    "opticalShort": "Blu-ray",
+    "notes": [],
+    "sources": [
+      { "label": "Sony Interactive Entertainment: PS4 Pro spec sheet (September 2016)", "url": "https://www.sie.com/en/corporate/release/2016/160908c.html" },
+      { "label": "Sony Interactive Entertainment: PS4 Pro announcement (September 2016)", "url": "https://www.sie.com/en/corporate/release/2016/160908a.html" },
+      { "label": "Wikipedia: PlayStation 4 (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_4" },
+      { "label": "Wikipedia: PlayStation 4 technical specifications (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/PlayStation_4_technical_specifications" }
+    ]
+  },
+  {
+    "slug": "xbox-one-x",
+    "name": "Xbox One X",
+    "shortName": "Xbox One X",
+    "maker": "Microsoft",
+    "group": "previous",
+    "formFactor": "Home console",
+    "models": "One model line",
+    "launch": "2017-11-07",
+    "launchNote": null,
+    "cpu": {
+      "vendor": "AMD",
+      "architecture": "custom (Jaguar-compatible)",
+      "isa": "x86-64",
+      "cores": 8,
+      "threads": null,
+      "clockGHz": 2.3,
+      "clockText": "2.3 GHz",
+      "notes": "Microsoft describes an \"8-core Custom AMD CPU\" clocked at 2.3 GHz and gives no thread count. Wikipedia says the design keeps compatibility with the original Xbox One's Jaguar CPU."
+    },
+    "gpu": {
+      "vendor": "AMD",
+      "description": "Custom AMD Radeon GPU in the Scorpio Engine chip",
+      "family": "GCN 4",
+      "familySource": "Wikipedia",
+      "tflops": 6,
+      "tflopsSource": "Microsoft",
+      "detail": "40 compute units at 1,172 MHz, per Wikipedia",
+      "notes": "Microsoft says \"6 Teraflop GPU\" and doesn't name the GPU generation. Wikipedia identifies it as AMD Polaris (fourth-generation GCN)."
+    },
+    "memory": {
+      "sizeGB": 12,
+      "type": "GDDR5",
+      "detail": "326 GB/s bandwidth, shared between the system and graphics",
+      "notes": null
+    },
+    "storage": "1 TB hard drive",
+    "storageShort": "1 TB HDD",
+    "output": {
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "text": "2160p (4K) at 60 Hz over HDMI 2.0b, with HDR10 and AMD FreeSync",
+      "short": "4K at 60 Hz",
+      "notes": null
+    },
+    "display": null,
+    "opticalDrive": "4K UHD Blu-ray.",
+    "opticalShort": "4K UHD Blu-ray",
+    "notes": [],
+    "sources": [
+      { "label": "Xbox: Xbox One X product page (archived December 2018)", "url": "https://web.archive.org/web/20181230174458/https://www.xbox.com/en-us/xbox-one-x" },
+      { "label": "Wikipedia: Xbox One (CC BY-SA 4.0)", "url": "https://en.wikipedia.org/wiki/Xbox_One" }
+    ]
+  }
+]

@@ -32,7 +32,7 @@ const V: Record<Verdict, [string, "ok" | "warn" | "bad" | "neutral"]> = {
 
 export function GameGpuCheck({ game, tiers }: { game: string; tiers: TierRefs[] }) {
   const d = useDevice();
-  if (!d) return <div className="h-48 animate-pulse rounded-2xl bg-surface-2" />;
+  if (!d) return <div className="h-48 animate-pulse rounded-xl bg-surface-2" />;
   const m = d.gpuMatch;
   if (!m || !m.gpu.fp32Gflops) {
     return (
@@ -94,7 +94,7 @@ export function GameGpuCheck({ game, tiers }: { game: string; tiers: TierRefs[] 
 
 export function GpuVsYours({ gpu }: { gpu: RefGpu }) {
   const d = useDevice();
-  if (!d) return <div className="h-28 animate-pulse rounded-2xl bg-surface-2" />;
+  if (!d) return <div className="h-28 animate-pulse rounded-xl bg-surface-2" />;
   const m = d.gpuMatch;
   if (m && m.gpu.slug === gpu.slug)
     return <Note tone="ok">This looks like the graphics card in the device you&apos;re using now{m.laptopVariant ? " (laptop version)" : ""}.</Note>;

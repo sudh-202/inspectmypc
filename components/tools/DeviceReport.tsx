@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useDevice, computeScores, scoreTone, scoreLabel, type DeviceInfo } from "@/lib/useDevice";
 import { formatBytes, formatDuration } from "@/lib/detect";
 import { Panel, Stat, Row, Badge, Button, Meter, Note } from "@/components/ui";
+import { ReportActions } from "./ShareReport";
 
 export function osLabel(d: DeviceInfo) {
   return [d.ua.os, d.ua.osVersion].filter(Boolean).join(" ");
@@ -187,10 +188,7 @@ export function FullReport({ defaultTab = "System" }: { defaultTab?: (typeof TAB
   const [tab, setTab] = useState<(typeof TABS)[number]>(defaultTab);
   if (!d) return <Loading />;
   return (
-    <Panel
-      title="Device report"
-      actions={<CopyButton text={() => reportText(d)} />}
-    >
+    <Panel title="Device report">
       <div role="tablist" className="mb-4 flex flex-wrap gap-1.5">
         {TABS.map((t) => (
           <button
@@ -205,6 +203,7 @@ export function FullReport({ defaultTab = "System" }: { defaultTab?: (typeof TAB
         ))}
       </div>
       <dl>{renderSection(tab, d)}</dl>
+      <div className="mt-4 border-t border-line pt-4"><ReportActions d={d} /></div>
     </Panel>
   );
 }
@@ -213,12 +212,15 @@ export function SpecSheet() {
   const d = useDevice();
   if (!d) return <Loading />;
   return (
-    <div className="grid gap-4 lg:grid-cols-2">
-      {TABS.map((t) => (
-        <Panel key={t} title={t} actions={t === "System" ? <CopyButton text={() => reportText(d)} /> : undefined}>
-          <dl>{renderSection(t, d)}</dl>
-        </Panel>
-      ))}
+    <div className="space-y-4">
+      <ReportActions d={d} />
+      <div className="grid gap-4 lg:grid-cols-2">
+        {TABS.map((t) => (
+          <Panel key={t} title={t}>
+            <dl>{renderSection(t, d)}</dl>
+          </Panel>
+        ))}
+      </div>
     </div>
   );
 }

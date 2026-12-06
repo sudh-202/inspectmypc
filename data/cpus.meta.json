@@ -1,0 +1,548 @@
+{
+ "generated": "2026-12-06",
+ "fetched": "2026-12-06",
+ "licence": "CPU specifications are derived from English Wikipedia tables, licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). This derived dataset is shared under the same licence.",
+ "sources": {
+  "List_of_Intel_Core_processors": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "revid": 1388042847
+  },
+  "List_of_AMD_Ryzen_processors": {
+   "url": "https://en.wikipedia.org/wiki/List_of_AMD_Ryzen_processors",
+   "revid": 1388877718
+  },
+  "List_of_AMD_FX_processors": {
+   "url": "https://en.wikipedia.org/wiki/List_of_AMD_FX_processors",
+   "revid": 1376351020
+  },
+  "Apple_silicon": {
+   "url": "https://en.wikipedia.org/wiki/Apple_silicon",
+   "revid": 1389872330
+  },
+  "List_of_Qualcomm_Snapdragon_systems_on_chips": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "revid": 1386177649
+  },
+  "Sandy_Bridge": {
+   "url": "https://en.wikipedia.org/wiki/Sandy_Bridge",
+   "revid": 1387739682
+  },
+  "Ivy_Bridge_microarchitecture": {
+   "url": "https://en.wikipedia.org/wiki/Ivy_Bridge_(microarchitecture)",
+   "revid": 1387744828
+  },
+  "Haswell_microarchitecture": {
+   "url": "https://en.wikipedia.org/wiki/Haswell_(microarchitecture)",
+   "revid": 1386174626
+  },
+  "Skylake_microarchitecture": {
+   "url": "https://en.wikipedia.org/wiki/Skylake_(microarchitecture)",
+   "revid": 1387724229
+  },
+  "Kaby_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Kaby_Lake",
+   "revid": 1381066005
+  },
+  "Coffee_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Coffee_Lake",
+   "revid": 1371764863
+  },
+  "Comet_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Comet_Lake",
+   "revid": 1370488598
+  },
+  "Ice_Lake_microprocessor": {
+   "url": "https://en.wikipedia.org/wiki/Ice_Lake_(microprocessor)",
+   "revid": 1387703091
+  },
+  "Tiger_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Tiger_Lake",
+   "revid": 1373251947
+  },
+  "Rocket_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Rocket_Lake",
+   "revid": 1359904771
+  },
+  "Alder_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Alder_Lake",
+   "revid": 1384313871
+  },
+  "Raptor_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Raptor_Lake",
+   "revid": 1384563389
+  },
+  "Meteor_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Meteor_Lake",
+   "revid": 1379698444
+  },
+  "Arrow_Lake_microprocessor": {
+   "url": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)",
+   "revid": 1388009853
+  },
+  "Lunar_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Lunar_Lake",
+   "revid": 1386451490
+  },
+  "Panther_Lake_microprocessor": {
+   "url": "https://en.wikipedia.org/wiki/Panther_Lake_(microprocessor)",
+   "revid": 1380958344
+  },
+  "Whiskey_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Whiskey_Lake",
+   "revid": 1359905273
+  },
+  "Amber_Lake": {
+   "url": "https://en.wikipedia.org/wiki/Amber_Lake",
+   "revid": 1076576486
+  },
+  "Piledriver_microarchitecture": {
+   "url": "https://en.wikipedia.org/wiki/Piledriver_(microarchitecture)",
+   "revid": 1360123833
+  }
+ },
+ "method": "Rendered page HTML from the MediaWiki API (action=parse), tables parsed by scripts/build-cpu-data.py. Which models are included is a hand-picked allowlist of widely sold consumer chips; all values come from the tables or, where noted, the section text and generation article infobox.",
+ "counts": {
+  "total": 248,
+  "Intel": 128,
+  "desktop": 120,
+  "laptop": 96,
+  "AMD": 78,
+  "Apple": 32,
+  "soc": 32,
+  "Qualcomm": 10
+ },
+ "nullCounts": {
+  "threads": 42,
+  "baseGhz": 32,
+  "maxGhz": 7,
+  "l3MB": 43,
+  "socket": 82,
+  "process": 19,
+  "year": 2,
+  "launch": 58,
+  "msrpUsd": 111,
+  "igpu": 41,
+  "hasIgpu": 8
+ },
+ "fieldNotes": {
+  "segment": "desktop or laptop from the section the table sits in. Apple M-series rows are 'soc': the source table does not split them by device type (the same chips ship in laptops, desktops and tablets).",
+  "threads": "From the 'cores (threads)' cell or a threads column. Apple and Qualcomm tables give no thread count (null).",
+  "baseGhz / maxGhz": "Hybrid Intel chips: P-core figures. maxGhz is the highest single/dual-core turbo or boost column (Turbo Boost Max 3.0 and Thermal Velocity Boost included, AMD XFR excluded). Apple: speed of the fastest core type, base not listed. Tiger Lake rows give base clocks at minimum and maximum TDP; the maximum-TDP figure is used.",
+  "tdpW / tdpRangeW": "tdpW is the single base power / TDP figure. When the source gives a range or two configurations (for example 35-54 W, or minimum and maximum TDP), tdpRangeW holds [low, high] and tdpW is null.",
+  "turboPowerW": "Intel maximum turbo power column where the table has one.",
+  "l3MB": "L3 / 'smart cache' total. Apple's system-level cache is not mapped to L3 (null).",
+  "socket": "Table column where present; otherwise the section text above the table (AMD 'Socket:' line, Intel 'Socket LGA ...'); otherwise, desktop Intel only, the generation article infobox when it lists exactly one LGA socket.",
+  "process": "AMD: 'Fabrication process' line above each table. Intel: 'Technology node' in the generation article infobox (processSourceUrl). Apple/Qualcomm: table column.",
+  "igpu / hasIgpu": "hasIgpu is true/false only when the row or section says so; null means the source does not say.",
+  "msrpUsd": "Launch / list price column in USD where it is a number; OEM-only and blank cells are null.",
+  "launch": "ISO date when the source gives a full date; launchText keeps coarser values such as 'Q1 2022'; year is always set when either is known."
+ },
+ "derivations": [
+  {
+   "rule": "threads = cores for Intel families whose Wikipedia article states simultaneous multithreading was removed, applied only when the table gives no thread count",
+   "families": [
+    "Arrow Lake",
+    "Lunar Lake",
+    "Panther Lake"
+   ],
+   "rows": [
+    "core-ultra-5-225",
+    "core-ultra-5-225h",
+    "core-ultra-5-235",
+    "core-ultra-5-245k",
+    "core-ultra-5-250k-plus",
+    "core-ultra-7-255h",
+    "core-ultra-7-256v",
+    "core-ultra-7-258v",
+    "core-ultra-7-265",
+    "core-ultra-7-265k",
+    "core-ultra-7-270k-plus",
+    "core-ultra-9-275hx",
+    "core-ultra-9-285h",
+    "core-ultra-9-285hx",
+    "core-ultra-9-285k",
+    "core-ultra-x7-358h",
+    "core-ultra-x9-388h"
+   ]
+  },
+  {
+   "rule": "socket from the generation article infobox (single desktop LGA socket)",
+   "rows": [
+    "core-i3-10100",
+    "core-i3-14100",
+    "core-i5-10400",
+    "core-i5-10400f",
+    "core-i5-10600k",
+    "core-i5-14400",
+    "core-i5-14400f",
+    "core-i7-10700",
+    "core-i7-10700k",
+    "core-i9-10900k"
+   ]
+  },
+  {
+   "rule": "launch date from the sentence above the table ('launched on ...') when the table has no release column",
+   "rows": [
+    "core-i7-14700hx",
+    "core-i9-14900hx"
+   ]
+  },
+  {
+   "rule": "Comet Lake desktop: year from the Comet Lake article sentence giving the desktop announcement date (launchText says 'announced'; no exact launch date is set)",
+   "rows": [
+    "core-i3-10100",
+    "core-i5-10400",
+    "core-i5-10400f",
+    "core-i5-10600k",
+    "core-i7-10700",
+    "core-i7-10700k",
+    "core-i9-10900k"
+   ]
+  },
+  {
+   "rule": "launch date from the same model's row in the generation article when the list page gives none",
+   "rows": [
+    "core-i3-14100",
+    "core-i5-14400",
+    "core-i5-14400f",
+    "core-i5-14600k",
+    "core-i5-14600kf",
+    "core-i7-14700",
+    "core-i7-14700k",
+    "core-i7-14700kf",
+    "core-i9-14900k"
+   ]
+  }
+ ],
+ "spotChecks": {
+  "note": "Fields below were read by hand from the source tables and are asserted on every build.",
+  "checked": 21,
+  "result": "all match",
+  "rows": {
+   "ryzen-5-5600x": {
+    "cores": 6,
+    "threads": 12,
+    "baseGhz": 3.7,
+    "maxGhz": 4.6,
+    "l3MB": 32,
+    "tdpW": 65,
+    "socket": "AM4",
+    "msrpUsd": 299
+   },
+   "core-i5-12400": {
+    "cores": 6,
+    "threads": 12,
+    "baseGhz": 2.5,
+    "maxGhz": 4.4,
+    "l3MB": 18,
+    "tdpW": 65,
+    "socket": "LGA 1700"
+   },
+   "apple-m1": {
+    "cores": 8,
+    "pCores": 4,
+    "eCores": 4,
+    "maxGhz": 3.2
+   },
+   "ryzen-7-7800x3d": {
+    "cores": 8,
+    "threads": 16,
+    "l3MB": 96,
+    "tdpW": 120,
+    "socket": "AM5"
+   },
+   "core-i7-14700k": {
+    "cores": 20,
+    "threads": 28,
+    "pCores": 8,
+    "eCores": 12,
+    "baseGhz": 3.4,
+    "maxGhz": 5.6,
+    "l3MB": 33,
+    "tdpW": 125,
+    "turboPowerW": 253
+   },
+   "core-i5-13600k": {
+    "cores": 14,
+    "threads": 20,
+    "pCores": 6,
+    "eCores": 8,
+    "maxGhz": 5.1,
+    "l3MB": 24
+   },
+   "ryzen-7-9800x3d": {
+    "cores": 8,
+    "threads": 16,
+    "baseGhz": 4.7,
+    "maxGhz": 5.2,
+    "l3MB": 96,
+    "tdpW": 120
+   },
+   "core-i7-4790k": {
+    "cores": 4,
+    "threads": 8,
+    "baseGhz": 4.0,
+    "maxGhz": 4.4,
+    "tdpW": 88,
+    "socket": "LGA 1150"
+   },
+   "core-i5-2500k": {
+    "cores": 4,
+    "threads": 4,
+    "baseGhz": 3.3,
+    "maxGhz": 3.7,
+    "tdpW": 95,
+    "socket": "LGA 1155"
+   },
+   "fx-8350": {
+    "cores": 8,
+    "threads": 8,
+    "baseGhz": 4.0,
+    "maxGhz": 4.2,
+    "l3MB": 8,
+    "tdpW": 125
+   },
+   "core-ultra-9-285k": {
+    "cores": 24,
+    "pCores": 8,
+    "eCores": 16,
+    "baseGhz": 3.7,
+    "maxGhz": 5.7,
+    "l3MB": 36,
+    "tdpW": 125,
+    "turboPowerW": 250,
+    "socket": "LGA 1851"
+   },
+   "core-i9-14900k": {
+    "cores": 24,
+    "threads": 32,
+    "baseGhz": 3.2,
+    "maxGhz": 6.0,
+    "l3MB": 36
+   },
+   "ryzen-9-5950x": {
+    "cores": 16,
+    "threads": 32,
+    "baseGhz": 3.4,
+    "maxGhz": 4.9,
+    "l3MB": 64,
+    "tdpW": 105,
+    "msrpUsd": 799
+   },
+   "ryzen-7-1800x": {
+    "cores": 8,
+    "threads": 16,
+    "baseGhz": 3.6,
+    "maxGhz": 4.0,
+    "l3MB": 16,
+    "tdpW": 95,
+    "msrpUsd": 499
+   },
+   "core-i7-6700k": {
+    "cores": 4,
+    "threads": 8,
+    "baseGhz": 4.0,
+    "maxGhz": 4.2,
+    "l3MB": 8,
+    "tdpW": 91,
+    "socket": "LGA 1151",
+    "msrpUsd": 339
+   },
+   "core-i9-10900k": {
+    "cores": 10,
+    "threads": 20,
+    "baseGhz": 3.7,
+    "maxGhz": 5.3,
+    "l3MB": 20,
+    "tdpW": 125,
+    "msrpUsd": 488
+   },
+   "apple-m3-pro-12-core": {
+    "cores": 12,
+    "pCores": 6,
+    "eCores": 6,
+    "maxGhz": 4.05
+   },
+   "snapdragon-x-elite-x1e-80-100": {
+    "cores": 12,
+    "baseGhz": 3.4,
+    "maxGhz": 4.0
+   },
+   "core-ultra-7-155h": {
+    "cores": 16,
+    "threads": 22,
+    "pCores": 6,
+    "eCores": 10,
+    "maxGhz": 4.8,
+    "l3MB": 24
+   },
+   "ryzen-9-7950x3d": {
+    "cores": 16,
+    "threads": 32,
+    "baseGhz": 4.2,
+    "maxGhz": 5.7,
+    "l3MB": 128,
+    "tdpW": 120,
+    "msrpUsd": 699
+   },
+   "ryzen-7-5800h": {
+    "cores": 8,
+    "threads": 16,
+    "baseGhz": 3.2,
+    "maxGhz": 4.4,
+    "l3MB": 16,
+    "tdpRangeW": [
+     35,
+     54
+    ]
+   }
+  }
+ },
+ "blenderOpenData": {
+  "source": "Blender Open Data, https://opendata.blender.org/",
+  "licence": "CC0 1.0 Universal (public domain dedication), as stated on https://opendata.blender.org/download/ and in LICENSE.txt inside the snapshot archive",
+  "licenceVerified": "Read on 2026-12-06: https://opendata.blender.org/download/ says 'The data in this archive is licensed under the CC0 - Creative Commons Zero license'; README.txt and LICENSE.txt (CC0 1.0 Universal) inside the archive say the same.",
+  "download": "https://opendata.blender.org/snapshots/opendata-latest.zip (103 MB zip, 1.9 GB JSON lines; kept outside the repo)",
+  "snapshot": "opendata-2026-12-06-000000+0000.jsonl",
+  "versions": [
+   "4.5.0",
+   "5.2.0 LTS"
+  ],
+  "minSamples": 3,
+  "method": "Median of community submissions per device and Blender version (single-device runs with all three scenes). Scores from different Blender versions are not comparable and are never mixed.",
+  "score": "Blender Benchmark score: estimated Cycles path-tracing samples per minute, summed over the monster, junkshop and classroom scenes. Higher is better.",
+  "credit": "Benchmark medians: Blender Open Data (opendata.blender.org), CC0.",
+  "files": {
+   "data/blender-cpu.json": {
+    "cpusWithScore": 224,
+    "match": "Exact CPU model name (vendor decorations removed) and the same physical core count as our entry."
+   },
+   "data/blender-gpu.json": {
+    "gpusWithScore": 71,
+    "match": "Exact desktop GPU model name; laptop/Max-Q names are not matched. Backend per vendor: NVIDIA OptiX, AMD HIP, Intel oneAPI. Blender device names do not include memory size, so memory variants of one model share a name and only the base entry gets a score."
+   }
+  },
+  "notUsed": "No Geekbench, PassMark, Cinebench or UserBenchmark figures are used anywhere."
+ },
+ "manualCorrections": [
+  {
+   "slug": "core-ultra-9-285k",
+   "field": "launch",
+   "from": "2025-10-06",
+   "value": "2024-10-24",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-9-285k",
+   "field": "launchText",
+   "from": "October 6, 2025",
+   "value": "October 24, 2024",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-9-285k",
+   "field": "year",
+   "from": 2025,
+   "value": 2024,
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-7-265k",
+   "field": "launch",
+   "from": "2025-10-24",
+   "value": "2024-10-24",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-7-265k",
+   "field": "launchText",
+   "from": "October 24, 2025",
+   "value": "October 24, 2024",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-7-265k",
+   "field": "year",
+   "from": 2025,
+   "value": 2024,
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-5-245k",
+   "field": "launch",
+   "from": "2025-10-24",
+   "value": "2024-10-24",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-5-245k",
+   "field": "launchText",
+   "from": "October 24, 2025",
+   "value": "October 24, 2024",
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-5-245k",
+   "field": "year",
+   "from": 2025,
+   "value": 2024,
+   "reason": "The list page prints 2025 for the Arrow Lake-S K launch; the Arrow Lake article (infobox 'Launched October 24, 2024' and its processor table) gives 2024.",
+   "source": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)"
+  },
+  {
+   "slug": "core-ultra-9-185h",
+   "field": "cores/threads",
+   "value": "16/22",
+   "reason": "Source row is internally inconsistent (total column says 24 threads, P/E columns add up to 22); the per-core-type columns are used."
+  },
+  {
+   "slug": "core-ultra-7-155h",
+   "field": "cores/threads",
+   "value": "16/22",
+   "reason": "Source row is internally inconsistent (total column says 24 threads, P/E columns add up to 22); the per-core-type columns are used."
+  },
+  {
+   "slug": "core-i7-7500u",
+   "field": "launch",
+   "from": null,
+   "value": null,
+   "reason": "The list page prints Q1 2017 for this row while the Kaby Lake article lists the i7-7500U (and the list page its sibling i5-7200U) as Q3 2016.",
+   "source": "https://en.wikipedia.org/wiki/Kaby_Lake"
+  },
+  {
+   "slug": "core-i7-7500u",
+   "field": "launchText",
+   "from": "Q1 2017",
+   "value": "Q3 2016",
+   "reason": "The list page prints Q1 2017 for this row while the Kaby Lake article lists the i7-7500U (and the list page its sibling i5-7200U) as Q3 2016.",
+   "source": "https://en.wikipedia.org/wiki/Kaby_Lake"
+  },
+  {
+   "slug": "core-i7-7500u",
+   "field": "year",
+   "from": 2017,
+   "value": 2016,
+   "reason": "The list page prints Q1 2017 for this row while the Kaby Lake article lists the i7-7500U (and the list page its sibling i5-7200U) as Q3 2016.",
+   "source": "https://en.wikipedia.org/wiki/Kaby_Lake"
+  }
+ ],
+ "launchConflictsNotChanged": [],
+ "knownGaps": [
+  "Thread counts for Apple M-series and Snapdragon X are not in the source tables.",
+  "Laptop sockets/packages are only listed for some Intel generations; most laptop chips are soldered and have none here.",
+  "Process node is missing where the generation article lists several nodes per tile (Arrow Lake, Lunar Lake, Panther Lake) or none (Sandy Bridge).",
+  "Launch price is missing for most laptop chips and for 7th-9th generation Intel desktop rows (no price column in the source).",
+  "Core i5-1135G7 and Core i7-1165G7 have no launch date in the source table.",
+  "Integrated graphics is unknown (null) where the source cell is blank: Core i9-13900K/KS, 2nd/3rd generation Core, AMD FX.",
+  "Not included: Threadripper, Xeon, Pentium/Celeron/Athlon, PRO/vPro-only and embedded parts, low-power T/S desktop variants, Ryzen Z-series handheld chips, and Apple M6 (too new, incomplete rows)."
+ ],
+ "allowlistNotFound": []
+}

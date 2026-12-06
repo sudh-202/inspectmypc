@@ -204,7 +204,7 @@ export function HdrCheck() {
     qs.forEach((q) => q.addEventListener("change", read));
     return () => qs.forEach((q) => q.removeEventListener("change", read));
   }, []);
-  if (!r) return <div className="h-64 animate-pulse rounded-2xl bg-surface-2" />;
+  if (!r) return <div className="h-64 animate-pulse rounded-xl bg-surface-2" />;
   const yes = (b: boolean | string) => <Badge tone={b ? "ok" : "neutral"}>{b ? "Yes" : "No"}</Badge>;
   return (
     <div className="space-y-4">
@@ -257,7 +257,7 @@ export function HdrCheck() {
 export function WebGpuCheck() {
   const [info, setInfo] = useState<WebGPUInfo | null>(null);
   useEffect(() => { getWebGPU().then(setInfo); }, []);
-  if (!info) return <div className="h-64 animate-pulse rounded-2xl bg-surface-2" />;
+  if (!info) return <div className="h-64 animate-pulse rounded-xl bg-surface-2" />;
   const status = !info.available ? "No" : !info.adapter ? "Blocked" : "Yes";
   return (
     <div className="space-y-4">

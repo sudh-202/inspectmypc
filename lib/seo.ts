@@ -10,13 +10,20 @@ export function pageMeta(opts: {
   type?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
+  /** Social image: absolute URL or site path. Defaults to the site OG image. */
+  image?: { url: string; width: number; height: number; alt?: string };
+  noindex?: boolean;
+  keywords?: string[];
 }): Metadata {
+  const img = opts.image
+    ? { ...opts.image, url: opts.image.url.startsWith("http") ? opts.image.url : SITE_URL + opts.image.url }
+    : { url: SITE_URL + "/og-image.png", width: 1200, height: 630 };
   if (!opts.path.endsWith("/")) throw new Error("Path must end with /: " + opts.path);
   const fullTitle = opts.absoluteTitle ? opts.title : `${opts.title} | ${SITE_NAME}`;
   return {
     title: { absolute: fullTitle },
     description: opts.description,
-    alternates: { canonical: abs(opts.path) },
+    alternates: { canonical: abs(opts.path), types: { "application/rss+xml": [{ url: SITE_URL + "/feed.xml", title: "InspectMyPC guides" }] } },
     openGraph: {
       type: opts.type ?? "website",
       url: abs(opts.path),
@@ -24,7 +31,7 @@ export function pageMeta(opts: {
       description: opts.description,
       siteName: SITE_NAME,
       locale: "en_US",
-      images: [{ url: SITE_URL + "/og-image.png", width: 1200, height: 630 }],
+      images: [img],
       ...(opts.publishedTime ? { publishedTime: opts.publishedTime } : {}),
       ...(opts.modifiedTime ? { modifiedTime: opts.modifiedTime } : {}),
     },
@@ -32,8 +39,10 @@ export function pageMeta(opts: {
       card: "summary_large_image",
       title: fullTitle,
       description: opts.description,
-      images: [SITE_URL + "/og-image.png"],
+      images: [img.url],
     },
+    ...(opts.noindex ? { robots: { index: false, follow: true } } : {}),
+    ...(opts.keywords?.length ? { keywords: opts.keywords } : {}),
   };
 }
 

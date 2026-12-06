@@ -4,7 +4,8 @@ import Icon from "@/components/Icon";
 import { QuickScan, FullReport, ScoreCard } from "@/components/tools/DeviceReport";
 import { pageMeta, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
-import { getPosts } from "@/lib/blog";
+import { getPublishedPosts } from "@/lib/blog";
+import LiveTrace from "@/components/LiveTrace";
 
 const TITLE = "Check My PC Specs Online — Free Device Health Report | InspectMyPC";
 const DESC =
@@ -41,7 +42,7 @@ const FAQS = [
 
 export default function Home() {
   const cats = Object.keys(CATEGORY_LABELS) as ToolCategory[];
-  const posts = getPosts().slice(0, 6);
+  const posts = getPublishedPosts().slice(0, 6);
   return (
     <>
       <JsonLd
@@ -51,78 +52,114 @@ export default function Home() {
         ]}
       />
       <section className="border-b border-line">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1fr_1.1fr] lg:items-center">
-          <div>
-            <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-xs text-muted">
-              <span className="size-1.5 rounded-full bg-ok" /> Runs in your browser · nothing to install
-            </p>
-            <h1 className="text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl">
-              Check your PC specs online, instantly.
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1fr_1.05fr] lg:items-start">
+          <div className="lg:pt-4">
+            <h1 className="text-[2.6rem] font-semibold leading-[1.04] sm:text-[3.4rem]">
+              Check your PC specs online, then put it on the bench.
             </h1>
-            <p className="mt-4 max-w-xl text-lg text-muted">
-              See your operating system, graphics card, memory, CPU threads, screen and network in one scan, then test
-              your webcam, mic, keyboard, monitor and more. Readings stay on your device.
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
+              One page reads your graphics card, memory, CPU threads, screen and network. Then run real benchmarks,
+              stress tests and monitor checks, all in the browser. Nothing to install, and your readings stay on this device.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/check-my-pc/" className="rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-on-accent hover:opacity-90">
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/check-my-pc/" className="rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-on-accent hover:brightness-110">
                 Run full health check
               </Link>
-              <Link href="#tools" className="rounded-lg border border-line bg-surface px-5 py-2.5 text-sm font-medium hover:bg-surface-2">
-                Browse all {TOOLS.length} tools
+              <Link href="/benchmarks/" className="rounded-lg border border-line bg-surface px-5 py-2.5 text-sm font-medium hover:bg-surface-2">
+                Benchmark this PC
               </Link>
             </div>
           </div>
-          <div className="rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-5" id="scan">
-            <p className="mb-3 font-mono text-xs text-muted">this device · live reading</p>
+          <div className="rounded-xl border border-line bg-surface p-4 sm:p-5" id="scan">
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <p className="text-[0.95rem] font-semibold">This device, read just now</p>
+              <span className="inline-flex items-center gap-1.5 text-xs text-muted"><span className="size-1.5 rounded-full bg-ok" />live</span>
+            </div>
             <QuickScan />
+            <LiveTrace className="mt-4" />
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-2xl font-semibold sm:text-3xl">Benchmarks and stress tests</h2>
+            <p className="mt-2 max-w-2xl text-muted">Measured numbers from real workloads, not estimates. Each one tells you how long it takes before you start.</p>
+          </div>
+          <Link href="/benchmarks/" className="text-sm font-medium text-accent underline underline-offset-4">How browser benchmarks work</Link>
+        </div>
+        <ul className="mt-6 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+          {[...TOOLS.filter((t) => t.category === "benchmark"), TOOLS.find((t) => t.path === "/check-my-pc-performance/")!].map((t) => (
+            <li key={t.path} className="bg-surface">
+              <Link href={t.path} className="group flex h-full items-start gap-3 p-4 hover:bg-surface-2">
+                <Icon name={t.icon} className="mt-0.5 size-5 shrink-0 text-accent" />
+                <span>
+                  <span className="block font-medium group-hover:text-accent">{t.name}</span>
+                  <span className="mt-0.5 block text-sm leading-snug text-muted">{t.blurb}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+          <li aria-hidden="true" className="hidden bg-surface sm:block" />
+          <li aria-hidden="true" className="hidden bg-surface lg:block" />
+        </ul>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
         <div className="grid gap-6 lg:grid-cols-2">
           <FullReport />
           <ScoreCard />
         </div>
       </section>
 
-      <section id="tools" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-8 sm:px-6">
-        <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">All tools</h2>
-        <p className="mt-2 text-muted">Every tool works in the browser. Some ask for camera, microphone or full-screen permission first.</p>
-        <div className="mt-8 space-y-10">
-          {cats.map((c) => (
+      <section id="tools" className="mx-auto max-w-6xl scroll-mt-20 px-4 pt-16 sm:px-6">
+        <h2 className="text-2xl font-semibold sm:text-3xl">Every tool, by what you want to check</h2>
+        <p className="mt-2 max-w-2xl text-muted">All of them work in the browser. A few ask for camera, microphone or full-screen permission first.</p>
+        <div className="mt-8 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+          {cats.filter((c) => c !== "benchmark").map((c) => (
             <div key={c}>
-              <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">{CATEGORY_LABELS[c]}</h3>
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <h3 className="border-b border-line pb-2 text-[0.95rem] font-semibold">{CATEGORY_LABELS[c]}</h3>
+              <ul>
                 {TOOLS.filter((t) => t.category === c).map((t) => (
-                  <Link key={t.path} href={t.path} className="group flex gap-3 rounded-xl border border-line bg-surface p-4 transition hover:border-accent">
-                    <span className="h-fit rounded-lg bg-accent-soft p-2 text-accent"><Icon name={t.icon} className="size-5" /></span>
-                    <span>
-                      <span className="block font-medium group-hover:text-accent">{t.name}</span>
-                      <span className="mt-0.5 block text-sm text-muted">{t.blurb}</span>
-                    </span>
-                  </Link>
+                  <li key={t.path} className="border-b border-line">
+                    <Link href={t.path} className="group flex items-start gap-3 py-2.5">
+                      <Icon name={t.icon} className="mt-0.5 size-4 shrink-0 text-muted group-hover:text-accent" />
+                      <span className="min-w-0">
+                        <span className="block text-[0.95rem] font-medium group-hover:text-accent">{t.name}</span>
+                        <span className="block text-sm leading-snug text-muted">{t.blurb}</span>
+                      </span>
+                    </Link>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           ))}
           <div>
-            <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">Data</h3>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              <Link href="/gpu/" className="group rounded-xl border border-line bg-surface p-4 hover:border-accent">
-                <span className="block font-medium group-hover:text-accent">GPU database</span>
-                <span className="mt-0.5 block text-sm text-muted">Specs for popular NVIDIA, AMD and Intel graphics cards.</span>
-              </Link>
-              <Link href="/can-my-gpu-run/" className="group rounded-xl border border-line bg-surface p-4 hover:border-accent">
-                <span className="block font-medium group-hover:text-accent">Can my GPU run it?</span>
-                <span className="mt-0.5 block text-sm text-muted">Compare your graphics card with official game requirements.</span>
-              </Link>
-            </div>
+            <h3 className="border-b border-line pb-2 text-[0.95rem] font-semibold">Hardware data and comparisons</h3>
+            <ul>
+              {[
+                ["/compare/", "Compare CPUs & GPUs", "Two processors or graphics cards side by side."],
+                ["/cpu/", "CPU database", "Cores, threads, clocks and sockets for Intel, AMD and Apple chips."],
+                ["/gpu/", "GPU database", "Specs for popular NVIDIA, AMD and Intel graphics cards."],
+                ["/can-my-gpu-run/", "Can my GPU run it?", "Your graphics card against official game requirements."],
+              ].map(([href, name, blurb]) => (
+                <li key={href} className="border-b border-line">
+                  <Link href={href} className="group flex items-start gap-3 py-2.5">
+                    <Icon name="scale" className="mt-0.5 size-4 shrink-0 text-muted group-hover:text-accent" />
+                    <span className="min-w-0">
+                      <span className="block text-[0.95rem] font-medium group-hover:text-accent">{name}</span>
+                      <span className="block text-sm leading-snug text-muted">{blurb}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto mt-10 grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <section className="mx-auto mt-16 grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px]">
         <article className="prose-site min-w-0">
           <h2>What this check can and can&apos;t see</h2>
           <p>
@@ -192,7 +229,7 @@ export default function Home() {
           </div>
         </article>
         <aside className="lg:sticky lg:top-20 lg:self-start">
-          <p className="mb-3 text-xs font-medium uppercase tracking-wide text-muted">Latest guides</p>
+          <p className="mb-3 text-sm font-semibold">Latest guides</p>
           <ul className="space-y-3">
             {posts.map((p) => (
               <li key={p.slug}>

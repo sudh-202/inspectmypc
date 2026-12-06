@@ -74,7 +74,7 @@ export default function ToolPage(props: {
         </article>
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           <div>
-            <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Related tools</p>
+            <p className="mb-2 text-xs font-medium text-muted">Related tools</p>
             <ul className="space-y-1">
               {relatedTools.map((r) => (
                 <li key={r.path}>
@@ -88,7 +88,7 @@ export default function ToolPage(props: {
           </div>
           {posts.length > 0 && (
             <div>
-              <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Guides</p>
+              <p className="mb-2 text-xs font-medium text-muted">Guides</p>
               <ul className="space-y-2">
                 {posts.map((p) => (
                   <li key={p.slug}>
