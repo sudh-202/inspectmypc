@@ -2,6 +2,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import Compare from "@/components/tools/Compare";
 import PageHero from "@/components/PageHero";
+import { BlenderExplainer, PairCard, ReadComparison } from "@/components/Explainers";
 import { BLENDER_INFO, CPUS, CPU_PAIRS, CPU_SOURCE, cpuBySlug, fmtIsoDate, gpuPairs, pairName } from "@/lib/cpuData";
 import { GPUS, gpuBySlug } from "@/lib/gpuData";
 import { pageMeta, breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
@@ -65,6 +66,7 @@ export default function Page() {
       <div className="mx-auto mt-16 grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_280px]">
         <article className="prose-site min-w-0">
           <h2>How to read a comparison</h2>
+          <ReadComparison />
           <p>
             Each row puts the same spec for both chips next to each other. A cell is highlighted only when a higher
             number is plainly more of something: more cores, more threads, more cache, more video memory, more memory
@@ -91,6 +93,7 @@ export default function Page() {
             highlight it across brands.
           </p>
           <h2>What the Blender number means</h2>
+          <BlenderExplainer />
           <p>
             The Blender Benchmark renders three fixed scenes with the Cycles engine and reports samples per minute for
             each. We add the three together and take the median across the runs people submitted for that chip on one
@@ -159,7 +162,7 @@ export default function Page() {
           <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {CPU_PAIRS.map((p) => (
               <li key={p.slug}>
-                <Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href={`/compare/cpu/${p.slug}/`}>{pairName(cpuBySlug(p.a)!)} vs {pairName(cpuBySlug(p.b)!)}</Link>
+                <PairCard href={`/compare/cpu/${p.slug}/`} a={{ name: pairName(cpuBySlug(p.a)!), vendor: cpuBySlug(p.a)!.vendor }} b={{ name: pairName(cpuBySlug(p.b)!), vendor: cpuBySlug(p.b)!.vendor }} />
               </li>
             ))}
           </ul>
@@ -169,7 +172,7 @@ export default function Page() {
           <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {GPU_PAIRS.map((p) => (
               <li key={p.slug}>
-                <Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href={`/compare/gpu/${p.slug}/`}>{gpuBySlug(p.a)!.name} vs {gpuBySlug(p.b)!.name}</Link>
+                <PairCard href={`/compare/gpu/${p.slug}/`} a={{ name: gpuBySlug(p.a)!.name, vendor: gpuBySlug(p.a)!.vendor }} b={{ name: gpuBySlug(p.b)!.name, vendor: gpuBySlug(p.b)!.vendor }} />
               </li>
             ))}
           </ul>

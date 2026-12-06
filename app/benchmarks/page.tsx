@@ -4,6 +4,7 @@ import Icon from "@/components/Icon";
 import PageHero from "@/components/PageHero";
 import SpotArt, { type SpotName } from "@/components/art/SpotArt";
 import Pip from "@/components/art/Pip";
+import { BrowserVsDesktop } from "@/components/Explainers";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 import { abs, tool } from "@/lib/site";
 
@@ -105,28 +106,10 @@ export default function Page() {
           </div>
         </section>
 
-      <section className="prose-site mt-14 max-w-3xl">
+      <section className="prose-site mt-14 max-w-5xl">
         <h2>Browser benchmarks and desktop benchmarks</h2>
-        <p>
-          A browser benchmark runs inside a sandbox. Its code is JavaScript, WebGL or WebGPU, translated by the browser
-          before it reaches your hardware, and it can&apos;t see temperatures, clock speeds, voltages or the exact
-          parts in your PC. A desktop benchmark is a native program with direct access to all of that. So the two
-          answer different questions, and their numbers can&apos;t be compared with each other.
-        </p>
-        <p>
-          Use the tests here when you want an answer in under a minute with no install: checking a second-hand laptop
-          before you pay, seeing whether a PC is slower on battery, comparing before and after cleaning the fans or
-          updating a driver, or finding out whether performance falls off as the machine heats up. Compare runs of the
-          same test in the same browser and the results are consistent and useful.
-        </p>
-        <p>Reach for a desktop tool when you need a number other people will recognise, or a test the browser can&apos;t do:</p>
-        <ul>
-          <li><strong>Cinebench</strong> renders a 3D scene with every core using native code and the full instruction set. Use it to compare your CPU with published reviews.</li>
-          <li><strong>Geekbench</strong> runs a wide mix of native CPU tasks and has a public results database, which makes it handy for comparing across phones, laptops and desktops.</li>
-          <li><strong>3DMark</strong> uses game-style DirectX and Vulkan workloads, including ray tracing, and is the usual reference for graphics cards and gaming performance.</li>
-          <li><strong>CrystalDiskMark</strong> bypasses the operating system&apos;s file cache and queues many requests at once, so it shows what a drive can really do. Our disk test goes through the browser and the cache and reads lower on writes.</li>
-          <li><strong>MemTest86</strong> boots from a USB stick and checks every memory address for errors. Nothing in a browser can do that; our RAM test measures speed only.</li>
-        </ul>
+        <p>A browser benchmark runs JavaScript, WebGL or WebGPU inside a sandbox; a desktop benchmark is a native program with direct access to the hardware. They answer different questions, so their numbers can&apos;t be compared.</p>
+        <BrowserVsDesktop />
         <p>
           A sensible order: start with the <Link href="/check-my-pc-performance/">quick PC performance test</Link>, run
           the individual benchmark for whichever part looks weak, then a stress test if you suspect heat. If the

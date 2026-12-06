@@ -2,6 +2,7 @@ import Link from "next/link";
 import ToolPage from "@/components/ToolPage";
 import { ScreenTest } from "@/components/tools/screen/ScreenTest";
 import { pageMeta } from "@/lib/seo";
+import { ScreenSteps } from "@/components/Explainers";
 
 const PATH = "/screen-test/";
 const DESC = "Free online screen test: full-screen monitor test patterns for dead pixels, uniformity, gradients, gamma, sharpness, overscan, color bars and motion.";
@@ -27,6 +28,7 @@ export default function Page() {
       guide={
         <>
           <h2>How to run the screen test</h2>
+          <ScreenSteps />
           <p>
             Wipe the screen with a dry microfibre cloth, set the display to its native resolution, and put browser zoom at
             100%. Let the screen warm up for a few minutes. Press <strong>Start full-screen test</strong>, then use the arrow
