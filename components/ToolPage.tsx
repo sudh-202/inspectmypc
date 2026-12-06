@@ -1,6 +1,13 @@
 import Link from "next/link";
 import JsonLd from "./JsonLd";
 import Icon from "./Icon";
+import { HeroArt } from "./PageHero";
+import type { SpotName } from "./art/SpotArt";
+import type { ToolCategory } from "@/lib/site";
+
+const CATEGORY_ART: Record<ToolCategory, SpotName> = {
+  system: "chip", benchmark: "dial", hardware: "gpu", display: "pixels", input: "audio", network: "wifi", privacy: "keys",
+};
 import { breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, tool as getTool } from "@/lib/site";
 import { postsForTool } from "@/lib/blog";
@@ -21,6 +28,8 @@ export default function ToolPage(props: {
   faqs: Faq[];
   related?: string[];
   schemaDescription: string;
+  /** Illustration for the hero; defaults to the tool category's art. */
+  art?: SpotName;
 }) {
   const t = getTool(props.path);
   const related = (props.related ?? []).map(getTool);
@@ -48,6 +57,7 @@ export default function ToolPage(props: {
             <span aria-hidden="true">/</span>
             <span className="text-ink">{t.name}</span>
           </nav>
+          <div className="grid items-center gap-6 md:grid-cols-[minmax(0,1fr)_20rem] lg:grid-cols-[minmax(0,1fr)_24rem]">
           <div className="flex items-start gap-4 sm:gap-5">
             <span className="mt-1 hidden size-14 shrink-0 place-items-center rounded-2xl border border-line bg-signal text-signal-ink sm:grid">
               <Icon name={t.icon} className="size-7" />
@@ -56,6 +66,10 @@ export default function ToolPage(props: {
               <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{props.h1}</h1>
               <div className="mt-3 max-w-3xl text-lg text-muted">{props.intro}</div>
             </div>
+          </div>
+          <div className="hidden md:block">
+            <HeroArt art={props.art ?? CATEGORY_ART[t.category]} compact />
+          </div>
           </div>
         </div>
         <div className="ruler absolute inset-x-0 bottom-0" />

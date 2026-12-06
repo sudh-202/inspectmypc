@@ -1,6 +1,7 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import Compare from "@/components/tools/Compare";
+import PageHero from "@/components/PageHero";
 import { BLENDER_INFO, CPUS, CPU_PAIRS, CPU_SOURCE, cpuBySlug, fmtIsoDate, gpuPairs, pairName } from "@/lib/cpuData";
 import { GPUS, gpuBySlug } from "@/lib/gpuData";
 import { pageMeta, breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
@@ -48,15 +49,16 @@ export default function Page() {
           faqLd(FAQS),
         ]}
       />
-      <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
-        <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
-          <Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">Compare</span>
-        </nav>
-        <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Compare CPUs and GPUs</h1>
-        <p className="mt-3 max-w-3xl text-lg text-muted">
-          Pick two processors or two graphics cards and see their published specs side by side, with a measured Blender
-          rendering median where enough public runs exist. No scores we made up, and no guessed frame rates.
-        </p>
+      <PageHero
+        crumbs={[{ name: "Home", href: "/" }, { name: "Compare" }]}
+        title="Compare CPUs and GPUs"
+        art="versus"
+        tone="ok"
+        mood="thinking"
+        chips={[`${CPUS.length} processors`, `${GPUS.length} graphics cards`, "Published specs only"]}
+        intro={<>Pick two processors or two graphics cards and see their published specs side by side, with a measured Blender rendering median where enough public runs exist. No made-up scores, no guessed frame rates.</>}
+      />
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <section aria-label="Comparison tool" className="mt-8"><Compare /></section>
       </div>
 
@@ -135,17 +137,17 @@ export default function Page() {
           <div>
             <p className="mb-2 text-xs font-medium text-muted">Databases</p>
             <ul className="space-y-1.5 text-sm">
-              <li><Link className="hover:text-accent" href="/cpu/">CPU database ({CPUS.length})</Link></li>
-              <li><Link className="hover:text-accent" href="/gpu/">GPU database ({GPUS.length})</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/cpu/">CPU database ({CPUS.length})</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu/">GPU database ({GPUS.length})</Link></li>
             </ul>
           </div>
           <div>
             <p className="mb-2 text-xs font-medium text-muted">Measure your own</p>
             <ul className="space-y-1.5 text-sm">
-              <li><Link className="hover:text-accent" href="/cpu-benchmark/">CPU benchmark</Link></li>
-              <li><Link className="hover:text-accent" href="/gpu-benchmark/">GPU benchmark</Link></li>
-              <li><Link className="hover:text-accent" href="/gpu-detector/">GPU detector</Link></li>
-              <li><Link className="hover:text-accent" href="/check-my-pc-performance/">PC performance test</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/cpu-benchmark/">CPU benchmark</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu-benchmark/">GPU benchmark</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu-detector/">GPU detector</Link></li>
+              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/check-my-pc-performance/">PC performance test</Link></li>
             </ul>
           </div>
         </aside>
@@ -154,20 +156,20 @@ export default function Page() {
       <div className="mx-auto mt-14 max-w-6xl px-4 sm:px-6">
         <section>
           <h2 className="mb-3 text-xl font-semibold">Processor comparisons</h2>
-          <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {CPU_PAIRS.map((p) => (
               <li key={p.slug}>
-                <Link className="hover:text-accent" href={`/compare/cpu/${p.slug}/`}>{pairName(cpuBySlug(p.a)!)} vs {pairName(cpuBySlug(p.b)!)}</Link>
+                <Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href={`/compare/cpu/${p.slug}/`}>{pairName(cpuBySlug(p.a)!)} vs {pairName(cpuBySlug(p.b)!)}</Link>
               </li>
             ))}
           </ul>
         </section>
         <section className="mt-10">
           <h2 className="mb-3 text-xl font-semibold">Graphics card comparisons</h2>
-          <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {GPU_PAIRS.map((p) => (
               <li key={p.slug}>
-                <Link className="hover:text-accent" href={`/compare/gpu/${p.slug}/`}>{gpuBySlug(p.a)!.name} vs {gpuBySlug(p.b)!.name}</Link>
+                <Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href={`/compare/gpu/${p.slug}/`}>{gpuBySlug(p.a)!.name} vs {gpuBySlug(p.b)!.name}</Link>
               </li>
             ))}
           </ul>
