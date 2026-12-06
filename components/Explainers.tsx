@@ -3,6 +3,7 @@
  * unlayered .prose-site rules would otherwise restyle lists, links and headings inside them.
  */
 import Link from "next/link";
+import { badgeFor } from "@/lib/brandBadge";
 import SpotArt, { type SpotName } from "./art/SpotArt";
 import Pip from "./art/Pip";
 import Icon from "./Icon";
@@ -16,7 +17,14 @@ const BRAND: Record<string, { bg: string; fg: string; label: string }> = {
   Qualcomm: { bg: "#3253DC", fg: "#ffffff", label: "Snapdragon" },
 };
 
-export function BrandBadge({ vendor, className = "" }: { vendor: string; className?: string }) {
+export function BrandBadge({ vendor, name, className = "" }: { vendor: string; name?: string; className?: string }) {
+  const badge = name ? badgeFor(name, vendor) : null;
+  if (badge) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={badge.src} alt={badge.alt} width={40} height={40} loading="lazy" className="h-8 w-14 shrink-0 object-contain" title={name} />
+    );
+  }
   const b = BRAND[vendor] ?? { bg: "var(--surface-2)", fg: "var(--ink)", label: vendor };
   return (
     <span
@@ -33,8 +41,8 @@ export function PairCard({ href, a, b }: { href: string; a: { name: string; vend
   return (
     <Link href={href} className="group flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:border-accent">
       <span className="flex shrink-0 flex-col gap-1">
-        <BrandBadge vendor={a.vendor} />
-        <BrandBadge vendor={b.vendor} />
+        <BrandBadge vendor={a.vendor} name={a.name} />
+        <BrandBadge vendor={b.vendor} name={b.name} />
       </span>
       <span className="min-w-0 text-sm leading-snug">
         <span className="block truncate font-semibold text-ink group-hover:text-accent">{a.name}</span>

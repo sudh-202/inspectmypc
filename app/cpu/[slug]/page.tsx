@@ -21,6 +21,7 @@ import {
   segmentLabel,
   similarCpus,
 } from "@/lib/cpuData";
+import { badgeFor } from "@/lib/brandBadge";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -80,7 +81,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/cpu/" className="hover:text-ink">CPU database</Link><span className="mx-2">/</span>
         <span className="text-ink">{c.name}</span>
       </nav>
-      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{c.fullName} specs</h1>
+      <div className="flex items-center gap-3">{(() => { const bd = badgeFor(c.fullName, c.vendor); return bd ? /* eslint-disable-next-line @next/next/no-img-element */ <img src={bd.src} alt={bd.alt} width={56} height={56} className="h-12 w-16 shrink-0 object-contain" /> : null; })()}
+<h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{c.fullName} specs</h1></div>
       <p className="mt-3 max-w-3xl text-lg text-muted">{summary.slice(0, 2).join(" ")}</p>
 
       <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">

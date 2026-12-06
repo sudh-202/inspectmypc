@@ -4,6 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import { GpuVsYours } from "@/components/tools/GpuCompare";
 import { Badge } from "@/components/ui";
 import { GPUS, gpuBySlug, gamesForGpu, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
+import { badgeFor } from "@/lib/brandBadge";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -71,7 +72,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/gpu/" className="hover:text-ink">GPU database</Link><span className="mx-2">/</span>
         <span className="text-ink">{g.name}</span>
       </nav>
-      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{g.fullName} specs</h1>
+      <div className="flex items-center gap-3">{(() => { const bd = badgeFor(g.fullName, g.vendor); return bd ? /* eslint-disable-next-line @next/next/no-img-element */ <img src={bd.src} alt={bd.alt} width={56} height={56} className="h-12 w-16 shrink-0 object-contain" /> : null; })()}
+<h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{g.fullName} specs</h1></div>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         The {g.fullName}{g.launch ? ` launched in ${launchYear(g)}` : ""}{g.architecture ? ` on ${g.vendor}'s ${g.architecture} architecture` : ""}
         {g.memoryGB ? ` with ${g.memoryGB} GB of ${g.memoryType ?? "video memory"}` : ""}
