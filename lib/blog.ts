@@ -159,7 +159,7 @@ function loadAll(): Post[] {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`${f}: publishDate must be YYYY-MM-DD`);
       const toc: TocItem[] = [];
       const html = prosCons(makeMarked(toc, visible).parse(body) as string);
-      const cover = `/images/blog/${slug}.webp`;
+      const cover = `/images/blog/${slug}.webp?v=3`;
       return {
         slug,
         title: String(data.title ?? slug),

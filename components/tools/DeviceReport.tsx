@@ -21,7 +21,7 @@ export function gpuLabel(d: DeviceInfo) {
   return d.gpu.cleanName ?? (d.gpu.webgl1 ? "Hidden by browser" : "WebGL unavailable");
 }
 
-function archLabel(d: DeviceInfo) {
+export function archLabel(d: DeviceInfo) {
   const a = d.ua.architecture === "x86" ? "x86" : d.ua.architecture === "arm" ? "ARM" : d.ua.architecture;
   if (!a && !d.ua.bitness) return null;
   return [a, d.ua.bitness ? d.ua.bitness + "-bit" : null].filter(Boolean).join(", ");

@@ -184,3 +184,6 @@ h2, h3 { font-weight: 750; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+/* Decorative glows may extend past the viewport; never let them create sideways scroll. */
+html, body { overflow-x: clip; }
