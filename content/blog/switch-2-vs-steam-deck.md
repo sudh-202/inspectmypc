@@ -1,7 +1,7 @@
 ---
 title: "Switch 2 vs Steam Deck: Specs and Power Compared"
 description: "Switch 2 vs Steam Deck compared on screen, chip, memory, battery and weight, with official specs kept apart from clock speeds Nintendo hasn't confirmed."
-publishDate: "2099-01-01"
+publishDate: "2026-12-19"
 order: 26
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/refresh-rate-test/"]

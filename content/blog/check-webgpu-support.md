@@ -1,7 +1,7 @@
 ---
 title: "Does My Browser Support WebGPU? How to Check and Enable It"
 description: "Does my browser support WebGPU? Check in one click, see which Chrome, Edge, Firefox and Safari versions ship it, and fix the 'supported but no adapter' error."
-publishDate: "2099-01-01"
+publishDate: "2026-12-31"
 order: 50
 category: "How-to"
 tools: ["/webgpu-check/", "/browser-checker/", "/gpu-detector/", "/gpu-benchmark/"]

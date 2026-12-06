@@ -1,7 +1,7 @@
 ---
 title: "Laptop Overheating and Fan Loud? Causes and Fixes"
 description: "Laptop overheating and the fan loud all the time? Work out whether it's normal, then fix it by symptom: idle noise, gaming heat, battery, dust and airflow."
-publishDate: "2099-01-01"
+publishDate: "2027-01-01"
 order: 52
 category: "Troubleshooting"
 tools: ["/check-my-pc/", "/check-my-pc-performance/", "/battery-checker/"]

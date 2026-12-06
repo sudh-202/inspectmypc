@@ -1,7 +1,7 @@
 ---
 title: "Windows 10 Support Ended: What to Do If Your PC Can't Upgrade"
 description: "Your PC can't upgrade to Windows 11? Find out if the blocker is fixable, what Windows 10 ESU covers until October 2027, and the options for an unsupported CPU."
-publishDate: "2099-01-01"
+publishDate: "2026-12-17"
 order: 22
 category: "Troubleshooting"
 tools: ["/windows-11-compatibility-check/", "/check-my-pc-specs/", "/check-my-pc/"]

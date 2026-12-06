@@ -1,7 +1,7 @@
 ---
 title: "How to Change Refresh Rate on a Mac (ProMotion and 120Hz)"
 description: "How to change refresh rate on a Mac: the System Settings steps, ProMotion on MacBook Pro, external 144Hz monitors, and what to try when the option is missing."
-publishDate: "2099-01-01"
+publishDate: "2027-01-01"
 order: 51
 category: "How-to"
 tools: ["/refresh-rate-test/", "/screen-resolution/", "/check-my-pc-specs/"]

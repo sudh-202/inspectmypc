@@ -1,7 +1,7 @@
 ---
 title: "Can My Chromebook Run Steam? Requirements Explained"
 description: "Can a Chromebook run Steam? Google's Steam beta was set to end January 1, 2026. See the requirements it listed, why articles disagree, and what to use now."
-publishDate: "2099-01-01"
+publishDate: "2026-12-28"
 order: 44
 category: "Gaming"
 tools: ["/check-my-pc-specs/", "/ram-checker/", "/gpu-detector/"]

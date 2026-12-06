@@ -1,7 +1,7 @@
 ---
 title: "How to Check Specs on a Chromebook (CPU, RAM, Storage)"
 description: "How to check specs on a Chromebook: use the Diagnostics app, chrome://system and Storage management to find your CPU, RAM and storage without extensions."
-publishDate: "2099-01-01"
+publishDate: "2026-12-07"
 order: 2
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/ram-checker/", "/gpu-detector/", "/browser-checker/"]

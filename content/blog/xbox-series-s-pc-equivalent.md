@@ -1,7 +1,7 @@
 ---
 title: "Xbox Series S PC Equivalent: What GPU Matches It?"
 description: "Xbox Series S GPU equivalent: the Radeon RX 6400 and RX 6500 XT are closest by design, while RX 5500 XT and GTX 1650 Super get named too. See the specs and why."
-publishDate: "2099-01-01"
+publishDate: "2026-12-27"
 order: 41
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/gpu-detector/"]

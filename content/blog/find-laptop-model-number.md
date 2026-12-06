@@ -1,7 +1,7 @@
 ---
 title: "How to Find Your Laptop Model Number on Windows"
 description: "How to find your laptop model number on Windows 11: System Information, a PowerShell command that replaces WMIC, and where Dell, HP, Lenovo and ASUS keep it."
-publishDate: "2099-01-01"
+publishDate: "2026-12-22"
 order: 32
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/device-fingerprint/"]

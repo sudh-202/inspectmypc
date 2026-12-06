@@ -1,7 +1,7 @@
 ---
 title: "Is 8GB VRAM Enough for Gaming at 1080p?"
 description: "Is 8GB VRAM enough? At 1080p, mostly yes. See what Steam requirement pages, Nvidia and AMD say, where 8GB runs out, and when 16GB is worth paying for."
-publishDate: "2099-01-01"
+publishDate: "2026-12-12"
 order: 12
 category: "Gaming"
 tools: ["/gpu-detector/", "/gpu/", "/can-my-gpu-run/"]

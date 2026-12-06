@@ -1,7 +1,7 @@
 ---
 title: "How to Check Your Mac Specs: Chip, RAM, GPU and Model Year"
 description: "How to check Mac specs in About This Mac, System Settings and System Report: find your chip, memory, graphics and model year on Apple silicon or Intel."
-publishDate: "2099-01-01"
+publishDate: "2026-12-08"
 order: 3
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/gpu-detector/", "/screen-resolution/", "/ram-checker/"]
