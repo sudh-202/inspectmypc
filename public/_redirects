@@ -1,0 +1,17 @@
+# Duplicate pages merged into one URL each (301 = permanent).
+# Each rule is listed with and without the trailing slash so old links and
+# Google's stored URLs reach the final page in a single hop.
+/gpu-checker                      /gpu-detector/                     301
+/gpu-checker/                     /gpu-detector/                     301
+/battery-health-check             /battery-checker/                  301
+/battery-health-check/            /battery-checker/                  301
+/windows-11-check                 /windows-11-compatibility-check/   301
+/windows-11-check/                /windows-11-compatibility-check/   301
+/check-my-pc-health               /check-my-pc/                      301
+/check-my-pc-health/              /check-my-pc/                      301
+/device-health-check              /check-my-pc/                      301
+/device-health-check/             /check-my-pc/                      301
+/device-report                    /check-my-pc-specs/                301
+/device-report/                   /check-my-pc-specs/                301
+/internet-connection-check        /internet-speed-analysis/          301
+/internet-connection-check/       /internet-speed-analysis/          301

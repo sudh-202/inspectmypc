@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f4ef;
+  --surface: #ffffff;
+  --surface-2: #efeee8;
+  --ink: #14171b;
+  --muted: #5b626c;
+  --line: #e0ded6;
+  --accent: #1d5bff;
+  --accent-soft: #e6edff;
+  --on-accent: #ffffff;
+  --ok: #0f7a55;
+  --ok-soft: #e3f4ec;
+  --warn: #a65a00;
+  --warn-soft: #fbf0df;
+  --bad: #bd3228;
+  --bad-soft: #fbe6e4;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d0f12;
+    --surface: #15191e;
+    --surface-2: #1b2027;
+    --ink: #e8ebee;
+    --muted: #9aa3ad;
+    --line: #272d35;
+    --accent: #6d98ff;
+    --accent-soft: #1a2540;
+    --on-accent: #0b0d10;
+    --ok: #4cc896;
+    --ok-soft: #12271f;
+    --warn: #f0a646;
+    --warn-soft: #2b2112;
+    --bad: #ff7a6e;
+    --bad-soft: #2d1614;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+/* Readable long-form text (tool explainers, blog posts). */
+.prose-site { line-height: 1.7; font-size: 1.0625rem; }
+.prose-site > * + * { margin-top: 1.1em; }
+.prose-site h2 { font-size: 1.5rem; line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; margin-top: 2.2em; }
+.prose-site h3 { font-size: 1.15rem; line-height: 1.35; font-weight: 620; margin-top: 1.8em; }
+.prose-site h2 + *, .prose-site h3 + * { margin-top: 0.6em; }
+.prose-site a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose-site a:hover { text-decoration-thickness: 2px; }
+.prose-site ul { list-style: disc; padding-left: 1.3em; }
+.prose-site ol { list-style: decimal; padding-left: 1.4em; }
+.prose-site li + li { margin-top: 0.35em; }
+.prose-site li::marker { color: var(--muted); }
+.prose-site strong { font-weight: 640; }
+.prose-site code { font-family: var(--font-mono); font-size: 0.88em; background: var(--surface-2); border: 1px solid var(--line); border-radius: 5px; padding: 0.08em 0.35em; }
+.prose-site pre { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 0.9em 1.1em; overflow-x: auto; font-size: 0.9rem; line-height: 1.55; }
+.prose-site pre code { background: none; border: 0; padding: 0; font-size: inherit; }
+.prose-site table { width: 100%; border-collapse: collapse; font-size: 0.95rem; display: block; overflow-x: auto; }
+.prose-site th, .prose-site td { text-align: left; padding: 0.55em 0.8em; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prose-site th { font-weight: 620; background: var(--surface-2); }
+.prose-site blockquote { border-left: 3px solid var(--accent); padding-left: 1em; color: var(--muted); }
+
+/* Key cap used in keyboard tester */
+.kbd-key { transition: background-color 120ms, color 120ms, border-color 120ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
