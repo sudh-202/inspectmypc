@@ -1,7 +1,7 @@
 ---
 title: "Is My Laptop Thermal Throttling? How to Check and Fix It"
 description: "How to tell if your laptop is thermal throttling: a repeat-run benchmark test, the HWiNFO flags, how thermal differs from power limits, and the fixes that help."
-publishDate: "2099-01-01"
+publishDate: "2026-12-15"
 order: 17
 category: "Troubleshooting"
 tools: ["/check-my-pc-performance/", "/check-my-pc/", "/cpu-stress-test/"]

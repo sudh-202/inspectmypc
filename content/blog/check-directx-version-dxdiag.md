@@ -1,7 +1,7 @@
 ---
 title: "How to Check Your DirectX Version (dxdiag Explained)"
 description: "How to check your DirectX version with dxdiag: open it, read the System and Display tabs, tell DirectX 12 from feature level 12_1, and save a report to share."
-publishDate: "2099-01-01"
+publishDate: "2026-12-30"
 order: 47
 category: "How-to"
 tools: ["/gpu-detector/", "/webgpu-check/", "/check-my-pc-specs/"]

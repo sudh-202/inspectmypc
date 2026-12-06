@@ -1,7 +1,7 @@
 ---
 title: "Is My PC Good for Gaming? A 5-Minute Check"
 description: "Is my PC good for gaming? Run a 5-minute browser check, then match your graphics card, RAM and CPU to tiers built from real published game requirements."
-publishDate: "2099-01-01"
+publishDate: "2026-12-07"
 order: 1
 category: "Gaming"
 tools: ["/check-my-pc-specs/", "/gpu-detector/", "/check-my-pc-performance/", "/can-my-gpu-run/", "/gpu/"]

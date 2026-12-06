@@ -1,7 +1,7 @@
 ---
 title: "What PC Graphics Card Is the PS5 Equivalent To?"
 description: "The PS5 GPU equivalent on PC is closest to a Radeon RX 6700, or roughly an RTX 2070 Super from Nvidia. See the published specs side by side and the caveats."
-publishDate: "2099-01-01"
+publishDate: "2026-12-10"
 order: 8
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/gpu-detector/", "/check-my-pc-performance/"]

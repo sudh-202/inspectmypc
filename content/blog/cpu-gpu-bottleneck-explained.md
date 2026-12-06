@@ -1,7 +1,7 @@
 ---
 title: "CPU vs GPU Bottleneck: How to Tell Which One Is Holding You Back"
 description: "CPU bottleneck explained: two tests that show whether your CPU or GPU is limiting your frame rate, a table for reading the results, and what to do next."
-publishDate: "2099-01-01"
+publishDate: "2026-12-11"
 order: 9
 category: "Hardware explained"
 tools: ["/check-my-pc-performance/", "/gpu-detector/", "/check-my-pc-specs/"]

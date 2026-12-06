@@ -1,7 +1,7 @@
 ---
 title: "How Much RAM Do You Need for Gaming in 2027?"
 description: "How much RAM for gaming in 2027? 16 GB runs nearly everything and 32 GB is what new releases recommend. See real Steam requirements and published tests."
-publishDate: "2099-01-01"
+publishDate: "2026-12-09"
 order: 5
 category: "Gaming"
 tools: ["/ram-checker/", "/check-my-pc-performance/", "/can-my-gpu-run/"]

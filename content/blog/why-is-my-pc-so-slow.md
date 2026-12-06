@@ -1,7 +1,7 @@
 ---
 title: "Why Is My PC So Slow All of a Sudden? 10 Checks"
 description: "Why is my PC so slow all of a sudden? Ten checks in order, from a two-minute Task Manager look to startup apps, storage, updates, heat and malware."
-publishDate: "2099-01-01"
+publishDate: "2026-12-11"
 order: 10
 category: "Troubleshooting"
 tools: ["/check-my-pc/", "/check-my-pc-performance/", "/ram-checker/", "/internet-speed-analysis/"]

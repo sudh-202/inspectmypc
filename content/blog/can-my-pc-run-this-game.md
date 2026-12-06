@@ -1,7 +1,7 @@
 ---
 title: "Can My PC Run This Game? How to Compare System Requirements"
 description: "How to check if your PC can run a game: get your specs without installing anything, compare them line by line, and read minimum vs recommended correctly."
-publishDate: "2099-01-01"
+publishDate: "2026-12-08"
 order: 4
 category: "Gaming"
 tools: ["/can-my-gpu-run/", "/check-my-pc-specs/", "/gpu-detector/", "/ram-checker/"]

@@ -1,7 +1,7 @@
 ---
 title: "How Many RAM Slots Do I Have Free? Check Without Opening"
 description: "How to check how many RAM slots you have free on Windows 11 without opening the case, why Task Manager's count can mislead, and how to spot soldered laptop RAM."
-publishDate: "2099-01-01"
+publishDate: "2026-12-14"
 order: 16
 category: "How-to"
 tools: ["/ram-checker/", "/check-my-pc-specs/"]

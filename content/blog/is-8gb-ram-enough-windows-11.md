@@ -1,7 +1,7 @@
 ---
 title: "Is 8GB RAM Enough for Windows 11 in 2027?"
 description: "Is 8GB RAM enough for Windows 11? For browsing, Office and streaming, yes. See Microsoft's minimum, 2026 tests, where 8GB runs out, and who needs 16GB."
-publishDate: "2099-01-01"
+publishDate: "2026-12-25"
 order: 37
 category: "Hardware explained"
 tools: ["/ram-checker/", "/ram-benchmark/", "/upgrade-advisor/", "/check-my-pc-performance/"]

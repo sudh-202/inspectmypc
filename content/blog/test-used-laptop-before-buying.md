@@ -1,7 +1,7 @@
 ---
 title: "How to Test a Used Laptop Before You Buy It (Checklist)"
 description: "How to test a used laptop before buying: a 15-minute, no-install checklist for the screen, keyboard, camera, battery, storage and the seller's account locks."
-publishDate: "2099-01-01"
+publishDate: "2026-12-12"
 order: 11
 category: "How-to"
 tools: ["/check-my-pc/", "/dead-pixel-test/", "/keyboard-tester/", "/webcam-test/", "/mic-test/", "/battery-checker/", "/check-my-pc-specs/"]

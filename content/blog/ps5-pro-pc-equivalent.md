@@ -1,7 +1,7 @@
 ---
 title: "PS5 Pro PC Equivalent: Which GPU and CPU Match It?"
 description: "The PS5 Pro has no exact PC equivalent. See its specs next to RX and RTX candidates, why its teraflops are quoted three ways, and which CPU matches it."
-publishDate: "2099-01-01"
+publishDate: "2026-12-18"
 order: 24
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/gpu-detector/", "/check-my-pc-performance/", "/compare/"]
