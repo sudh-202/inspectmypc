@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { BlenderScore, CompareRow } from "@/lib/cpuData";
+import { BrandBadge } from "./Explainers";
 
 /**
  * Presentational pieces shared by the static pair pages (server-rendered) and
@@ -26,8 +27,8 @@ export function CompareTable({ a, b, rows }: { a: { name: string; href: string }
           <thead className="bg-surface-2 text-left">
             <tr>
               <th scope="col" className="px-3 py-2 font-medium text-muted">Spec</th>
-              <th scope="col" className="px-3 py-2 font-semibold"><Link className="hover:text-accent" href={a.href}>{a.name}</Link></th>
-              <th scope="col" className="px-3 py-2 font-semibold"><Link className="hover:text-accent" href={b.href}>{b.name}</Link></th>
+              <th scope="col" className="px-3 py-2 font-semibold"><span className="flex flex-col items-start gap-1.5"><BrandBadge vendor="" name={a.name} /><Link className="hover:text-accent" href={a.href}>{a.name}</Link></span></th>
+              <th scope="col" className="px-3 py-2 font-semibold"><span className="flex flex-col items-start gap-1.5"><BrandBadge vendor="" name={b.name} /><Link className="hover:text-accent" href={b.href}>{b.name}</Link></span></th>
             </tr>
           </thead>
           <tbody>
@@ -155,7 +156,7 @@ export function PairPageBody(props: {
             <div className="grid gap-4 sm:grid-cols-2">
               {[a, b].map((x) => (
                 <div key={x.href} className="rounded-xl border border-line bg-surface p-4">
-                  <h3 className="font-semibold">{x.full}</h3>
+                  <div className="flex items-center gap-3"><BrandBadge vendor="" name={x.full} /><h3 className="font-semibold">{x.full}</h3></div>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{x.blurb}</p>
                   <Link href={x.href} className="mt-3 inline-block text-sm text-accent underline">Full {x.name} spec sheet</Link>
                 </div>

@@ -5,6 +5,7 @@ import { useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import cpusLite from "@/data/cpus-lite.json";
 import gpusRaw from "@/data/gpus.json";
 import { BlenderBars, CompareTable, SummaryList } from "@/components/CompareTable";
+import { BrandBadge } from "@/components/Explainers";
 import { Badge, Button, Note, Panel } from "@/components/ui";
 import {
   CPU_PAIRS, blenderPair, comparePath, cpuBySlug, cpuCompareRows, cpuCompareSummary, gpuCompareRows, gpuCompareSummary, gpuPairs, pairName,
@@ -144,6 +145,7 @@ function Picker({ label, items, value, onChange, placeholder }: { label: string;
           }}
           className="w-full min-w-0 rounded-lg border border-line bg-bg px-3 py-2 text-sm outline-none placeholder:text-muted focus:border-accent"
         />
+        {selected && <BrandBadge vendor="" name={selected.label} small />}
         {selected && (
           <button type="button" onClick={() => onChange(null)} className="shrink-0 rounded-lg border border-line bg-surface px-3 text-sm text-muted hover:bg-surface-2" aria-label={`Clear ${label}`}>
             Clear
@@ -199,7 +201,7 @@ function Result({ kind, a, b }: { kind: Kind; a: string; b: string }) {
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-xl font-semibold">{A.name} vs {B.name}</h2>
+        <h2 className="flex flex-wrap items-center gap-2 text-xl font-semibold"><BrandBadge vendor="" name={A.name} small />{A.name}<span className="rounded-full bg-signal px-2 text-xs font-bold text-signal-ink">VS</span><BrandBadge vendor="" name={B.name} small />{B.name}</h2>
         {page.startsWith(`/compare/${kind}/`) && <Link href={page} className="text-sm text-accent underline">Open this comparison as a page</Link>}
       </div>
       <CompareTable a={A} b={B} rows={rows} />

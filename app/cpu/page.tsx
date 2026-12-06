@@ -1,3 +1,4 @@
+import { BrandBadge } from "@/components/Explainers";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { CPUS, CPU_PAIRS, CPU_VENDOR_ORDER, blenderCpu, coresThreads, cpuBySlug, ghz, pairName, powerLabel, segmentLabel, type Cpu } from "@/lib/cpuData";
@@ -90,7 +91,7 @@ export default function Page() {
                     <tbody>
                       {g.list.map((c) => (
                         <tr key={c.slug} className="border-t border-line hover:bg-surface-2/60">
-                          <td className="px-3 py-2"><Link className="font-medium hover:text-accent" href={`/cpu/${c.slug}/`}>{c.name}</Link></td>
+                          <td className="px-3 py-2"><Link className="flex items-center gap-2.5 font-medium hover:text-accent" href={`/cpu/${c.slug}/`}><BrandBadge vendor={c.vendor} name={c.fullName} small />{c.name}</Link></td>
                           <td className="px-3 py-2 text-muted">{segmentLabel(c)}</td>
                           <td className="px-3 py-2 font-mono">{coresThreads(c) ?? "—"}{c.coreConfig && c.vendor === "Intel" ? <span className="ml-2 text-xs text-muted">{c.coreConfig}</span> : null}</td>
                           <td className="px-3 py-2 font-mono">{ghz(c.maxGhz ?? c.baseGhz) ?? "—"}</td>

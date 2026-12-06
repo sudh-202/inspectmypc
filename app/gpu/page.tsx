@@ -1,3 +1,4 @@
+import { BrandBadge } from "@/components/Explainers";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { DetectedGpuLink } from "@/components/tools/GpuCompare";
@@ -50,7 +51,7 @@ export default function Page() {
                 <tbody>
                   {list.map((g) => (
                     <tr key={g.slug} className="border-t border-line hover:bg-surface-2/60">
-                      <td className="px-3 py-2"><Link className="font-medium hover:text-accent" href={`/gpu/${g.slug}/`}>{g.name}</Link></td>
+                      <td className="px-3 py-2"><Link className="flex items-center gap-2.5 font-medium hover:text-accent" href={`/gpu/${g.slug}/`}><BrandBadge vendor={g.vendor} name={g.fullName} small />{g.name}</Link></td>
                       <td className="px-3 py-2 font-mono">{launchYear(g) ?? "—"}</td>
                       <td className="px-3 py-2 font-mono">{g.memoryGB ? `${g.memoryGB} GB ${g.memoryType ?? ""}` : "—"}</td>
                       <td className="px-3 py-2 font-mono">{g.bandwidthGBs ? `${g.bandwidthGBs} GB/s` : "—"}</td>

@@ -17,12 +17,12 @@ const BRAND: Record<string, { bg: string; fg: string; label: string }> = {
   Qualcomm: { bg: "#3253DC", fg: "#ffffff", label: "Snapdragon" },
 };
 
-export function BrandBadge({ vendor, name, className = "" }: { vendor: string; name?: string; className?: string }) {
+export function BrandBadge({ vendor, name, small = false, className = "" }: { vendor: string; name?: string; small?: boolean; className?: string }) {
   const badge = name ? badgeFor(name, vendor) : null;
   if (badge) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
-      <img src={badge.src} alt={badge.alt} width={40} height={40} loading="lazy" className="h-10 w-16 shrink-0 rounded-lg bg-white object-contain p-1 ring-1 ring-line" title={name} />
+      <img src={badge.src} alt={badge.alt} width={40} height={40} loading="lazy" className={`shrink-0 rounded-lg bg-white object-contain ring-1 ring-line ${small ? "h-7 w-11 p-0.5" : "h-10 w-16 p-1"} ${className}`} title={name} />
     );
   }
   const b = BRAND[vendor] ?? { bg: "var(--surface-2)", fg: "var(--ink)", label: vendor };
@@ -168,8 +168,8 @@ export function ReadComparison() {
     <div className="my-6 overflow-hidden rounded-[1.6rem] border border-line bg-surface">
       <div className="grid grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)] items-center gap-2 border-b border-line bg-surface-2 px-4 py-3 text-sm font-semibold">
         <span className="text-muted">Spec</span>
-        <span className="flex items-center gap-2"><BrandBadge vendor="Intel" className="h-6 min-w-10" />Chip A</span>
-        <span className="flex items-center gap-2"><BrandBadge vendor="AMD" className="h-6 min-w-10" />Chip B</span>
+        <span className="flex items-center gap-2"><BrandBadge vendor="Intel" name="Core i7" small />Chip A</span>
+        <span className="flex items-center gap-2"><BrandBadge vendor="AMD" name="Ryzen 7" small />Chip B</span>
       </div>
       {ROWS.map((r) => (
         <div key={r.label} className="border-b border-line px-4 py-2.5 last:border-0">
