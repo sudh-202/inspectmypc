@@ -65,24 +65,42 @@ export default function HeroDevice() {
       <div className="mx-auto h-6 w-20 bg-gradient-to-b from-line to-surface-2" aria-hidden="true" />
       <div className="mx-auto h-2.5 w-44 rounded-full bg-line" aria-hidden="true" />
 
-      {/* Result cards: a row under the monitor on phones, floating over its corners from sm up. */}
-      <div className="mt-4 grid grid-cols-2 gap-3 sm:contents">
-      <div className="flex min-w-0 flex-col gap-2 rounded-2xl border border-line bg-surface/90 p-2.5 shadow-xl backdrop-blur sm:absolute sm:-right-6 sm:top-0 sm:w-60 sm:flex-row sm:items-center sm:gap-3">
-        <div className="w-full shrink-0 overflow-hidden rounded-lg sm:w-20"><GameArt appId={1091500} slug="cyberpunk-2077" title="Cyberpunk 2077" /></div>
+      {/* Phones: one tidy results card under the monitor. */}
+      <div className="mt-4 divide-y divide-line rounded-2xl border border-line bg-surface sm:hidden">
+        <div className="flex items-center gap-3 p-3">
+          <div className="w-20 shrink-0 overflow-hidden rounded-lg"><GameArt appId={1091500} slug="cyberpunk-2077" title="Cyberpunk 2077" /></div>
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-sm font-bold">Cyberpunk 2077</p>
+            <p className="text-xs text-muted">Can it run?</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-ok-soft px-2.5 py-1 text-xs font-semibold text-ok">Recommended</span>
+        </div>
+        <div className="flex items-center gap-3 p-3">
+          <div className="grid w-20 shrink-0 grid-cols-6 gap-1 rounded-lg bg-surface-2 p-2" aria-hidden="true">
+            {Array.from({ length: 12 }).map((_, i) => <span key={i} className="aspect-square rounded-[2px] bg-ok/70" />)}
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-sm font-bold">Dead pixel test</p>
+            <p className="text-xs text-muted">Full-screen colour check</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-ok-soft px-2.5 py-1 text-xs font-semibold text-ok">0 found</span>
+        </div>
+      </div>
+
+      {/* sm and up: the same two results float over the monitor's corners. */}
+      <div className="absolute -right-6 top-0 hidden w-60 items-center gap-3 rounded-2xl border border-line bg-surface/90 p-2.5 shadow-xl backdrop-blur sm:flex">
+        <div className="w-20 shrink-0 overflow-hidden rounded-lg"><GameArt appId={1091500} slug="cyberpunk-2077" title="Cyberpunk 2077" /></div>
         <div className="min-w-0">
           <p className="truncate text-sm font-bold">Cyberpunk 2077</p>
           <p className="mt-0.5 inline-flex items-center gap-1 rounded-full bg-ok-soft px-2 py-0.5 text-[11px] font-semibold text-ok">Meets recommended</p>
         </div>
       </div>
-
-      {/* floating: dead pixel check */}
-      <div className="min-w-0 rounded-2xl border border-line bg-surface/90 p-3 shadow-xl backdrop-blur sm:absolute sm:-left-6 sm:bottom-14">
+      <div className="absolute -left-6 bottom-14 hidden rounded-2xl border border-line bg-surface/90 p-3 shadow-xl backdrop-blur sm:block">
         <div className="grid grid-cols-6 gap-1" aria-hidden="true">
           {Array.from({ length: 18 }).map((_, i) => <span key={i} className="size-2.5 rounded-[3px] bg-ok/70" />)}
         </div>
         <p className="mt-2 text-xs font-bold">Dead pixel test</p>
         <p className="text-[11px] text-muted">0 stuck pixels found</p>
-      </div>
       </div>
     </div>
   );
