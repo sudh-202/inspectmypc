@@ -165,7 +165,7 @@ h2, h3 { font-weight: 750; }
 .prose-site table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .prose-site .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
 .prose-site .table-wrap tr:last-child td { border-bottom: 0; }
-.prose-site img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+.prose-site img:not([data-badge]) { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
 .prose-site img + em, .prose-site p > img ~ em { display: block; margin-top: 0.5em; font-size: 0.875rem; color: var(--muted); font-style: normal; }
 .prose-site .pros-cons { display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .prose-site .pros-cons > div { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 1rem 1.1rem; }

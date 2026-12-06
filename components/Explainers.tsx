@@ -22,7 +22,7 @@ export function BrandBadge({ vendor, name, small = false, className = "" }: { ve
   if (badge) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
-      <img src={badge.src} alt={badge.alt} width={40} height={40} loading="lazy" className={`shrink-0 rounded-lg bg-white object-contain ring-1 ring-line ${small ? "h-7 w-11 p-0.5" : "h-10 w-16 p-1"} ${className}`} title={name} />
+      <img data-badge src={badge.src} alt={badge.alt} width={40} height={40} loading="lazy" className={`shrink-0 rounded-lg bg-white object-contain ring-1 ring-line ${small ? "h-7 w-11 p-0.5" : "h-10 w-16 p-1"} ${className}`} title={name} />
     );
   }
   const b = BRAND[vendor] ?? { bg: "var(--surface-2)", fg: "var(--ink)", label: vendor };
