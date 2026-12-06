@@ -1,7 +1,7 @@
 ---
 title: "Do I Have an SSD or HDD? 4 Ways to Check on Windows 11"
 description: "How to check if you have an SSD or HDD on Windows 11: four built-in methods, how to tell NVMe from SATA, and why the difference matters when you upgrade."
-publishDate: "2099-01-01"
+publishDate: "2026-12-16"
 order: 20
 category: "How-to"
 tools: ["/check-my-pc/", "/check-my-pc-specs/", "/check-my-pc-performance/", "/storage-speed-test/"]

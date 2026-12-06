@@ -1,7 +1,7 @@
 ---
 title: "PS5 vs Gaming PC: Which Is Better Value Over 5 Years?"
 description: "PS5 vs gaming PC over five years: a simple cost formula for hardware, online subscription, games and upgrades, plus how to check the PC you already own."
-publishDate: "2099-01-01"
+publishDate: "2026-12-10"
 order: 7
 category: "Consoles"
 tools: ["/check-my-pc-performance/", "/gpu-detector/", "/consoles/", "/can-my-gpu-run/"]

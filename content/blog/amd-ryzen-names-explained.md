@@ -1,7 +1,7 @@
 ---
 title: "AMD Ryzen Names Explained: How to Tell the Generation"
 description: "AMD Ryzen naming explained: how to read desktop and laptop model numbers, what X, G, F, X3D, U and HS mean, and why Ryzen 7000 laptops mix Zen versions."
-publishDate: "2099-01-01"
+publishDate: "2026-12-29"
 order: 46
 category: "Hardware explained"
 tools: ["/check-my-pc-specs/", "/windows-11-compatibility-check/"]

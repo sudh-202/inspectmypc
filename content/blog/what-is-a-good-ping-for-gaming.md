@@ -1,7 +1,7 @@
 ---
 title: "What Is a Good Ping for Gaming? Ping, Jitter and Packet Loss"
 description: "What is a good ping for gaming? Under 50 ms is good, 100 ms is noticeable. See how jitter and packet loss matter, how to test them and what to fix first."
-publishDate: "2099-01-01"
+publishDate: "2026-12-20"
 order: 27
 category: "Gaming"
 tools: ["/network-latency-test/", "/internet-speed-analysis/", "/input-lag-test/"]

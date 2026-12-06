@@ -1,7 +1,7 @@
 ---
 title: "Core i5 vs i7 for Gaming: Do You Need the i7?"
 description: "Core i5 vs i7 for gaming: usually no, the graphics card matters more, and generation beats the badge. See cores, cache and review findings, plus Ryzen 5 vs 7."
-publishDate: "2099-01-01"
+publishDate: "2026-12-25"
 order: 38
 category: "Gaming"
 tools: ["/check-my-pc-specs/", "/check-my-pc-performance/", "/can-my-gpu-run/", "/cpu/"]

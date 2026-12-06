@@ -1,7 +1,7 @@
 ---
 title: "How to Increase FPS on a Low-End PC (Windows 11)"
 description: "How to increase FPS on a low-end PC: find your real limit first, then fix in-game settings, render scale, background load, drivers and Windows 11 options."
-publishDate: "2099-01-01"
+publishDate: "2027-01-03"
 order: 56
 category: "Gaming"
 tools: ["/check-my-pc-performance/", "/gpu-detector/", "/ram-checker/", "/refresh-rate-test/"]

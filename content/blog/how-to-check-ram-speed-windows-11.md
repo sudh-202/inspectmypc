@@ -1,7 +1,7 @@
 ---
 title: "How to Check RAM Speed on Windows 11 (MHz vs MT/s)"
 description: "How to check RAM speed on Windows 11 with Task Manager or PowerShell, why some tools show half the number, and how to tell if XMP or EXPO is switched on."
-publishDate: "2099-01-01"
+publishDate: "2026-12-09"
 order: 6
 category: "How-to"
 tools: ["/ram-checker/", "/check-my-pc-performance/", "/check-my-pc-specs/"]
