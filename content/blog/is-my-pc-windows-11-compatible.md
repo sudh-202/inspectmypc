@@ -105,7 +105,7 @@ Secure Boot needs UEFI mode, and UEFI needs your system disk to use the GPT part
 
 This is the one you can't fix in settings. Your options:
 
-- **Stay on Windows 10 for now, knowing the risks.** Windows 10 reached end of support on **October 14, 2025**. It still works, but it no longer gets regular security updates. Microsoft offered an **Extended Security Updates (ESU)** program to keep security patches coming for a limited time; the consumer version covered updates through October 13, 2026, while businesses and schools can buy up to three years. Check Microsoft's ESU page for what's currently available to you.
+- **Stay on Windows 10 for now, knowing the risks.** Windows 10 reached end of support on **October 14, 2025**. It still works, but it no longer gets regular security updates. Microsoft offered an **Extended Security Updates (ESU)** program to keep security patches coming for a limited time; the consumer version runs until October 12, 2027, while businesses and schools can get up to three years. Check Microsoft's ESU page for what's currently available to you.
 - **Upgrade the hardware.** On a desktop, a newer CPU and motherboard may cost less than a whole new PC.
 - **Install Windows 11 anyway.** Microsoft allows installing Windows 11 on unsupported hardware in some cases, but warns that such PCs aren't guaranteed to receive updates and may have compatibility problems. It's not something we'd recommend for a main machine.
 - **Switch to a different OS.** A Linux distribution or ChromeOS Flex can keep older hardware useful and secure.

@@ -1,0 +1,46 @@
+{
+  "generated": "2026-12-06",
+  "licence": "Vendor figures are quoted as published facts from the linked official pages. Figures credited to Wikipedia are from English Wikipedia (CC BY-SA 4.0).",
+  "method": [
+    "Each console lists its own sources in data/consoles.json. Official pages (PlayStation Blog, playstation.com, Sony Interactive Entertainment press releases, xbox.com, Xbox Wire, nintendo.com, steamdeck.com, NVIDIA Blog) were read first; English Wikipedia fills in fields the vendor doesn't publish, and the field's notes say so.",
+    "gpu.tflops and cpu.clockGHz are stored only when the vendor states the figure and our sources don't conflict. Otherwise the value is null and the neighbouring notes string explains what the sources say.",
+    "gpu.family is spelled like the architecture column in data/gpus.json (for example RDNA 2, GCN 4) so lib/consoleData.ts can find same-vendor, same-family desktop cards. gpu.familySource says whether the console maker or Wikipedia names the family.",
+    "PC equivalents are not stored. lib/consoleData.ts computes them from gpu.tflops and data/gpus.json: same vendor, same family, published FP32 within 25% either way, nearest three.",
+    "No prices are stored."
+  ],
+  "nullFields": {
+    "ps5-pro": {
+      "cpu.threads": "Sony's launch announcement doesn't describe the CPU; Wikipedia's infobox gives no thread count for the Pro.",
+      "cpu.clockGHz": "Not in Sony's announcement. Wikipedia lists a 3.85 GHz maximum.",
+      "gpu.family": "Wikipedia describes a mix of RDNA 2 and RDNA 3 technology with RDNA 4-era ray tracing, so there is no single desktop generation to match.",
+      "gpu.tflops": "Not in Sony's announcement. Wikipedia notes Sony advertised 16.7 TFLOPS but lists 18.05 TFLOPS peak (60 compute units at 2.35 GHz). Figures differ."
+    },
+    "xbox-series-s": {
+      "cpu.clockGHz": "xbox.com currently lists 3.8 GHz (3.6 GHz with SMT), identical to the Series X line; Wikipedia lists 3.6 GHz (3.4 GHz with SMT). Sources conflict."
+    },
+    "switch-2": {
+      "cpu.threads": "Not published by Nintendo.",
+      "cpu.clockGHz": "Not published by Nintendo. Wikipedia lists 998 MHz docked and 1,101 MHz handheld.",
+      "gpu.tflops": "Not published by Nintendo or NVIDIA. Wikipedia lists 3.07 TFLOPS docked and 1.71 TFLOPS handheld, derived from reported clock speeds."
+    },
+    "switch": {
+      "cpu.threads": "Not published by Nintendo.",
+      "cpu.clockGHz": "Not published by Nintendo. Wikipedia lists 1.02 GHz.",
+      "gpu.tflops": "Not published by Nintendo or NVIDIA for the Switch. Wikipedia lists 393 GFLOPS docked and 197 GFLOPS handheld, derived from clock speeds."
+    },
+    "ps4": {
+      "cpu.threads": "Not in Sony's spec sheet.",
+      "cpu.clockGHz": "Not in Sony's spec sheet. Wikipedia lists 1.6 GHz and flags its source as needing improvement.",
+      "output.maxRefreshHz": "Not stated in the sources we read."
+    },
+    "ps4-pro": {
+      "cpu.threads": "Not in Sony's spec sheet.",
+      "cpu.clockGHz": "Not in Sony's spec sheet. Wikipedia lists 2.13 GHz.",
+      "output.maxRefreshHz": "Not stated in the sources we read."
+    },
+    "xbox-one-x": {
+      "cpu.threads": "Not stated by Microsoft."
+    }
+  },
+  "counts": { "total": 10, "current": 7, "previous": 3 }
+}

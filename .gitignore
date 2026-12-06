@@ -42,3 +42,6 @@ next-env.d.ts
 
 # wrangler local dev state
 .wrangler/
+
+# IndexNow key file is generated at build from INDEXNOW_KEY
+/public/*.txt

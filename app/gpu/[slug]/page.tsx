@@ -155,7 +155,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           {similar.length > 0 && (
             <div>
-              <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Similar compute</p>
+              <p className="mb-2 text-xs font-medium text-muted">Similar compute</p>
               <ul className="space-y-1.5 text-sm">
                 {similar.map((s) => (
                   <li key={s.slug} className="flex justify-between gap-3">
@@ -168,7 +168,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           )}
           {sameGen.length > 0 && (
             <div>
-              <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Other {g.architecture} cards</p>
+              <p className="mb-2 text-xs font-medium text-muted">Other {g.architecture} cards</p>
               <ul className="space-y-1.5 text-sm">
                 {sameGen.slice(0, 10).map((s) => (
                   <li key={s.slug}><Link className="hover:text-accent" href={`/gpu/${s.slug}/`}>{s.name}</Link></li>

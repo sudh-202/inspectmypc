@@ -8,7 +8,7 @@ import { Panel, Stat, Row, Badge, Note, Meter } from "@/components/ui";
 import { CopyButton, gpuLabel, ramLabel } from "./DeviceReport";
 
 function Skeleton({ h = 220 }: { h?: number }) {
-  return <div className="animate-pulse rounded-2xl border border-line bg-surface-2" style={{ height: h }} />;
+  return <div className="animate-pulse rounded-xl border border-line bg-surface-2" style={{ height: h }} />;
 }
 
 /* ---------------- GPU ---------------- */

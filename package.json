@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prebuild": "node scripts/gpu-lite.mjs",
+    "prebuild": "node scripts/gpu-lite.mjs && node scripts/blog-covers.mjs && node scripts/indexnow-key.mjs",
     "postbuild": "node -e \"const fs=require('fs');for(const d of ['out/_not-found','out/404'])fs.rmSync(d,{recursive:true,force:true})\""
   },
   "dependencies": {
@@ -24,6 +24,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4",
     "typescript": "^5",
     "wrangler": "^4.171.0"

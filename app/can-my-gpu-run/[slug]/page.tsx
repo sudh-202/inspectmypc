@@ -144,7 +144,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </section>
         </div>
         <aside className="lg:sticky lg:top-20 lg:self-start">
-          <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Other games</p>
+          <p className="mb-2 text-xs font-medium text-muted">Other games</p>
           <ul className="space-y-1.5 text-sm">
             {others.map((o) => <li key={o.slug}><Link className="hover:text-accent" href={`/can-my-gpu-run/${o.slug}/`}>{o.name}</Link></li>)}
           </ul>
