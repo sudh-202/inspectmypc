@@ -68,7 +68,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       )}
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_260px]">
         <article className="min-w-0 max-w-3xl">
-          <h1 className="text-3xl font-semibold leading-tight sm:text-[2.6rem]">{p.title}</h1>
+          <h1 className="text-[2rem] leading-[1.05] sm:text-5xl">{p.title}</h1>
           <p className="mt-3 text-lg text-muted">{p.description}</p>
           <p className="mt-4 text-sm text-muted">
             By InspectMyPC <span className="mx-1.5">/</span> <time dateTime={p.date}>{formatDate(p.date)}</time>
@@ -77,7 +77,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </p>
           <figure className="mt-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-xl border border-line object-cover" />
+            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-2xl border-2 border-ink object-cover" />
           </figure>
           {p.toc.length >= 3 && (
             <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-line bg-surface p-4 sm:p-5 lg:hidden">

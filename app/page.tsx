@@ -6,6 +6,15 @@ import { pageMeta, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
 import { getPublishedPosts } from "@/lib/blog";
 import LiveTrace from "@/components/LiveTrace";
+import GameSearch from "@/components/GameSearch";
+import Pip from "@/components/art/Pip";
+import BenchScene from "@/components/art/BenchScene";
+import SpotArt from "@/components/art/SpotArt";
+import GameCover from "@/components/art/GameCover";
+import { GAMES } from "@/lib/gpuData";
+import { CPUS } from "@/lib/cpuData";
+import { GPUS } from "@/lib/gpuData";
+import { CONSOLES } from "@/lib/consoleData";
 
 const TITLE = "Check My PC Specs Online — Free Device Health Report | InspectMyPC";
 const DESC =
@@ -42,7 +51,14 @@ const FAQS = [
 
 export default function Home() {
   const cats = Object.keys(CATEGORY_LABELS) as ToolCategory[];
-  const posts = getPublishedPosts().slice(0, 6);
+  const allPosts = getPublishedPosts();
+  const posts = allPosts.slice(0, 6);
+  const featured = allPosts.slice(0, 3);
+  const gameOptions = GAMES.map((g) => ({ slug: g.slug, name: g.name }));
+  const POPULAR = ["Cyberpunk 2077", "Counter-Strike 2", "Baldur's Gate 3", "Elden Ring", "Fortnite", "Apex Legends", "Helldivers 2", "Forza Horizon 5", "Red Dead Redemption 2", "Grand Theft Auto V", "Valorant", "Palworld"];
+  const picked = POPULAR.map((n) => GAMES.find((g) => g.name.toLowerCase().includes(n.toLowerCase()))).filter(Boolean) as typeof GAMES;
+  const wall = [...picked, ...GAMES.filter((g) => !picked.includes(g))].slice(0, 12);
+  const benchTools = TOOLS.filter((t) => t.category === "benchmark").slice(0, 7);
   return (
     <>
       <JsonLd
@@ -51,84 +67,166 @@ export default function Home() {
           faqLd(FAQS),
         ]}
       />
-      <section className="border-b border-line">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1fr_1.05fr] lg:items-start">
-          <div className="lg:pt-4">
-            <h1 className="text-[2.6rem] font-semibold leading-[1.04] sm:text-[3.4rem]">
-              Check your PC specs online, then put it on the bench.
+
+      {/* Hero: headline and game search on the left, the bench on the right. */}
+      <section className="bench-grid relative overflow-hidden border-b border-line">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pb-24 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-4 lg:pb-28">
+          <div>
+            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium">
+              <span className="size-2 rounded-full bg-ok" />
+              {TOOLS.length} free tools, all running in your browser
+            </p>
+            <h1 className="mt-5 text-[2.7rem] leading-[0.98] sm:text-[4rem] lg:text-[4.6rem]">
+              Put your PC on the&nbsp;bench.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-              One page reads your graphics card, memory, CPU threads, screen and network. Then run real benchmarks,
-              stress tests and monitor checks, all in the browser. Nothing to install, and your readings stay on this device.
+              See what your computer is made of, run real benchmarks and stress tests, check your screen for dead pixels and
+              yellow tint, and find out which games it can run. Nothing to install. Nothing uploaded.
             </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/check-my-pc/" className="rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-on-accent hover:brightness-110">
-                Run full health check
-              </Link>
-              <Link href="/benchmarks/" className="rounded-lg border border-line bg-surface px-5 py-2.5 text-sm font-medium hover:bg-surface-2">
-                Benchmark this PC
-              </Link>
+            <GameSearch games={gameOptions} className="mt-7 max-w-xl" />
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <Link href="/check-my-pc/" className="btn-signal inline-flex items-center rounded-xl px-5 py-3 text-base font-bold">Scan this PC</Link>
+              <Link href="/benchmarks/" className="inline-flex items-center rounded-xl border-2 border-ink px-5 py-3 text-base font-bold hover:bg-ink hover:text-bg">Run a benchmark</Link>
             </div>
           </div>
-          <div className="rounded-xl border border-line bg-surface p-4 sm:p-5" id="scan">
-            <div className="mb-3 flex items-center justify-between gap-3">
-              <p className="text-[0.95rem] font-semibold">This device, read just now</p>
-              <span className="inline-flex items-center gap-1.5 text-xs text-muted"><span className="size-1.5 rounded-full bg-ok" />live</span>
-            </div>
-            <QuickScan />
-            <LiveTrace className="mt-4" />
+          <div className="relative mx-auto w-full max-w-[600px] lg:max-w-none">
+            <BenchScene className="h-auto w-full" />
           </div>
+        </div>
+        <div className="ruler absolute inset-x-0 bottom-0" />
+      </section>
+
+      {/* Live readout of this device, overlapping the hero edge. */}
+      <section id="scan" className="relative z-10 mx-auto -mt-16 max-w-7xl scroll-mt-24 px-4 sm:px-6">
+        <div className="rounded-3xl border-2 border-ink bg-surface p-4 shadow-[8px_8px_0_0_var(--ink)] sm:p-6">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <Pip mood="happy" className="size-12" />
+              <div>
+                <p className="font-display text-lg font-extrabold leading-tight">This device, read just now</p>
+                <p className="text-sm text-muted">What your browser reports about this machine. It never leaves this tab.</p>
+              </div>
+            </div>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-ok-soft px-3 py-1 text-xs font-semibold text-ok"><span className="size-1.5 animate-pulse rounded-full bg-ok" />live</span>
+          </div>
+          <QuickScan />
+          <LiveTrace className="mt-4" />
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h2 className="text-2xl font-semibold sm:text-3xl">Benchmarks and stress tests</h2>
-            <p className="mt-2 max-w-2xl text-muted">Measured numbers from real workloads, not estimates. Each one tells you how long it takes before you start.</p>
-          </div>
-          <Link href="/benchmarks/" className="text-sm font-medium text-accent underline underline-offset-4">How browser benchmarks work</Link>
-        </div>
-        <ul className="mt-6 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {[...TOOLS.filter((t) => t.category === "benchmark"), TOOLS.find((t) => t.path === "/check-my-pc-performance/")!].map((t) => (
-            <li key={t.path} className="bg-surface">
-              <Link href={t.path} className="group flex h-full items-start gap-3 p-4 hover:bg-surface-2">
-                <Icon name={t.icon} className="mt-0.5 size-5 shrink-0 text-accent" />
-                <span>
-                  <span className="block font-medium group-hover:text-accent">{t.name}</span>
-                  <span className="mt-0.5 block text-sm leading-snug text-muted">{t.blurb}</span>
-                </span>
-              </Link>
-            </li>
+      {/* Facts strip. */}
+      <section aria-label="What's inside" className="mt-14 border-y-2 border-ink bg-ink text-bg">
+        <ul className="mx-auto flex max-w-7xl flex-wrap justify-between gap-x-8 gap-y-3 px-4 py-4 font-mono text-sm sm:px-6">
+          {[
+            [String(TOOLS.length), "tools"],
+            [String(CPUS.length), "CPUs"],
+            [String(GPUS.length), "graphics cards"],
+            [String(CONSOLES.length), "consoles"],
+            [String(GAMES.length), "games"],
+            [String(allPosts.length), "guides"],
+            ["0", "bytes uploaded"],
+          ].map(([n, l]) => (
+            <li key={l}><span className="font-bold text-signal">{n}</span> {l}</li>
           ))}
-          <li aria-hidden="true" className="hidden bg-surface sm:block" />
-          <li aria-hidden="true" className="hidden bg-surface lg:block" />
         </ul>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
-        <div className="grid gap-6 lg:grid-cols-2">
+      {/* Bento: what do you want to know. Tiles differ in size and colour on purpose. */}
+      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
+        <h2 className="max-w-2xl text-3xl sm:text-5xl">What do you want to find out?</h2>
+        <div className="mt-8 grid auto-rows-[minmax(11rem,auto)] gap-4 md:grid-cols-6">
+          <Link href="/benchmarks/" className="group relative overflow-hidden rounded-3xl bg-signal p-6 text-signal-ink md:col-span-3 md:row-span-2">
+            <h3 className="text-3xl font-extrabold sm:text-4xl">How fast is it, really?</h3>
+            <p className="mt-2 max-w-sm text-base/relaxed opacity-90">CPU, GPU, RAM and disk benchmarks plus stress tests that show throttling. Real workloads, honest caveats.</p>
+            <ul className="mt-5 flex max-w-md flex-wrap gap-2">
+              {benchTools.map((t) => (
+                <li key={t.path} className="rounded-full border-2 border-signal-ink/80 px-3 py-1 text-sm font-semibold">{t.name}</li>
+              ))}
+            </ul>
+            <SpotArt name="dial" className="pointer-events-none absolute -bottom-6 -right-6 w-64 transition-transform duration-300 group-hover:-rotate-3 sm:w-80" />
+          </Link>
+          <Link href="/screen-test/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface p-6 md:col-span-3">
+            <h3 className="text-2xl font-extrabold">Is my screen OK?</h3>
+            <p className="mt-1 max-w-[16rem] text-sm text-muted">Dead pixels, yellow tint, backlight bleed, ghosting, banding and burn-in.</p>
+            <SpotArt name="pixels" className="pointer-events-none absolute -bottom-3 -right-3 w-48 transition-transform duration-300 group-hover:scale-105" />
+          </Link>
+          <Link href="/compare/" className="group relative overflow-hidden rounded-3xl bg-ink p-6 text-bg md:col-span-2">
+            <h3 className="text-2xl font-extrabold">Which chip wins?</h3>
+            <p className="mt-1 max-w-[12rem] text-sm opacity-75">{CPUS.length} CPUs and {GPUS.length} GPUs, side by side.</p>
+            <SpotArt name="versus" className="pointer-events-none absolute -bottom-2 -right-4 w-40" />
+          </Link>
+          <Link href="/consoles/" className="group relative overflow-hidden rounded-3xl bg-ok-soft p-6 text-ink md:col-span-1">
+            <h3 className="text-xl font-extrabold">Console vs PC</h3>
+            <p className="mt-1 text-sm text-muted">PS5, Xbox, Switch 2 and more.</p>
+            <SpotArt name="console" className="pointer-events-none absolute -bottom-2 -right-2 w-28" />
+          </Link>
+          <Link href="/fps-calculator/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface-2 p-6 md:col-span-2">
+            <h3 className="text-2xl font-extrabold">FPS calculator</h3>
+            <p className="mt-1 max-w-[13rem] text-sm text-muted">Frame times, 1% lows and what a new resolution does to your frame rate.</p>
+            <SpotArt name="calculator" className="pointer-events-none absolute -bottom-2 -right-2 w-40" />
+          </Link>
+          <Link href="/upgrade-advisor/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface p-6 md:col-span-2">
+            <h3 className="text-2xl font-extrabold">What should I upgrade?</h3>
+            <p className="mt-1 max-w-[14rem] text-sm text-muted">Tell it your goal and it ranks storage, RAM, graphics and CPU.</p>
+            <SpotArt name="chip" className="pointer-events-none absolute -bottom-2 -right-2 w-36" />
+          </Link>
+          <Link href="/can-my-gpu-run/" className="group relative overflow-hidden rounded-3xl bg-warn-soft p-6 text-ink md:col-span-2">
+            <h3 className="text-2xl font-extrabold">Can it run this game?</h3>
+            <p className="mt-1 max-w-[14rem] text-sm text-muted">Your graphics card against official requirements.</p>
+            <SpotArt name="gpu" className="pointer-events-none absolute -bottom-2 -right-2 w-36" />
+          </Link>
+        </div>
+      </section>
+
+      {/* Game wall. */}
+      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-3xl sm:text-5xl">Can your PC run it?</h2>
+            <p className="mt-3 max-w-xl text-muted">Pick a game to see its official minimum and recommended requirements next to your graphics card. Requirements come from each game&apos;s own store page.</p>
+          </div>
+          <Link href="/can-my-gpu-run/" className="rounded-xl border-2 border-ink px-4 py-2 text-sm font-bold hover:bg-ink hover:text-bg">All {GAMES.length} games</Link>
+        </div>
+        <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {wall.map((g) => (
+            <li key={g.slug}>
+              <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
+                <div className="overflow-hidden rounded-2xl border-2 border-ink shadow-[4px_4px_0_0_var(--ink)] transition-transform group-hover:-translate-y-0.5">
+                  <GameCover seed={g.slug} title={g.name} className="block h-auto w-full" />
+                </div>
+                <p className="mt-2.5 font-semibold leading-snug group-hover:text-accent">{g.name} system requirements</p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* Report. */}
+      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+        <h2 className="text-3xl sm:text-5xl">Your report, in plain English</h2>
+        <p className="mt-3 max-w-xl text-muted">Copy it, share a link, save it as an image, or print it. Scores explain how they are worked out.</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-2">
           <FullReport />
           <ScoreCard />
         </div>
       </section>
 
-      <section id="tools" className="mx-auto max-w-6xl scroll-mt-20 px-4 pt-16 sm:px-6">
-        <h2 className="text-2xl font-semibold sm:text-3xl">Every tool, by what you want to check</h2>
-        <p className="mt-2 max-w-2xl text-muted">All of them work in the browser. A few ask for camera, microphone or full-screen permission first.</p>
-        <div className="mt-8 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
-          {cats.filter((c) => c !== "benchmark").map((c) => (
+      {/* Parts list: every tool. */}
+      <section id="tools" className="mx-auto max-w-7xl scroll-mt-20 px-4 pt-20 sm:px-6">
+        <h2 className="text-3xl sm:text-5xl">Every tool, on one shelf</h2>
+        <p className="mt-3 max-w-2xl text-muted">All of them work in the browser. A few ask for camera, microphone or full-screen permission first.</p>
+        <div className="mt-8 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+          {cats.map((c) => (
             <div key={c}>
-              <h3 className="border-b border-line pb-2 text-[0.95rem] font-semibold">{CATEGORY_LABELS[c]}</h3>
+              <h3 className="mb-1 border-b-2 border-ink pb-2 text-base font-extrabold">{CATEGORY_LABELS[c]}</h3>
               <ul>
                 {TOOLS.filter((t) => t.category === c).map((t) => (
                   <li key={t.path} className="border-b border-line">
-                    <Link href={t.path} className="group flex items-start gap-3 py-2.5">
-                      <Icon name={t.icon} className="mt-0.5 size-4 shrink-0 text-muted group-hover:text-accent" />
-                      <span className="min-w-0">
-                        <span className="block text-[0.95rem] font-medium group-hover:text-accent">{t.name}</span>
-                        <span className="block text-sm leading-snug text-muted">{t.blurb}</span>
+                    <Link href={t.path} className="group flex items-center gap-2.5 py-2">
+                      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-surface-2 text-accent group-hover:bg-signal group-hover:text-signal-ink">
+                        <Icon name={t.icon} className="size-4" />
                       </span>
+                      <span className="text-[0.95rem] font-medium group-hover:underline">{t.name}</span>
                     </Link>
                   </li>
                 ))}
@@ -136,21 +234,21 @@ export default function Home() {
             </div>
           ))}
           <div>
-            <h3 className="border-b border-line pb-2 text-[0.95rem] font-semibold">Hardware data and comparisons</h3>
+            <h3 className="mb-1 border-b-2 border-ink pb-2 text-base font-extrabold">Hardware data</h3>
             <ul>
               {[
-                ["/compare/", "Compare CPUs & GPUs", "Two processors or graphics cards side by side."],
-                ["/cpu/", "CPU database", "Cores, threads, clocks and sockets for Intel, AMD and Apple chips."],
-                ["/gpu/", "GPU database", "Specs for popular NVIDIA, AMD and Intel graphics cards."],
-                ["/can-my-gpu-run/", "Can my GPU run it?", "Your graphics card against official game requirements."],
-              ].map(([href, name, blurb]) => (
+                ["/compare/", "Compare CPUs & GPUs", "scale"],
+                ["/cpu/", "CPU database", "cpu"],
+                ["/gpu/", "GPU database", "layers"],
+                ["/consoles/", "Console specs", "gamepad"],
+                ["/can-my-gpu-run/", "Can my GPU run it?", "zap"],
+              ].map(([href, name, icon]) => (
                 <li key={href} className="border-b border-line">
-                  <Link href={href} className="group flex items-start gap-3 py-2.5">
-                    <Icon name="scale" className="mt-0.5 size-4 shrink-0 text-muted group-hover:text-accent" />
-                    <span className="min-w-0">
-                      <span className="block text-[0.95rem] font-medium group-hover:text-accent">{name}</span>
-                      <span className="block text-sm leading-snug text-muted">{blurb}</span>
+                  <Link href={href} className="group flex items-center gap-2.5 py-2">
+                    <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-surface-2 text-accent group-hover:bg-signal group-hover:text-signal-ink">
+                      <Icon name={icon} className="size-4" />
                     </span>
+                    <span className="text-[0.95rem] font-medium group-hover:underline">{name}</span>
                   </Link>
                 </li>
               ))}
@@ -158,6 +256,29 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Guides. */}
+      {featured.length > 0 && (
+        <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="text-3xl sm:text-5xl">Guides worth reading</h2>
+            <Link href="/blog/" className="rounded-xl border-2 border-ink px-4 py-2 text-sm font-bold hover:bg-ink hover:text-bg">All {allPosts.length} guides</Link>
+          </div>
+          <div className="mt-8 grid gap-5 md:grid-cols-3">
+            {featured.map((p, i) => (
+              <Link key={p.slug} href={`/blog/${p.slug}/`} className={`group block ${i === 0 ? "md:col-span-3 md:grid md:grid-cols-[1.2fr_1fr] md:gap-6" : ""}`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full rounded-2xl border-2 border-ink object-cover" />
+                <div className={i === 0 ? "py-2 md:self-center" : "pt-3"}>
+                  <p className="text-sm font-semibold text-accent">{p.category}</p>
+                  <h3 className={`mt-1 font-extrabold group-hover:underline ${i === 0 ? "text-3xl" : "text-xl"}`}>{p.title}</h3>
+                  <p className="mt-2 text-muted">{p.description}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mx-auto mt-16 grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px]">
         <article className="prose-site min-w-0">
@@ -218,7 +339,7 @@ export default function Home() {
           <h2 id="faq">Frequently asked questions</h2>
           <div className="space-y-2">
             {FAQS.map((f) => (
-              <details key={f.q} className="group rounded-lg border border-line bg-surface px-4 py-3">
+              <details key={f.q} className="group rounded-2xl border border-line bg-surface px-4 py-3">
                 <summary className="cursor-pointer list-none font-medium [&::-webkit-details-marker]:hidden">
                   <span className="mr-2 inline-block text-accent transition-transform group-open:rotate-90">›</span>
                   {f.q}
@@ -229,7 +350,7 @@ export default function Home() {
           </div>
         </article>
         <aside className="lg:sticky lg:top-20 lg:self-start">
-          <p className="mb-3 text-sm font-semibold">Latest guides</p>
+          <p className="mb-3 font-display text-sm font-extrabold">Latest guides</p>
           <ul className="space-y-3">
             {posts.map((p) => (
               <li key={p.slug}>

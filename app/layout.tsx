@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import { Archivo, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -8,8 +8,12 @@ import JsonLd from "@/components/JsonLd";
 import Pwa from "@/components/Pwa";
 import { GA_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 
-const plexSans = IBM_Plex_Sans({ variable: "--font-plex-sans", subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap" });
-const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500", "600"], display: "swap" });
+const head = Archivo({ variable: "--font-head", subsets: ["latin"], axes: ["wdth"], display: "swap" });
+const body = Hanken_Grotesk({ variable: "--font-body", subsets: ["latin"], display: "swap" });
+const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"], display: "swap" });
+
+// Runs before paint so a saved light/dark choice never flashes the wrong theme.
+const THEME_BOOT = `try{var t=localStorage.getItem("imp-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,14 +25,17 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f6f8" },
-    { media: "(prefers-color-scheme: dark)", color: "#0e1319" },
+    { media: "(prefers-color-scheme: light)", color: "#e7ede8" },
+    { media: "(prefers-color-scheme: dark)", color: "#08150f" },
   ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${plexSans.variable} ${plexMono.variable} antialiased`}>
+    <html lang="en" className={`${head.variable} ${body.variable} ${code.variable} antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
+      </head>
       <body className="min-h-screen flex flex-col">
         <JsonLd
           data={[
