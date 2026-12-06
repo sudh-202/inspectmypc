@@ -23,7 +23,7 @@ export default function Page() {
         ]}
       />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">GPU database</span></nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">GPU database</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">GPU database</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         Published specifications for {GPUS.length} desktop graphics cards from NVIDIA, AMD and Intel, from the GTX 900
         series to current models. Pick a card for full details, games it can run, and similar GPUs.

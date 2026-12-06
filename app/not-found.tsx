@@ -7,7 +7,7 @@ export default function NotFound() {
       <title>Page not found | InspectMyPC</title>
       <meta name="robots" content="noindex" />
       <p className="font-mono text-sm text-muted">404</p>
-      <h1 className="mt-2 text-3xl font-semibold">Page not found</h1>
+      <h1 className="mt-2 text-[2rem] leading-[1.02]">Page not found</h1>
       <p className="mt-3 text-muted">That page doesn&apos;t exist. Try one of these instead:</p>
       <div className="mt-8 flex flex-wrap justify-center gap-2">
         {TOOLS.slice(0, 10).map((t) => (

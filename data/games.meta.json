@@ -1,15 +1,22 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
+ "fetchDates": [
+  "2026-12-05",
+  "2026-12-06"
+ ],
  "source": "Steam store API appdetails (pc_requirements), https://store.steampowered.com/api/appdetails",
  "notes": [
   "text lines are the publisher's requirement lines with HTML removed.",
   "gpus lists every specific GPU model named in the Graphics line ('GTX 600 series' style ranges are skipped); gpuSlug is null when the model is not in data/gpus.json. A missing GTX/RTX prefix (e.g. 'GeForce 1080 Ti') is filled from GeForce numbering.",
   "recommended is null when Steam lists no recommended section or it has no labelled requirement lines.",
+  "Candidate games were picked from Steam's own most-played chart (ISteamChartsService/GetMostPlayedGames) and top-sellers store listing on 2026-12-06, plus long-running favourites; requirements come only from the appdetails API, one request per game with a delay. Each game's `fetched` date is when its raw response was downloaded (see fetchDates).",
+  "dropped lists every game tried and left out, with the reason: the Steam page has no PC requirements, the minimum Graphics line names no specific GPU model, the API call failed, or the game is not on Steam. A game stays in the dataset when its GPU is named but missing from data/gpus.json (see unresolvedGpus).",
   "ramGB / vramGB are set only when stated explicitly; vramGB comes only from explicit VRAM/video-memory wording anywhere in the section (smallest value if several). A model name with a memory size (e.g. GTX 1060 6GB) is not treated as a VRAM statement."
  ],
  "counts": {
-  "games": 27,
-  "dropped": 5
+  "games": 127,
+  "dropped": 85,
+  "tried": 206
  },
  "dropped": [
   {
@@ -36,6 +43,400 @@
    "appid": 440,
    "name": "Team Fortress 2",
    "reason": "minimum Graphics line names no specific GPU model: None"
+  },
+  {
+   "appid": 1422450,
+   "name": "Deadlock",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: TBD'"
+  },
+  {
+   "appid": 1517290,
+   "name": "Battlefield™ 2042",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 550,
+   "name": "Left 4 Dead 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600; GeForce 7600), so the page could not compare a card"
+  },
+  {
+   "appid": 2369390,
+   "name": "Far Cry® 6",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 393380,
+   "name": "Squad",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1237970,
+   "name": "Titanfall® 2",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 218620,
+   "name": "PAYDAY 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: NVIDIA & AMD (1GB VRAM)'"
+  },
+  {
+   "appid": 444090,
+   "name": "Paladins®",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 381210,
+   "name": "Dead by Daylight",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460 1GB; Radeon HD 6850 1GB; GeForce GTX 760; Radeon HD 8800), so the page could not compare a card"
+  },
+  {
+   "appid": 1599340,
+   "name": "Lost Ark",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1063730,
+   "name": "New World: Aeternum",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1407200,
+   "name": "World of Tanks",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 582660,
+   "name": "Black Desert",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 105600,
+   "name": "Terraria",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: 128mb Video Memory, capable of Shader Model 2.0+'"
+  },
+  {
+   "appid": 346110,
+   "name": "ARK: Survival Evolved",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 670 2GB; Radeon HD 7870 2GB), so the page could not compare a card"
+  },
+  {
+   "appid": 251570,
+   "name": "7 Days to Die",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 2 GB Dedicated Memory'"
+  },
+  {
+   "appid": 242760,
+   "name": "The Forest",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 8800 GT; GeForce GTX 560), so the page could not compare a card"
+  },
+  {
+   "appid": 264710,
+   "name": "Subnautica",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4600; GeForce GTX 550 Ti), so the page could not compare a card"
+  },
+  {
+   "appid": 815370,
+   "name": "Green Hell",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 108600,
+   "name": "Project Zomboid",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: Dedicated graphics card with 4 GB of VRAM minimum, OpenGL 2.1 and GLSL 1.2 support (generally 2012 or newer)'"
+  },
+  {
+   "appid": 1604030,
+   "name": "V Rising",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 962130,
+   "name": "Grounded",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2881650,
+   "name": "Content Warning",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 440900,
+   "name": "Conan Exiles Enhanced",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 322330,
+   "name": "Don't Starve Together",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 5450), so the page could not compare a card"
+  },
+  {
+   "appid": 427410,
+   "name": "Abiotic Factor",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1374490,
+   "name": "RuneScape: Dragonwilds",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 489830,
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 470 1GB; Radeon HD 7870 2GB; GeForce GTX 780 3GB; Radeon R9 290 4GB), so the page could not compare a card"
+  },
+  {
+   "appid": 377160,
+   "name": "Fallout 4",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 550 Ti 2GB; Radeon HD 7870 2GB; GeForce GTX 780 3GB; Radeon R9 290X 4GB), so the page could not compare a card"
+  },
+  {
+   "appid": 22380,
+   "name": "Fallout: New Vegas",
+   "reason": "minimum Graphics line names no specific GPU model: 'Video Card: NVIDIA GeForce 6 series, ATI 1300XT series'"
+  },
+  {
+   "appid": 570940,
+   "name": "DARK SOULS™: REMASTERED",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 6870; GeForce GTX 660; Radeon HD 7870), so the page could not compare a card"
+  },
+  {
+   "appid": 814380,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1462040,
+   "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2215430,
+   "name": "Ghost of Tsushima DIRECTOR'S CUT",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1593500,
+   "name": "God of War",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2561580,
+   "name": "Horizon Zero Dawn™ Remastered",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2208920,
+   "name": "Assassin's Creed Valhalla",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 534380,
+   "name": "Dying Light 2 Stay Human: Reloaded Edition",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2161700,
+   "name": "Persona 3 Reload",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1888160,
+   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1845910,
+   "name": "Dragon Age™: The Veilguard",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1145350,
+   "name": "Hades II",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2592160,
+   "name": "Dispatch",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 620,
+   "name": "Portal 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 7600), so the page could not compare a card"
+  },
+  {
+   "appid": 220,
+   "name": "Half-Life 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 8.1 level Graphics Card (requires support for SSE)'"
+  },
+  {
+   "appid": 1293830,
+   "name": "Forza Horizon 4",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2440510,
+   "name": "Forza Motorsport",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1849250,
+   "name": "EA SPORTS™ WRC",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 228380,
+   "name": "Wreckfest",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 2669320,
+   "name": "EA SPORTS FC™ 25",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 4530370,
+   "name": "Football Manager 27",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 289070,
+   "name": "Sid Meier’s Civilization® VI",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 450; GeForce GTX 770), so the page could not compare a card"
+  },
+  {
+   "appid": 813780,
+   "name": "Age of Empires II: Definitive Edition",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GT 420; Radeon HD 6850; GeForce GTX 650; Radeon HD 5850), so the page could not compare a card"
+  },
+  {
+   "appid": 394360,
+   "name": "Hearts of Iron IV",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 470; Radeon HD 5850 1GB; Radeon RX Vega 11; GeForce GTX 570; Radeon HD 7970 3GB), so the page could not compare a card"
+  },
+  {
+   "appid": 281990,
+   "name": "Stellaris",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 460; Radeon HD 5870; Radeon RX Vega 11; GeForce GTX 560 Ti; Radeon R7 370), so the page could not compare a card"
+  },
+  {
+   "appid": 1222670,
+   "name": "The Sims™ 4",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce 6600; GeForce GTX 650; Radeon HD 7750), so the page could not compare a card"
+  },
+  {
+   "appid": 294100,
+   "name": "RimWorld",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Intel HD Graphics 4000 or other shader model 4.0'"
+  },
+  {
+   "appid": 529340,
+   "name": "Victoria 3",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1363080,
+   "name": "Manor Lords",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 107410,
+   "name": "Arma 3",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 632360,
+   "name": "Risk of Rain 2",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 580; Radeon HD 7870; GeForce GTX 680; Radeon HD 7970), so the page could not compare a card"
+  },
+  {
+   "appid": 250900,
+   "name": "The Binding of Isaac: Rebirth",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: Discreet video card'"
+  },
+  {
+   "appid": 1942280,
+   "name": "Brotato",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 128MB, OpenGL 3+'"
+  },
+  {
+   "appid": 960090,
+   "name": "Bloons TD 6",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.0 compatible, ATI, Nvidia or Intel HD'"
+  },
+  {
+   "appid": 322170,
+   "name": "Geometry Dash",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.0 support'"
+  },
+  {
+   "appid": 4000,
+   "name": "Garry's Mod",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: 1GB dedicated VRAM or better'"
+  },
+  {
+   "appid": 438100,
+   "name": "VRChat",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 1449850,
+   "name": "Yu-Gi-Oh! Master Duel",
+   "reason": "left out to keep the dataset to about 120 games (lower priority than the games kept)"
+  },
+  {
+   "appid": 945360,
+   "name": "Among Us",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: INTEL HD Graphics 4600'"
+  },
+  {
+   "appid": 1097150,
+   "name": "Fall Guys",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 660; Radeon HD 7950), so the page could not compare a card"
+  },
+  {
+   "appid": 2379780,
+   "name": "Balatro",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: OpenGL 2.1 compatible graphics card, integrated graphics'"
+  },
+  {
+   "appid": 504230,
+   "name": "Celeste",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (Radeon HD 4000), so the page could not compare a card"
+  },
+  {
+   "appid": 2868840,
+   "name": "Slay the Spire 2",
+   "reason": "minimum Graphics line names no specific GPU model: 'Graphics: DirectX 12 or Vulkan compatible, 1 GB VRAM'"
+  },
+  {
+   "appid": 311210,
+   "name": "Call of Duty®: Black Ops III",
+   "reason": "none of the GPUs named in its requirements is in data/gpus.json (GeForce GTX 470; Radeon HD 6970), so the page could not compare a card"
+  },
+  {
+   "name": "Minecraft: Java Edition",
+   "reason": "not sold on Steam (Minecraft launcher only); Steam's store search returns only spin-offs (Dungeons, Legends)"
+  },
+  {
+   "name": "Fortnite",
+   "reason": "not on Steam (Epic Games Store only)"
+  },
+  {
+   "name": "VALORANT",
+   "reason": "not on Steam (Riot client only)"
+  },
+  {
+   "name": "League of Legends",
+   "reason": "not on Steam (Riot client only)"
+  },
+  {
+   "name": "Genshin Impact",
+   "reason": "not on Steam (HoYoverse launcher only)"
+  },
+  {
+   "name": "Roblox",
+   "reason": "not on Steam (Roblox client only)"
   }
  ],
  "unresolvedGpus": [
@@ -67,6 +468,112 @@
   "Destiny 2 [minimum]: Radeon HD 7850 2GB",
   "Destiny 2 [recommended]: Radeon R9 390 8GB",
   "Path of Exile 2 [recommended]: Radeon RX 5600 XT",
-  "Battlefield™ 6 [minimum]: Radeon RX 5600 XT 6GB"
+  "Battlefield™ 6 [minimum]: Radeon RX 5600 XT 6GB",
+  "Delta Force [minimum]: GeForce GTX 660",
+  "Delta Force [minimum]: Radeon HD 7870",
+  "Delta Force [recommended]: Radeon RX 5500 XT",
+  "ARC Raiders [recommended]: Radeon RX 5700 XT",
+  "THE FINALS [recommended]: Radeon RX 5700 XT",
+  "Ready or Not [minimum]: Radeon R7 370 2GB",
+  "DOOM Eternal [minimum]: Radeon R9 280 3GB",
+  "DOOM Eternal [minimum]: Radeon R9 290 4GB",
+  "Borderlands 4 [minimum]: Radeon RX 5700 XT",
+  "Halo Infinite [recommended]: Radeon RX 5700 XT",
+  "Hunt: Showdown 1896 [minimum]: Radeon RX 5500 XT",
+  "Arena Breakout: Infinite [minimum]: Radeon RX 5500",
+  "War Thunder [minimum]: GeForce GTX 660",
+  "Marathon [minimum]: Radeon RX 5500 XT 4GB",
+  "Marathon [recommended]: Radeon RX 5700 XT 8GB",
+  "PAYDAY 3 [recommended]: Radeon RX Vega 56",
+  "Warhammer 40,000: Darktide [recommended]: Radeon RX 5700 XT",
+  "Deep Rock Galactic [minimum]: GeForce GTX 660",
+  "Deep Rock Galactic [minimum]: Radeon HD 7870",
+  "NARAKA: BLADEPOINT [minimum]: GeForce GTX 750 Ti",
+  "NARAKA: BLADEPOINT [minimum]: Radeon HD 6950",
+  "Wuthering Waves [recommended]: Radeon RX 5700 XT",
+  "FINAL FANTASY XIV Online [recommended]: Radeon RX 5600 XT",
+  "The Elder Scrolls® Online [minimum]: GeForce 560",
+  "Once Human [minimum]: GeForce GTX 750 Ti",
+  "World of Warships [minimum]: GeForce GT 640",
+  "World of Warships [minimum]: Radeon R7 240",
+  "World of Warships [recommended]: Radeon R7 240",
+  "World of Warships [recommended]: GeForce GTX 770",
+  "Path of Exile [minimum]: GeForce GTX 650 Ti",
+  "Path of Exile [minimum]: Radeon HD 7850",
+  "Fallout 76 [minimum]: GeForce GTX 780 3GB",
+  "Fallout 76 [minimum]: Radeon R9 285 2GB",
+  "Fallout 76 [recommended]: Radeon R9 290X 4GB",
+  "Rocket League® [minimum]: GeForce GTX 760",
+  "Rocket League® [minimum]: Radeon R7 270X",
+  "ARK: Survival Ascended [minimum]: Radeon RX 5600 XT",
+  "Subnautica 2 [minimum]: Radeon RX 5500 XT 6GB",
+  "DayZ [minimum]: GeForce GTX 760",
+  "DayZ [minimum]: Radeon R9 270X",
+  "Satisfactory [recommended]: Radeon RX 5700",
+  "Factorio [minimum]: GeForce GTX 750 Ti",
+  "Factorio [minimum]: Radeon R7 360",
+  "Phasmophobia [minimum]: Radeon R9 390",
+  "Phasmophobia [recommended]: Radeon RX 5700",
+  "The Elder Scrolls IV: Oblivion Remastered [minimum]: Radeon RX 5700",
+  "Dragon's Dogma 2 [minimum]: Radeon RX 5500 XT",
+  "Clair Obscur: Expedition 33 [minimum]: Radeon RX 5600 XT 6GB",
+  "DARK SOULS™ III [minimum]: GeForce GTX 750 Ti",
+  "DARK SOULS™ III [minimum]: Radeon HD 7950",
+  "Diablo® IV [minimum]: GeForce GTX 660",
+  "Diablo® IV [minimum]: Radeon R9 280",
+  "Monster Hunter: World [minimum]: GeForce GTX 760",
+  "Monster Hunter: World [minimum]: Radeon R7 260x",
+  "Stellar Blade™ [recommended]: Radeon RX 5700 XT",
+  "God of War Ragnarök [minimum]: Radeon RX 5500 XT 8GB",
+  "God of War Ragnarök [recommended]: Radeon RX 5700",
+  "The Last of Us™ Part I [recommended]: Radeon RX 5700 XT 8GB",
+  "Avowed [minimum]: Radeon RX 5700",
+  "Resident Evil 4 [recommended]: Radeon RX 5700",
+  "Resident Evil Requiem [minimum]: Radeon RX 5500 XT 8GB",
+  "SILENT HILL 2 [minimum]: Radeon RX 5700",
+  "SILENT HILL f [minimum]: Radeon RX 5700",
+  "CONTROL Ultimate Edition [minimum]: GeForce GTX 780",
+  "CONTROL Ultimate Edition [minimum]: Radeon R9 280X",
+  "Crimson Desert Enhanced [minimum]: Radeon RX 5500 XT",
+  "Phantom Blade Zero [minimum]: Radeon RX 5500 XT 8GB",
+  "Hollow Knight: Silksong [minimum]: GeForce GTX 560 Ti 1GB",
+  "Hollow Knight: Silksong [minimum]: Radeon HD 7750 1GB",
+  "Hollow Knight: Silksong [recommended]: Radeon R9 380 2GB",
+  "PRAGMATA [minimum]: Radeon RX 5500 XT 8GB",
+  "007 First Light [minimum]: Radeon RX 5700",
+  "Gears of War: E-Day [minimum]: Radeon RX 9060",
+  "Gears of War: E-Day [recommended]: Radeon RX 9060 XT",
+  "Assetto Corsa Competizione [minimum]: GeForce GTX 750 4GB",
+  "Assetto Corsa [minimum]: Radeon HD 6450",
+  "Assetto Corsa [minimum]: GeForce GT 460",
+  "Need for Speed™ Unbound [recommended]: Radeon RX 5700 8GB",
+  "Euro Truck Simulator 2 [minimum]: GeForce GTX 660",
+  "American Truck Simulator [minimum]: GeForce GTX 660",
+  "Microsoft Flight Simulator 2024 [minimum]: Radeon RX 5700",
+  "Microsoft Flight Simulator 2024 [recommended]: Radeon RX 5700 XT",
+  "iRacing [minimum]: Radeon RX 5600 XT",
+  "iRacing [recommended]: Radeon VII",
+  "Farming Simulator 25 [recommended]: Radeon RX 5700 XT",
+  "EA SPORTS FC™ 27 [recommended]: Radeon RX 5600 XT",
+  "EA SPORTS FC™ 26 [recommended]: Radeon RX 5600 XT",
+  "EA SPORTS™ Madden NFL 27 [minimum]: Radeon RX 5600 XT",
+  "NBA 2K27 [minimum]: Radeon RX 5500 XT 4GB",
+  "NBA 2K27 [recommended]: Radeon RX 5700 8GB",
+  "EA SPORTS™ College Football 27 [minimum]: Radeon RX 5600 XT",
+  "eFootball™ [minimum]: Radeon R9 380X",
+  "Total War: WARHAMMER III [minimum]: GeForce GTX 900",
+  "Total War: WARHAMMER III [recommended]: Radeon RX 5600 XT",
+  "Crusader Kings III [minimum]: GeForce GTX 660",
+  "Crusader Kings III [minimum]: Radeon HD 7870",
+  "Crusader Kings III [minimum]: Radeon Vega 11",
+  "Mount & Blade II: Bannerlord [minimum]: GeForce GTX 660 2GB",
+  "Mount & Blade II: Bannerlord [minimum]: Radeon HD 7850 2GB",
+  "Planet Zoo 2 [minimum]: Radeon RX 5600 XT",
+  "Warhammer 40,000: Dawn of War IV [minimum]: Radeon RX 5700",
+  "Warhammer 40,000: Dawn of War IV [recommended]: Radeon RX 9060",
+  "It Takes Two [minimum]: GeForce GTX 660",
+  "It Takes Two [minimum]: Radeon R7 260x",
+  "It Takes Two [recommended]: Radeon R9 290X",
+  "DAVE THE DIVER [minimum]: Radeon HD 5570"
  ]
 }

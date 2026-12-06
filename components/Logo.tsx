@@ -1,13 +1,27 @@
+/*
+ * InspectMyPC mark: a marigold chip with a trace pulse across its face (the same chip Pip is
+ * built from). Pins use --ink so they read on either theme; the chip outline and trace use
+ * --signal-ink, which stays dark on marigold in both themes. public/favicon.svg and
+ * public/icons/* (scripts/icons.mjs) draw the same mark on a graphite tile.
+ */
 export default function Logo({ className = "size-7" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 120 120" className={className} aria-hidden="true">
-      <rect width="120" height="120" rx="24" fill="currentColor" />
-      <rect x="18" y="22" width="66" height="46" rx="8" fill="var(--bg)" />
-      <rect x="25" y="29" width="52" height="32" rx="4" fill="currentColor" />
-      <rect x="44" y="68" width="14" height="10" fill="var(--bg)" />
-      <rect x="32" y="78" width="38" height="7" rx="3.5" fill="var(--bg)" />
-      <rect x="70" y="54" width="32" height="48" rx="8" fill="var(--accent)" />
-      <rect x="76" y="61" width="20" height="30" rx="3" fill="var(--bg)" />
+    <svg viewBox="0 0 120 120" className={className} aria-hidden="true" fill="none">
+      <g stroke="var(--ink)" strokeWidth={7} strokeLinecap="round">
+        <path d="M40 8 V20 M60 8 V20 M80 8 V20" />
+        <path d="M40 100 V112 M60 100 V112 M80 100 V112" />
+        <path d="M8 40 H20 M8 60 H20 M8 80 H20" />
+        <path d="M100 40 H112 M100 60 H112 M100 80 H112" />
+      </g>
+      <rect x={21} y={21} width={78} height={78} rx={16} fill="var(--signal)" stroke="var(--signal-ink)" strokeWidth={6} />
+      <path
+        d="M34 64 H48 L55 44 L66 82 L73 60 H86"
+        stroke="var(--signal-ink)"
+        strokeWidth={7}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx={34} cy={34} r={4.5} fill="var(--signal-ink)" />
     </svg>
   );
 }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
+import GameArt from "@/components/GameArt";
 import { GameGpuCheck, type TierRefs } from "@/components/tools/GpuCompare";
 import { GAMES, gpusMeeting, resolvedReqGpus, type Game, type ReqTier } from "@/lib/gpuData";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
@@ -105,11 +106,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/can-my-gpu-run/" className="hover:text-ink">Can my GPU run it?</Link><span className="mx-2">/</span>
         <span className="text-ink">{g.name}</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Can I run {g.name}?</h1>
-      <p className="mt-3 max-w-3xl text-lg text-muted">
-        Your graphics card checked against {g.name}&apos;s official PC requirements, plus the full minimum and
-        recommended specs from Steam.
-      </p>
+      <div className="grid items-center gap-6 md:grid-cols-[1fr_minmax(0,22rem)]">
+        <div>
+          <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Can I run {g.name}?</h1>
+          <p className="mt-3 max-w-3xl text-lg text-muted">
+            Your graphics card checked against {g.name}&apos;s official PC requirements, plus the full minimum and
+            recommended specs from Steam.
+          </p>
+        </div>
+        <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="rounded-2xl border border-line" />
+      </div>
       <div className="mt-6"><GameGpuCheck game={g.name} tiers={tiers} /></div>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">

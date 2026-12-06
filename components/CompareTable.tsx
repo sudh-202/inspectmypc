@@ -122,7 +122,7 @@ export function PairPageBody(props: {
         <Link href="/compare/" className="hover:text-ink">Compare</Link><span className="mx-2">/</span>
         <span className="text-ink">{a.name} vs {b.name}</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{a.name} vs {b.name}</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{a.name} vs {b.name}</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">{props.intro}</p>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">

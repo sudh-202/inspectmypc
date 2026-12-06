@@ -65,7 +65,7 @@ export default function Page() {
         ]}
       />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">Console specs</span></nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Console specs and PC equivalents</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Console specs and PC equivalents</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         Published specifications for {CONSOLES.length} consoles and handhelds, side by side, with the desktop graphics
         cards that come closest on paper. Figures come from each maker&apos;s own pages first. Where a maker hasn&apos;t

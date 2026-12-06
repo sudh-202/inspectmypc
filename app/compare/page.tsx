@@ -52,7 +52,7 @@ export default function Page() {
         <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
           <Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">Compare</span>
         </nav>
-        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Compare CPUs and GPUs</h1>
+        <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Compare CPUs and GPUs</h1>
         <p className="mt-3 max-w-3xl text-lg text-muted">
           Pick two processors or two graphics cards and see their published specs side by side, with a measured Blender
           rendering median where enough public runs exist. No scores we made up, and no guessed frame rates.

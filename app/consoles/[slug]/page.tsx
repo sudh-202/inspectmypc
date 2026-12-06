@@ -140,7 +140,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/consoles/" className="hover:text-ink">Console specs</Link><span className="mx-2">/</span>
         <span className="text-ink">{c.name}</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{c.name} specs and PC {hasEq ? "equivalent" : "comparison"}</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{c.name} specs and PC {hasEq ? "equivalent" : "comparison"}</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">{consoleSummary(c)}</p>
       <div className="mt-6">
         <ConsoleCompare

@@ -33,15 +33,15 @@ export default function Page() {
       {cats.length > 1 && (
         <ul className="mt-6 flex flex-wrap gap-2 text-sm">
           {cats.map((c) => (
-            <li key={c}><a href={`#${c.toLowerCase().replace(/[^a-z]+/g, "-")}`} className="inline-block rounded-full border-2 border-ink bg-surface px-3.5 py-1 font-semibold hover:bg-signal hover:text-signal-ink hover:text-accent">{c}</a></li>
+            <li key={c}><a href={`#${c.toLowerCase().replace(/[^a-z]+/g, "-")}`} className="inline-block rounded-full border border-line bg-surface px-3.5 py-1 font-semibold hover:bg-signal hover:text-signal-ink hover:text-accent">{c}</a></li>
           ))}
         </ul>
       )}
 
       {lead && (
-        <Link href={`/blog/${lead.slug}/`} className="group mt-10 grid gap-6 rounded-3xl border-2 border-ink bg-surface p-4 shadow-[6px_6px_0_0_var(--ink)] sm:p-5 md:grid-cols-[1.15fr_1fr] md:items-center">
+        <Link href={`/blog/${lead.slug}/`} className="group mt-10 grid gap-6 rounded-3xl border border-line bg-surface p-4 sm:p-5 md:grid-cols-[1.15fr_1fr] md:items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={lead.image} alt={lead.imageAlt} width={1600} height={900} className="aspect-video w-full rounded-2xl border-2 border-ink object-cover" />
+          <img src={lead.image} alt={lead.imageAlt} width={1600} height={900} className="aspect-video w-full rounded-2xl border border-line object-cover" />
           <div>
             <p className="text-sm text-muted">{lead.category} <span className="mx-1.5">/</span> <time dateTime={lead.date}>{formatDate(lead.date)}</time></p>
             <h2 className="mt-2 text-3xl font-extrabold leading-tight group-hover:underline">{lead.title}</h2>
@@ -62,7 +62,7 @@ export default function Page() {
                 <li key={p.slug}>
                   <Link href={`/blog/${p.slug}/`} className="group block">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={p.image} alt={p.imageAlt} width={1600} height={900} loading="lazy" className="aspect-video w-full rounded-2xl border-2 border-ink object-cover" />
+                    <img src={p.image} alt={p.imageAlt} width={1600} height={900} loading="lazy" className="aspect-video w-full rounded-2xl border border-line object-cover" />
                     <h3 className="mt-3 font-display text-[1.1rem] font-extrabold leading-snug group-hover:underline">{p.title}</h3>
                     <p className="mt-1 line-clamp-2 text-sm text-muted">{p.description}</p>
                     <p className="mt-1.5 text-xs text-muted">

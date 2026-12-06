@@ -80,7 +80,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/cpu/" className="hover:text-ink">CPU database</Link><span className="mx-2">/</span>
         <span className="text-ink">{c.name}</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{c.fullName} specs</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{c.fullName} specs</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">{summary.slice(0, 2).join(" ")}</p>
 
       <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">

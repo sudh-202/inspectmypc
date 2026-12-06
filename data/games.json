@@ -1,5 +1,117 @@
 [
  {
+  "slug": "007-first-light",
+  "name": "007 First Light",
+  "steamAppId": 3768760,
+  "sourceUrl": "https://store.steampowered.com/app/3768760/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: MICROSOFT WINDOWS 10/11, 64-BIT",
+    "Processor: INTEL CORE i5 9500, AMD RYZEN 5 3500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GFORCE GTX 1660, AMD RX 5700, INTEL DISCRETE GPU EQUIVALENT",
+    "Storage: 80 GB available space",
+    "Additional Notes: SSD required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: MICROSOFT WINDOWS 10/11, 64-BIT",
+    "Processor: INTEL CORE i5 13500, AMD RYZEN 5 7600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GEFORCE RTX 3060 TI, AMD RX 6700 XT, INTEL DISCRETE GPU EQUIVALENT",
+    "Storage: 80 GB available space",
+    "Additional Notes: SSD required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "american-truck-simulator",
+  "name": "American Truck Simulator",
+  "steamAppId": 270880,
+  "sourceUrl": "https://store.steampowered.com/app/270880/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-6400 or AMD Ryzen 3 1200 or similar",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM)",
+    "Storage: 25 GB available space",
+    "Additional Notes: Disk Space for American Truck Simulator base game"
+   ],
+   "ramGB": 8,
+   "vramGB": 2,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 460",
+     "gpuSlug": "radeon-rx-460"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-9600 or AMD Ryzen 5 3600 or similar",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM)",
+    "Storage: 25 GB available space",
+    "Additional Notes: Disk Space for American Truck Simulator base game"
+   ],
+   "ramGB": 12,
+   "vramGB": 2,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 590",
+     "gpuSlug": "radeon-rx-590"
+    }
+   ]
+  }
+ },
+ {
   "slug": "apex-legends",
   "name": "Apex Legends",
   "steamAppId": 1172470,
@@ -56,6 +168,425 @@
      "vendor": "NVIDIA",
      "name": "GeForce GTX 970",
      "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "arc-raiders",
+  "name": "ARC Raiders",
+  "steamAppId": 1808500,
+  "sourceUrl": "https://store.steampowered.com/app/1808500/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 or later 64-bit (latest update)",
+    "Processor: Intel Core i5-6600K or AMD Ryzen R5 1600 processor",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 580 or Intel Arc A380",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 or later 64-bit (latest update)",
+    "Processor: Intel Core i5-9600K or AMD Ryzen 5 3600 processor",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2070 or AMD Radeon RX 5700 XT or Intel Arc B570",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B570",
+     "gpuSlug": "arc-b570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "arena-breakout-infinite",
+  "name": "Arena Breakout: Infinite",
+  "steamAppId": 2073620,
+  "sourceUrl": "https://store.steampowered.com/app/2073620/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows 10 or above",
+    "Processor: Intel Core i5-7500 or AMD Ryzen 5 1400",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GTX 960 2G or AMD Radeon RX 5500 or Intel Arc A380",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 70 GB available space"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 960",
+     "gpuSlug": "geforce-gtx-960"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows 10 or above",
+    "Processor: Intel Core i7-9700 or AMD Ryzen 5 3600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RT X2060 or AMD Radeon Rx 6600",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 70 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600",
+     "gpuSlug": "radeon-rx-6600"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ark-survival-ascended",
+  "name": "ARK: Survival Ascended",
+  "steamAppId": 2399830,
+  "sourceUrl": "https://store.steampowered.com/app/2399830/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10/11 with updates",
+    "Processor: AMD Ryzen 5 2600X, Intel Core i7-6800K",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 5600 XT, NVIDIA GeForce 1080",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 180 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1080",
+     "gpuSlug": "geforce-gtx-1080"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10/11 with updates",
+    "Processor: AMD Ryzen 5 3600X, Intel i5-10600K",
+    "Memory: 32 GB RAM",
+    "Graphics: AMD Radeon RX 6800, NVIDIA GeForce RTX 3080",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 180 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800",
+     "gpuSlug": "radeon-rx-6800"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080",
+     "gpuSlug": "geforce-rtx-3080"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "assassins-creed-shadows",
+  "name": "Assassin’s Creed Shadows",
+  "steamAppId": 3159330,
+  "sourceUrl": "https://store.steampowered.com/app/3159330/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11",
+    "Processor: INTEL® Core TM i7 8700K AMD RYZEN 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GEFORCE GTX 1650 4GB / AMD RX-5500 XT 8GB / INTEL® ARC TM A380 6GB (REBAR ON)\"",
+    "DirectX: Version 12",
+    "Storage: 115 GB available space",
+    "Additional Notes: The game must be installed on a SSD."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650 4GB",
+     "gpuSlug": "geforce-gtx-1650"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11",
+    "Processor: Intel® Core™ i5 11600k/AMD Ryzen™ 5 5600x",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia® GeForce RTX™ 3060Ti 8GB/AMD Radeon™ RX 6700 XT 12GB/Intel® Arc™ B580 12GB (REBAR ON)",
+    "DirectX: Version 12",
+    "Storage: 115 GB available space",
+    "Additional Notes: The game must be installed on a SSD."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti 8GB",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT 12GB",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B580 12GB",
+     "gpuSlug": "arc-b580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "assetto-corsa",
+  "name": "Assetto Corsa",
+  "steamAppId": 244210,
+  "sourceUrl": "https://store.steampowered.com/app/244210/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS *: Windows 7 Sp1 - 8 - 8.1 - 10",
+    "Processor: AMD Athlon X2 2.8 GHZ, Intel Core 2 Duo 2.4 GHZ",
+    "Memory: 2 GB RAM",
+    "Graphics: DirectX 10.1 (e.g. AMD Radeon HD 6450, Nvidia GeForce GT 460)",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 15 GB available space",
+    "Sound Card: Integrated",
+    "VR Support: SteamVR or Oculus PC. Keyboard or gamepad required"
+   ],
+   "ramGB": 2,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 6450",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GT 460",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS *: Windows 7 Sp1 - 8 - 8.1 - 10",
+    "Processor: AMD Six-Core CPU, Intel Quad-Core CPU",
+    "Memory: 6 GB RAM",
+    "Graphics: DirectX 11 (e.g. AMD Radeon 290x, Nvidia GeForce GTX 970)",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 30 GB available space",
+    "Sound Card: Integrated"
+   ],
+   "ramGB": 6,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "assetto-corsa-competizione",
+  "name": "Assetto Corsa Competizione",
+  "steamAppId": 805550,
+  "sourceUrl": "https://store.steampowered.com/app/805550/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 x64 20H2 (October 2020 Update)",
+    "Processor: Intel Core i5-4460 or AMD FX-8120",
+    "Memory: 4 GB RAM",
+    "Graphics: GeForce GTX 750 4GB, Radeon RX 460 4GB",
+    "DirectX: Version 11",
+    "Storage: 50 GB available space",
+    "Sound Card: Integrated",
+    "VR Support: SteamVR or Oculus PC. Keyboard or gamepad required"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 750 4GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 460 4GB",
+     "gpuSlug": "radeon-rx-460"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 x64 - 21H2",
+    "Processor: Intel Core i5-8600K or AMD Ryzen 5 2600X",
+    "Memory: 16 GB RAM",
+    "Graphics: GeForce GTX 1070 8 GB, Radeon RX 580 8GB",
+    "DirectX: Version 11",
+    "Storage: 50 GB available space",
+    "Sound Card: Integrated"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070 8GB",
+     "gpuSlug": "geforce-gtx-1070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 8GB",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "avowed",
+  "name": "Avowed",
+  "steamAppId": 2457220,
+  "sourceUrl": "https://store.steampowered.com/app/2457220/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 with updates",
+    "Processor: AMD Ryzen 5 2600 / Intel i5-8400",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD RX 5700 / Nvidia GTX 1070 / Intel Arc A580",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070",
+     "gpuSlug": "geforce-gtx-1070"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 with updates",
+    "Processor: AMD Ryzen 5 5600X / Intel i7-10700K",
+    "Memory: 16 GB RAM",
+    "Graphics: Graphics: AMD RX 6800 XT / Nvidia RTX 3080",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080",
+     "gpuSlug": "geforce-rtx-3080"
     }
    ]
   }
@@ -205,6 +736,66 @@
   }
  },
  {
+  "slug": "beamng-drive",
+  "name": "BeamNG.drive",
+  "steamAppId": 284160,
+  "sourceUrl": "https://store.steampowered.com/app/284160/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 Bit",
+    "Processor: AMD Ryzen 5 1600 / Intel Core i5 8400",
+    "Memory: 16 GB RAM",
+    "Graphics: Minimum 6GB VRAM (AMD Radeon RX 570 / Nvidia GeForce GTX 1060)",
+    "DirectX: Version 11",
+    "Storage: 60 GB available space",
+    "Additional Notes: Installing game mods will increase required storage space. Gamepad recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 Bit",
+    "Processor: AMD Ryzen 7 3700X / Intel Core i7 9700",
+    "Memory: 32 GB RAM",
+    "Graphics: Minimum 8GB VRAM (AMD RX 6700 / Nvidia GeForce RTX 3060)",
+    "DirectX: Version 11",
+    "Storage: 60 GB available space",
+    "VR Support: 10GB VRAM GPU with Vulkan support and OpenXR",
+    "Additional Notes: Recommended spec based on 1080p resolution. Installing game mods will increase required storage space. Gamepad recommended."
+   ],
+   "ramGB": 32,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700",
+     "gpuSlug": "radeon-rx-6700"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060",
+     "gpuSlug": "geforce-rtx-3060"
+    }
+   ]
+  }
+ },
+ {
   "slug": "black-myth-wukong",
   "name": "Black Myth: Wukong",
   "steamAppId": 2358720,
@@ -266,6 +857,73 @@
      "vendor": "Intel",
      "name": "Arc A750",
      "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "borderlands-4",
+  "name": "Borderlands 4",
+  "steamAppId": 1285190,
+  "sourceUrl": "https://store.steampowered.com/app/1285190/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 / Windows 11",
+    "Processor: Intel Core i7-9700 / AMD Ryzen 7 2700X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2070 / AMD Radeon RX 5700 XT / Intel Arc A580",
+    "Storage: 100 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system. Requires 8 CPU Cores for processor. Requires 8 GB VRAM for graphics. SSD storage required"
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 / Windows 11",
+    "Processor: Intel Core i7-12700 / AMD Ryzen 7 5800X",
+    "Memory: 32 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3080 / AMD Radeon RX 6800 XT / Intel Arc B580",
+    "Storage: 100 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system. SSD storage required"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080",
+     "gpuSlug": "geforce-rtx-3080"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B580",
+     "gpuSlug": "arc-b580"
     }
    ]
   }
@@ -348,6 +1006,460 @@
   }
  },
  {
+  "slug": "call-of-duty-modern-warfare-4",
+  "name": "Call of Duty: Modern Warfare 4",
+  "steamAppId": 4435490,
+  "sourceUrl": "https://store.steampowered.com/app/4435490/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 64 Bit (latest update)*",
+    "Processor: AMD Ryzen™ 5 1400 or Intel® Core™ i5-6600",
+    "Memory: 8 GB RAM",
+    "Graphics: AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060 or Intel® Arc™ A580",
+    "Network: Broadband Internet connection",
+    "Storage: 115 GB available space",
+    "Sound Card: DirectX compatible",
+    "Additional Notes: *Trial, Beta or Insider versions of compatible Windows® operating systems may not be supported. SSD with 115 GB available space at launch."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 11 64 Bit (latest update)*",
+    "Processor: AMD Ryzen™ 5 3600 or Intel® Core™ i7-8700K",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon™ RX 6600XT, NVIDIA® GeForce® RTX 3060 or Intel® Arc™ B580",
+    "Network: Broadband Internet connection",
+    "Storage: 115 GB available space",
+    "Sound Card: DirectX compatible",
+    "Additional Notes: *Trial, Beta or Insider versions of compatible Windows® operating systems may not be supported. SSD with 115 GB available space at launch."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 XT",
+     "gpuSlug": "radeon-rx-6600-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060",
+     "gpuSlug": "geforce-rtx-3060"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B580",
+     "gpuSlug": "arc-b580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "call-of-duty-warzone",
+  "name": "Call of Duty: Warzone",
+  "steamAppId": 1962663,
+  "sourceUrl": "https://store.steampowered.com/app/1962663/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 64 Bit (latest update)",
+    "Processor: Intel® Core™ i3-6100 / Core™ i5-2500K or AMD Ryzen™ 3 1200",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 470 - DirectX 12.0 compatible system",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 125 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 960",
+     "gpuSlug": "geforce-gtx-960"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 64 Bit (latest update) or Windows® 11 64 Bit (latest update)",
+    "Processor: Intel® Core™ i5-6600K / Core™ i7-4770 or AMD Ryzen™ 5 1400",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 580 - DirectX 12.0 compatible system",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 125 GB available space"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cities-skylines-ii",
+  "name": "Cities: Skylines II",
+  "steamAppId": 949230,
+  "sourceUrl": "https://store.steampowered.com/app/949230/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 Home 64 Bit",
+    "Processor: Intel® Core™ i7-6700K | AMD® Ryzen™ 5 2600X",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia® GeForce™ GTX 970 (4 GB) | AMD® Radeon™ RX 480 (8 GB)",
+    "Storage: 60 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970 4GB",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480 8GB",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 Home 64 Bit | Windows® 11",
+    "Processor: Intel® Core™ i5-12600K | AMD® Ryzen™ 7 5800X",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia® GeForce™ RTX 3080 (10 GB) | AMD® Radeon™ RX 6800 XT (16 GB)",
+    "Storage: 60 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080 10GB",
+     "gpuSlug": "geforce-rtx-3080"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT 16GB",
+     "gpuSlug": "radeon-rx-6800-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "clair-obscur-expedition-33",
+  "name": "Clair Obscur: Expedition 33",
+  "steamAppId": 1903340,
+  "sourceUrl": "https://store.steampowered.com/app/1903340/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Intel Core i7-8700K / AMD Ryzen 5 1600X",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 5600 XT 6 GB / Intel Arc A380 6 GB",
+    "DirectX: Version 12",
+    "Storage: 55 GB available space",
+    "Additional Notes: SSD required. Minimum specs allow for 1080p 30FPS low settings gameplay."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT 6GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380 6GB",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i7-12700K / AMD Ryzen 7 5800X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3060 Ti 8 GB / AMD Radeon RX 6800 XT 16 GB",
+    "DirectX: Version 12",
+    "Storage: 55 GB available space",
+    "Additional Notes: SSD required. Recommended specs allow for 1080p 60FPS high settings gameplay."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti 8GB",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT 16GB",
+     "gpuSlug": "radeon-rx-6800-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "control-ultimate-edition",
+  "name": "CONTROL Ultimate Edition",
+  "steamAppId": 870780,
+  "sourceUrl": "https://store.steampowered.com/app/870780/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7, 64-bit",
+    "Processor: Intel Core i5-4690 / AMD FX 4350",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 780 / AMD Radeon R9 280X",
+    "DirectX: Version 11",
+    "Storage: 42 GB available space",
+    "Additional Notes: Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 780",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 280X",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10, 64-bit",
+    "Processor: Intel Core i5-7600K / AMD Ryzen 5 1600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660/1060 / AMD Radeon RX 580 AMD | For Ray Tracing: GeForce RTX 2060",
+    "DirectX: Version 12",
+    "Storage: 42 GB available space",
+    "Additional Notes: Additional Features: Widescreen support 21:9 / Remappable controls / Uncapped frame-rate / G-Sync / Freesync support"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "crimson-desert-enhanced",
+  "name": "Crimson Desert Enhanced",
+  "steamAppId": 3321460,
+  "sourceUrl": "https://store.steampowered.com/app/3321460/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Ryzen 5 2600X / i5-8500",
+    "Memory: 16 GB RAM",
+    "Graphics: RX 5500 XT / GTX 1060",
+    "DirectX: Version 12",
+    "Storage: 180 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: SSD required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Ryzen 5 5600 / i5-11600K",
+    "Memory: 16 GB RAM",
+    "Graphics: RX 6700 XT / RTX 2080",
+    "DirectX: Version 12",
+    "Storage: 180 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: SSD required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2080",
+     "gpuSlug": "geforce-rtx-2080"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "crusader-kings-iii",
+  "name": "Crusader Kings III",
+  "steamAppId": 1158310,
+  "sourceUrl": "https://store.steampowered.com/app/1158310/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 Home 64 bit",
+    "Processor: Intel Core i5-750 | AMD FX 4300",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 660 | AMD Radeon HD 7870 | Intel Arc A310 | Intel Iris Plus G7 | AMD Radeon Vega 11",
+    "Storage: 20 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7870",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A310",
+     "gpuSlug": "arc-a310"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon Vega 11",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 Home 64 bit or Windows® 11",
+    "Processor: Intel Core i5-8400 | AMD Ryzen 5 1600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 970 | AMD Radeon RX 480 | Intel Arc A580",
+    "Storage: 20 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480",
+     "gpuSlug": "radeon-rx-480"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  }
+ },
+ {
   "slug": "cyberpunk-2077",
   "name": "Cyberpunk 2077",
   "steamAppId": 1091500,
@@ -412,6 +1524,295 @@
      "vendor": "Intel",
      "name": "Arc A770",
      "gpuSlug": "arc-a770"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dark-souls-iii",
+  "name": "DARK SOULS III",
+  "steamAppId": 374320,
+  "sourceUrl": "https://store.steampowered.com/app/374320/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS *: Windows 7 SP1 64bit, Windows 8.1 64bit Windows 10 64bit",
+    "Processor: Intel Core i3-2100 / AMD® FX-6300",
+    "Memory: 4 GB RAM",
+    "Graphics: NVIDIA® GeForce GTX 750 Ti / ATI Radeon HD 7950",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 25 GB available space",
+    "Sound Card: DirectX 11 sound device",
+    "Additional Notes: Internet connection required for online play and product activation"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 750 Ti",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7950",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS *: Windows 7 SP1 64bit, Windows 8.1 64bit Windows 10 64bit",
+    "Processor: Intel Core i7-3770 / AMD® FX-8350",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce GTX 970 / ATI Radeon R9 series",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 25 GB available space",
+    "Sound Card: DirectX 11 sound device",
+    "Additional Notes: Internet connection required for online play and product activation"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dave-the-diver",
+  "name": "DAVE THE DIVER",
+  "steamAppId": 1868140,
+  "sourceUrl": "https://store.steampowered.com/app/1868140/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64 bit",
+    "Processor: Intel Core i3 Dual Core",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA Geforce GTS 450 / AMD Radeon HD 5570",
+    "DirectX: Version 11",
+    "Storage: 10 GB available space",
+    "Sound Card: Windows Compatible Audio Device"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 5570",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64 bit",
+    "Processor: Intel Core i5 (Hexa Core) / i7 (Quad Core)",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GTX 1060 3GB / AMD RX 480",
+    "DirectX: Version 11",
+    "Storage: 10 GB available space",
+    "Sound Card: Windows Compatible Audio Device"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 3GB",
+     "gpuSlug": "geforce-gtx-1060-3gb"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dayz",
+  "name": "DayZ",
+  "steamAppId": 221100,
+  "sourceUrl": "https://store.steampowered.com/app/221100/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-4430 or AMD Ryzen 5 2600 Six-Core",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 760 or AMD R9 270X",
+    "DirectX: Version 11",
+    "Storage: 25 GB available space",
+    "Sound Card: DirectX®-compatible",
+    "Additional Notes: Internet connection"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 760",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 270X",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 / 11 64-bit",
+    "Processor: Intel Core i5-6600K or AMD R5 1600X",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 or AMD RX 580",
+    "DirectX: Version 11",
+    "Storage: 30 GB available space",
+    "Sound Card: DirectX®-compatible",
+    "Additional Notes: Internet connection"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "deep-rock-galactic",
+  "name": "Deep Rock Galactic",
+  "steamAppId": 548430,
+  "sourceUrl": "https://store.steampowered.com/app/548430/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 64 Bit",
+    "Processor: Intel i5, 3rd gen (or equivalent)",
+    "Memory: 6 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 660 or AMD Radeon HD 7870",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 3 GB available space"
+   ],
+   "ramGB": 6,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7870",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 Bit",
+    "Processor: Intel i5, 7th gen (or equivalent)",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA 970 / AMD Radeon 290",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 3 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "delta-force",
+  "name": "Delta Force",
+  "steamAppId": 2507950,
+  "sourceUrl": "https://store.steampowered.com/app/2507950/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 bit",
+    "Processor: Intel Core i3-4150 / AMD FX-6300",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia Geforce GTX 660 / AMD HD 7870 / Intel Arc A380",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 88 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7870",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 bit",
+    "Processor: Intel Core i5-6500 / AMD Ryzen 5 1500x",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia Geforce GTX 1060 5G / AMD RX5500 XT / Intel Arc A580",
+    "DirectX: Version 12",
+    "Storage: 88 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
     }
    ]
   }
@@ -486,6 +1887,218 @@
   }
  },
  {
+  "slug": "diablo-iv",
+  "name": "Diablo IV",
+  "steamAppId": 2344520,
+  "sourceUrl": "https://store.steampowered.com/app/2344520/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows® 10 version 1909 or newer",
+    "Processor: Intel® Core™ i5-2500K or AMD™ FX-8350",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 660 or Intel® Arc™ A380 or AMD Radeon™ R9 280",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 90 GB available space",
+    "Additional Notes: *1080p native resolution / 720p render resolution, low graphics settings, 30fps, SSD Required"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 280",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows® 10 version 1909 or newer",
+    "Processor: Intel® Core™ i5-4670K or AMD Ryzen™ 1300X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 970 or Intel® Arc™ A750 or AMD Radeon™ RX 470",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 90 GB available space",
+    "Additional Notes: *1080p resolution, medium graphics settings, 60fps, SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "doom-eternal",
+  "name": "DOOM Eternal",
+  "steamAppId": 782330,
+  "sourceUrl": "https://store.steampowered.com/app/782330/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: 64-bit Windows 7 / 64-Bit Windows 10",
+    "Processor: Intel Core i5 @ 3.3 GHz or better, or AMD Ryzen 3 @ 3.1 GHz or better",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1050Ti (4GB), GTX 1060 (3GB), GTX 1650 (4GB) or AMD Radeon R9 280(3GB), AMD Radeon R9 290 (4GB), RX 470 (4GB)",
+    "Network: Broadband Internet connection",
+    "Storage: 80 GB available space",
+    "Additional Notes: ( 1080p / 60 FPS / Low Quality Settings )"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti 4GB",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 3GB",
+     "gpuSlug": "geforce-gtx-1060-3gb"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650 4GB",
+     "gpuSlug": "geforce-gtx-1650"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 280 3GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 290 4GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470 4GB",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows 10",
+    "Processor: Intel Core i7-6700K or better, or AMD Ryzen 7 1800X or better",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 (6GB), NVIDIA GeForce 970 (4GB), AMD RX 480 (8GB)",
+    "Network: Broadband Internet connection",
+    "Storage: 80 GB available space",
+    "Additional Notes: ( 1080p / 60 FPS / High Quality Settings ) - *On NVIDIA GTX 970 cards Texture Quality should be set to Medium"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970 4GB",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480 8GB",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "doom-the-dark-ages",
+  "name": "DOOM: The Dark Ages",
+  "steamAppId": 3017860,
+  "sourceUrl": "https://store.steampowered.com/app/3017860/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-Bit / Windows 11 64-Bit",
+    "Processor: AMD Zen 2 or Intel 10th Generation CPU @3.2Ghz with 8 cores / 16 threads or better (examples: AMD Ryzen 7 3700X or better, or Intel Core i7 10700K or better)",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA or AMD hardware Raytracing-capable GPU with 8GB dedicated VRAM or better (examples: NVIDIA RTX 2060 SUPER or better, AMD RX 6600 or better)",
+    "Storage: 100 GB available space",
+    "Additional Notes: 1080p / 60 FPS / Low Quality Settings, NVME SSD storage required"
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER",
+     "gpuSlug": "geforce-rtx-2060-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600",
+     "gpuSlug": "radeon-rx-6600"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-Bit / Windows 11 64-Bit",
+    "Processor: AMD Zen 3 or Intel 12th Generation CPU @3.2Ghz with 8 cores / 16 threads or better (examples: AMD Ryzen 7 5700X or better, or Intel Core i7 12700K or better)",
+    "Memory: 32 GB RAM",
+    "Graphics: NVIDIA or AMD hardware Raytracing-capable GPU with 10GB dedicated VRAM or better (examples: NVIDIA RTX 3080 or better, AMD RX 6800 or better)",
+    "Storage: 100 GB available space",
+    "Additional Notes: 1440p / 60 FPS / High Quality Settings, NVME SSD storage required"
+   ],
+   "ramGB": 32,
+   "vramGB": 10,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080",
+     "gpuSlug": "geforce-rtx-3080"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800",
+     "gpuSlug": "radeon-rx-6800"
+    }
+   ]
+  }
+ },
+ {
   "slug": "dota-2",
   "name": "Dota 2",
   "steamAppId": 570,
@@ -523,6 +2136,435 @@
    ]
   },
   "recommended": null
+ },
+ {
+  "slug": "dragons-dogma-2",
+  "name": "Dragon's Dogma 2",
+  "steamAppId": 2054970,
+  "sourceUrl": "https://store.steampowered.com/app/2054970/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64 bit)",
+    "Processor: Intel Core i5 8500 / AMD Ryzen 5 3500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5500 XT with 8GB VRAM",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Additional Notes: Supports 1080p gameplay (using upscaler)/45-60fps when selecting Prioritize Performance in Graphics Quality. Note: Frame rate may drop when the processing load is high. NVIDIA GeForce RTX 2080 Ti or AMD Radeon RX 6800 are required to support Ray Tracing. SSD recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64 bit)",
+    "Processor: Intel Core i7-10700 / AMD Ryzen 5 3600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2070 Super / AMD Radeon RX 6600 XT",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Additional Notes: Supports 1080p gameplay (using upscaler)/60fps when selecting Prioritize Performance in Graphics Quality. Note: Frame rate may drop when the processing load is high. NVIDIA GeForce RTX 2080 Ti or AMD Radeon RX 6800 are required to support Ray Tracing. SSD recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 SUPER",
+     "gpuSlug": "geforce-rtx-2070-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 XT",
+     "gpuSlug": "radeon-rx-6600-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dune-awakening",
+  "name": "Dune: Awakening",
+  "steamAppId": 1172710,
+  "sourceUrl": "https://store.steampowered.com/app/1172710/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (or newer)",
+    "Processor: Intel Core i5-7400 / AMD Ryzen 3 1200",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon 5600XT (6 GB)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 60 GB available space",
+    "Additional Notes: SSD required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (or newer)",
+    "Processor: Intel Core i7-10700K / AMD Ryzen 5 2600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3070 (8 GB) / AMD Radeon 6700XT (12 GB)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 75 GB available space",
+    "Additional Notes: NVMe required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070 8GB",
+     "gpuSlug": "geforce-rtx-3070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ea-sports-college-football-27",
+  "name": "EA SPORTS College Football 27",
+  "steamAppId": 4032350,
+  "sourceUrl": "https://store.steampowered.com/app/4032350/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i3-10300 (4 cores, 8 threads) / AMD Ryzen 5 2600",
+    "Memory: 12 GB RAM",
+    "Graphics: Nvidia GeForce RTX 2060 / AMD Radeon RX 5600 XT / Intel Arc A580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "VR Support: not supported",
+    "Additional Notes: SSD recommended; 8 logical CPU cores minimum; Intel Arc GPUs require Resizable BAR (ReBAR) enabled to meet expected performance Estimated performance when set to \"Low\" preset: 1920x1080 @ 60 FPS"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i7-10700 / AMD Ryzen 7 3700X",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia RTX 3060Ti / AMD Radeon RX 6700 XT / Intel Arc B580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "VR Support: not supported",
+    "Additional Notes: SSD recommended; 8 logical CPU cores minimum; Intel Arc GPUs require Resizable BAR (ReBAR) enabled to meet expected performance Estimated performance when set to \"High\" preset: 2560x1440 @ 60 FPS"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B580",
+     "gpuSlug": "arc-b580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ea-sports-fc-26",
+  "name": "EA SPORTS FC 26",
+  "steamAppId": 3405690,
+  "sourceUrl": "https://store.steampowered.com/app/3405690/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 - 64-Bit (Latest Update).",
+    "Processor: AMD Ryzen 5 1600 or Intel Core i5 6600k",
+    "Memory: 8 GB RAM",
+    "Graphics: AMD RX 570 or Nvidia GTX 1050 Ti",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Sound Card: DirectX: 12 Compatible video card or equivalent (feature level 12_0)"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 - 64-Bit (Latest Update).",
+    "Processor: AMD Ryzen 7 2700X or Intel Core i7 6700",
+    "Memory: 12 GB RAM",
+    "Graphics: AMD RX 5600 XT or Nvidia GTX 1660",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Sound Card: DirectX: 12 Compatible video card or equivalent (feature level 12_0)"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ea-sports-fc-27",
+  "name": "EA SPORTS FC 27",
+  "steamAppId": 4080220,
+  "sourceUrl": "https://store.steampowered.com/app/4080220/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10/11 - 64-Bit (Latest Update).",
+    "Processor: AMD Ryzen 5 1600 or Intel Core i5 6600k",
+    "Memory: DDR4 Dual Channel 8 GB RAM",
+    "Graphics: AMD RX 570 or Nvidia GTX 1050 Ti",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Additional Notes: Estimated performance when set to \"\"Low\"\" preset: 1280x720 @ 60 FPS SSD Recommended"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10/11 - 64-Bit (Latest Update).",
+    "Processor: AMD Ryzen 7 2700X or Intel Core i7 6700",
+    "Memory: Dual Channel 12 GB RAM",
+    "Graphics: AMD RX 5600 XT or Nvidia GTX 1660",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Additional Notes: Estimated performance when set to \"\"Medium\"\" preset: 1920x1080 @ 60 FPS SSD Required"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ea-sports-madden-nfl-27",
+  "name": "EA SPORTS Madden NFL 27",
+  "steamAppId": 3940610,
+  "sourceUrl": "https://store.steampowered.com/app/3940610/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i3-10300 (4 cores, 8 threads) / AMD Ryzen 5 2600",
+    "Memory: 12 GB RAM",
+    "Graphics: Nvidia GeForce RTX 2060 / AMD Radeon RX 5600 XT / Intel Arc A580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: SSD recommended; 8 logical CPU cores minimum; Intel Arc GPUs require Resizable BAR (ReBAR) enabled to meet expected performance Estimated performance when set to \"\"Low\"\" preset: 1920x1080 @ 60 FPS"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i7-10700 / AMD Ryzen 7 3700X",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: SSD recommended; 8 logical CPU cores minimum; Intel Arc GPUs require Resizable BAR (ReBAR) enabled to meet expected performance Estimated performance when set to \"\"High\"\" preset: 2560x1440 @ 60 FPS"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc B580",
+     "gpuSlug": "arc-b580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "efootball",
+  "name": "eFootball",
+  "steamAppId": 1665460,
+  "sourceUrl": "https://store.steampowered.com/app/1665460/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 - 64bit",
+    "Processor: Intel Core i5-2300 / AMD Ryzen 3 3100",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 960 / AMD Radeon R9 380X",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 960",
+     "gpuSlug": "geforce-gtx-960"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 380X",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 - 64bit",
+    "Processor: Intel Core i7-9800K / AMD Ryzen 5 3600",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 / AMD Radeon RX 580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
  },
  {
   "slug": "elden-ring",
@@ -580,6 +2622,646 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56 8GB",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "elden-ring-nightreign",
+  "name": "ELDEN RING NIGHTREIGN",
+  "steamAppId": 2622380,
+  "sourceUrl": "https://store.steampowered.com/app/2622380/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Intel Core i5-10600 / AMD RYZEN 5 5500",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 580 4GB",
+    "DirectX: Version 12",
+    "Storage: 30 GB available space",
+    "Sound Card: Windows compatible audio device"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 3GB",
+     "gpuSlug": "geforce-gtx-1060-3gb"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 4GB",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i5-11500 / AMD RYZEN 5 5600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1070 8GB / AMD Radeon RX Vega-56 8GB",
+    "DirectX: Version 12",
+    "Storage: 30 GB available space",
+    "Sound Card: Windows compatible audio device"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070 8GB",
+     "gpuSlug": "geforce-gtx-1070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "enshrouded",
+  "name": "Enshrouded",
+  "steamAppId": 1203620,
+  "sourceUrl": "https://store.steampowered.com/app/1203620/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Intel Core i5-6400 (2.7 GHz 4 Core) / AMD Ryzen 5 1500X (3.5 GHz 4 Core) or equivalent",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 (req. 6GB VRAM) / AMD Radeon RX 580 (req. 6GB VRAM) / Intel ARC A380",
+    "Network: Broadband Internet connection",
+    "Storage: 60 GB available space",
+    "Sound Card: on board"
+   ],
+   "ramGB": 16,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Intel i7-8700 (3.7 GHz 6 Core) / AMD Ryzen 7 2700X (3.7 GHz 8 Core) or equivalent",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RTX 2070 Super (req. 6GB VRAM) / AMD Radeon RX 6700 XT (req. 6GB VRAM) / Intel ARC A770",
+    "Network: Broadband Internet connection",
+    "Storage: 60 GB available space",
+    "Sound Card: on board",
+    "Additional Notes: SSD recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 SUPER",
+     "gpuSlug": "geforce-rtx-2070-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A770",
+     "gpuSlug": "arc-a770"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "escape-from-tarkov",
+  "name": "Escape from Tarkov",
+  "steamAppId": 3932890,
+  "sourceUrl": "https://store.steampowered.com/app/3932890/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: AMD Ryzen 5 3600 or similar",
+    "Memory: 16 GB RAM",
+    "Graphics: GTX 1660 or similar",
+    "DirectX: Version 11",
+    "Storage: 80 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i7-14700F or better",
+    "Memory: 64 GB RAM",
+    "Graphics: RTX 4070 or better",
+    "DirectX: Version 11",
+    "Storage: 80 GB available space"
+   ],
+   "ramGB": 64,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 4070",
+     "gpuSlug": "geforce-rtx-4070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "euro-truck-simulator-2",
+  "name": "Euro Truck Simulator 2",
+  "steamAppId": 227300,
+  "sourceUrl": "https://store.steampowered.com/app/227300/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-6400 or AMD Ryzen 3 1200 or similar",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM)",
+    "Hard Drive: 25 GB available space (Euro Truck Simulator 2 base game)"
+   ],
+   "ramGB": 8,
+   "vramGB": 2,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 460",
+     "gpuSlug": "radeon-rx-460"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-9600 or AMD Ryzen 5 3600 or similar",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM)",
+    "Hard Drive: 25 GB available space (Euro Truck Simulator 2 base game)"
+   ],
+   "ramGB": 12,
+   "vramGB": 2,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 590",
+     "gpuSlug": "radeon-rx-590"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "f1-25",
+  "name": "F1 25",
+  "steamAppId": 3059520,
+  "sourceUrl": "https://store.steampowered.com/app/3059520/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit Version 21H1 or newer",
+    "Processor: Intel Core i5-6400 | Core i5-9600k (VR) or AMD Ryzen 3 1200 | Ryzen 5 2600X (VR)",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 1060 (6GB) | GTX 1660Ti (VR) | RTX 2060 (RT) // AMD RX 570 (8GB) | RX 590 (VR) | 6700XT (RT) // Intel Arc A380 (VR/RT)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Sound Card: DirectX Compatible",
+    "VR Support: Meta Quest 3 + Link // Meta Quest 2 + Link // Oculus Rift S // HTC Cosmos // HTC Vive Pro // Valve Index // HP Reverb G2",
+    "Additional Notes: CPU: AVX2, 4 cores @ 2.2Ghz or greater // GPU: Shader Model 6.6 or newer // Network: 1Mbps up with < 60ms ping"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 Ti",
+     "gpuSlug": "geforce-gtx-1660-ti"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570 8GB",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 590",
+     "gpuSlug": "radeon-rx-590"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit Version 21H1 or newer",
+    "Processor: Intel Core i5-9600k or AMD Ryzen 5 2600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RTX 2070 (+VR) | RTX 3070 (RT) // AMD RX 6600XT | RX 6700XT (VR) | RX 6800 (RT) // Intel Arc A580 (VR/RT)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Sound Card: DirectX Compatible",
+    "VR Support: Meta Quest 3 + Link // Meta Quest 2 + Link // Oculus Rift S // HTC Cosmos // HTC Vive Pro // Valve Index // HP Reverb G2",
+    "Additional Notes: CPU: AVX2, 4 cores @ 2.2Ghz or greater // GPU: Shader Model 6.6 or newer // Network: 3Mbps up with < 30ms ping"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070",
+     "gpuSlug": "geforce-rtx-3070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 XT",
+     "gpuSlug": "radeon-rx-6600-xt"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800",
+     "gpuSlug": "radeon-rx-6800"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "factorio",
+  "name": "Factorio",
+  "steamAppId": 427520,
+  "sourceUrl": "https://store.steampowered.com/app/427520/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 11, 10",
+    "Processor: Quad core 3Ghz+",
+    "Memory: 8 GB RAM",
+    "Graphics: DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730",
+    "DirectX: Version 11",
+    "Storage: 5 GB available space",
+    "Additional Notes: Normal sprite resolution, Low quality compression, 1080p resolution"
+   ],
+   "ramGB": 8,
+   "vramGB": 1,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 750 Ti",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 360",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 11, 10",
+    "Processor: Quad core 4Ghz+ from 2020 or newer",
+    "Memory: 16 GB RAM",
+    "Graphics: DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc",
+    "DirectX: Version 11",
+    "Storage: 10 GB available space",
+    "Additional Notes: High sprite resolution, High quality compression"
+   ],
+   "ramGB": 16,
+   "vramGB": 4,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "fallout-76",
+  "name": "Fallout 76",
+  "steamAppId": 1151340,
+  "sourceUrl": "https://store.steampowered.com/app/1151340/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 8.1/10 (64-bit versions)",
+    "Processor: Intel Core i5-6600k 3.5 GHz /AMD Ryzen 3 1300X 3.5 GHz or equivalent",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 780 3GB /AMD Radeon R9 285 2GB or equivalent",
+    "Network: Broadband Internet connection",
+    "Storage: 96 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 780 3GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 285 2GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 8.1/10 (64-bit versions)",
+    "Processor: Intel Core i7-4790 3.6 GHz /AMD Ryzen 5 1500X 3.5 GHz",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 970 4GB /AMD R9 290X 4GB",
+    "Network: Broadband Internet connection",
+    "Storage: 96 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970 4GB",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 290X 4GB",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "farming-simulator-25",
+  "name": "Farming Simulator 25",
+  "steamAppId": 2300320,
+  "sourceUrl": "https://store.steampowered.com/app/2300320/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64bit",
+    "Processor: Intel Core i5-6400, AMD Ryzen 5 1400, or better",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GeForce GTX 1050Ti, AMD Radeon RX 470 graphics card or better (min 3GB VRAM, DX12 support)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Sound Card: Sound card",
+    "VR Support: N/A",
+    "Additional Notes: These system requirements can´t cover all possible system configurations so issues could occur that avoid or influence the functionality in some cases."
+   ],
+   "ramGB": 8,
+   "vramGB": 3,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64bit",
+    "Processor: Intel Core i7-10700, AMD Ryzen 7 3800X, or better",
+    "Memory: 12 GB RAM",
+    "Graphics: Nvidia GeForce RTX 2070, AMD Radeon RX 5700 XT, Intel Arc A750 graphics card or better (min 8GB VRAM, DX12 support)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Sound Card: Sound card",
+    "VR Support: N/A",
+    "Additional Notes: These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases."
+   ],
+   "ramGB": 12,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "final-fantasy-vii-rebirth",
+  "name": "FINAL FANTASY VII REBIRTH",
+  "steamAppId": 2909400,
+  "sourceUrl": "https://store.steampowered.com/app/2909400/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10 64-bit",
+    "Processor: AMD Ryzen™ 5 1400 / Intel® Core™ i3-8100",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon™ RX 6600 (RX 6600 or above required) / Intel® Arc™ A580 / NVIDIA® GeForce® RTX 2060 (RTX series required)",
+    "DirectX: Version 12",
+    "Storage: 155 GB available space",
+    "Additional Notes: 1080P / 30FPS (Graphics Quality Preset “Low”), SSD Required. Graphics Cards with Shader Model 6.6 support and OS with DirectX 12 Ultimate support required. 12GB VRAM or above recommended to play on 4k resolution."
+   ],
+   "ramGB": 16,
+   "vramGB": 12,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600",
+     "gpuSlug": "radeon-rx-6600"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 11 64-bit",
+    "Processor: AMD Ryzen™ 5 5600 or Ryzen™ 7 3700X / Intel® Core™ i7-8700 or Core™ i5-10400",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon™ RX 6700 XT / NVIDIA® GeForce® RTX 2070",
+    "DirectX: Version 12",
+    "Storage: 155 GB available space",
+    "Additional Notes: 1080p / 60FPS (Graphics Quality Preset “Medium”), SSD Required. 12GB VRAM or above recommended to play on 4k resolution."
+   ],
+   "ramGB": 16,
+   "vramGB": 12,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "final-fantasy-xiv-online",
+  "name": "FINAL FANTASY XIV Online",
+  "steamAppId": 39210,
+  "sourceUrl": "https://store.steampowered.com/app/39210/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 11 64 bit",
+    "Processor: Intel® Core™i5-8400 or higher",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 970 or higher, AMD Radeon RX 480 or higher",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 140 GB available space",
+    "Sound Card: DirectSound® supported sound card",
+    "Additional Notes: System Requirements may be subject to change. If you are using a router, please set up your ports so that the below packets can pass through. [Ports that may be used] TCP：80, 443, 54992～54994, 55006～55007, 55021～55040"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 11 64 bit",
+    "Processor: Intel® Core™i7-9700 or higher",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060 or higher, AMD Radeon RX 5600 XT or higher",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 140 GB available space",
+    "Sound Card: DirectSound® supported sound card",
+    "Additional Notes: System Requirements may be subject to change. If you are using a router, please set up your ports so that the below packets can pass through. [Ports that may be used] TCP：80, 443, 54992～54994, 55006～55007, 55021～55040"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
      "gpuSlug": null
     }
    ]
@@ -650,6 +3332,227 @@
      "vendor": "Intel",
      "name": "Arc A750",
      "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "forza-horizon-6",
+  "name": "Forza Horizon 6",
+  "steamAppId": 2483190,
+  "sourceUrl": "https://store.steampowered.com/app/2483190/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 22H2 (version 19045) or higher",
+    "Processor: Intel i5-8400 OR AMD Ryzen 5 1600",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GTX 1650 OR AMD RX 6500 XT OR Intel Arc A380",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 167 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650",
+     "gpuSlug": "geforce-gtx-1650"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6500 XT",
+     "gpuSlug": "radeon-rx-6500-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 22H2 (version 19045) or higher",
+    "Processor: Intel i5-12400F OR AMD Ryzen 5 5600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RTX 3060 Ti OR AMD RX 6700 XT OR Intel Arc A580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 167 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gears-of-war-e-day",
+  "name": "Gears of War: E-Day",
+  "steamAppId": 3010850,
+  "sourceUrl": "https://store.steampowered.com/app/3010850/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit 22H 19045.7291",
+    "Processor: AMD Ryzen 5 2600X / Intel i7‑6850K / i5‑10400",
+    "Memory: 12 GB RAM",
+    "Graphics: Hardware Ray Tracing capable GPU is required. NVIDIA GeForce RTX 5050 / NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 / Radeon RX 9060",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 115 GB available space",
+    "Sound Card: Windows compatible audio device",
+    "Additional Notes: Storage: SSD required (solid-state drive)"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 5050",
+     "gpuSlug": "geforce-rtx-5050"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600",
+     "gpuSlug": "radeon-rx-6600"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 9060",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 64bit (25H2) or newer",
+    "Processor: AMD Ryzen 5 5600 / Intel i5-11600K",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 115 GB available space",
+    "Sound Card: Windows compatible audio device",
+    "Additional Notes: Storage: SSD required (solid-state drive)"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 5060",
+     "gpuSlug": "geforce-rtx-5060"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 9060 XT",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "god-of-war-ragnar-k",
+  "name": "God of War Ragnarök",
+  "steamAppId": 2322010,
+  "sourceUrl": "https://store.steampowered.com/app/2322010/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 20H1",
+    "Processor: Intel i5-4670k or AMD Ryzen 3 1200",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750",
+    "DirectX: Version 12",
+    "Storage: 190 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 8GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 20H1",
+    "Processor: Intel i5-8600 or AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RTX 2060 Super or AMD RX 5700 or Intel Arc A770",
+    "DirectX: Version 12",
+    "Storage: 190 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER",
+     "gpuSlug": "geforce-rtx-2060-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A770",
+     "gpuSlug": "arc-a770"
     }
    ]
   }
@@ -767,6 +3670,95 @@
      "vendor": "AMD",
      "name": "Radeon HD 7870 2GB",
      "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "half-life-alyx",
+  "name": "Half-Life: Alyx",
+  "steamAppId": 546560,
+  "sourceUrl": "https://store.steampowered.com/app/546560/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Core i5-7500 / Ryzen 5 1600",
+    "Memory: 12 GB RAM",
+    "Graphics: GTX 1060 / RX 580 - 6GB VRAM",
+    "VR Support: SteamVR"
+   ],
+   "ramGB": 12,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": null
+ },
+ {
+  "slug": "halo-infinite",
+  "name": "Halo Infinite",
+  "steamAppId": 1240440,
+  "sourceUrl": "https://store.steampowered.com/app/1240440/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 RS5 x64",
+    "Processor: AMD Ryzen 5 1600 or Intel i5-4440",
+    "Memory: 8 GB RAM",
+    "Graphics: AMD RX 570 or Nvidia GTX 1050 Ti",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 19H2 x64",
+    "Processor: AMD Ryzen 7 3700X or Intel i7-9700k",
+    "Memory: 16 GB RAM",
+    "Graphics: Radeon RX 5700 XT or Nvidia RTX 2070",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
     }
    ]
   }
@@ -892,6 +3884,298 @@
   }
  },
  {
+  "slug": "hollow-knight-silksong",
+  "name": "Hollow Knight: Silksong",
+  "steamAppId": 1030300,
+  "sourceUrl": "https://store.steampowered.com/app/1030300/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 version 21H1 (build 19043) or newer",
+    "Processor: Intel Core i3-3240, AMD FX-4300",
+    "Memory: 4 GB RAM",
+    "Graphics: GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)",
+    "DirectX: Version 10",
+    "Storage: 8 GB available space"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 560 Ti 1GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7750 1GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 version 21H1 (build 19043) or newer",
+    "Processor: Intel Core i5-3470",
+    "Memory: 8 GB RAM",
+    "Graphics: GeForce GTX 1050 (2GB), Radeon R9 380 (2GB)",
+    "DirectX: Version 10",
+    "Storage: 8 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 2GB",
+     "gpuSlug": "geforce-gtx-1050"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 380 2GB",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "hunt-showdown-1896",
+  "name": "Hunt: Showdown 1896",
+  "steamAppId": 594650,
+  "sourceUrl": "https://store.steampowered.com/app/594650/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64 bit",
+    "Processor: Intel CPU 7th Gen 7700 / AMD Ryzen 5 2600",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 1650 Super or AMD Radeon RX 5500 XT, with a minimum of 4GB of VRAM",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 75 GB available space",
+    "Sound Card: DirectX compatible audio card",
+    "Additional Notes: Best experienced with headphones and on a SSD drive"
+   ],
+   "ramGB": 8,
+   "vramGB": 4,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650 SUPER",
+     "gpuSlug": "geforce-gtx-1650-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 64 bit",
+    "Processor: Intel CPU 8th Gen 8700 / AMD Ryzen 5 2700",
+    "Memory: 12 GB RAM",
+    "Graphics: RTX 2060 Super / AMD 6600 XT, with a minimum of 8GB of VRAM",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 75 GB available space",
+    "Sound Card: DirectX compatible audio card",
+    "Additional Notes: Best experienced with headphones and on a SSD drive"
+   ],
+   "ramGB": 12,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER",
+     "gpuSlug": "geforce-rtx-2060-super"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "iracing",
+  "name": "iRacing",
+  "steamAppId": 266410,
+  "sourceUrl": "https://store.steampowered.com/app/266410/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 64-Bit",
+    "Processor: 4 core CPU or better – Some Examples (but not limited to): Intel Core i5-6600, Intel Core i7-4790, AMD Ryzen 3 4300G",
+    "Memory: 16 GB RAM",
+    "Graphics: A gaming graphics card with at least 6GB of DEDICATED memory – Some examples (but not limited to): Nvidia GeForce GTX 1070, RX 5600XT",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 25 GB available space",
+    "VR Support: iRacing supports the optional use of virtual reality headsets!"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070",
+     "gpuSlug": "geforce-gtx-1070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 64-Bit",
+    "Processor: 8 core or more CPUSome Examples (but not limited to): Intel Core Ultra 7 and 9, Intel Core i7-14700, AMD Ryzen 7 9700X, AMD Ryzen 9 9900X",
+    "Memory: 32 GB RAM",
+    "Graphics: Gaming graphics card with at least 8GB of DEDICATED memory (some examples but not limited to Nvidia 2080 TI or AMD Radeon VII)",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "VR Support: iRacing supports the optional use of virtual realit headsets"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2080 Ti",
+     "gpuSlug": "geforce-rtx-2080-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon VII",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "it-takes-two",
+  "name": "It Takes Two",
+  "steamAppId": 1426210,
+  "sourceUrl": "https://store.steampowered.com/app/1426210/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 8.1 64-bit or Windows 10 64-bit",
+    "Processor: Intel Core i3-2100T or AMD FX 6100",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GeForce GTX 660 or AMD R7 260x",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 260x",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 8.1 64-bit or Windows 10 64-bit",
+    "Processor: Intel Core i5 3570K or AMD Ryzen 3 1300x",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GeForce GTX 980 or AMD R9 290X",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 980",
+     "gpuSlug": "geforce-gtx-980"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 290X",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "kingdom-come-deliverance-ii",
+  "name": "Kingdom Come: Deliverance II",
+  "steamAppId": 1771300,
+  "sourceUrl": "https://store.steampowered.com/app/1771300/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (or newer)",
+    "Processor: Intel Core i5-8400, AMD Ryzen 5 2600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 (6GB), AMD Radeon RX 580",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (or newer)",
+    "Processor: Intel Core i7-13700K, AMD Ryzen 7 7800X3D",
+    "Memory: 32 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD required"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 4070",
+     "gpuSlug": "geforce-rtx-4070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 7800 XT",
+     "gpuSlug": "radeon-rx-7800-xt"
+    }
+   ]
+  }
+ },
+ {
   "slug": "lethal-company",
   "name": "Lethal Company",
   "steamAppId": 1966720,
@@ -918,6 +4202,130 @@
    ]
   },
   "recommended": null
+ },
+ {
+  "slug": "lies-of-p",
+  "name": "Lies of P",
+  "steamAppId": 1627720,
+  "sourceUrl": "https://store.steampowered.com/app/1627720/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64bit",
+    "Processor: AMD Ryzen 3 1200／Intel Core i3-6300",
+    "Memory: 8 GB RAM",
+    "Graphics: AMD Radeon RX 560 4GB / NVIDIA GeForce GTX 960 4GB",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 560 4GB",
+     "gpuSlug": "radeon-rx-560"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 960 4GB",
+     "gpuSlug": "geforce-gtx-960"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64bit",
+    "Processor: AMD Ryzen 3 1200／Intel Core i3-6300",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 6500 XT 4GB / NVIDIA GeForce GTX 1660 6GB",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6500 XT 4GB",
+     "gpuSlug": "radeon-rx-6500-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 6GB",
+     "gpuSlug": "geforce-gtx-1660"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "marathon",
+  "name": "Marathon",
+  "steamAppId": 3065800,
+  "sourceUrl": "https://store.steampowered.com/app/3065800/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (latest Service Pack)",
+    "Processor: Intel Core i5-6600 / AMD Ryzen 5 2600",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 5500 XT (4 GB) / Intel Arc A580 (8 GB, with ReBAR on)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti 4GB",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 4GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580 8GB",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit (latest Service Pack)",
+    "Processor: Intel Core i5-10400 / AMD Ryzen 5 3500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060 (6 GB) / AMD Radeon RX 5700 XT (8 GB) / Intel Arc A770 (16 GB, with ReBAR on)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 6GB",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT 8GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A770 16GB",
+     "gpuSlug": "arc-a770"
+    }
+   ]
+  }
  },
  {
   "slug": "marvel-rivals",
@@ -989,6 +4397,173 @@
   }
  },
  {
+  "slug": "marvels-spider-man-remastered",
+  "name": "Marvel’s Spider-Man Remastered",
+  "steamAppId": 1817070,
+  "sourceUrl": "https://store.steampowered.com/app/1817070/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i3-4160, 3.6 GHz or AMD equivalent",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 950 or AMD Radeon RX 470",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 950",
+     "gpuSlug": "geforce-gtx-950"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 8GB",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "metal-gear-solid-snake-eater",
+  "name": "METAL GEAR SOLID Δ: SNAKE EATER",
+  "steamAppId": 2417610,
+  "sourceUrl": "https://store.steampowered.com/app/2417610/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10, Windows® 11 (64-bit OS required)",
+    "Processor: Intel i5-8600 or AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: RTX 2060 Super (8GB)",
+    "DirectX: Version 12",
+    "Storage: 118 GB available space",
+    "Additional Notes: SSD Recommend"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER 8GB",
+     "gpuSlug": "geforce-rtx-2060-super"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows® 10, Windows® 11 (64-bit OS required)",
+    "Processor: Intel i7-8700K or AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: RTX 3080",
+    "DirectX: Version 12",
+    "Storage: 118 GB available space",
+    "Additional Notes: SSD Recommend"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3080",
+     "gpuSlug": "geforce-rtx-3080"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "microsoft-flight-simulator-2024",
+  "name": "Microsoft Flight Simulator 2024",
+  "steamAppId": 2537590,
+  "sourceUrl": "https://store.steampowered.com/app/2537590/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: AMD Ryzen 5 2600X or Intel Core i7-6800K",
+    "Memory: 16 GB RAM",
+    "Graphics: Radeon RX 5700 or GeForce GTX 970",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: Network Speed of 10 Mbps Bandwidth"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: AMD Ryzen 7 2700X or Intel Core i7-10700K",
+    "Memory: 32 GB RAM",
+    "Graphics: Radeon RX 5700 XT or GeForce RTX 2080",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: Network Speed of 50 Mbps Bandwidth"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2080",
+     "gpuSlug": "geforce-rtx-2080"
+    }
+   ]
+  }
+ },
+ {
   "slug": "monster-hunter-wilds",
   "name": "Monster Hunter Wilds",
   "steamAppId": 2246340,
@@ -1050,6 +4625,409 @@
   }
  },
  {
+  "slug": "monster-hunter-world",
+  "name": "Monster Hunter: World",
+  "steamAppId": 582010,
+  "sourceUrl": "https://store.steampowered.com/app/582010/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64-bit)",
+    "Processor: Intel Core i5-4460 / Intel Core i3-9100F / AMD FX-6300 / AMD Ryzen 3 3200G",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 760 / NVIDIA GeForce GTX 1050 / AMD Radeon R7 260x / AMD Radeon RX 560",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 52 GB available space",
+    "Sound Card: DirectSound",
+    "Additional Notes: - These specs allow for the game to be played in 1080p/30fps with graphics settings at \"Low\". - 64-bit processor and operating system are required."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 760",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050",
+     "gpuSlug": "geforce-gtx-1050"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 260x",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 560",
+     "gpuSlug": "radeon-rx-560"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64-bit) / Windows 11",
+    "Processor: Intel Core i7-3770 / Intel Core i3-8350 / Intel Core i3-9350F / AMD Ryzen 5 1500X / AMD Ryzen 5 3400G",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 (VRAM 3GB) / NVIDIA GeForce GTX 1650 / AMD Radeon RX 480 / AMD Radeon RX 570",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 52 GB available space",
+    "Sound Card: DirectSound",
+    "Additional Notes: - These specs allow for the game to be played in 1080p/30fps with graphics settings at \"High\". - 64-bit processor and operating system are required. - Windows 10 (Version 1809 or later) and a 4GB VRAM GPU (graphics board or video card) are required for DirectX 12 API. ※ If you are using Windows 11, please ensure that your system meets the Windows 11 system requirements."
+   ],
+   "ramGB": 8,
+   "vramGB": 3,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650",
+     "gpuSlug": "geforce-gtx-1650"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480",
+     "gpuSlug": "radeon-rx-480"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "mount-blade-ii-bannerlord",
+  "name": "Mount & Blade II: Bannerlord",
+  "steamAppId": 261550,
+  "sourceUrl": "https://store.steampowered.com/app/261550/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 (64-bit only)",
+    "Processor: Intel® Core™ i3-8100 / AMD Ryzen™ 3 1200 / Snapdragon X Elite",
+    "Memory: 6 GB RAM",
+    "Graphics: Intel® UHD Graphics 630 / NVIDIA® GeForce® GTX 660 2GB / AMD Radeon™ HD 7850 2GB",
+    "Storage: 60 GB available space",
+    "Additional Notes: Integrated GPUs require additional 2GB of system RAM."
+   ],
+   "ramGB": 6,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660 2GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7850 2GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64-bit only)",
+    "Processor: Intel® Core™ i5-9600K / AMD Ryzen™ 5 3600X",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1060 3GB / AMD Radeon™ RX 580",
+    "Storage: 60 GB available space",
+    "Additional Notes:"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 3GB",
+     "gpuSlug": "geforce-gtx-1060-3gb"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "naraka-bladepoint",
+  "name": "NARAKA: BLADEPOINT",
+  "steamAppId": 1203220,
+  "sourceUrl": "https://store.steampowered.com/app/1203220/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64-bit or newer",
+    "Processor: Intel i5 4th generation or AMD FX 6300 or equivalent",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 750TI, Intel Arc A380, AMD HD 6950 or equivalent",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 90 GB available space",
+    "Additional Notes: a) Can run at 720p/60fps; b) We advise you install the game on an SSD for a more streamlined experience. c) Requires “Windows Memory integrity and VBS enablement” to be disabled"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 750 Ti",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 6950",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel i7 7th generation or equivalent",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 6G, Intel Arc A750, AMD RX480 or equivalent",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 90 GB available space",
+    "Additional Notes: a) Can run at 1080p/60fps; b) We advise you install the game on an SSD for a more streamlined experience. c) Requires “Windows Memory integrity and VBS enablement” to be disabled"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "nba-2k27",
+  "name": "NBA 2K27",
+  "steamAppId": 4356430,
+  "sourceUrl": "https://store.steampowered.com/app/4356430/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-Bit (latest update)",
+    "Processor: Intel® Core™ i5-9400 or AMD Ryzen™ 5 1400",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1060 5 GB or AMD Radeon™ RX 5500 XT 4 GB or Intel® Arc™ A580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 110 GB available space",
+    "Additional Notes: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 5GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 4GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A580",
+     "gpuSlug": "arc-a580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 64-Bit (latest update)",
+    "Processor: Intel® Core™ i5-10600 or AMD Ryzen™ 5 3600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® RTX 2070 8 GB or AMD Radeon™ RX 5700 8 GB or Intel® Arc™ A770",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 110 GB available space",
+    "Additional Notes: SSD Required. Dual-analog Gamepad recommended. Initial installation requires one-time internet connection for Steam authentication; software installations required (included with the game) include DirectX and Visual C++ Redistributable 2019. In order to play NBA 2K27 on PC, you need a processor capable of supporting AVX2 and a graphics card capable of supporting DirectX feature level 12.0."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 8GB",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 8GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A770",
+     "gpuSlug": "arc-a770"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "need-for-speed-unbound",
+  "name": "Need for Speed Unbound",
+  "steamAppId": 1846380,
+  "sourceUrl": "https://store.steampowered.com/app/1846380/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Ryzen 5 2600, Core i5-8600",
+    "Memory: 8 GB RAM",
+    "Graphics: RX 570, GTX 1050 Ti",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Ryzen 5 3600, Core i7-8700",
+    "Memory: 16 GB RAM",
+    "Graphics: Radeon RX5700 (8GB), GeForce RTX 2070 (8GB)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 8GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 8GB",
+     "gpuSlug": "geforce-rtx-2070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "once-human",
+  "name": "Once Human",
+  "steamAppId": 2139460,
+  "sourceUrl": "https://store.steampowered.com/app/2139460/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 64-bit Operating System",
+    "Processor: Intel Core i5-4460 / Snapdragon® X",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GTX 750ti 4G / AMD Radeon RX550 / Qualcomm® Adreno X1 GPU",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD is highly recommended"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 750 Ti",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 550",
+     "gpuSlug": "radeon-rx-550"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64-bit Operating System",
+    "Processor: Intel Core i7-7700 / Snapdragon® X2 Elite",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GTX 1060 6G / AMD Radeon RX 580 2304SP / Intel ARC A380 / Qualcomm® Adreno X2 GPU",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD is highly recommended"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  }
+ },
+ {
   "slug": "palworld",
   "name": "Palworld",
   "steamAppId": 1623730,
@@ -1101,6 +5079,64 @@
      "vendor": "AMD",
      "name": "Radeon RX 6700 XT",
      "gpuSlug": "radeon-rx-6700-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "path-of-exile",
+  "name": "Path of Exile",
+  "steamAppId": 238960,
+  "sourceUrl": "https://store.steampowered.com/app/238960/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10",
+    "Processor: Quad core 2.6GHz x86-compatible",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 650 Ti or ATI Radeon™ HD 7850",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 40 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 650 Ti",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon HD 7850",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10",
+    "Processor: Quad core 3.2GHz x64-compatible",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1050 Ti or ATI Radeon™ RX560",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 40 GB available space",
+    "Additional Notes: Solid state storage is recommended"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 560",
+     "gpuSlug": "radeon-rx-560"
     }
    ]
   }
@@ -1175,6 +5211,373 @@
   }
  },
  {
+  "slug": "payday-3",
+  "name": "PAYDAY 3",
+  "steamAppId": 1272080,
+  "sourceUrl": "https://store.steampowered.com/app/1272080/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10",
+    "Processor: Intel Core i5-9400F",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GTX 1650 (4 GB) or AMD Radeon RX 580 (4GB)",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 45 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650 4GB",
+     "gpuSlug": "geforce-gtx-1650"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 4GB",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i7-9700K",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GTX 1080 (8GB) or AMD RX VEGA 56",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 45 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1080 8GB",
+     "gpuSlug": "geforce-gtx-1080"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX Vega 56",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "peak",
+  "name": "PEAK",
+  "steamAppId": 3527290,
+  "sourceUrl": "https://store.steampowered.com/app/3527290/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Win 10",
+    "Processor: Intel Core i5 @ 2.5 GHz or equivalent",
+    "Memory: 8 GB RAM",
+    "Graphics: GTX 1060 or RX 6600 XT",
+    "DirectX: Version 12",
+    "Storage: 16 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 XT",
+     "gpuSlug": "radeon-rx-6600-xt"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Win 11",
+    "Processor: Intel Core i5 @ 3.0 GHz or AMD Ryzen 5 or equivalent",
+    "Memory: 16 GB RAM",
+    "Graphics: RTX 2060 or RX 7600xt or equivalent",
+    "DirectX: Version 12",
+    "Storage: 16 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 7600 XT",
+     "gpuSlug": "radeon-rx-7600-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "phantom-blade-zero",
+  "name": "Phantom Blade Zero",
+  "steamAppId": 4115450,
+  "sourceUrl": "https://store.steampowered.com/app/4115450/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 (64bit required)",
+    "Processor: Intel Core i7-8700K / AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB",
+    "DirectX: Version 12",
+    "Storage: 145 GB available space",
+    "Additional Notes: 1080p / 30 FPS with upscaling enabled. SSD installation required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 6GB",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 8GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 (64bit required)",
+    "Processor: Intel Core i5-10600K / AMD Ryzen 5 5600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3060 Ti 8GB / AMD Radeon RX 6700 XT 12GB",
+    "DirectX: Version 12",
+    "Storage: 145 GB available space",
+    "Additional Notes: 1440p / 60 FPS with upscaling enabled. SSD installation required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti 8GB",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT 12GB",
+     "gpuSlug": "radeon-rx-6700-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "phasmophobia",
+  "name": "Phasmophobia",
+  "steamAppId": 739630,
+  "sourceUrl": "https://store.steampowered.com/app/739630/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64Bit",
+    "Processor: Intel Core i5-4590 / AMD Ryzen 5 2600",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 970 / AMD Radeon R9 390",
+    "DirectX: Version 11",
+    "Storage: 21 GB available space",
+    "VR Support: OpenXR",
+    "Additional Notes: Minimum Specs are for VR, lower specs may work for Non-VR."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R9 390",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64Bit",
+    "Processor: Intel Core i5-10600 / AMD Ryzen 5 3600",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA RTX 2060 / AMD Radeon RX 5700",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 21 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "planet-zoo-2",
+  "name": "Planet Zoo 2",
+  "steamAppId": 3219030,
+  "sourceUrl": "https://store.steampowered.com/app/3219030/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10, 11",
+    "Processor: Intel i7-8700K / AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060 (6GB VRAM) / AMD Radeon RX 5600XT (6GB VRAM) / Intel Arc A750 (8GB VRAM)",
+    "DirectX: Version 12",
+    "Storage: 40 GB available space",
+    "Additional Notes: SSD Recommended. Microsoft has ended support for Windows 10 meaning we cannot guarantee ongoing compatibility."
+   ],
+   "ramGB": 16,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel i7-10700K / AMD Ryzen 7 5800X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3070 (8GB VRAM) / AMD Radeon RX 6700XT (12GB VRAM) / Intel Arc A770 (16GB VRAM)",
+    "DirectX: Version 12",
+    "Storage: 40 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070",
+     "gpuSlug": "geforce-rtx-3070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A770",
+     "gpuSlug": "arc-a770"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "pragmata",
+  "name": "PRAGMATA",
+  "steamAppId": 3357650,
+  "sourceUrl": "https://store.steampowered.com/app/3357650/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64 bit)",
+    "Processor: Intel Core i5-8500 / AMD Ryzen 5 3500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1660 6 GB / Radeon RX 5500 XT 8 GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 40 GB available space",
+    "Additional Notes: Estimated performance when set to \"Performance\" preset: 1080p/45 fps. Framerate might drop in graphics-intensive scenes. SSD recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 6GB",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 8GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64 bit)",
+    "Processor: Intel Core i7-8700 / AMD Ryzen 5 5500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060 Super 8GB / Radeon RX 6600 8GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 40 GB available space",
+    "Additional Notes: Estimated performance when set to \"Balanced\" preset: 1080p/60 fps. Frame rate might drop in graphics-intensive scenes. AMD Radeon RX 6700 XT 12GB or NVIDIA GeForce RTX 3060 12GB required to support ray tracing. SSD recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER 8GB",
+     "gpuSlug": "geforce-rtx-2060-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 8GB",
+     "gpuSlug": "radeon-rx-6600"
+    }
+   ]
+  }
+ },
+ {
   "slug": "pubg-battlegrounds",
   "name": "PUBG: BATTLEGROUNDS",
   "steamAppId": 578080,
@@ -1234,6 +5637,105 @@
   }
  },
  {
+  "slug": "r-e-p-o",
+  "name": "R.E.P.O.",
+  "steamAppId": 3241660,
+  "sourceUrl": "https://store.steampowered.com/app/3241660/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10",
+    "Processor: Core i5 6600",
+    "Memory: 8 GB RAM",
+    "Graphics: GTX 970",
+    "DirectX: Version 10",
+    "Network: Broadband Internet connection",
+    "Storage: 1 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i7 8700",
+    "Memory: 8 GB RAM",
+    "Graphics: GTX 1070",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 1 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070",
+     "gpuSlug": "geforce-gtx-1070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ready-or-not",
+  "name": "Ready or Not",
+  "steamAppId": 1144200,
+  "sourceUrl": "https://store.steampowered.com/app/1144200/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10, Windows 11",
+    "Processor: Intel Core i5-4430 / AMD FX-6300",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB",
+    "DirectX: Version 11",
+    "Storage: 60 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 960 2GB",
+     "gpuSlug": "geforce-gtx-960"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 370 2GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64-bit Windows 10, 64-bit Windows 11",
+    "Processor: AMD Ryzen 5-1600 / Intel Core i5-7600K",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GTX 1060 6GB or better",
+    "DirectX: Version 11",
+    "Storage: 60 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    }
+   ]
+  }
+ },
+ {
   "slug": "red-dead-redemption-2",
   "name": "Red Dead Redemption 2",
   "steamAppId": 1174180,
@@ -1288,6 +5790,182 @@
      "vendor": "AMD",
      "name": "Radeon RX 480 4GB",
      "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "resident-evil-4",
+  "name": "Resident Evil 4",
+  "steamAppId": 2050650,
+  "sourceUrl": "https://store.steampowered.com/app/2050650/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64 bit)",
+    "Processor: AMD Ryzen 3 1200 / Intel Core i5-7500",
+    "Memory: 8 GB RAM",
+    "Graphics: AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Additional Notes: Estimated performance (when set to Prioritize Performance): 1080p/45fps. ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2060 required to support ray tracing."
+   ],
+   "ramGB": 8,
+   "vramGB": 4,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 560",
+     "gpuSlug": "radeon-rx-560"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64 bit)/Windows 11 (64 bit)",
+    "Processor: AMD Ryzen 5 3600 / Intel Core i7 8700",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Additional Notes: Estimated performance: 1080p/60fps ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2070 required to support ray tracing."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070",
+     "gpuSlug": "geforce-gtx-1070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "resident-evil-requiem",
+  "name": "Resident Evil Requiem",
+  "steamAppId": 3764200,
+  "sourceUrl": "https://store.steampowered.com/app/3764200/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64bit required)",
+    "Processor: Intel corei5-8500 / AMD Ryzen 5 3500",
+    "Memory: 16 GB RAM",
+    "Graphics: GeForce GTX 1660 6GB / Radeon RX 5500 XT 8GB",
+    "DirectX: Version 12",
+    "Additional Notes: Supports 1080p gameplay (using upscaling, native resolution of 640p)/30fps. Note: Frame rate may drop when the processing load is high. An SSD is required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 6GB",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 8GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 (64bit required)",
+    "Processor: Intel Core i7-8700 / AMD Ryzen 5 5500",
+    "Memory: 16 GB RAM",
+    "Graphics: GeForce RTX 2060 Super 8GB / Radeon RX 6600 8GB",
+    "DirectX: Version 12",
+    "Additional Notes: Supports 1080p gameplay (using upscaling, native resolution of 720p)/60fps. Note: Frame rate may drop when the processing load is high. An SSD is required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER 8GB",
+     "gpuSlug": "geforce-rtx-2060-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 8GB",
+     "gpuSlug": "radeon-rx-6600"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "rocket-league",
+  "name": "Rocket League",
+  "steamAppId": 252950,
+  "sourceUrl": "https://store.steampowered.com/app/252950/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 (64 bit) or Newer (64 bit) Windows OS",
+    "Processor: 2.5 GHz Dual core",
+    "Memory: 4 GB RAM",
+    "Graphics: NVIDIA GeForce 760, AMD Radeon R7 270X, or better",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 20 GB available space"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 760",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 270X",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 (64 bit) or Newer (64 bit) Windows OS",
+    "Processor: 3.0+ GHz Quad core",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060, AMD Radeon RX 470, or better",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 20 GB available space",
+    "Additional Notes: Gamepad or Controller Recommended"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
     }
    ]
   }
@@ -1364,6 +6042,415 @@
   }
  },
  {
+  "slug": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+  "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+  "steamAppId": 1643320,
+  "sourceUrl": "https://store.steampowered.com/app/1643320/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 x64 / Windows 11 x64",
+    "Processor: Intel Core i7-7700K / AMD Ryzen 5 1600X",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750",
+    "Storage: 160 GB available space",
+    "Additional Notes: Graphics Preset: LOW / Resolution: 1080p / Target FPS: 30. 16 GB Dual Channel RAM. SSD required. The listed specifications were evaluated using TSR and comparable technologies."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 8GB",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 x64 / Windows 11 x64",
+    "Processor: Intel Core i7-11700 / AMD Ryzen 7 5800X",
+    "Memory: 32 GB RAM",
+    "Graphics: Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT",
+    "Storage: 160 GB available space",
+    "Additional Notes: Graphics Preset: HIGH / Resolution: 1440p / Target FPS: 60. 32 GB Dual Channel RAM. SSD required. The above specifications were tested with TSR, DLSS, FSR and XeSS."
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070 Ti",
+     "gpuSlug": "geforce-rtx-3070-ti"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 4070",
+     "gpuSlug": "geforce-rtx-4070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "satisfactory",
+  "name": "Satisfactory",
+  "steamAppId": 526870,
+  "sourceUrl": "https://store.steampowered.com/app/526870/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 or later (64-Bit)",
+    "Processor: i5-3570 3.4 GHz 4 Core",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GTX 1650/GTX 1050-ti, or AMD RX 470/RX 570, or equivalent performance & VRAM",
+    "Storage: 20 GB available space",
+    "Additional Notes: Internet connection required for multiplayer."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1650",
+     "gpuSlug": "geforce-gtx-1650"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470",
+     "gpuSlug": "radeon-rx-470"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 or later (64-Bit)",
+    "Processor: Ryzen 5 5600X﻿ or ﻿i5-12400 ﻿or equivalent performance, 6 physical cores minimum",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia RTX 2070﻿ or RX 5700, or equivalent performance & VRAM",
+    "Storage: 20 GB available space",
+    "Additional Notes: Internet connection required for multiplayer."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "schedule-i",
+  "name": "Schedule I",
+  "steamAppId": 3164500,
+  "sourceUrl": "https://store.steampowered.com/app/3164500/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64-bit)",
+    "Processor: 3GHz 4-Core or similar",
+    "Memory: 8 GB RAM",
+    "Graphics: GeForce GTX 1060 6GB or Radeon RX 580",
+    "DirectX: Version 11",
+    "Storage: 8 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64-bit)",
+    "Processor: 3.5GHz 6-Core or similar",
+    "Memory: 16 GB RAM",
+    "Graphics: GeForce RTX 3060 or Radeon RX 6700",
+    "DirectX: Version 11",
+    "Storage: 10 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060",
+     "gpuSlug": "geforce-rtx-3060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700",
+     "gpuSlug": "radeon-rx-6700"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "sid-meiers-civilization-vii",
+  "name": "Sid Meier's Civilization VII",
+  "steamAppId": 1295660,
+  "sourceUrl": "https://store.steampowered.com/app/1295660/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Win 10 64 Bit",
+    "Processor: Intel i5-4690 / Intel i3-10100 / AMD Ryzen 3 1200",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 1050 / AMD RX 460 / Intel Arc A380",
+    "DirectX: Version 12",
+    "Storage: 20 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050",
+     "gpuSlug": "geforce-gtx-1050"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 460",
+     "gpuSlug": "radeon-rx-460"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Win 10 64 Bit",
+    "Processor: Intel Core i5-10400 / AMD Ryzen 5 3600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA RTX 2060 / AMD RX 6600 / Intel Arc A750",
+    "DirectX: Version 12",
+    "Storage: 20 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600",
+     "gpuSlug": "radeon-rx-6600"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "silent-hill-2",
+  "name": "SILENT HILL 2",
+  "steamAppId": 2124490,
+  "sourceUrl": "https://store.steampowered.com/app/2124490/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 x64",
+    "Processor: Intel Core i7-6700K | AMD Ryzen 5 3600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1070 Ti or AMD Radeon™ RX 5700 or Intel® Arc™ A750",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space",
+    "Sound Card: Windows Compatible Audio Device.",
+    "Additional Notes: Playing on minimum requirements should enable to play on Low/Medium quality settings in FullHD (1080p) in stable 30 FPS. SSD is recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070 Ti",
+     "gpuSlug": "geforce-gtx-1070-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 x64",
+    "Processor: Intel Core i7-8700K | AMD Ryzen 5 3600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® 2080RTX or AMD Radeon™ 6800XT",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space",
+    "Sound Card: Windows Compatible Audio Device.",
+    "Additional Notes: Playing on recommended requirements should enable to play on Medium quality settings in 60 FPS or High quality settings in 30 FPS, in FullHD (or 4k using DLSS or similar technology). SSD is recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": []
+  }
+ },
+ {
+  "slug": "silent-hill-f",
+  "name": "SILENT HILL f",
+  "steamAppId": 2947440,
+  "sourceUrl": "https://store.steampowered.com/app/2947440/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 x64",
+    "Processor: Intel Core i5-8400 / AMD Ryzen 5 2600",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® GTX 1070 Ti or AMD Radeon™ RX 5700",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space",
+    "Sound Card: Windows Compatible Audio Device.",
+    "Additional Notes: Playing on minimum requirements should enable to play on Performance quality settings in 30 at 720p. SSD is recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070 Ti",
+     "gpuSlug": "geforce-gtx-1070-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11 x64",
+    "Processor: Intel Core i7-9700 / AMD Ryzen 5 5500",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA® GeForce® RTX 2080 or AMD Radeon™ RX 6800XT",
+    "DirectX: Version 12",
+    "Storage: 50 GB available space",
+    "Sound Card: Windows Compatible Audio Device.",
+    "Additional Notes: Playing on recommended requirements should enable to play on Performance settings in 60 FPS or Quality settings in 30 FPS at FullHD (or 4k using DLSS or similar technology). SSD required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2080",
+     "gpuSlug": "geforce-rtx-2080"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "smite-2",
+  "name": "SMITE 2",
+  "steamAppId": 2437170,
+  "sourceUrl": "https://store.steampowered.com/app/2437170/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel Core i5-9400F / AMD Ryzen 4500U",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GTX 1630 / AMD RX 6400 / Intel Arc A380",
+    "Storage: 30 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1630",
+     "gpuSlug": "geforce-gtx-1630"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6400",
+     "gpuSlug": "radeon-rx-6400"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": null
+ },
+ {
   "slug": "sons-of-the-forest",
   "name": "Sons Of The Forest",
   "steamAppId": 1326470,
@@ -1423,6 +6510,123 @@
   }
  },
  {
+  "slug": "split-fiction",
+  "name": "Split Fiction",
+  "steamAppId": 2001120,
+  "sourceUrl": "https://store.steampowered.com/app/2001120/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64 bit Windows 10/11",
+    "Processor: Intel Core i5-6600K or AMD Ryzen 5 2600X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 970 - 4GB or Radeon RX 470 - 4GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 85 GB available space",
+    "Additional Notes: Resolution: 1920x1080 Native FPS: 30 Graphics Settings Preset: Low"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970 4GB",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470 4GB",
+     "gpuSlug": "radeon-rx-470"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: 64 bit Windows 10/11",
+    "Processor: Intel Core i7-11700k or AMD Ryzen 7 5800X",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3070 - 8GB or AMD Radeon 6700 XT - 12GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 85 GB available space",
+    "Additional Notes: Resolution: 2560x1440 Native FPS: 60 Graphics Settings Preset: High"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070 8GB",
+     "gpuSlug": "geforce-rtx-3070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "star-wars-jedi-survivor",
+  "name": "STAR WARS Jedi: Survivor",
+  "steamAppId": 1774580,
+  "sourceUrl": "https://store.steampowered.com/app/1774580/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: 4 core / 8 threads | Intel Core i7-7700 | Ryzen 5 1400",
+    "Memory: 8 GB RAM",
+    "Graphics: 8GB VRAM | GTX 1070 | Radeon RX 580",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 155 GB available space",
+    "Additional Notes: Internet required for non-optional patching, no online play."
+   ],
+   "ramGB": 8,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070",
+     "gpuSlug": "geforce-gtx-1070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: 4 core / 8 threads | Intel Core i5 11600K | Ryzen 5 5600X",
+    "Memory: 16 GB RAM",
+    "Graphics: 8GB VRAM | RTX2070 | RX 6700 XT",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 155 GB available space",
+    "Additional Notes: Internet required for non-optional patching, no online play."
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    }
+   ]
+  }
+ },
+ {
   "slug": "starfield",
   "name": "Starfield",
   "steamAppId": 1716740,
@@ -1476,6 +6680,369 @@
      "vendor": "NVIDIA",
      "name": "GeForce RTX 2080",
      "gpuSlug": "geforce-rtx-2080"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "stellar-blade",
+  "name": "Stellar Blade",
+  "steamAppId": 3489700,
+  "sourceUrl": "https://store.steampowered.com/app/3489700/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel® Core™ i5-7600k Processor / AMD Ryzen™ 5 1600X Processor",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060 6GB or AMD Radeon RX 580 8GB",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space",
+    "Additional Notes: 1080P. Graphics Quality Preset “Low”. 60FPS Target. HDD Supported, SSD Recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580 8GB",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel® Core™ i5-8400 Processor / AMD Ryzen™ 5 3600X Processor",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060 SUPER or AMD Radeon RX 5700 XT",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space",
+    "Additional Notes: 1440p. Graphics Quality Preset “Medium”. 60FPS Target. SSD Required."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060 SUPER",
+     "gpuSlug": "geforce-rtx-2060-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "subnautica-2",
+  "name": "Subnautica 2",
+  "steamAppId": 1962700,
+  "sourceUrl": "https://store.steampowered.com/app/1962700/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10/11",
+    "Processor: Intel Core i5-8400 / AMD Ryzen 5 2600",
+    "Memory: 12 GB RAM",
+    "Graphics: GeForce GTX 1660 6GB / RX 5500 XT 6GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 6GB",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5500 XT 6GB",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 11",
+    "Processor: Intel Core i7-13700 / AMD Ryzen 7 7700X",
+    "Memory: 16 GB RAM",
+    "Graphics: Geforce RTX 3070 8GB / RX 6700 XT 8GB",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 50 GB available space",
+    "Additional Notes: Requires a 64-bit processor and operating system"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070 8GB",
+     "gpuSlug": "geforce-rtx-3070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT 8GB",
+     "gpuSlug": "radeon-rx-6700-xt"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-elder-scrolls-iv-oblivion-remastered",
+  "name": "The Elder Scrolls IV: Oblivion Remastered",
+  "steamAppId": 2623190,
+  "sourceUrl": "https://store.steampowered.com/app/2623190/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 version 21H1 (10.0.19043)",
+    "Processor: AMD Ryzen 5 2600X, Intel Core i7-6800K",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 5700, NVIDIA GeForce 1070 Ti",
+    "DirectX: Version 12",
+    "Storage: 125 GB available space",
+    "Additional Notes: SSD Required"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1070 Ti",
+     "gpuSlug": "geforce-gtx-1070-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 (with updates)",
+    "Processor: AMD Ryzen 5 3600X, Intel Core i5-10600K",
+    "Memory: 32 GB RAM",
+    "Graphics: AMD Radeon RX 6800XT or NVIDIA RTX 2080",
+    "DirectX: Version 12",
+    "Storage: 125 GB available space",
+    "Additional Notes: SSD Required; Performance scales with better hardware"
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2080",
+     "gpuSlug": "geforce-rtx-2080"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-elder-scrolls-online",
+  "name": "The Elder Scrolls Online",
+  "steamAppId": 306130,
+  "sourceUrl": "https://store.steampowered.com/app/306130/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel® Core™ i5 2300 or AMD FX4350",
+    "Memory: 4 GB RAM",
+    "Graphics: Direct X 11.0 compliant video card with 1GB RAM (NVIDIA® GeForce® 560 or AMD Radeon™ 6870)",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 180 GB available space",
+    "Sound Card: DirectX compatible sound card"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce 560",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 64-bit",
+    "Processor: Intel® Core™ i5 2300 or AMD FX4350",
+    "Memory: 8 GB RAM",
+    "Graphics: Direct X 11.0 compliant video card with 4GB of RAM (NVIDIA® GeForce® GTX 970 or AMD Radeon™ RX 570) or higher",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 180 GB available space",
+    "Sound Card: DirectX compatible sound card"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-finals",
+  "name": "THE FINALS",
+  "steamAppId": 2073850,
+  "sourceUrl": "https://store.steampowered.com/app/2073850/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 or later 64-bit (latest update)",
+    "Processor: Intel Core i5-6600K or AMD Ryzen R5 1600 processor",
+    "Memory: 12 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 580",
+    "DirectX: Version 12"
+   ],
+   "ramGB": 12,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 or later 64-bit (latest update)",
+    "Processor: Intel Core i5-9600K or AMD Ryzen 5 3600 processor",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2070 or AMD Radeon RX 5700 XT",
+    "DirectX: Version 12"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070",
+     "gpuSlug": "geforce-rtx-2070"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-last-of-us-part-i",
+  "name": "The Last of Us Part I",
+  "steamAppId": 1888930,
+  "sourceUrl": "https://store.steampowered.com/app/1888930/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (Version 1909 or Newer)",
+    "Processor: AMD Ryzen 5 1500X, Intel Core i7-4770K",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB)",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD Recommended"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 470 4GB",
+     "gpuSlug": "radeon-rx-470"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6500 XT 4GB",
+     "gpuSlug": "radeon-rx-6500-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970 4GB",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1050 Ti 4GB",
+     "gpuSlug": "geforce-gtx-1050-ti"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (Version 1909 or Newer)",
+    "Processor: AMD Ryzen 5 3600X, Intel Core i7-8700",
+    "Memory: 16 GB RAM",
+    "Graphics: AMD Radeon RX 5700 XT (8 GB), AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 2070 SUPER (8 GB), NVIDIA GeForce RTX 3060 (8 GB)",
+    "Storage: 100 GB available space",
+    "Additional Notes: SSD Recommended"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT 8GB",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6600 XT 8GB",
+     "gpuSlug": "radeon-rx-6600-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 SUPER 8GB",
+     "gpuSlug": "geforce-rtx-2070-super"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 8GB",
+     "gpuSlug": "geforce-rtx-3060-8gb"
     }
    ]
   }
@@ -1612,6 +7179,63 @@
   }
  },
  {
+  "slug": "total-war-warhammer-iii",
+  "name": "Total War: WARHAMMER III",
+  "steamAppId": 1142710,
+  "sourceUrl": "https://store.steampowered.com/app/1142710/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS *: Windows 7 64-bit",
+    "Processor: Intel i3/Ryzen 3 series",
+    "Memory: 6 GB RAM",
+    "Graphics: Nvidia GTX 900/AMD RX 400 series | Intel Iris Xe Graphics",
+    "DirectX: Version 11",
+    "Storage: 120 GB available space",
+    "Additional Notes: This game may be updated over time and have paid for and free. additional content released for it. Please be aware that this may increase the minimum requirements for running the game above the specification stated here. Microsoft no longer supports Windows 10 or older versions."
+   ],
+   "ramGB": 6,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 900",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10 64-bit",
+    "Processor: Intel i5/Ryzen 5 series",
+    "Memory: 8 GB RAM",
+    "Graphics: Nvidia GeForce GTX 1660 Ti/AMD RX 5600-XT/Intel Arc A750",
+    "DirectX: Version 11",
+    "Storage: 120 GB available space",
+    "Additional Notes: 8GB Memory if using integrated GPU. Microsoft no longer supports Windows 10 or older versions."
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660 Ti",
+     "gpuSlug": "geforce-gtx-1660-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5600 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
   "slug": "valheim",
   "name": "Valheim",
   "steamAppId": 892970,
@@ -1666,6 +7290,498 @@
      "vendor": "AMD",
      "name": "Radeon RX 580",
      "gpuSlug": "radeon-rx-580"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "war-thunder",
+  "name": "War Thunder",
+  "steamAppId": 236390,
+  "sourceUrl": "https://store.steampowered.com/app/236390/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Windows 10 (64bit)",
+    "Processor: Dual-Core 2.2 GHz",
+    "Memory: 4 GB RAM",
+    "Graphics: DirectX 11 level video card: AMD Radeon 77XX / NVIDIA GeForce GTX 660. The minimum supported resolution for the game is 720p.",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 70 GB available space",
+    "VR Support: SteamVR. Keyboard or gamepad required"
+   ],
+   "ramGB": 4,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 660",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Windows 10/11 (64bit)",
+    "Processor: Intel Core i5 or Ryzen 5 3600 or better",
+    "Memory: 16 GB RAM",
+    "Graphics: DirectX 11 level video card or higher and drivers: Nvidia GeForce 1060 and higher, Radeon RX 570 and higher",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 95 GB available space"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "warhammer-40-000-darktide",
+  "name": "Warhammer 40,000: Darktide",
+  "steamAppId": 1361210,
+  "sourceUrl": "https://store.steampowered.com/app/1361210/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64 bit) / Windows 11 (64 bit)",
+    "Processor: Intel i5-6600 (3.30GHz) OR AMD Ryzen 2400G (3.6 GHz)",
+    "Memory: 8 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 970 OR AMD Radeon RX 570",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (64 bit) / Windows 11 (64 bit)",
+    "Processor: Intel i7-9700K (3.70GHz) OR AMD Ryzen 5 3600 (4.2GHz)",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 3060 / RTX 2060 OR AMD Radeon RX 5700 XT",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 100 GB available space",
+    "Additional Notes: An SSD storage device is highly recommended"
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060",
+     "gpuSlug": "geforce-rtx-3060"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "warhammer-40-000-dawn-of-war-iv",
+  "name": "Warhammer 40,000: Dawn of War IV",
+  "steamAppId": 2272360,
+  "sourceUrl": "https://store.steampowered.com/app/2272360/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i5-10600K, AMD Ryzen 5 2600X",
+    "Memory: 16 GB RAM",
+    "Graphics: Nvidia GeForce GTX 1660, AMD RadeonRX 5700, (>6GB VRAM)",
+    "Storage: 125 GB available space",
+    "Additional Notes: Storage: 125GB SSD"
+   ],
+   "ramGB": 16,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 11",
+    "Processor: Intel Core i7-12700, AMD Ryzen 5 7600X",
+    "Memory: 32 GB RAM",
+    "Graphics: Nvidia GeForce RTX 3060 Ti, AMD Radeon RX 9060, (>8GB VRAM)",
+    "Storage: 125 GB available space",
+    "Additional Notes: Storage: 125GB NVMe SSD"
+   ],
+   "ramGB": 32,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3060 Ti",
+     "gpuSlug": "geforce-rtx-3060-ti"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 9060",
+     "gpuSlug": null
+    }
+   ]
+  }
+ },
+ {
+  "slug": "warhammer-40-000-space-marine-2",
+  "name": "Warhammer 40,000: Space Marine 2",
+  "steamAppId": 2183900,
+  "sourceUrl": "https://store.steampowered.com/app/2183900/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (1903 min)/11 64-bit",
+    "Processor: AMD Ryzen 5 2600X / Intel Core i5-8600K",
+    "Memory: 8 GB RAM",
+    "Graphics: 6 GB VRAM, AMD Radeon RX 580 / Nvidia GeForce GTX 1060",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space",
+    "Additional Notes: SSD required. 30 FPS in 1920x1080 with \"Low\" preset."
+   ],
+   "ramGB": 8,
+   "vramGB": 6,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 580",
+     "gpuSlug": "radeon-rx-580"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10 (1903 min)/11 64-bit",
+    "Processor: AMD Ryzen 7 5800X / Intel Core i7-12700",
+    "Memory: 16 GB RAM",
+    "Graphics: 8 GB VRAM, AMD Radeon RX 6800 XT / Nvidia GeForce RTX 3070",
+    "DirectX: Version 12",
+    "Storage: 75 GB available space",
+    "Additional Notes: SSD required. 60 FPS in 1920x1080 with the \"Ultra\" preset."
+   ],
+   "ramGB": 16,
+   "vramGB": 8,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6800 XT",
+     "gpuSlug": "radeon-rx-6800-xt"
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 3070",
+     "gpuSlug": "geforce-rtx-3070"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "where-winds-meet",
+  "name": "Where Winds Meet",
+  "steamAppId": 3564740,
+  "sourceUrl": "https://store.steampowered.com/app/3564740/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 64bit",
+    "Processor: Core i7-7700K / Ryzen 5 1600",
+    "Memory: 16 GB RAM",
+    "Graphics: GTX 1060(6GB) / RX 480(8GB)",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 130 GB available space",
+    "Additional Notes: We recommend you install the game on SSD drive for better experience."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060 6GB",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 480 8GB",
+     "gpuSlug": "radeon-rx-480"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows 10/11 64bit",
+    "Processor: Core i7-10700 / Ryzen 7 3700X",
+    "Memory: 32 GB RAM",
+    "Graphics: RTX 2070 SUPER / RX 6700 XT / ARC A750",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 200 GB available space",
+    "Additional Notes: We recommend you install the game on SSD drive for better experience."
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2070 SUPER",
+     "gpuSlug": "geforce-rtx-2070-super"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 6700 XT",
+     "gpuSlug": "radeon-rx-6700-xt"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "world-of-warships",
+  "name": "World of Warships",
+  "steamAppId": 552990,
+  "sourceUrl": "https://store.steampowered.com/app/552990/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 x64",
+    "Processor: Intel® Core™ i3-3210 3,2 GHz AMD Athlon™ X4 970 Quad Core 3,8 GHz",
+    "Memory: 6 GB RAM",
+    "Graphics: 1280x720; Nvidia®Geforce® GT 640 Intel UHD 630 AMD Radeon™ R7 240",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 67.2 GB available space",
+    "Sound Card: DirectX 11",
+    "Additional Notes:"
+   ],
+   "ramGB": 6,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GT 640",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 240",
+     "gpuSlug": null
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS *: Windows 7 x64 / 8.1 / 10 / 11",
+    "Processor: Intel® Core™ i5-10400 2,9 GHz AMD Ryzen 5 3600 3,6 GHz",
+    "Memory: 8 GB RAM",
+    "Graphics: 1920×1080; Intel UHD 630 AMD Radeon™ R7 240 Nvidia®Geforce® GTX 770 AMD Radeon RX 570",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 67.2 GB available space",
+    "Sound Card: DirectX 11",
+    "Additional Notes:"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "AMD",
+     "name": "Radeon R7 240",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 770",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "wuthering-waves",
+  "name": "Wuthering Waves",
+  "steamAppId": 3513350,
+  "sourceUrl": "https://store.steampowered.com/app/3513350/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows10 64-bit",
+    "Processor: Intel Core i5 (9th Gen) / Ryzen 2700",
+    "Memory: 16 GB RAM",
+    "Graphics: NVIDIA GeForce GTX 1060/AMD Radeon RX 570/Intel ARC A380",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 150 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: HDD Supported, SSD Recommended."
+   ],
+   "ramGB": 16,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1060",
+     "gpuSlug": "geforce-gtx-1060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 570",
+     "gpuSlug": "radeon-rx-570"
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A380",
+     "gpuSlug": "arc-a380"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "Requires a 64-bit processor and operating system",
+    "OS: Windows10 64-bit",
+    "Processor: Intel Core i7 (9th Gen) / Ryzen 3700",
+    "Memory: 32 GB RAM",
+    "Graphics: NVIDIA GeForce RTX 2060/AMD Radeon RX 5700XT/intel ARC A750",
+    "DirectX: Version 12",
+    "Network: Broadband Internet connection",
+    "Storage: 150 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: SSD Required."
+   ],
+   "ramGB": 32,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce RTX 2060",
+     "gpuSlug": "geforce-rtx-2060"
+    },
+    {
+     "vendor": "AMD",
+     "name": "Radeon RX 5700 XT",
+     "gpuSlug": null
+    },
+    {
+     "vendor": "Intel",
+     "name": "Arc A750",
+     "gpuSlug": "arc-a750"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "zenless-zone-zero",
+  "name": "Zenless Zone Zero",
+  "steamAppId": 4162040,
+  "sourceUrl": "https://store.steampowered.com/app/4162040/",
+  "fetched": "2026-12-06",
+  "minimum": {
+   "text": [
+    "OS: Win10 64-bit",
+    "Processor: i5 Intel Core (7th Gen)",
+    "Memory: 8 GB RAM",
+    "Graphics: GeForce GTX970",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 75 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: HDD Supported, SSD Recommended"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 970",
+     "gpuSlug": "geforce-gtx-970"
+    }
+   ]
+  },
+  "recommended": {
+   "text": [
+    "OS: Win10 64-bit",
+    "Processor: i7 Intel Core (10th Gen)",
+    "Memory: 8 GB RAM",
+    "Graphics: GeForce GTX1660",
+    "DirectX: Version 11",
+    "Network: Broadband Internet connection",
+    "Storage: 75 GB available space",
+    "Sound Card: Windows Compatible Audio Device",
+    "Additional Notes: HDD Supported, SSD Recommended"
+   ],
+   "ramGB": 8,
+   "vramGB": null,
+   "gpus": [
+    {
+     "vendor": "NVIDIA",
+     "name": "GeForce GTX 1660",
+     "gpuSlug": "geforce-gtx-1660"
     }
    ]
   }

@@ -46,7 +46,7 @@ export default function Page() {
         ]}
       />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">CPU database</span></nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">CPU database</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">CPU database</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         Published specifications for {CPUS.length} processors people actually own or shop for, from the Core i5-2500K to
         current Core Ultra, Ryzen, Apple M-series and Snapdragon X chips. Pick one for its full spec sheet, a Blender

@@ -31,7 +31,7 @@ export default function GameSearch({ games, className = "", placeholder = "Searc
       onSubmit={(e) => { e.preventDefault(); go(); }}
     >
       <label htmlFor={listId + "-in"} className="sr-only">Search games</label>
-      <div className="flex items-center gap-2 rounded-2xl border-2 border-ink bg-surface p-1.5 pl-4 shadow-[4px_4px_0_0_var(--ink)] focus-within:shadow-[4px_4px_0_0_var(--signal)]">
+      <div className="flex items-center gap-2 rounded-2xl border border-line bg-surface p-1.5 pl-4 focus-within:shadow-[4px_4px_0_0_var(--signal)]">
         <svg viewBox="0 0 24 24" className="size-5 shrink-0 text-muted" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
         <input
           id={listId + "-in"}

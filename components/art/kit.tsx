@@ -94,3 +94,34 @@ export function ArtSvg({
     </svg>
   );
 }
+
+/** Point on a circle; angle 0 points up and grows clockwise. */
+export function pt(cx: number, cy: number, r: number, deg: number): [number, number] {
+  const a = (deg * Math.PI) / 180;
+  return [+(cx + r * Math.sin(a)).toFixed(2), +(cy - r * Math.cos(a)).toFixed(2)];
+}
+export function arc(cx: number, cy: number, r: number, a1: number, a2: number) {
+  const [x1, y1] = pt(cx, cy, r, a1);
+  const [x2, y2] = pt(cx, cy, r, a2);
+  return `M${x1} ${y1} A${r} ${r} 0 ${a2 - a1 > 180 ? 1 : 0} 1 ${x2} ${y2}`;
+}
+
+/** Fan with curved blades, used by the GPU. */
+export function Fan({ cx, cy, r }: { cx: number; cy: number; r: number }) {
+  const blades = Array.from({ length: 7 }, (_, i) => i * (360 / 7));
+  return (
+    <g>
+      <circle cx={cx} cy={cy} r={r} fill={C.signalInk} {...ol} />
+      {blades.map((a) => {
+        const [x1, y1] = pt(cx, cy, r * 0.28, a);
+        const [x2, y2] = pt(cx, cy, r * 0.9, a + 18);
+        const [x3, y3] = pt(cx, cy, r * 0.9, a + 44);
+        const [qx, qy] = pt(cx, cy, r * 0.62, a + 6);
+        return <path key={a} d={`M${x1} ${y1} Q${qx} ${qy} ${x2} ${y2} L${x3} ${y3} Q${pt(cx, cy, r * 0.5, a + 40).join(" ")} ${x1} ${y1}Z`} fill={C.muted} stroke={C.signalInk} strokeWidth={1.5} strokeLinejoin="round" />;
+      })}
+      <circle cx={cx} cy={cy} r={r * 0.3} fill={C.signal} {...ol} />
+      <circle cx={cx} cy={cy} r={r * 0.1} fill={C.signalInk} />
+    </g>
+  );
+}
+

@@ -2,76 +2,76 @@
 
 /*
  * Design system: "field bench".
- * Lichen-grey light mode and deep forest-ink dark mode, one marigold signal colour for actions and
+ * Cool-grey light mode and graphite dark mode, one marigold signal colour for actions and
  * highlights. Status colours (ok/warn/bad) are reserved for results, never decoration.
  * Theme: follows the system setting unless the visitor picks one (html[data-theme]).
  */
 :root {
-  --bg: #e7ede8;
-  --surface: #f7f9f6;
-  --surface-2: #d9e2db;
-  --ink: #0b2018;
-  --muted: #4a6256;
-  --line: #bfcdc4;
+  --bg: #e8e9ec;
+  --surface: #f6f6f8;
+  --surface-2: #d9dbe0;
+  --ink: #15161b;
+  --muted: #555862;
+  --line: #c6c9d0;
   --accent: #8a5700;
   --accent-soft: #f4e2b8;
   --on-accent: #fff8e6;
   --signal: #f5a800;
   --signal-ink: #1c1300;
   --ok: #0a7a52;
-  --ok-soft: #d3ebdf;
+  --ok-soft: #d6ebe0;
   --warn: #b04a08;
   --warn-soft: #f8dfcc;
   --bad: #b3261e;
   --bad-soft: #f6d9d5;
-  --grid: rgba(11, 32, 24, 0.07);
-  --shadow: 0 1px 0 rgba(11, 32, 24, 0.04), 0 14px 30px -18px rgba(11, 32, 24, 0.35);
+  --grid: rgba(21, 22, 27, 0.07);
+  --shadow: 0 1px 0 rgba(21, 22, 27, 0.04), 0 14px 30px -18px rgba(21, 22, 27, 0.35);
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #08150f;
-  --surface: #0f1f17;
-  --surface-2: #16291f;
-  --ink: #e8f1ec;
-  --muted: #8ea699;
-  --line: #213a2d;
+  --bg: #111113;
+  --surface: #19191d;
+  --surface-2: #222327;
+  --ink: #ededf0;
+  --muted: #9b9da6;
+  --line: #2e2f35;
   --accent: #ffb81f;
   --accent-soft: #2d2410;
   --on-accent: #1c1300;
   --signal: #ffb81f;
   --signal-ink: #1c1300;
   --ok: #4fcf9b;
-  --ok-soft: #0f2a1f;
+  --ok-soft: #112a20;
   --warn: #ff9a55;
   --warn-soft: #30200f;
   --bad: #ff7d70;
   --bad-soft: #321614;
-  --grid: rgba(232, 241, 236, 0.055);
+  --grid: rgba(237, 237, 240, 0.055);
   --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 34px -20px rgba(0, 0, 0, 0.7);
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #08150f;
-    --surface: #0f1f17;
-    --surface-2: #16291f;
-    --ink: #e8f1ec;
-    --muted: #8ea699;
-    --line: #213a2d;
+    --bg: #111113;
+    --surface: #19191d;
+    --surface-2: #222327;
+    --ink: #ededf0;
+    --muted: #9b9da6;
+    --line: #2e2f35;
     --accent: #ffb81f;
     --accent-soft: #2d2410;
     --on-accent: #1c1300;
     --signal: #ffb81f;
     --signal-ink: #1c1300;
     --ok: #4fcf9b;
-    --ok-soft: #0f2a1f;
+    --ok-soft: #112a20;
     --warn: #ff9a55;
     --warn-soft: #30200f;
     --bad: #ff7d70;
     --bad-soft: #321614;
-    --grid: rgba(232, 241, 236, 0.055);
+    --grid: rgba(237, 237, 240, 0.055);
     --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 34px -20px rgba(0, 0, 0, 0.7);
     color-scheme: dark;
   }
@@ -112,7 +112,8 @@ body {
 }
 /* Headlines use Archivo at its wide setting: it reads like the stencilled type on lab gear. */
 h1, h2, h3, .font-display { font-family: var(--font-display); font-stretch: 112%; letter-spacing: -0.02em; text-wrap: balance; }
-h1, .font-display-xl { font-stretch: 125%; font-weight: 800; }
+h1, .font-display-xl { font-stretch: 125%; font-weight: 800 !important; }
+h2, h3 { font-weight: 750; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 ::selection { background: var(--signal); color: var(--signal-ink); }
 

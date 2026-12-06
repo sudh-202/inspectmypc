@@ -71,7 +71,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/gpu/" className="hover:text-ink">GPU database</Link><span className="mx-2">/</span>
         <span className="text-ink">{g.name}</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{g.fullName} specs</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{g.fullName} specs</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         The {g.fullName}{g.launch ? ` launched in ${launchYear(g)}` : ""}{g.architecture ? ` on ${g.vendor}'s ${g.architecture} architecture` : ""}
         {g.memoryGB ? ` with ${g.memoryGB} GB of ${g.memoryType ?? "video memory"}` : ""}

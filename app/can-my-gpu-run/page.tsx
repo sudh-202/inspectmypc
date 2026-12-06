@@ -1,6 +1,7 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { DetectedGpuLink } from "@/components/tools/GpuCompare";
+import GameArt from "@/components/GameArt";
 import { GAMES, gpuBySlug } from "@/lib/gpuData";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
@@ -13,19 +14,22 @@ export default function Page() {
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Can my GPU run it?", path: PATH }])]} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">Can my GPU run it?</span></nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Can my GPU run it?</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Can my GPU run it?</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         Pick a game to compare your graphics card with the publisher&apos;s official minimum and recommended
         requirements. Your GPU is detected in the browser; requirements come from each game&apos;s Steam store page.
       </p>
       <div className="mt-6 max-w-3xl"><DetectedGpuLink /></div>
-      <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {GAMES.map((g) => {
           const min = g.minimum.gpus.map((x) => gpuBySlug(x.gpuSlug)?.name ?? x.name).join(" / ");
           return (
-            <Link key={g.slug} href={`/can-my-gpu-run/${g.slug}/`} className="group rounded-xl border border-line bg-surface p-4 hover:border-accent">
-              <span className="block font-medium group-hover:text-accent">Can I run {g.name}?</span>
-              <span className="mt-1 block text-sm text-muted">Minimum GPU: {min}</span>
+            <Link key={g.slug} href={`/can-my-gpu-run/${g.slug}/`} className="group block overflow-hidden rounded-2xl border border-line bg-surface transition-transform hover:-translate-y-0.5">
+              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} />
+              <span className="block p-4">
+                <span className="block font-display font-extrabold group-hover:underline">Can I run {g.name}?</span>
+                <span className="mt-1 block text-sm text-muted">Minimum GPU: {min}</span>
+              </span>
             </Link>
           );
         })}

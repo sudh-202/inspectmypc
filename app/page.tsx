@@ -8,9 +8,8 @@ import { getPublishedPosts } from "@/lib/blog";
 import LiveTrace from "@/components/LiveTrace";
 import GameSearch from "@/components/GameSearch";
 import Pip from "@/components/art/Pip";
-import BenchScene from "@/components/art/BenchScene";
-import SpotArt from "@/components/art/SpotArt";
-import GameCover from "@/components/art/GameCover";
+import SpotArt, { type SpotName } from "@/components/art/SpotArt";
+import GameArt from "@/components/GameArt";
 import { GAMES } from "@/lib/gpuData";
 import { CPUS } from "@/lib/cpuData";
 import { GPUS } from "@/lib/gpuData";
@@ -58,7 +57,6 @@ export default function Home() {
   const POPULAR = ["Cyberpunk 2077", "Counter-Strike 2", "Baldur's Gate 3", "Elden Ring", "Fortnite", "Apex Legends", "Helldivers 2", "Forza Horizon 5", "Red Dead Redemption 2", "Grand Theft Auto V", "Valorant", "Palworld"];
   const picked = POPULAR.map((n) => GAMES.find((g) => g.name.toLowerCase().includes(n.toLowerCase()))).filter(Boolean) as typeof GAMES;
   const wall = [...picked, ...GAMES.filter((g) => !picked.includes(g))].slice(0, 12);
-  const benchTools = TOOLS.filter((t) => t.category === "benchmark").slice(0, 7);
   return (
     <>
       <JsonLd
@@ -68,44 +66,41 @@ export default function Home() {
         ]}
       />
 
-      {/* Hero: headline and game search on the left, the bench on the right. */}
-      <section className="bench-grid relative overflow-hidden border-b border-line">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pb-24 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-4 lg:pb-28">
+      {/* Hero: headline and game search on the left, one calm illustration on the right. */}
+      <section className="border-b border-line">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:py-20">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium">
               <span className="size-2 rounded-full bg-ok" />
               {TOOLS.length} free tools, all running in your browser
             </p>
-            <h1 className="mt-5 text-[2.7rem] leading-[0.98] sm:text-[4rem] lg:text-[4.6rem]">
+            <h1 className="mt-5 text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-[4.25rem]">
               Put your PC on the&nbsp;bench.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-              See what your computer is made of, run real benchmarks and stress tests, check your screen for dead pixels and
-              yellow tint, and find out which games it can run. Nothing to install. Nothing uploaded.
+              See what your computer is made of, run benchmarks and stress tests, check your screen for dead pixels, and
+              find out which games it can run. Nothing to install. Nothing uploaded.
             </p>
             <GameSearch games={gameOptions} className="mt-7 max-w-xl" />
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link href="/check-my-pc/" className="btn-signal inline-flex items-center rounded-xl px-5 py-3 text-base font-bold">Scan this PC</Link>
-              <Link href="/benchmarks/" className="inline-flex items-center rounded-xl border-2 border-ink px-5 py-3 text-base font-bold hover:bg-ink hover:text-bg">Run a benchmark</Link>
+              <Link href="/benchmarks/" className="inline-flex items-center rounded-xl border border-line bg-surface px-5 py-3 text-base font-semibold hover:border-ink">Run a benchmark</Link>
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-[600px] lg:max-w-none">
-            <BenchScene className="h-auto w-full" />
+          <div className="relative mx-auto grid aspect-[5/4] w-full max-w-md place-items-center rounded-[2rem] border border-line bg-surface-2 lg:max-w-none">
+            <SpotArt name="dial" className="w-[78%]" />
+            <Pip mood="happy" className="absolute -bottom-5 -right-2 w-28 sm:w-32" />
           </div>
         </div>
-        <div className="ruler absolute inset-x-0 bottom-0" />
       </section>
 
-      {/* Live readout of this device, overlapping the hero edge. */}
-      <section id="scan" className="relative z-10 mx-auto -mt-16 max-w-7xl scroll-mt-24 px-4 sm:px-6">
-        <div className="rounded-3xl border-2 border-ink bg-surface p-4 shadow-[8px_8px_0_0_var(--ink)] sm:p-6">
+      {/* Live readout of this device. */}
+      <section id="scan" className="mx-auto max-w-7xl scroll-mt-24 px-4 pt-10 sm:px-6">
+        <div className="rounded-3xl border border-line bg-surface p-4 sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-3">
-              <Pip mood="happy" className="size-12" />
-              <div>
-                <p className="font-display text-lg font-extrabold leading-tight">This device, read just now</p>
-                <p className="text-sm text-muted">What your browser reports about this machine. It never leaves this tab.</p>
-              </div>
+            <div>
+              <p className="font-display text-lg font-bold leading-tight">This device, read just now</p>
+              <p className="text-sm text-muted">What your browser reports about this machine. It never leaves this tab.</p>
             </div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-ok-soft px-3 py-1 text-xs font-semibold text-ok"><span className="size-1.5 animate-pulse rounded-full bg-ok" />live</span>
           </div>
@@ -114,9 +109,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Facts strip. */}
-      <section aria-label="What's inside" className="mt-14 border-y-2 border-ink bg-ink text-bg">
-        <ul className="mx-auto flex max-w-7xl flex-wrap justify-between gap-x-8 gap-y-3 px-4 py-4 font-mono text-sm sm:px-6">
+      {/* Numbers. */}
+      <section aria-label="What's inside" className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
+        <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-4 lg:grid-cols-7">
           {[
             [String(TOOLS.length), "tools"],
             [String(CPUS.length), "CPUs"],
@@ -126,73 +121,57 @@ export default function Home() {
             [String(allPosts.length), "guides"],
             ["0", "bytes uploaded"],
           ].map(([n, l]) => (
-            <li key={l}><span className="font-bold text-signal">{n}</span> {l}</li>
+            <li key={l} className="bg-surface px-4 py-4">
+              <p className="font-display text-2xl font-extrabold">{n}</p>
+              <p className="text-sm text-muted">{l}</p>
+            </li>
           ))}
         </ul>
       </section>
 
-      {/* Bento: what do you want to know. Tiles differ in size and colour on purpose. */}
-      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
-        <h2 className="max-w-2xl text-3xl sm:text-5xl">What do you want to find out?</h2>
-        <div className="mt-8 grid auto-rows-[minmax(11rem,auto)] gap-4 md:grid-cols-6">
-          <Link href="/benchmarks/" className="group relative overflow-hidden rounded-3xl bg-signal p-6 text-signal-ink md:col-span-3 md:row-span-2">
-            <h3 className="text-3xl font-extrabold sm:text-4xl">How fast is it, really?</h3>
-            <p className="mt-2 max-w-sm text-base/relaxed opacity-90">CPU, GPU, RAM and disk benchmarks plus stress tests that show throttling. Real workloads, honest caveats.</p>
-            <ul className="mt-5 flex max-w-md flex-wrap gap-2">
-              {benchTools.map((t) => (
-                <li key={t.path} className="rounded-full border-2 border-signal-ink/80 px-3 py-1 text-sm font-semibold">{t.name}</li>
-              ))}
-            </ul>
-            <SpotArt name="dial" className="pointer-events-none absolute -bottom-6 -right-6 w-64 transition-transform duration-300 group-hover:-rotate-3 sm:w-80" />
-          </Link>
-          <Link href="/screen-test/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface p-6 md:col-span-3">
-            <h3 className="text-2xl font-extrabold">Is my screen OK?</h3>
-            <p className="mt-1 max-w-[16rem] text-sm text-muted">Dead pixels, yellow tint, backlight bleed, ghosting, banding and burn-in.</p>
-            <SpotArt name="pixels" className="pointer-events-none absolute -bottom-3 -right-3 w-48 transition-transform duration-300 group-hover:scale-105" />
-          </Link>
-          <Link href="/compare/" className="group relative overflow-hidden rounded-3xl bg-ink p-6 text-bg md:col-span-2">
-            <h3 className="text-2xl font-extrabold">Which chip wins?</h3>
-            <p className="mt-1 max-w-[12rem] text-sm opacity-75">{CPUS.length} CPUs and {GPUS.length} GPUs, side by side.</p>
-            <SpotArt name="versus" className="pointer-events-none absolute -bottom-2 -right-4 w-40" />
-          </Link>
-          <Link href="/consoles/" className="group relative overflow-hidden rounded-3xl bg-ok-soft p-6 text-ink md:col-span-1">
-            <h3 className="text-xl font-extrabold">Console vs PC</h3>
-            <p className="mt-1 text-sm text-muted">PS5, Xbox, Switch 2 and more.</p>
-            <SpotArt name="console" className="pointer-events-none absolute -bottom-2 -right-2 w-28" />
-          </Link>
-          <Link href="/fps-calculator/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface-2 p-6 md:col-span-2">
-            <h3 className="text-2xl font-extrabold">FPS calculator</h3>
-            <p className="mt-1 max-w-[13rem] text-sm text-muted">Frame times, 1% lows and what a new resolution does to your frame rate.</p>
-            <SpotArt name="calculator" className="pointer-events-none absolute -bottom-2 -right-2 w-40" />
-          </Link>
-          <Link href="/upgrade-advisor/" className="group relative overflow-hidden rounded-3xl border-2 border-ink bg-surface p-6 md:col-span-2">
-            <h3 className="text-2xl font-extrabold">What should I upgrade?</h3>
-            <p className="mt-1 max-w-[14rem] text-sm text-muted">Tell it your goal and it ranks storage, RAM, graphics and CPU.</p>
-            <SpotArt name="chip" className="pointer-events-none absolute -bottom-2 -right-2 w-36" />
-          </Link>
-          <Link href="/can-my-gpu-run/" className="group relative overflow-hidden rounded-3xl bg-warn-soft p-6 text-ink md:col-span-2">
-            <h3 className="text-2xl font-extrabold">Can it run this game?</h3>
-            <p className="mt-1 max-w-[14rem] text-sm text-muted">Your graphics card against official requirements.</p>
-            <SpotArt name="gpu" className="pointer-events-none absolute -bottom-2 -right-2 w-36" />
-          </Link>
-        </div>
+      {/* What do you want to know: six equal cards that reflow from 1 to 2 to 3 columns. */}
+      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+        <h2 className="text-3xl sm:text-4xl">What do you want to find out?</h2>
+        <p className="mt-3 max-w-xl text-muted">Pick a question. Each one opens a tool that answers it in your browser.</p>
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { href: "/benchmarks/", art: "dial", title: "How fast is it, really?", text: "CPU, GPU, RAM and disk benchmarks, plus stress tests that show throttling." },
+            { href: "/screen-test/", art: "pixels", title: "Is my screen OK?", text: "Dead pixels, yellow tint, backlight bleed, ghosting, banding and burn-in." },
+            { href: "/compare/", art: "versus", title: "Which chip wins?", text: `${CPUS.length} CPUs and ${GPUS.length} GPUs side by side, plus ${CONSOLES.length} consoles.` },
+            { href: "/fps-calculator/", art: "calculator", title: "What FPS will I get?", text: "Frame times, 1% lows and what a new resolution does to your frame rate." },
+            { href: "/upgrade-advisor/", art: "chip", title: "What should I upgrade?", text: "Tell it your goal and it ranks storage, RAM, graphics and CPU." },
+            { href: "/can-my-gpu-run/", art: "gpu", title: "Can it run this game?", text: "Your graphics card against each game's official requirements." },
+          ].map((c) => (
+            <li key={c.href}>
+              <Link href={c.href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface transition hover:-translate-y-0.5 hover:border-ink">
+                <div className="grid h-44 place-items-center bg-surface-2 px-6">
+                  <SpotArt name={c.art as SpotName} className="h-36 w-auto max-w-full" />
+                </div>
+                <div className="p-5">
+                  <h3 className="text-xl font-bold group-hover:text-accent">{c.title}</h3>
+                  <p className="mt-1.5 text-[0.95rem] leading-relaxed text-muted">{c.text}</p>
+                </div>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* Game wall. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="text-3xl sm:text-5xl">Can your PC run it?</h2>
+            <h2 className="text-3xl sm:text-4xl">Can your PC run it?</h2>
             <p className="mt-3 max-w-xl text-muted">Pick a game to see its official minimum and recommended requirements next to your graphics card. Requirements come from each game&apos;s own store page.</p>
           </div>
-          <Link href="/can-my-gpu-run/" className="rounded-xl border-2 border-ink px-4 py-2 text-sm font-bold hover:bg-ink hover:text-bg">All {GAMES.length} games</Link>
+          <Link href="/can-my-gpu-run/" className="rounded-xl border border-line px-4 py-2 text-sm font-bold hover:border-ink">All {GAMES.length} games</Link>
         </div>
         <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
           {wall.map((g) => (
             <li key={g.slug}>
               <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
-                <div className="overflow-hidden rounded-2xl border-2 border-ink shadow-[4px_4px_0_0_var(--ink)] transition-transform group-hover:-translate-y-0.5">
-                  <GameCover seed={g.slug} title={g.name} className="block h-auto w-full" />
+                <div className="overflow-hidden rounded-2xl border border-line transition-transform group-hover:-translate-y-0.5">
+                  <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} />
                 </div>
                 <p className="mt-2.5 font-semibold leading-snug group-hover:text-accent">{g.name} system requirements</p>
               </Link>
@@ -203,7 +182,7 @@ export default function Home() {
 
       {/* Report. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
-        <h2 className="text-3xl sm:text-5xl">Your report, in plain English</h2>
+        <h2 className="text-3xl sm:text-4xl">Your report, in plain English</h2>
         <p className="mt-3 max-w-xl text-muted">Copy it, share a link, save it as an image, or print it. Scores explain how they are worked out.</p>
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
           <FullReport />
@@ -213,12 +192,12 @@ export default function Home() {
 
       {/* Parts list: every tool. */}
       <section id="tools" className="mx-auto max-w-7xl scroll-mt-20 px-4 pt-20 sm:px-6">
-        <h2 className="text-3xl sm:text-5xl">Every tool, on one shelf</h2>
+        <h2 className="text-3xl sm:text-4xl">Every tool, on one shelf</h2>
         <p className="mt-3 max-w-2xl text-muted">All of them work in the browser. A few ask for camera, microphone or full-screen permission first.</p>
-        <div className="mt-8 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {cats.map((c) => (
             <div key={c}>
-              <h3 className="mb-1 border-b-2 border-ink pb-2 text-base font-extrabold">{CATEGORY_LABELS[c]}</h3>
+              <h3 className="mb-1 border-b border-line pb-2 text-base font-extrabold">{CATEGORY_LABELS[c]}</h3>
               <ul>
                 {TOOLS.filter((t) => t.category === c).map((t) => (
                   <li key={t.path} className="border-b border-line">
@@ -234,7 +213,7 @@ export default function Home() {
             </div>
           ))}
           <div>
-            <h3 className="mb-1 border-b-2 border-ink pb-2 text-base font-extrabold">Hardware data</h3>
+            <h3 className="mb-1 border-b border-line pb-2 text-base font-extrabold">Hardware data</h3>
             <ul>
               {[
                 ["/compare/", "Compare CPUs & GPUs", "scale"],
@@ -261,17 +240,17 @@ export default function Home() {
       {featured.length > 0 && (
         <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 className="text-3xl sm:text-5xl">Guides worth reading</h2>
-            <Link href="/blog/" className="rounded-xl border-2 border-ink px-4 py-2 text-sm font-bold hover:bg-ink hover:text-bg">All {allPosts.length} guides</Link>
+            <h2 className="text-3xl sm:text-4xl">Guides worth reading</h2>
+            <Link href="/blog/" className="rounded-xl border border-line px-4 py-2 text-sm font-bold hover:border-ink">All {allPosts.length} guides</Link>
           </div>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
             {featured.map((p, i) => (
-              <Link key={p.slug} href={`/blog/${p.slug}/`} className={`group block ${i === 0 ? "md:col-span-3 md:grid md:grid-cols-[1.2fr_1fr] md:gap-6" : ""}`}>
+              <Link key={p.slug} href={`/blog/${p.slug}/`} className={`group block ${i === 0 ? "md:col-span-2 md:grid md:grid-cols-[1.2fr_1fr] md:items-center md:gap-8" : ""}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full rounded-2xl border-2 border-ink object-cover" />
+                <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full rounded-2xl border border-line object-cover" />
                 <div className={i === 0 ? "py-2 md:self-center" : "pt-3"}>
                   <p className="text-sm font-semibold text-accent">{p.category}</p>
-                  <h3 className={`mt-1 font-extrabold group-hover:underline ${i === 0 ? "text-3xl" : "text-xl"}`}>{p.title}</h3>
+                  <h3 className={`mt-1 font-extrabold group-hover:underline ${i === 0 ? "text-2xl lg:text-3xl" : "text-xl"}`}>{p.title}</h3>
                   <p className="mt-2 text-muted">{p.description}</p>
                 </div>
               </Link>

@@ -37,7 +37,7 @@ export default function Page() {
         <span className="mx-2">/</span>
         <span className="text-ink">Benchmarks</span>
       </nav>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Benchmarks and stress tests</h1>
+      <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Benchmarks and stress tests</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted">
         Seven tests that run real work on your processor, graphics card, memory and drive from inside the browser.
         Nothing to install, nothing uploaded, and every page says plainly what a browser can and can&apos;t measure.

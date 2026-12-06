@@ -16,11 +16,11 @@ fs.mkdirSync(out, { recursive: true });
 const force = process.argv.includes("--force");
 
 const THEMES = {
-  "How-to": { bg: "#f4f6f8", ink: "#0f1720", muted: "#566170", accent: "#2046f5", line: "#d9dee5" },
-  Gaming: { bg: "#0e1319", ink: "#e7ecf2", muted: "#96a2b0", accent: "#7f9cff", line: "#28313c" },
-  Consoles: { bg: "#101827", ink: "#eef2f8", muted: "#9aa7b8", accent: "#4fcf9b", line: "#263247" },
-  Troubleshooting: { bg: "#fbf6ec", ink: "#1a1408", muted: "#6b5d43", accent: "#b45f06", line: "#e6dcc6" },
-  "Hardware explained": { bg: "#eef1ff", ink: "#0f1535", muted: "#525b85", accent: "#2046f5", line: "#cfd6f5" },
+  "How-to": { bg: "#e8e9ec", ink: "#15161b", muted: "#555862", accent: "#f5a800", line: "#c6c9d0" },
+  Gaming: { bg: "#111113", ink: "#ededf0", muted: "#9b9da6", accent: "#ffb81f", line: "#2e2f35" },
+  Consoles: { bg: "#19191d", ink: "#ededf0", muted: "#9b9da6", accent: "#4fcf9b", line: "#2e2f35" },
+  Troubleshooting: { bg: "#e8e9ec", ink: "#15161b", muted: "#555862", accent: "#b04a08", line: "#c6c9d0" },
+  "Hardware explained": { bg: "#d9dbe0", ink: "#15161b", muted: "#555862", accent: "#0a7a52", line: "#b3c3b9" },
 };
 
 function hash(s) {

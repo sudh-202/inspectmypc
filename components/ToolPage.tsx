@@ -49,7 +49,7 @@ export default function ToolPage(props: {
             <span className="text-ink">{t.name}</span>
           </nav>
           <div className="flex items-start gap-4 sm:gap-5">
-            <span className="mt-1 hidden size-14 shrink-0 place-items-center rounded-2xl border-2 border-ink bg-signal text-signal-ink shadow-[4px_4px_0_0_var(--ink)] sm:grid">
+            <span className="mt-1 hidden size-14 shrink-0 place-items-center rounded-2xl border border-line bg-signal text-signal-ink sm:grid">
               <Icon name={t.icon} className="size-7" />
             </span>
             <div className="min-w-0">

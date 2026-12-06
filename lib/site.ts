@@ -31,6 +31,7 @@ export const TOOLS: ToolInfo[] = [
   { path: "/storage-speed-test/", name: "Disk Speed Test", blurb: "Sequential and random read/write through the browser's file system.", category: "benchmark", icon: "hard-drive" },
   { path: "/cpu-stress-test/", name: "CPU Stress Test", blurb: "Load every core and watch for throttling over time.", category: "benchmark", icon: "flame" },
   { path: "/gpu-stress-test/", name: "GPU Stress Test", blurb: "Sustained GPU load with a live frame-rate stability graph.", category: "benchmark", icon: "thermometer" },
+  { path: "/fps-calculator/", name: "FPS Calculator", blurb: "Frame budgets, resolution scaling, upscaler render sizes and 1% lows from your own numbers.", category: "benchmark", icon: "calculator" },
   { path: "/gpu-detector/", name: "GPU Detector", blurb: "Graphics card name, vendor and WebGL support.", category: "hardware", icon: "cpu" },
   { path: "/webgpu-check/", name: "WebGPU Check", blurb: "Is WebGPU on, which adapter and which limits.", category: "hardware", icon: "boxes" },
   { path: "/webgl-report/", name: "WebGL Report", blurb: "WebGL 1 and 2 limits, extensions and renderer details.", category: "hardware", icon: "shapes" },

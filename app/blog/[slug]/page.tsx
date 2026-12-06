@@ -77,7 +77,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </p>
           <figure className="mt-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-2xl border-2 border-ink object-cover" />
+            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-2xl border border-line object-cover" />
           </figure>
           {p.toc.length >= 3 && (
             <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-line bg-surface p-4 sm:p-5 lg:hidden">
