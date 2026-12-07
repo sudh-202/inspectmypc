@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ToolPage from "@/components/ToolPage";
-import { QuickScan, ScoreCard, FullReport } from "@/components/tools/DeviceReport";
+import LiveBento from "@/components/LiveBento";
+import ReportShowcase from "@/components/ReportShowcase";
 import { pageMeta } from "@/lib/seo";
 
 const PATH = "/check-my-pc/";
@@ -71,12 +72,9 @@ export default function Page() {
         </>
       }
     >
-      <div className="space-y-6">
-        <QuickScan />
-        <div className="grid gap-6 lg:grid-cols-2">
-          <ScoreCard />
-          <FullReport />
-        </div>
+      <div className="space-y-5">
+        <LiveBento />
+        <ReportShowcase />
       </div>
     </ToolPage>
   );

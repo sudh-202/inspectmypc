@@ -155,3 +155,32 @@ export default function ReportShowcase() {
     </div>
   );
 }
+
+/** Spec-sheet version: every section as its own tile card, for the specs page. */
+export function SpecBoard() {
+  const d = useDevice();
+  if (!d) return <div className="h-[34rem] animate-pulse rounded-3xl border border-line bg-surface" aria-hidden="true" />;
+  return (
+    <div className="space-y-5">
+      <div className="rounded-3xl border border-line bg-surface p-5 sm:p-6"><ReportActions d={d} /></div>
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-2">
+        {TABS.map((t) => (
+          <section key={t.id} className="rounded-3xl border border-line bg-surface p-5 sm:p-6">
+            <h3 className="flex items-center gap-2.5 font-display text-lg font-bold">
+              <span className="grid size-9 place-items-center rounded-xl bg-signal text-signal-ink"><Icon name={t.icon} className="size-4" /></span>
+              {t.id}
+            </h3>
+            <dl className="mt-4 grid grid-cols-2 gap-2.5">
+              {facts(t.id, d).map(([label, value, wide]) => (
+                <div key={label} className={`min-w-0 rounded-2xl bg-surface-2 p-3.5 ${wide ? "col-span-2" : ""}`}>
+                  <dt className="text-xs font-medium text-muted">{label}</dt>
+                  <dd className="mt-1 break-words font-semibold leading-snug">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))}
+      </div>
+    </div>
+  );
+}

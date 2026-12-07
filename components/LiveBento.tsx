@@ -20,7 +20,7 @@ function Label({ icon, children }: { icon: string; children: ReactNode }) {
 }
 
 /** Live readout of this device as a glassy bento grid, with the site's numbers underneath. */
-export default function LiveBento({ stats }: { stats: [string, string][] }) {
+export default function LiveBento({ stats }: { stats?: [string, string][] }) {
   const d = useDevice();
   const dash = "…";
   return (
@@ -63,7 +63,7 @@ export default function LiveBento({ stats }: { stats: [string, string][] }) {
           <p className="mt-2 font-display text-xl font-extrabold leading-tight sm:text-2xl">{d ? `${d.screen.physicalWidth}×${d.screen.physicalHeight}` : dash}</p>
           <p className="text-xs text-muted">{d ? `${d.screen.dpr}x scaling` : ""}</p>
         </Tile>
-        <Tile className="col-span-2 lg:col-span-6">
+        {stats && <Tile className="col-span-2 lg:col-span-6">
           <ul className="grid grid-cols-3 gap-y-4 sm:grid-cols-6">
             {stats.map(([n, l]) => (
               <li key={l} className="px-2 text-center">
@@ -72,7 +72,7 @@ export default function LiveBento({ stats }: { stats: [string, string][] }) {
               </li>
             ))}
           </ul>
-        </Tile>
+        </Tile>}
       </div>
     </div>
   );

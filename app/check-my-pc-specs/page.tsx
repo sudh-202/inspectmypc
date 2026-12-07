@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ToolPage from "@/components/ToolPage";
-import { SpecSheet } from "@/components/tools/DeviceReport";
+import { SpecBoard } from "@/components/ReportShowcase";
 import { pageMeta } from "@/lib/seo";
 
 const PATH = "/check-my-pc-specs/";
@@ -75,7 +75,7 @@ export default function Page() {
         </>
       }
     >
-      <SpecSheet />
+      <SpecBoard />
     </ToolPage>
   );
 }
