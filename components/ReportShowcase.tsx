@@ -6,6 +6,8 @@ import { useDevice, computeScores, scoreLabel, type DeviceInfo } from "@/lib/use
 import { formatBytes } from "@/lib/detect";
 import { osLabel, ramLabel, gpuLabel, archLabel } from "@/components/tools/DeviceReport";
 import { ReportActions } from "@/components/tools/ShareReport";
+import { IconValue } from "@/components/DeviceIcon";
+import { osIcon, browserIcon, chipIcon, archIcon, gpuIcon, flagFor } from "@/lib/deviceIcons";
 import Icon from "@/components/Icon";
 
 const TABS = [
@@ -25,9 +27,10 @@ function facts(tab: Tab, d: DeviceInfo): Fact[] {
   switch (tab) {
     case "System":
       return [
-        ["Device", v(d.ua.deviceType)], ["Operating system", osLabel(d)], ["Architecture", archLabel(d)],
-        ["Browser", `${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}`], ["Engine", v(d.ua.engine)], ["Language", v(d.languages[0])],
-        ["Time zone", v(d.timezone)], ["Cookies", d.cookies ? "Enabled" : "Disabled"],
+        ["Device", v(d.ua.deviceType)], ["Operating system", <IconValue stack key="os" icons={[osIcon(d)]}>{osLabel(d)}</IconValue>],
+        ["Architecture", <IconValue stack key="arch" icons={[chipIcon(d), archIcon(archLabel(d))]}>{v(archLabel(d))}</IconValue>],
+        ["Browser", <IconValue stack key="br" icons={[browserIcon(d.ua.browser)]}>{`${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}`}</IconValue>], ["Engine", v(d.ua.engine)], ["Language", v(d.languages[0])],
+        ["Time zone", <IconValue stack key="tz" icons={[flagFor(d.timezone)]}>{v(d.timezone)}</IconValue>], ["Cookies", d.cookies ? "Enabled" : "Disabled"],
       ];
     case "Display":
       return [
@@ -36,7 +39,7 @@ function facts(tab: Tab, d: DeviceInfo): Fact[] {
       ];
     case "Hardware":
       return [
-        ["CPU threads", v(d.cores)], ["Memory", ramLabel(d.memory, d.ua)], ["Graphics", gpuLabel(d), true],
+        ["CPU threads", v(d.cores)], ["Memory", ramLabel(d.memory, d.ua)], ["Graphics", <IconValue stack key="gpu" icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue>, true],
         ["Backend", v(d.gpu.backend)], ["WebGL", `${d.gpu.webgl2 ? "WebGL 2" : d.gpu.webgl1 ? "WebGL 1" : "None"}`],
         ...(d.gpuMatch ? ([["Database", <Link key="g" className="text-accent underline" href={`/gpu/${d.gpuMatch.gpu.slug}/`}>{d.gpuMatch.gpu.name} specs</Link>, true]] as Fact[]) : []),
       ];

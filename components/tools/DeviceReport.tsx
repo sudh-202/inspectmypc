@@ -6,6 +6,8 @@ import { useDevice, computeScores, scoreTone, scoreLabel, type DeviceInfo } from
 import { formatBytes, formatDuration } from "@/lib/detect";
 import { Panel, Stat, Row, Badge, Button, Meter, Note } from "@/components/ui";
 import { ReportActions } from "./ShareReport";
+import { IconValue } from "@/components/DeviceIcon";
+import { osIcon, browserIcon, chipIcon, archIcon, gpuIcon, flagFor } from "@/lib/deviceIcons";
 
 export function osLabel(d: DeviceInfo) {
   return [d.ua.os, d.ua.osVersion].filter(Boolean).join(" ");
@@ -86,9 +88,9 @@ export function QuickScan() {
   if (!d) return <Loading />;
   return (
     <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
-      <Stat label="Operating system" value={osLabel(d)} />
-      <Stat label="Browser" value={`${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}`} sub={d.ua.engine + " engine"} />
-      <Stat label="Graphics" value={gpuLabel(d)} />
+      <Stat label="Operating system" value={<IconValue stack icons={[osIcon(d)]}>{osLabel(d)}</IconValue>} />
+      <Stat label="Browser" value={<IconValue stack icons={[browserIcon(d.ua.browser)]}>{`${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}`}</IconValue>} sub={d.ua.engine + " engine"} />
+      <Stat label="Graphics" value={<IconValue stack icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue>} />
       <Stat label="CPU threads" value={d.cores ?? "—"} sub="Logical processors" />
       <Stat label="Memory (RAM)" value={ramLabel(d.memory, d.ua)} sub="As reported by the browser" />
       <Stat label="Screen" value={`${d.screen.physicalWidth}×${d.screen.physicalHeight}`} sub={`${d.screen.dpr}x scaling`} />
@@ -104,13 +106,13 @@ function renderSection(tab: (typeof TABS)[number], d: DeviceInfo) {
         {tab === "System" && (
           <>
             <Row label="Device type" value={d.ua.deviceType} mono={false} />
-            <Row label="Operating system" value={osLabel(d)} mono={false} />
-            <Row label="Architecture" value={archLabel(d)} />
+            <Row label="Operating system" value={<IconValue icons={[osIcon(d)]}>{osLabel(d)}</IconValue>} mono={false} />
+            <Row label="Architecture" value={<IconValue icons={[chipIcon(d), archIcon(archLabel(d))]}>{archLabel(d)}</IconValue>} />
             {d.ua.model && <Row label="Model" value={d.ua.model} />}
-            <Row label="Browser" value={`${d.ua.browser} ${d.ua.browserVersion ?? ""}`} />
+            <Row label="Browser" value={<IconValue icons={[browserIcon(d.ua.browser)]}>{`${d.ua.browser} ${d.ua.browserVersion ?? ""}`}</IconValue>} />
             <Row label="Engine" value={d.ua.engine} />
             <Row label="Language" value={d.languages.join(", ")} />
-            <Row label="Time zone" value={d.timezone} />
+            <Row label="Time zone" value={<IconValue icons={[flagFor(d.timezone)]}>{d.timezone}</IconValue>} />
             <Row label="Cookies enabled" value={d.cookies ? "Yes" : "No"} />
             <Row label="User agent" value={<span className="text-xs">{navigator.userAgent}</span>} />
           </>
@@ -131,7 +133,7 @@ function renderSection(tab: (typeof TABS)[number], d: DeviceInfo) {
           <>
             <Row label="CPU logical processors" value={d.cores} />
             <Row label="RAM (browser-reported)" value={ramLabel(d.memory, d.ua)} />
-            <Row label="GPU" value={gpuLabel(d)} />
+            <Row label="GPU" value={<IconValue icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue>} />
             <Row label="GPU vendor string" value={d.gpu.vendor} />
             <Row label="GPU renderer string" value={<span className="text-xs">{d.gpu.renderer ?? "—"}</span>} />
             <Row label="Graphics backend" value={d.gpu.backend} />

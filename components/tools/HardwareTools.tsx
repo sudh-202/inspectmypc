@@ -6,6 +6,8 @@ import { useDevice } from "@/lib/useDevice";
 import { classifyGpu, formatDuration } from "@/lib/detect";
 import { Panel, Stat, Row, Badge, Note, Meter } from "@/components/ui";
 import { CopyButton, gpuLabel, ramLabel } from "./DeviceReport";
+import { IconValue } from "@/components/DeviceIcon";
+import { osIcon, browserIcon, gpuIcon } from "@/lib/deviceIcons";
 
 function Skeleton({ h = 220 }: { h?: number }) {
   return <div className="animate-pulse rounded-xl border border-line bg-surface-2" style={{ height: h }} />;
@@ -30,7 +32,7 @@ export function GpuTool() {
   return (
     <div className="grid gap-4 lg:grid-cols-[1.3fr_1fr]">
       <Panel title="Your graphics" actions={<CopyButton label="Copy" text={() => `GPU: ${gpuLabel(d)}\nRenderer: ${g.renderer}\nVendor: ${g.vendor}\nWebGL2: ${g.webgl2}`} />}>
-        <p className="font-mono text-2xl font-semibold leading-tight sm:text-3xl">{gpuLabel(d)}</p>
+        <p className="font-mono text-2xl font-semibold leading-tight sm:text-3xl"><IconValue size="lg" icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue></p>
         <div className="mt-3 flex flex-wrap gap-2">
           <Badge tone={clsTone}>{clsText}</Badge>
           {g.backend && <Badge>{g.backend}</Badge>}
@@ -180,11 +182,11 @@ export function BrowserTool() {
   return (
     <div className="grid gap-4 lg:grid-cols-[1fr_1.2fr]">
       <Panel title="You are using" actions={<CopyButton label="Copy" text={() => `${d.ua.browser} ${d.ua.browserVersion}\n${navigator.userAgent}`} />}>
-        <p className="font-mono text-3xl font-semibold">{d.ua.browser} {major}</p>
+        <p className="font-mono text-3xl font-semibold"><IconValue size="lg" icons={[browserIcon(d.ua.browser)]}>{d.ua.browser} {major}</IconValue></p>
         <dl className="mt-4">
           <Row label="Full version" value={d.ua.browserVersion} />
           <Row label="Rendering engine" value={d.ua.engine} />
-          <Row label="Operating system" value={[d.ua.os, d.ua.osVersion].filter(Boolean).join(" ")} mono={false} />
+          <Row label="Operating system" value={<IconValue icons={[osIcon(d)]}>{[d.ua.os, d.ua.osVersion].filter(Boolean).join(" ")}</IconValue>} mono={false} />
           <Row label="Mobile" value={d.ua.mobile ? "Yes" : "No"} />
           <Row label="Cookies" value={d.cookies ? "Enabled" : "Disabled"} />
           <Row label="Built-in PDF viewer" value={d.pdfViewer == null ? null : d.pdfViewer ? "Yes" : "No"} />

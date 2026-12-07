@@ -4,6 +4,8 @@ import type { ReactNode } from "react";
 import { useDevice } from "@/lib/useDevice";
 import { osLabel, ramLabel, gpuLabel } from "@/components/tools/DeviceReport";
 import LiveTrace from "@/components/LiveTrace";
+import { IconValue } from "@/components/DeviceIcon";
+import { osIcon, browserIcon, gpuIcon } from "@/lib/deviceIcons";
 import Icon from "@/components/Icon";
 
 function Tile({ className = "", children }: { className?: string; children: ReactNode }) {
@@ -40,14 +42,14 @@ export default function LiveBento({ stats }: { stats?: [string, string][] }) {
           </div>
           <div className="mt-5 flex-1">
             <Label icon="monitor">Operating system</Label>
-            <p className="mt-2 break-words font-display text-3xl font-extrabold sm:text-4xl">{d ? osLabel(d) : dash}</p>
-            <p className="mt-1 text-sm text-muted">{d ? `${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}, ${d.ua.engine} engine` : dash}</p>
+            <p className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{d ? <IconValue size="lg" icons={[osIcon(d)]}>{osLabel(d)}</IconValue> : dash}</p>
+            <p className="mt-1 text-sm text-muted">{d ? <IconValue icons={[browserIcon(d.ua.browser)]}>{`${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}, ${d.ua.engine} engine`}</IconValue> : dash}</p>
           </div>
           <LiveTrace className="mt-5" />
         </Tile>
         <Tile className="col-span-2 lg:col-span-3">
           <Label icon="box">Graphics</Label>
-          <p className="mt-2 break-words font-display text-2xl font-extrabold sm:text-3xl">{d ? gpuLabel(d) : dash}</p>
+          <p className="mt-2 font-display text-2xl font-extrabold sm:text-3xl">{d ? <IconValue size="lg" icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue> : dash}</p>
           <p className="mt-1 text-sm text-muted">{d?.gpu.webgl2 ? "WebGL 2 ready" : d ? "WebGL 2 not available" : dash}</p>
         </Tile>
         <Tile>
