@@ -2,6 +2,10 @@
 
 import { useState } from "react";
 import GameCover from "./art/GameCover";
+import headers from "@/data/game-headers.json";
+
+/** Newer Steam apps serve their header from a hashed path; those URLs were read from the store API (data/game-headers.json). */
+const HEADER_OVERRIDE = headers as Record<string, string>;
 
 /**
  * Store header image for a game, loaded straight from Steam's CDN (not copied to this site), with the
@@ -15,7 +19,7 @@ export default function GameArt({ appId, slug, title, className = "" }: { appId?
       {appId && !failed && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={`https://cdn.cloudflare.steamstatic.com/steam/apps/${appId}/header.jpg`}
+          src={HEADER_OVERRIDE[String(appId)] ?? `https://cdn.cloudflare.steamstatic.com/steam/apps/${appId}/header.jpg`}
           alt={`${title} cover art`}
           width={460}
           height={215}

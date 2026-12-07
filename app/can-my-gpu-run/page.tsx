@@ -1,3 +1,4 @@
+import GameSearch from "@/components/GameSearch";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { DetectedGpuLink } from "@/components/tools/GpuCompare";
@@ -19,7 +20,8 @@ export default function Page() {
         Pick a game to compare your graphics card with the publisher&apos;s official minimum and recommended
         requirements. Your GPU is detected in the browser; requirements come from each game&apos;s Steam store page.
       </p>
-      <div className="mt-6 max-w-3xl"><DetectedGpuLink /></div>
+      <GameSearch games={GAMES.map((g) => ({ slug: g.slug, name: g.name }))} className="mt-6 max-w-2xl" />
+      <div className="mt-4 max-w-3xl"><DetectedGpuLink /></div>
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {GAMES.map((g) => {
           const min = g.minimum.gpus.map((x) => gpuBySlug(x.gpuSlug)?.name ?? x.name).join(" / ");
