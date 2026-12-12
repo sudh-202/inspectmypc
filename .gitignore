@@ -43,6 +43,7 @@ next-env.d.ts
 # wrangler local dev state
 .wrangler/
 
-# IndexNow key file is generated at build from INDEXNOW_KEY
+# Generated text files stay out of git, except the AdSense and IndexNow key files
 /public/*.txt
 !/public/ads.txt
+!/public/569fef1aea548d4a04a87ff46b8d3d39.txt

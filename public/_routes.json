@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/_next/*",
+    "/images/brands/*",
+    "/images/flags/*",
+    "/images/icons/*",
+    "/icons/*",
+    "/favicon*",
+    "/og-image.png",
+    "/*.woff2"
+  ]
+}
