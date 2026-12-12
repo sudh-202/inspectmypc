@@ -1,0 +1,14 @@
+# Hourly cron that tells search engines about guides that went live in the last hour.
+# The guides publish themselves (Pages Functions at the edge); this Worker only pings IndexNow
+# (and, optionally, the Google Indexing API). It needs no secrets for IndexNow.
+# Deploy: cd workers/scheduler && npx wrangler deploy
+name = "inspectmypc-scheduler"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+crons = ["0 * * * *"]
+
+[observability]
+enabled = true
