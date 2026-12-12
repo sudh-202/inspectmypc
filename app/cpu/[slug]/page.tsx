@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -240,6 +241,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             {standing ? <> Benchmark median from <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> (CC0).</> : null}{" "}
             Found a mistake? <Link className="underline" href="/contact/">Tell us</Link>.
           </p>
+          <AdSlot slot="endOfPage" />
         </div>
 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">

@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import GameSearch from "@/components/GameSearch";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -36,6 +37,7 @@ export default function Page() {
           );
         })}
       </div>
+      <AdSlot slot="listing" />
       <section className="prose-site mt-14 max-w-3xl">
         <h2>How the check works</h2>
         <p>

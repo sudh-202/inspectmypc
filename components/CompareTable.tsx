@@ -1,3 +1,4 @@
+import AdSlot from "./AdSlot";
 import Link from "next/link";
 import type { BlenderScore, CompareRow } from "@/lib/cpuData";
 import { BrandBadge } from "./Explainers";
@@ -165,6 +166,7 @@ export function PairPageBody(props: {
           </section>
 
           <p className="max-w-3xl text-sm leading-relaxed text-muted">{props.sources}</p>
+          <AdSlot slot="endOfPage" />
         </div>
 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">

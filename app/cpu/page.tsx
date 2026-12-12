@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import { BrandBadge } from "@/components/Explainers";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -147,6 +148,7 @@ export default function Page() {
           <Link href="/contact/">Tell us</Link>.
         </p>
       </section>
+      <AdSlot slot="listing" />
     </div>
   );
 }

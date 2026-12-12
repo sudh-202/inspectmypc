@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import { BrandBadge } from "@/components/Explainers";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -89,6 +90,7 @@ export default function Page() {
           shown as a dash rather than estimated. Spot an error? <Link href="/contact/">Tell us</Link>.
         </p>
       </section>
+      <AdSlot slot="listing" />
     </div>
   );
 }

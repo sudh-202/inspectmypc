@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -88,7 +89,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </ol>
             </nav>
           )}
-          <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html }} />
+          {!p.scheduled && <AdSlot slot="intro" />}
+          {(() => {
+            const idx = [...p.html.matchAll(/<h2[ >]/g)].map((m) => m.index!);
+            const cut = !p.scheduled && idx.length >= 4 ? idx[Math.floor(idx.length / 2)] : -1;
+            return cut > 0 ? (
+              <>
+                <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html.slice(0, cut) }} />
+                <AdSlot slot="inArticle" />
+                <div className="prose-site" dangerouslySetInnerHTML={{ __html: p.html.slice(cut) }} />
+              </>
+            ) : (
+              <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html }} />
+            );
+          })()}
+          {!p.scheduled && <AdSlot slot="endOfPage" />}
           {tools.length > 0 && (
             <div className="mt-12 rounded-xl border border-line bg-surface p-4 sm:p-5">
               <p className="text-[0.95rem] font-semibold">Try it on your own PC</p>

@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { getPosts, formatDate, CATEGORIES } from "@/lib/blog";
@@ -58,6 +59,7 @@ export default function Page() {
             category: p.category, dateLabel: formatDate(p.date), date: p.date, minutes: Math.max(1, Math.round(p.words / 230)), scheduled: Boolean(p.scheduled),
           }))}
         />
+        <AdSlot slot="listing" />
       </div>
     </div>
   );

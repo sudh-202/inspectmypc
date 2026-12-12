@@ -1,6 +1,7 @@
 import Link from "next/link";
 import JsonLd from "./JsonLd";
 import Icon from "./Icon";
+import AdSlot from "./AdSlot";
 import { HeroArt } from "./PageHero";
 import type { SpotName } from "./art/SpotArt";
 import type { ToolCategory } from "@/lib/site";
@@ -76,10 +77,12 @@ export default function ToolPage(props: {
       </div>
       <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6">
         <section aria-label={t.name + " tool"}>{props.children}</section>
+        <div className="mx-auto mt-10 max-w-3xl"><AdSlot slot="belowTool" /></div>
       </div>
 
       <div className="mx-auto mt-16 grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px]">
         <article className="prose-site min-w-0">{props.guide}
+          <AdSlot slot="endOfPage" />
           <h2 id="faq">Frequently asked questions</h2>
           <div className="not-prose space-y-2">
             {props.faqs.map((f) => (

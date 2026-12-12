@@ -4,7 +4,7 @@ import { CONTACT_EMAIL } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Privacy Policy",
-  description: "How InspectMyPC handles data: device readings stay in your browser, camera and mic never leave your device, Google Analytics counts visits, and the speed test uses Cloudflare.",
+  description: "How InspectMyPC handles data: device readings stay in your browser, camera and mic never leave your device, Google Analytics counts visits, Google AdSense shows ads, and the speed test uses Cloudflare.",
   path: "/privacy/",
 });
 
@@ -39,6 +39,19 @@ export default function Page() {
         <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites that use its services</a>.
         You can block analytics with a browser extension or opt out with Google&apos;s{" "}
         <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>.
+      </p>
+      <h2>Advertising</h2>
+      <p>
+        We show ads served by Google AdSense. Google and its advertising partners may use cookies and similar
+        technologies to show ads based on your visits to this and other sites, to limit how often you see an ad, and
+        to measure how ads perform. Third-party vendors, including Google, may therefore store and read cookies in your
+        browser. The readings from our tools are never shared with advertisers. You can learn how Google uses data from
+        sites that use its services at{" "}
+        <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>,
+        and turn off personalised ads in Google&apos;s{" "}
+        <a href="https://adssettings.google.com/">Ads Settings</a> or at{" "}
+        <a href="https://www.aboutads.info/choices/">aboutads.info</a>. Where required, you will be asked for consent to
+        personalised ads before they are shown.
       </p>
       <h2>Hosting</h2>
       <p>

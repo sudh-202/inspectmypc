@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Pwa from "@/components/Pwa";
 import { GA_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { ADSENSE_CLIENT } from "@/lib/ads";
 
 const head = Archivo({ variable: "--font-head", subsets: ["latin"], axes: ["wdth"], display: "swap" });
 const body = Hanken_Grotesk({ variable: "--font-body", subsets: ["latin"], display: "swap" });
@@ -35,6 +36,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={`${head.variable} ${body.variable} ${code.variable} antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+        {/* Plain script on purpose: next/script adds a data-nscript attribute that AdSense warns about. */}
+        <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossOrigin="anonymous" />
       </head>
       <body className="min-h-screen flex flex-col">
         <JsonLd

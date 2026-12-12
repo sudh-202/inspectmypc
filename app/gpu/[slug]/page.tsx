@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -153,6 +154,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               boost clock. Individual partner cards may ship with different clocks and power limits.
             </p>
           </section>
+          <AdSlot slot="endOfPage" />
         </div>
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           {similar.length > 0 && (

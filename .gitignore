@@ -45,3 +45,4 @@ next-env.d.ts
 
 # IndexNow key file is generated at build from INDEXNOW_KEY
 /public/*.txt
+!/public/ads.txt
