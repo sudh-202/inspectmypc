@@ -1,16 +1,16 @@
-import { getPublishedPosts } from "@/lib/blog";
+import { getPosts } from "@/lib/blog";
 import { SITE_URL, abs } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-/** RSS feed of published guides only (scheduled posts never appear here). */
+/** RSS feed of every guide; functions/_middleware.ts drops the items whose publishAt is still in the future. */
 export function GET() {
-  const posts = getPublishedPosts().slice(0, 50);
+  const posts = getPosts();
   const items = posts
     .map(
-      (p) => `<item><title>${esc(p.title)}</title><link>${abs(`/blog/${p.slug}/`)}</link><guid isPermaLink="true">${abs(`/blog/${p.slug}/`)}</guid><pubDate>${new Date(p.date + "T08:00:00Z").toUTCString()}</pubDate><category>${esc(p.category)}</category><description>${esc(p.description)}</description></item>`,
+      (p) => `<item><title>${esc(p.title)}</title><link>${abs(`/blog/${p.slug}/`)}</link><guid isPermaLink="true">${abs(`/blog/${p.slug}/`)}</guid><pubDate>${new Date(p.publishAt).toUTCString()}</pubDate><category>${esc(p.category)}</category><description>${esc(p.description)}</description></item>`,
     )
     .join("\n");
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

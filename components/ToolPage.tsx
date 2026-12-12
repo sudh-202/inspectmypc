@@ -12,6 +12,7 @@ const CATEGORY_ART: Record<ToolCategory, SpotName> = {
 import { breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, tool as getTool } from "@/lib/site";
 import { postsForTool } from "@/lib/blog";
+import { GuideLinks } from "@/components/Scheduled";
 
 export interface Faq { q: string; a: string }
 
@@ -36,7 +37,7 @@ export default function ToolPage(props: {
   const related = (props.related ?? []).map(getTool);
   const fallback = TOOLS.filter((x) => x.category === t.category && x.path !== t.path);
   const relatedTools = (related.length ? related : fallback).slice(0, 6);
-  const posts = postsForTool(props.path).slice(0, 4);
+  const posts = postsForTool(props.path).map((p) => ({ slug: p.slug, title: p.title, publishAt: p.publishAt }));
   return (
     <>
       <JsonLd
@@ -111,16 +112,7 @@ export default function ToolPage(props: {
             </ul>
           </div>
           {posts.length > 0 && (
-            <div>
-              <p className="mb-2 font-display text-sm font-extrabold">Guides</p>
-              <ul className="space-y-2">
-                {posts.map((p) => (
-                  <li key={p.slug}>
-                    <Link href={`/blog/${p.slug}/`} className="text-sm leading-snug hover:text-accent">{p.title}</Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <GuideLinks items={posts} max={4} group="tool-guides" heading="Guides" headingClass="mb-2 font-display text-sm font-extrabold" ulClass="space-y-2" linkClass="text-sm leading-snug hover:text-accent" />
           )}
         </aside>
       </div>

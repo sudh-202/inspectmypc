@@ -6,6 +6,7 @@ import Icon from "@/components/Icon";
 import { getPosts, getPost, relatedPosts, formatDate } from "@/lib/blog";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 import { TOOLS, SITE_URL, abs } from "@/lib/site";
+import { GuideLinks } from "@/components/Scheduled";
 
 export const dynamicParams = false;
 
@@ -21,11 +22,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: p.description,
     path: `/blog/${p.slug}/`,
     type: "article",
-    publishedTime: p.date,
+    publishedTime: p.publishAt,
     modifiedTime: p.updated ?? p.date,
     image: { url: p.image, width: 1600, height: 900, alt: p.imageAlt },
     keywords: p.keywords,
-    noindex: p.scheduled,
   });
 }
 
@@ -34,7 +34,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const p = getPost(slug);
   if (!p) notFound();
   const tools = p.tools.map((t) => TOOLS.find((x) => x.path === t)).filter(Boolean) as typeof TOOLS;
-  const more = relatedPosts(p, 4);
+  const more = relatedPosts(p).map((m) => ({ slug: m.slug, title: m.title, publishAt: m.publishAt }));
   const mins = Math.max(1, Math.round(p.words / 230));
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
@@ -44,8 +44,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             "@type": "Article",
             headline: p.title,
             description: p.description,
-            datePublished: p.date,
-            dateModified: p.updated ?? p.date,
+            datePublished: p.publishAt,
+            dateModified: p.updated ?? p.publishAt,
             mainEntityOfPage: abs(`/blog/${p.slug}/`),
             articleSection: p.category,
             wordCount: p.words,
@@ -62,11 +62,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <Link href="/blog/" className="hover:text-ink">Guides</Link><span className="mx-2">/</span>
         <span className="text-ink">{p.category}</span>
       </nav>
-      {p.scheduled && (
-        <p className="mb-6 rounded-lg border border-warn/30 bg-warn-soft px-4 py-3 text-sm text-warn">
-          Preview only. This post is scheduled for {formatDate(p.date)} and is hidden from search engines, the sitemap and the feed until then.
-        </p>
-      )}
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_260px]">
         <article className="min-w-0 max-w-3xl">
           <h1 className="text-[2rem] leading-[1.05] sm:text-5xl">{p.title}</h1>
@@ -89,10 +84,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </ol>
             </nav>
           )}
-          {!p.scheduled && <AdSlot slot="intro" />}
+          <AdSlot slot="intro" />
           {(() => {
             const idx = [...p.html.matchAll(/<h2[ >]/g)].map((m) => m.index!);
-            const cut = !p.scheduled && idx.length >= 4 ? idx[Math.floor(idx.length / 2)] : -1;
+            const cut = idx.length >= 4 ? idx[Math.floor(idx.length / 2)] : -1;
             return cut > 0 ? (
               <>
                 <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html.slice(0, cut) }} />
@@ -103,7 +98,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html }} />
             );
           })()}
-          {!p.scheduled && <AdSlot slot="endOfPage" />}
+          <AdSlot slot="endOfPage" />
           {tools.length > 0 && (
             <div className="mt-12 rounded-xl border border-line bg-surface p-4 sm:p-5">
               <p className="text-[0.95rem] font-semibold">Try it on your own PC</p>
@@ -130,20 +125,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </ol>
             </nav>
           )}
-          <div>
-            <p className="mb-2 text-sm font-semibold">Related guides</p>
-            <ul className="space-y-2.5">
-              {more.map((m) => <li key={m.slug}><Link href={`/blog/${m.slug}/`} className="text-sm leading-snug text-muted hover:text-accent">{m.title}</Link></li>)}
-            </ul>
-          </div>
+          <GuideLinks items={more} max={4} group="related-aside" heading="Related guides" headingClass="mb-2 text-sm font-semibold" ulClass="space-y-2.5" linkClass="text-sm leading-snug text-muted hover:text-accent" />
         </aside>
       </div>
-      <section className="mt-16 border-t border-line pt-8 lg:hidden">
-        <p className="mb-3 text-sm font-semibold">Related guides</p>
-        <ul className="space-y-2.5">
-          {more.map((m) => <li key={m.slug}><Link href={`/blog/${m.slug}/`} className="text-[0.95rem] hover:text-accent">{m.title}</Link></li>)}
-        </ul>
-      </section>
+      <GuideLinks as="section" items={more} max={4} group="related-bottom" heading="Related guides" wrapperClass="mt-16 border-t border-line pt-8 lg:hidden" headingClass="mb-3 text-sm font-semibold" ulClass="space-y-2.5" linkClass="text-[0.95rem] hover:text-accent" />
     </div>
   );
 }

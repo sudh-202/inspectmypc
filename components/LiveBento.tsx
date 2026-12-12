@@ -22,7 +22,7 @@ function Label({ icon, children }: { icon: string; children: ReactNode }) {
 }
 
 /** Live readout of this device as a glassy bento grid, with the site's numbers underneath. */
-export default function LiveBento({ stats }: { stats?: [string, string][] }) {
+export default function LiveBento({ stats }: { stats?: [ReactNode, string][] }) {
   const d = useDevice();
   const dash = "…";
   return (

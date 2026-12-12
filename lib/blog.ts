@@ -8,8 +8,10 @@ export interface Post {
   slug: string;
   title: string;
   description: string;
-  /** ISO date (YYYY-MM-DD, UTC). The post goes live on the first build on or after this date. */
+  /** ISO date (YYYY-MM-DD, UTC) of the publish day; always equals publishAt's date. */
   date: string;
+  /** Full ISO UTC datetime when the guide goes live. Every guide ships in every build; the edge hides it until then. */
+  publishAt: string;
   updated?: string;
   category: string;
   tools: string[];
@@ -22,20 +24,16 @@ export interface Post {
   toc: TocItem[];
   faqs: { q: string; a: string }[];
   words: number;
-  /** True when the publish date is still in the future (only built in preview mode). */
-  scheduled: boolean;
 }
 
 const DIR = path.join(process.cwd(), "content", "blog");
 
 /**
- * Publishing clock. Production builds include only posts whose publishDate is on or
- * before today (UTC). BUILD_DATE=YYYY-MM-DD overrides "today" (handy for testing a
- * schedule). SHOW_SCHEDULED=1 builds future posts too, marked as scheduled and noindexed:
- * use it only for preview deploys, never for production.
+ * Scheduled publishing. Every guide is built into every deploy. Its publishAt decides when it becomes
+ * visible: functions/_middleware.ts 404s it, drops it from listings, sitemap and feeds, and unwraps links
+ * to it until that moment. Elements that must disappear carry data-publish-at / data-publish-link-at
+ * (see components/Scheduled.tsx). Nothing in the build depends on today's date.
  */
-export const TODAY = process.env.BUILD_DATE ?? new Date().toISOString().slice(0, 10);
-export const SHOW_SCHEDULED = process.env.SHOW_SCHEDULED === "1";
 
 function parseFrontmatter(src: string): { data: Record<string, unknown>; body: string } {
   const m = src.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
@@ -83,7 +81,7 @@ function extractFaqs(body: string) {
   return out;
 }
 
-function makeMarked(toc: TocItem[], visible: Set<string>) {
+function makeMarked(toc: TocItem[], publishAts: Map<string, string>) {
   const used = new Set<string>();
   return new Marked({
     gfm: true,
@@ -98,10 +96,16 @@ function makeMarked(toc: TocItem[], visible: Set<string>) {
       },
       link({ href, title, tokens }) {
         const text = this.parser.parseInline(tokens);
-        // A link to a guide that isn't live yet (or doesn't exist) becomes plain text, so a scheduled
-        // post can never link to a 404 on the day it publishes.
+        // A link to a guide that doesn't exist becomes plain text. A link to a guide that is still
+        // scheduled is marked with its publish time: the edge unwraps it until then, so no page ever
+        // links to a 404.
         const m = href.match(/^\/blog\/([a-z0-9-]+)\/?$/);
-        if (m && !visible.has(m[1])) return text;
+        if (m) {
+          const at = publishAts.get(m[1]);
+          if (!at) return text;
+          const t = title ? ` title="${title}"` : "";
+          return `<a href="${href}"${t} data-publish-link-at="${at}">${text}</a>`;
+        }
         const external = /^https?:\/\//.test(href) && !href.startsWith("https://inspectmypc.com");
         const t = title ? ` title="${title}"` : "";
         return external
@@ -138,33 +142,41 @@ function arr(v: unknown) {
 
 let cache: Post[] | null = null;
 
+function readFrontmatterDate(src: string) {
+  const { data } = parseFrontmatter(src);
+  const date = String(data.publishDate ?? data.date ?? "");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+  const at = data.publishAt ? String(data.publishAt) : `${date}T00:00:00.000Z`;
+  return { date, at };
+}
+
 function loadAll(): Post[] {
   if (cache) return cache;
   if (!fs.existsSync(DIR)) return (cache = []);
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".md"));
-  const visible = new Set(
-    files
-      .filter((f) => {
-        const d = fs.readFileSync(path.join(DIR, f), "utf8").match(/^(?:publishDate|date):\s*"?(\d{4}-\d{2}-\d{2})/m)?.[1] ?? "";
-        return SHOW_SCHEDULED || (d !== "" && d <= TODAY);
-      })
-      .map((f) => f.replace(/\.md$/, "")),
-  );
+  const publishAts = new Map<string, string>();
+  for (const f of files) {
+    const d = readFrontmatterDate(fs.readFileSync(path.join(DIR, f), "utf8"));
+    if (!d) throw new Error(`${f}: publishDate must be YYYY-MM-DD`);
+    if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/.test(d.at) || Number.isNaN(Date.parse(d.at))) throw new Error(`${f}: publishAt must be an ISO UTC datetime like 2026-12-13T05:30:00.000Z`);
+    if (d.at.slice(0, 10) !== d.date) throw new Error(`${f}: publishAt (${d.at}) must fall on publishDate (${d.date})`);
+    publishAts.set(f.replace(/\.md$/, ""), new Date(d.at).toISOString());
+  }
   const posts = files
     .map((f) => {
       const slug = f.replace(/\.md$/, "");
       const src = fs.readFileSync(path.join(DIR, f), "utf8");
       const { data, body } = parseFrontmatter(src);
-      const date = String(data.publishDate ?? data.date ?? "");
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`${f}: publishDate must be YYYY-MM-DD`);
+      const date = String(data.publishDate ?? data.date);
       const toc: TocItem[] = [];
-      const html = prosCons(makeMarked(toc, visible).parse(body) as string);
+      const html = prosCons(makeMarked(toc, publishAts).parse(body) as string);
       const cover = `/images/blog/${slug}.webp?v=3`;
       return {
         slug,
         title: String(data.title ?? slug),
         description: String(data.description ?? ""),
         date,
+        publishAt: publishAts.get(slug)!,
         updated: data.updated ? String(data.updated) : undefined,
         category: String(data.category ?? "How-to"),
         tools: arr(data.tools),
@@ -177,25 +189,14 @@ function loadAll(): Post[] {
         toc: toc.filter((t) => !/^(faq|frequently asked questions)$/i.test(t.text)),
         faqs: extractFaqs(body),
         words: plain(body).split(" ").length,
-        scheduled: date > TODAY,
       } satisfies Post;
     })
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
+    .sort((a, b) => (a.publishAt < b.publishAt ? 1 : a.publishAt > b.publishAt ? -1 : a.title.localeCompare(b.title)));
   return (cache = posts);
 }
 
-/** Posts that should exist in this build (published ones, plus scheduled ones in preview mode). */
+/** Every guide in the build, newest publishAt first. Which ones are visible is decided at runtime by the edge. */
 export function getPosts(): Post[] {
-  return loadAll().filter((p) => !p.scheduled || SHOW_SCHEDULED);
-}
-
-/** Published posts only: use for sitemap, feed and anything search engines read. */
-export function getPublishedPosts(): Post[] {
-  return loadAll().filter((p) => !p.scheduled);
-}
-
-/** Every post including future ones (for scripts and schedule checks). */
-export function getAllPosts(): Post[] {
   return loadAll();
 }
 
@@ -204,11 +205,15 @@ export function getPost(slug: string) {
 }
 
 export function postsForTool(toolPath: string) {
-  return getPublishedPosts().filter((p) => p.tools.includes(toolPath));
+  return getPosts().filter((p) => p.tools.includes(toolPath));
 }
 
-export function relatedPosts(p: Post, n = 4) {
-  const pool = getPublishedPosts().filter((x) => x.slug !== p.slug);
+/**
+ * Related guides in order of preference. Returns many candidates (not just 4) because some may still be
+ * scheduled: the page shows the first few that are released at view time (see GuideLinks).
+ */
+export function relatedPosts(p: Post, n = 30) {
+  const pool = getPosts().filter((x) => x.slug !== p.slug);
   const picked = p.related.map((s) => pool.find((x) => x.slug === s)).filter(Boolean) as Post[];
   const score = (x: Post) => x.tools.filter((t) => p.tools.includes(t)).length * 2 + (x.category === p.category ? 1 : 0);
   const rest = pool.filter((x) => !picked.includes(x)).sort((a, b) => score(b) - score(a));

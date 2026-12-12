@@ -4,7 +4,9 @@ import Icon from "@/components/Icon";
 import ReportShowcase from "@/components/ReportShowcase";
 import { pageMeta, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
-import { getPublishedPosts } from "@/lib/blog";
+import { getPosts } from "@/lib/blog";
+import { GuideCount } from "@/components/Scheduled";
+import { HomeFeature, HomeAside } from "@/components/HomeGuides";
 import LiveBento from "@/components/LiveBento";
 import HeroDevice from "@/components/HeroDevice";
 import GameSearch from "@/components/GameSearch";
@@ -52,8 +54,8 @@ const FAQS = [
 
 export default function Home() {
   const cats = Object.keys(CATEGORY_LABELS) as ToolCategory[];
-  const allPosts = getPublishedPosts();
-  const posts = allPosts.slice(0, 6);
+  const stamps = getPosts().map((p) => ({ publishAt: p.publishAt }));
+  const allPosts = getPosts().map((p) => ({ slug: p.slug, title: p.title, description: p.description, image: p.image, category: p.category, publishAt: p.publishAt }));
   const gameOptions = GAMES.map((g) => ({ slug: g.slug, name: g.name }));
   const POPULAR = ["Cyberpunk 2077", "Counter-Strike 2", "Baldur's Gate 3", "Elden Ring", "Fortnite", "Apex Legends", "Helldivers 2", "Forza Horizon 5", "Red Dead Redemption 2", "Grand Theft Auto V", "Valorant", "Palworld"];
   const benchTools = TOOLS.filter((t) => t.category === "benchmark").slice(0, 7);
@@ -120,7 +122,7 @@ export default function Home() {
             [String(GPUS.length), "graphics cards"],
             [String(CONSOLES.length), "consoles"],
             [String(GAMES.length), "games"],
-            [String(allPosts.length), "guides"],
+            [<GuideCount key="guides" items={stamps} />, "guides"],
           ]}
         />
       </section>
@@ -244,53 +246,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Guides: one lead story, two side stories, three more underneath. Every cell is filled. */}
-      {allPosts.length >= 6 && (
-        <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="text-3xl sm:text-4xl">Guides worth reading</h2>
-              <p className="mt-3 max-w-xl text-muted">Plain-English walkthroughs for checking, fixing and upgrading your PC.</p>
-            </div>
-            <Link href="/blog/" className="rounded-xl border border-line bg-surface px-4 py-2 text-sm font-semibold hover:border-ink">All {allPosts.length} guides</Link>
+      {/* Guides: the six newest released ones. Scheduled guides are in the HTML but hidden at the edge until their publish time. */}
+      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-3xl sm:text-4xl">Guides worth reading</h2>
+            <p className="mt-3 max-w-xl text-muted">Plain-English walkthroughs for checking, fixing and upgrading your PC.</p>
           </div>
-          <div className="mt-8 grid gap-5 lg:grid-cols-12">
-            <Link href={`/blog/${allPosts[0].slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:col-span-7">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={allPosts[0].image} alt="" width={1600} height={900} className="aspect-[16/9] w-full object-cover" />
-              <div className="flex flex-1 flex-col p-5 sm:p-6">
-                <p className="text-sm font-semibold text-accent">{allPosts[0].category}</p>
-                <h3 className="mt-1 text-2xl font-extrabold leading-tight group-hover:text-accent sm:text-3xl">{allPosts[0].title}</h3>
-                <p className="mt-2 line-clamp-3 text-muted">{allPosts[0].description}</p>
-              </div>
-            </Link>
-            <div className="grid gap-5 lg:col-span-5 lg:grid-rows-2">
-              {allPosts.slice(1, 3).map((p) => (
-                <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface sm:flex-row lg:flex-col xl:flex-row">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full object-cover sm:w-2/5 sm:aspect-auto lg:aspect-[16/9] lg:w-full xl:aspect-auto xl:w-2/5" />
-                  <div className="flex flex-1 flex-col justify-center p-5">
-                    <p className="text-sm font-semibold text-accent">{p.category}</p>
-                    <h3 className="mt-1 text-lg font-bold leading-snug group-hover:text-accent">{p.title}</h3>
-                    <p className="mt-1.5 line-clamp-2 text-sm text-muted">{p.description}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-            {allPosts.slice(3, 6).map((p) => (
-              <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:col-span-4">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                <div className="flex flex-1 flex-col p-5">
-                  <p className="text-sm font-semibold text-accent">{p.category}</p>
-                  <h3 className="mt-1 text-lg font-bold leading-snug group-hover:text-accent">{p.title}</h3>
-                  <p className="mt-1.5 line-clamp-2 text-sm text-muted">{p.description}</p>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
+          <Link href="/blog/" className="rounded-xl border border-line bg-surface px-4 py-2 text-sm font-semibold hover:border-ink">All <GuideCount items={stamps} /> guides</Link>
+        </div>
+        <HomeFeature posts={allPosts} />
+      </section>
 
       {/* What this check can and can't see: intro left, six fact cards right. */}
       <section className="mx-auto max-w-7xl px-4 pt-24 sm:px-6">
@@ -418,17 +384,7 @@ export default function Home() {
             </div>
             <div className="rounded-3xl border border-line bg-surface p-5">
               <p className="font-display text-lg font-bold">Latest guides</p>
-              <ul className="mt-3 divide-y divide-line">
-                {posts.slice(0, 5).map((p) => (
-                  <li key={p.slug}>
-                    <Link href={`/blog/${p.slug}/`} className="group flex items-center gap-3 py-3">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={p.image} alt="" width={160} height={90} loading="lazy" className="aspect-[16/9] w-20 shrink-0 rounded-lg object-cover" />
-                      <span className="text-sm font-medium leading-snug group-hover:text-accent">{p.title}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              <HomeAside posts={allPosts} />
               <Link href="/blog/" className="mt-2 inline-block text-sm font-semibold text-accent hover:underline">All guides</Link>
             </div>
           </aside>
