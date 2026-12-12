@@ -1,7 +1,8 @@
 ---
 title: "Can a MacBook Play Games? What Apple Silicon Can Run"
 description: "Can a MacBook play games? Yes, through native Mac games, Windows translation tools or cloud gaming. See what each route needs and where it falls short."
-publishDate: "2026-12-28"
+publishDate: "2026-12-23"
+publishAt: "2026-12-23T05:30:00.000Z"
 order: 43
 category: "Gaming"
 tools: ["/gpu-detector/", "/check-my-pc-performance/", "/webgpu-check/", "/can-my-gpu-run/"]

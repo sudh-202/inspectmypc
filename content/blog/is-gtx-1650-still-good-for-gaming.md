@@ -1,7 +1,8 @@
 ---
 title: "Is the GTX 1650 Still Good for Gaming? A Spec-Based Look"
 description: "Is the GTX 1650 good for gaming in 2026? A spec check against Steam minimums: 4 GB VRAM, no ray tracing, which games fit, and how it compares with an RTX 3050."
-publishDate: "2027-01-04"
+publishDate: "2026-12-28"
+publishAt: "2026-12-28T05:30:00.000Z"
 order: 58
 category: "Gaming"
 tools: ["/gpu/", "/can-my-gpu-run/", "/gpu-detector/"]

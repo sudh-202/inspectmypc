@@ -1,7 +1,8 @@
 ---
 title: "144Hz Monitor Stuck at 60Hz? How to Fix It on Windows"
 description: "144Hz monitor only showing 60Hz? Check the Windows setting, monitor menu, cable and port limits and driver, then confirm the fix with a refresh rate test."
-publishDate: "2026-12-14"
+publishDate: "2026-12-13"
+publishAt: "2026-12-13T17:00:00.000Z"
 order: 15
 category: "Troubleshooting"
 tools: ["/refresh-rate-test/", "/screen-resolution/", "/gpu-detector/"]

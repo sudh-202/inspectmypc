@@ -1,7 +1,8 @@
 ---
 title: "NVIDIA GPU Names Explained: RTX, 60 vs 70, Ti and Super"
 description: "NVIDIA GPU naming explained: what RTX and GTX mean, how the generation and tier digits work, what Ti and Super add, and why an RTX 4070 isn't an RTX 3080."
-publishDate: "2026-12-21"
+publishDate: "2026-12-18"
+publishAt: "2026-12-18T17:00:00.000Z"
 order: 30
 category: "Hardware explained"
 tools: ["/gpu/", "/gpu-detector/", "/compare/"]

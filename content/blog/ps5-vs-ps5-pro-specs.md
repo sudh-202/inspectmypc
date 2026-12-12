@@ -1,7 +1,8 @@
 ---
 title: "PS5 vs PS5 Pro: Every Spec Difference Explained"
 description: "PS5 vs PS5 Pro specs: 36 vs 60 compute units, 10.3 vs 16.7 or 18.05 teraflops, 2 GB of extra DDR5, 2 TB storage, PSSR and which figures Sony never published."
-publishDate: "2026-12-27"
+publishDate: "2026-12-22"
+publishAt: "2026-12-22T17:00:00.000Z"
 order: 42
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/compare/"]

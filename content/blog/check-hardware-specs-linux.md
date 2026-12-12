@@ -1,7 +1,8 @@
 ---
 title: "How to Check Hardware Specs on Linux (CPU, RAM, GPU)"
 description: "How to check hardware specs on Linux: lscpu for the CPU, free -h for RAM, lspci for the GPU, plus lshw, dmidecode and inxi, and a no-terminal option."
-publishDate: "2027-01-02"
+publishDate: "2026-12-26"
+publishAt: "2026-12-26T17:00:00.000Z"
 order: 54
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/gpu-detector/", "/browser-checker/"]

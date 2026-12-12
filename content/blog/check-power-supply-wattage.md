@@ -1,7 +1,8 @@
 ---
 title: "What Power Supply Do I Have? Check Without Opening the PC"
 description: "How to check what power supply you have: why Windows can't show PSU wattage, where to find it without opening the PC, and how to read it before a GPU upgrade."
-publishDate: "2026-12-30"
+publishDate: "2026-12-24"
+publishAt: "2026-12-24T17:00:00.000Z"
 order: 48
 category: "How-to"
 tools: ["/gpu-detector/", "/gpu/", "/check-my-pc-specs/"]

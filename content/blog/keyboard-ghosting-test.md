@@ -1,7 +1,8 @@
 ---
 title: "Keyboard Ghosting: Why Some Keys Don't Register Together"
 description: "Keyboard ghosting explained: why keys don't register together, how rollover and anti-ghosting work, and a WASD, Shift and Space test you can run in a minute."
-publishDate: "2026-12-23"
+publishDate: "2026-12-20"
+publishAt: "2026-12-20T05:30:00.000Z"
 order: 34
 category: "How-to"
 tools: ["/keyboard-tester/"]

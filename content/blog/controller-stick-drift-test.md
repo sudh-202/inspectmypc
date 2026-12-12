@@ -1,7 +1,8 @@
 ---
 title: "How to Test Controller Stick Drift on PC (Xbox, PS5, Switch)"
 description: "How to test stick drift on PC with a gamepad tester: what the numbers mean, software fixes to try first, and what to do for Xbox, PS5 and Switch controllers."
-publishDate: "2026-12-15"
+publishDate: "2026-12-14"
+publishAt: "2026-12-14T17:00:00.000Z"
 order: 18
 category: "How-to"
 tools: ["/gamepad-tester/"]

@@ -1,7 +1,8 @@
 ---
 title: "Xbox Series X vs Series S: Specs Difference Explained"
 description: "Xbox Series X vs Series S specs side by side: 12 vs 4 teraflops, 16 vs 10 GB of memory, 4K vs 1440p, the disc drive and the closest PC graphics cards."
-publishDate: "2026-12-19"
+publishDate: "2026-12-17"
+publishAt: "2026-12-17T05:30:00.000Z"
 order: 25
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/screen-resolution/"]

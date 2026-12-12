@@ -1,7 +1,8 @@
 ---
 title: "What Are Teraflops and Do They Matter for Consoles?"
 description: "What are teraflops? The shader cores x 2 x clock formula for PS5, Xbox and Steam Deck, why TFLOPS don't compare across GPU designs, and the PS5 Pro figures."
-publishDate: "2027-01-05"
+publishDate: "2026-12-28"
+publishAt: "2026-12-28T13:30:00.000Z"
 order: 59
 category: "Hardware explained"
 tools: ["/consoles/", "/gpu/", "/check-my-pc-performance/"]

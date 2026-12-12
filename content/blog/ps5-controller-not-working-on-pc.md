@@ -1,7 +1,8 @@
 ---
 title: "PS5 Controller Not Working on PC? Fixes That Work"
 description: "PS5 controller not working on PC? Check whether Windows sees it first, then fix Bluetooth, USB, Steam Input and game support problems, step by step."
-publishDate: "2026-12-16"
+publishDate: "2026-12-15"
+publishAt: "2026-12-15T05:30:00.000Z"
 order: 19
 category: "Troubleshooting"
 tools: ["/gamepad-tester/", "/check-my-pc-specs/", "/check-my-pc/"]

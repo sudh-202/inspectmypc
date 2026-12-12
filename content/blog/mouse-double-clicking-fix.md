@@ -1,7 +1,8 @@
 ---
 title: "Mouse Double-Clicking on One Click? How to Test and Fix It"
 description: "Mouse double clicking when you click once? Run our mouse test, rule out Windows 11 settings and USB issues, then pick cleaning, warranty or a replacement."
-publishDate: "2026-12-24"
+publishDate: "2026-12-20"
+publishAt: "2026-12-20T13:30:00.000Z"
 order: 35
 category: "Troubleshooting"
 tools: ["/mouse-test/"]

@@ -2,6 +2,7 @@
 title: "How to Check Your Motherboard Model Without Opening the PC"
 description: "How to check your motherboard model in Windows 11 without opening the case: msinfo32, a PowerShell command, and what to do when a prebuilt PC hides the answer."
 publishDate: "2026-12-13"
+publishAt: "2026-12-13T05:30:00.000Z"
 order: 13
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/check-my-pc/"]

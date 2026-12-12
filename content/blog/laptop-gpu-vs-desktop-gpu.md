@@ -1,7 +1,8 @@
 ---
 title: "Laptop GPU vs Desktop GPU: Why the Same Name Isn't the Same"
 description: "Laptop GPU vs desktop GPU: a laptop RTX 4070 isn't a desktop RTX 4070. See NVIDIA's published cores, memory and power for same-name pairs and why power matters."
-publishDate: "2026-12-21"
+publishDate: "2026-12-18"
+publishAt: "2026-12-18T13:30:00.000Z"
 order: 29
 category: "Gaming"
 tools: ["/gpu/", "/gpu-detector/", "/can-my-gpu-run/"]

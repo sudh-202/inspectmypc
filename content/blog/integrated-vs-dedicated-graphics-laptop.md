@@ -2,6 +2,7 @@
 title: "Integrated or Dedicated GPU? How to Tell What Your Laptop Uses"
 description: "How to tell if your laptop has dedicated graphics: check Task Manager for GPU 0 and GPU 1, see why a browser shows Intel UHD, and make a game use the right GPU."
 publishDate: "2026-12-13"
+publishAt: "2026-12-13T13:30:00.000Z"
 order: 14
 category: "How-to"
 tools: ["/gpu-detector/", "/webgpu-check/", "/check-my-pc-specs/"]

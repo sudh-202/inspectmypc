@@ -1,7 +1,8 @@
 ---
 title: "Is Integrated Graphics Good Enough for Gaming?"
 description: "Is integrated graphics good for gaming? Yes for esports and older games, no for ray-traced new releases. See publisher minimums and dual-channel RAM."
-publishDate: "2027-01-03"
+publishDate: "2026-12-27"
+publishAt: "2026-12-27T05:30:00.000Z"
 order: 55
 category: "Gaming"
 tools: ["/gpu-detector/", "/can-my-gpu-run/", "/check-my-pc-performance/", "/ram-checker/"]

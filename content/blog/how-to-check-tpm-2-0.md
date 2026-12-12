@@ -1,7 +1,8 @@
 ---
 title: "How to Check if TPM 2.0 Is Enabled (and Turn It On)"
 description: "How to check if TPM 2.0 is enabled with tpm.msc, Windows Security or PowerShell, plus the BIOS menu names for Intel PTT and AMD fTPM on common motherboards."
-publishDate: "2026-12-17"
+publishDate: "2026-12-15"
+publishAt: "2026-12-15T17:00:00.000Z"
 order: 21
 category: "How-to"
 tools: ["/windows-11-compatibility-check/", "/check-my-pc-specs/", "/check-my-pc/"]

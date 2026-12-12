@@ -1,7 +1,8 @@
 ---
 title: "Switch 2 vs PS5: How Much More Powerful Is the PS5?"
 description: "Switch 2 vs PS5: the PS5 is far stronger on paper, roughly 3x docked and 6x handheld in compute. See the specs and what Nintendo hasn't confirmed."
-publishDate: "2026-12-26"
+publishDate: "2026-12-22"
+publishAt: "2026-12-22T05:30:00.000Z"
 order: 40
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/screen-resolution/"]

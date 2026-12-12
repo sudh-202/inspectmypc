@@ -1,7 +1,8 @@
 ---
 title: "Is My RAM Running in Dual Channel? How to Check"
 description: "How to check if RAM is dual channel on Windows 11: count your sticks in Task Manager, read CPU-Z's Channel # field, and fix the slots if it says single."
-publishDate: "2026-12-22"
+publishDate: "2026-12-19"
+publishAt: "2026-12-19T05:30:00.000Z"
 order: 31
 category: "How-to"
 tools: ["/ram-checker/", "/check-my-pc-performance/"]

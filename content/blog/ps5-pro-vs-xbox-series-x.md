@@ -1,7 +1,8 @@
 ---
 title: "PS5 Pro vs Xbox Series X: Specs Compared Side by Side"
 description: "PS5 Pro vs Xbox Series X specs side by side: 60 vs 52 compute units, 16.7 or 18.05 vs 12 teraflops, memory, CPU, and why Sony's figures get quoted three ways."
-publishDate: "2026-12-26"
+publishDate: "2026-12-21"
+publishAt: "2026-12-21T17:00:00.000Z"
 order: 39
 category: "Consoles"
 tools: ["/consoles/", "/gpu/", "/gpu-detector/"]

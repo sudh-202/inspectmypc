@@ -1,7 +1,8 @@
 ---
 title: "How to Check CPU Temperature on Windows 11"
 description: "How to check CPU temperature on Windows 11: Task Manager can't, so use UEFI, Intel XTU, HWiNFO or Core Temp, then judge the reading against your chip's limit."
-publishDate: "2027-01-02"
+publishDate: "2026-12-26"
+publishAt: "2026-12-26T13:30:00.000Z"
 order: 53
 category: "How-to"
 tools: ["/check-my-pc-performance/", "/check-my-pc/", "/cpu-stress-test/"]

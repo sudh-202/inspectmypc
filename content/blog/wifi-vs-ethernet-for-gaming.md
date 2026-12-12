@@ -1,7 +1,8 @@
 ---
 title: "Wi-Fi vs Ethernet for Gaming: Does a Cable Really Help?"
 description: "Wi-Fi vs Ethernet for gaming: what HP, Xbox, NVIDIA and Microsoft say, why wired is steadier, and how to test both on your own PC with a speed and ping test."
-publishDate: "2027-01-04"
+publishDate: "2026-12-27"
+publishAt: "2026-12-27T17:00:00.000Z"
 order: 57
 category: "Gaming"
 tools: ["/internet-speed-analysis/", "/network-latency-test/"]

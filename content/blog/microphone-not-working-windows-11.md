@@ -1,7 +1,8 @@
 ---
 title: "Microphone Not Working on Windows 11? Step-by-Step Fix"
 description: "Microphone not working on Windows 11? Use our mic test as a checkpoint, then fix privacy settings, the input device, drivers and Teams, one step at a time."
-publishDate: "2026-12-24"
+publishDate: "2026-12-20"
+publishAt: "2026-12-20T17:00:00.000Z"
 order: 36
 category: "Troubleshooting"
 tools: ["/mic-test/", "/webcam-test/", "/browser-checker/"]

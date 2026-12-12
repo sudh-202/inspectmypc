@@ -1,7 +1,8 @@
 ---
 title: "What Generation Is My Intel CPU? How to Read the Model Number"
 description: "How to check your Intel processor generation: read the digits after i3, i5, i7 or i9, decode Core Ultra series and suffixes, and see which gens run Windows 11."
-publishDate: "2026-12-29"
+publishDate: "2026-12-23"
+publishAt: "2026-12-23T17:00:00.000Z"
 order: 45
 category: "How-to"
 tools: ["/check-my-pc-specs/", "/windows-11-compatibility-check/"]

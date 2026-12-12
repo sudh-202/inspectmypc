@@ -1,7 +1,8 @@
 ---
 title: "Laptop GPU TGP Explained: How to Check Your GPU's Wattage"
 description: "What laptop GPU TGP means, why two laptops with the same GPU name differ, and how to check your GPU's wattage on a spec sheet or in NVIDIA Control Panel."
-publishDate: "2026-12-31"
+publishDate: "2026-12-25"
+publishAt: "2026-12-25T05:30:00.000Z"
 order: 49
 category: "How-to"
 tools: ["/gpu-detector/", "/gpu/", "/check-my-pc-performance/"]

@@ -1,7 +1,8 @@
 ---
 title: "Does My Monitor Support HDR? How to Check on Windows 11"
 description: "Does my monitor support HDR? Check Windows 11 Settings, confirm with dxdiag, learn what HDR10 and DisplayHDR 400 mean, and fix HDR that looks washed out."
-publishDate: "2026-12-23"
+publishDate: "2026-12-19"
+publishAt: "2026-12-19T17:00:00.000Z"
 order: 33
 category: "How-to"
 tools: ["/hdr-check/", "/screen-resolution/", "/gpu-detector/"]

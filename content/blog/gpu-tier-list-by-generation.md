@@ -1,7 +1,8 @@
 ---
 title: "GPU Tier List: Where Your Graphics Card Sits by Generation"
 description: "A GPU tier list built from published specs: see where your graphics card sits by generation and class, from GTX 10 to RTX 50, Radeon RX and Intel Arc."
-publishDate: "2026-12-18"
+publishDate: "2026-12-16"
+publishAt: "2026-12-16T13:30:00.000Z"
 order: 23
 category: "Gaming"
 tools: ["/gpu/", "/gpu-detector/", "/can-my-gpu-run/", "/compare/"]

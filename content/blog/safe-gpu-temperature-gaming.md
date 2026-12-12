@@ -1,7 +1,8 @@
 ---
 title: "What's a Safe GPU Temperature While Gaming?"
 description: "What's a safe GPU temperature while gaming? There's no single number. See NVIDIA's published maximums, AMD's junction reading and what to do if yours runs hot."
-publishDate: "2026-12-20"
+publishDate: "2026-12-18"
+publishAt: "2026-12-18T05:30:00.000Z"
 order: 28
 category: "Troubleshooting"
 tools: ["/check-my-pc-performance/", "/gpu-detector/", "/gpu/", "/gpu-stress-test/"]

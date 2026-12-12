@@ -1,7 +1,8 @@
 ---
 title: "What Is My Screen Resolution? Native vs Scaled Explained"
 description: "What is my screen resolution? How to check it on Windows, Mac and phones, why browsers report a smaller scaled number, and native vs scaled resolution."
-publishDate: "2027-01-05"
+publishDate: "2026-12-28"
+publishAt: "2026-12-28T17:00:00.000Z"
 order: 60
 category: "How-to"
 tools: ["/screen-resolution/", "/ppi-calculator/", "/refresh-rate-test/", "/dead-pixel-test/"]
