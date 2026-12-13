@@ -11,7 +11,8 @@ declare global {
 
 /**
  * One manual AdSense unit, labelled "Advertisement". Renders nothing until a slot ID is set for this
- * placement in lib/ads.ts, so no space is reserved before ads can actually serve. Keep slots away from
+ * placement in lib/ads.ts. The wrapper stays collapsed (.ad-wrap in app/globals.css) until AdSense marks
+ * the unit filled, so an unfilled or not-yet-approved slot never leaves a blank labelled box. Keep slots away from
  * tool controls and buttons, and off thin or noindex pages.
  */
 export default function AdSlot({ slot, className = "" }: { slot: AdPlacement; className?: string }) {
@@ -28,7 +29,7 @@ export default function AdSlot({ slot, className = "" }: { slot: AdPlacement; cl
   }, [id]);
   if (!id) return null;
   return (
-    <aside aria-label="Advertisement" className={`my-8 min-h-[280px] ${className}`}>
+    <aside aria-label="Advertisement" className={`ad-wrap ${className}`}>
       <p className="mb-1 text-center text-[11px] font-medium uppercase tracking-wide text-muted">Advertisement</p>
       <ins
         className="adsbygoogle block"

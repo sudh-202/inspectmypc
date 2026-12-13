@@ -191,3 +191,8 @@ html, body { overflow-x: clip; }
 @keyframes menu-pop { from { opacity: 0; transform: translateY(-6px) scale(0.985); } to { opacity: 1; transform: none; } }
 .menu-pop { animation: menu-pop 0.16s ease-out; transform-origin: top center; }
 @media (prefers-reduced-motion: reduce) { .menu-pop { animation: none; } }
+
+/* AdSense: keep a manual ad block collapsed until Google fills it (data-ad-status="filled"). Height 0 rather
+   than display:none, because the unit needs its width to be measured and filled. */
+.ad-wrap { margin: 2rem 0; }
+.ad-wrap:not(:has(ins[data-ad-status="filled"])) { height: 0; margin: 0; overflow: hidden; }
