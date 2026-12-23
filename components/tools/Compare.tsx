@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import cpusLite from "@/data/cpus-lite.json";
 import gpusRaw from "@/data/gpus.json";

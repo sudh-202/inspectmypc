@@ -1,6 +1,6 @@
 import AdSlot from "@/components/AdSlot";
 import { BrandBadge } from "@/components/Explainers";
-import Link from "next/link";
+import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import { DetectedGpuLink } from "@/components/tools/GpuCompare";
 import { GPUS, VENDOR_ORDER, launchYear, tflops } from "@/lib/gpuData";

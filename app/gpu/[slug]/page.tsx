@@ -1,5 +1,5 @@
 import AdSlot from "@/components/AdSlot";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { GpuVsYours } from "@/components/tools/GpuCompare";

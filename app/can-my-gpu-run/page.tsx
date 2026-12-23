@@ -1,6 +1,6 @@
 import AdSlot from "@/components/AdSlot";
 import GameSearch from "@/components/GameSearch";
-import Link from "next/link";
+import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import { DetectedGpuLink } from "@/components/tools/GpuCompare";
 import GameArt from "@/components/GameArt";

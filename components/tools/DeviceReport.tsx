@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useDevice, computeScores, scoreTone, scoreLabel, type DeviceInfo } from "@/lib/useDevice";
 import { formatBytes, formatDuration } from "@/lib/detect";
 import { Panel, Stat, Row, Badge, Button, Meter, Note } from "@/components/ui";

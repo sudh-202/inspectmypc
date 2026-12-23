@@ -1,5 +1,5 @@
 import AdSlot from "./AdSlot";
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { BlenderScore, CompareRow } from "@/lib/cpuData";
 import { BrandBadge } from "./Explainers";
 

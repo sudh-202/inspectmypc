@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ChevronDown, ScanSearch } from "lucide-react";
 import BackToTop from "./BackToTop";
 import Logo from "./Logo";

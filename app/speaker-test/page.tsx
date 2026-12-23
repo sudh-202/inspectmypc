@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import SpeakerTest from "@/components/tools/audio/SpeakerTest";
 import { pageMeta } from "@/lib/seo";

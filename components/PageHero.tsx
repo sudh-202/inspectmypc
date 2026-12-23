@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import SpotArt, { type SpotName } from "./art/SpotArt";
 import Pip, { type PipMood } from "./art/Pip";
 

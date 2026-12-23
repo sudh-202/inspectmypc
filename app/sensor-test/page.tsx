@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import { SensorTest } from "@/components/tools/misc/SensorTest";
 import { pageMeta } from "@/lib/seo";

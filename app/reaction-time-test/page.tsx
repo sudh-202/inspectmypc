@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import ReactionTimeTest from "@/components/tools/latency/ReactionTimeTest";
 import { pageMeta } from "@/lib/seo";

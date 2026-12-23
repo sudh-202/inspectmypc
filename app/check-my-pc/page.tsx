@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import LiveBento from "@/components/LiveBento";
 import ReportShowcase from "@/components/ReportShowcase";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Panel, Stat, Row, Button, Note, Badge } from "@/components/ui";
 import { fmt, mean, median, meanAbsSuccessiveDiff, percentile } from "./stats";
 

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import { BacklightBleedTest } from "@/components/tools/screen/BacklightBleedTest";
 import { pageMeta } from "@/lib/seo";

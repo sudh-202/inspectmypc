@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { CircleCheck, CircleHelp, CircleX, TriangleAlert, type LucideIcon } from "lucide-react";
 import { useDevice, type DeviceInfo } from "@/lib/useDevice";
 import type { TierRefs } from "@/components/tools/GpuCompare";

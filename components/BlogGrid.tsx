@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
-import { slots, released, PRERENDER, type Timed } from "@/components/Scheduled";
+import Link from "@/components/Link";
+import { slots, released, pending, PRERENDER, type Timed } from "@/components/Scheduled";
 
 export interface GridPost extends Timed {
   slug: string; title: string; description: string; image: string; imageAlt: string;
@@ -32,6 +32,7 @@ export default function BlogGrid({ posts, cats }: { posts: GridPost[]; cats: str
   // The pager only exists once there are more released guides than fit on the first page (lead + STEP): that is
   // the moment the (STEP + 2)th oldest guide is released.
   const moreAt = posts.map((p) => p.publishAt).sort()[STEP + 1];
+  const counting = (c: string) => posts.some((p) => (c === "All" || p.category === c) && pending(p.publishAt));
   const hasLive = (c: string) => c === "All" || PRERENDER || count(c) > 0;
   return (
     <div>
@@ -54,18 +55,18 @@ export default function BlogGrid({ posts, cats }: { posts: GridPost[]; cats: str
             role="tab"
             aria-selected={active === c}
             onClick={() => { setActive(c); setLimit(STEP); }}
-            data-publish-at={at}
+            data-publish-at={pending(at)}
             className={`min-w-0 truncate rounded-full border px-4 py-2 text-sm font-semibold transition ${
               active === c ? "border-signal bg-signal text-signal-ink" : "border-line bg-surface text-muted hover:border-ink hover:text-ink"
             }`}
           >
-            {c} <span className="opacity-60" data-guide-count={c === "All" ? "" : c}>{count(c)}</span>
+            {c} <span className="opacity-60" data-guide-count={!counting(c) ? undefined : c === "All" ? "" : c}>{count(c)}</span>
           </button>
         ))}
       </div>
       <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {grid.map(({ item: p, attrs }) => (
-          <li key={p.slug} hidden={PRERENDER ? false : !visible.has(p.slug)} data-cat={p.category} {...attrs}>
+        {grid.map(({ item: p, attrs, hidden }) => (
+          <li key={p.slug} hidden={PRERENDER ? hidden : !visible.has(p.slug)} data-cat={p.category} {...attrs}>
             <Link href={`/blog/${p.slug}/`} className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface transition hover:-translate-y-0.5 hover:border-ink">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.image} alt={p.imageAlt} width={1600} height={900} loading="lazy" className="aspect-video w-full object-cover" />
@@ -83,7 +84,7 @@ export default function BlogGrid({ posts, cats }: { posts: GridPost[]; cats: str
         ))}
       </ul>
       {moreAt && (PRERENDER || limit < list.length) && (
-        <div className="mt-8 flex justify-center" data-publish-at={moreAt}>
+        <div className="mt-8 flex justify-center" data-publish-at={pending(moreAt)}>
           <button onClick={() => setLimit(limit + STEP)} className="rounded-xl border border-line bg-surface px-6 py-3 font-semibold hover:border-ink">
             Show more guides
           </button>

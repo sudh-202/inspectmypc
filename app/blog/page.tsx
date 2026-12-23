@@ -1,5 +1,5 @@
 import AdSlot from "@/components/AdSlot";
-import Link from "next/link";
+import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import { getPosts, formatDate, CATEGORIES } from "@/lib/blog";
 import { GuideCount } from "@/components/Scheduled";

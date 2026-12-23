@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import { StorageConverter } from "@/components/tools/misc/StorageConverter";
 import { pageMeta } from "@/lib/seo";

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { slots, type Timed } from "@/components/Scheduled";
 
 export interface HomeGuide extends Timed { slug: string; title: string; description: string; image: string; category: string }

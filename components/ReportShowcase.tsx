@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useDevice, computeScores, scoreLabel, type DeviceInfo } from "@/lib/useDevice";
 import { formatBytes } from "@/lib/detect";
 import { osLabel, ramLabel, gpuLabel, archLabel } from "@/components/tools/DeviceReport";

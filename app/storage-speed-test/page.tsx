@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import StorageSpeedTest from "@/components/tools/bench/StorageSpeedTest";
 import { pageMeta } from "@/lib/seo";

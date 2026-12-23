@@ -1,6 +1,6 @@
 # Deploying the rebuilt inspectmypc.com
 
-The site is a static export (`output: "export"`, `trailingSlash: true`). `npm run build` writes everything to `out/`, including `_redirects` and `_headers` for Cloudflare Pages.
+The site is a static export (`output: "export"`, `trailingSlash: true`). `npm run build` writes everything to `out/`, including `_redirects`, `_headers` and `_routes.json` for Cloudflare Pages.
 
 ## How the live site is hosted today
 
@@ -36,6 +36,8 @@ curl -sI https://inspectmypc.com/gpu-checker/        # 301 → /gpu-detector/
 curl -sI https://inspectmypc.com/gpu-detector        # 308 → /gpu-detector/
 curl -s https://inspectmypc.com/sitemap.xml | head
 ```
+
+To see which requests run a function, start `npx wrangler pages deployment tail --project-name inspectmypc` and open `/about/` and `/cpu/`: neither may appear in it. `/` and `/blog/` do appear while guides are scheduled.
 
 Redirects (all 301, with and without the slash):
 
@@ -76,4 +78,4 @@ If Cloudflare has a dashboard redirect rule or "Always use HTTPS / trailing slas
 
 Guides publish themselves at the edge: no GitHub Actions, no daily rebuild, no manual deploy. See `docs/PUBLISHING.md` for how it works and how to add a guide.
 
-Deploying the site is `npm run build` then `npx wrangler pages deploy out --project-name inspectmypc --branch main` (the `functions/` directory is bundled automatically). The optional IndexNow/Google pinger is a separate Worker, `workers/scheduler/`.
+Deploying the site is `npm run build` then `npx wrangler pages deploy out --project-name inspectmypc --branch main` (the `functions/` directory is bundled automatically). Run it from the repo root, and always build first: the build writes `out/_routes.json`, the short list of addresses that run a function. Everything else is a free static request. Deploy once more after the last scheduled guide is out, so that the list shrinks to one address. The optional IndexNow/Google pinger is a separate Worker, `workers/scheduler/`.

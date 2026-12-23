@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useDevice } from "@/lib/useDevice";
 import { Panel, Badge, Note, Stat, Meter } from "@/components/ui";
 import { gpuLabel } from "./DeviceReport";

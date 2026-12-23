@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import SimplePage from "@/components/SimplePage";
 import { pageMeta } from "@/lib/seo";
 import { TOOLS } from "@/lib/site";

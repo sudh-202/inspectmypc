@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "prebuild": "node scripts/gpu-lite.mjs && node scripts/blog-covers.mjs && node scripts/gen-schedule.mjs",
-    "postbuild": "node -e \"const fs=require('fs');for(const d of ['out/_not-found','out/404'])fs.rmSync(d,{recursive:true,force:true})\""
+    "postbuild": "node -e \"const fs=require('fs');for(const d of ['out/_not-found','out/404'])fs.rmSync(d,{recursive:true,force:true})\" && node scripts/gen-routes.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.88.0",

@@ -1,6 +1,6 @@
 import AdSlot from "@/components/AdSlot";
 import { BrandBadge } from "@/components/Explainers";
-import Link from "next/link";
+import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import { CPUS, CPU_PAIRS, CPU_VENDOR_ORDER, blenderCpu, coresThreads, cpuBySlug, ghz, pairName, powerLabel, segmentLabel, type Cpu } from "@/lib/cpuData";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";

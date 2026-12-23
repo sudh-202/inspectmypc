@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ChevronDown } from "lucide-react";
 import { gpusMeeting, VENDOR_ORDER, type ReqTier } from "@/lib/gpuData";
 

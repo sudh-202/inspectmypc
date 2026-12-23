@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useDevice } from "@/lib/useDevice";
 import { classifyGpu } from "@/lib/detect";
 import { Panel, Badge, Note, Stat } from "@/components/ui";

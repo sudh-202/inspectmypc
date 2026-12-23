@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SharedReportView } from "@/components/tools/ShareReport";
 import { pageMeta } from "@/lib/seo";
 

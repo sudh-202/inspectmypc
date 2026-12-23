@@ -17,6 +17,9 @@
  *     components/Scheduled.tsx applies the SAME rules on the client so React hydrates cleanly.
  *  3. XML (sitemap.xml, feed.xml, any other feed) loses its <url>/<item>/<entry> blocks for scheduled guides.
  *  Anything else is passed through untouched.
+ *
+ * It only runs for the addresses in out/_routes.json, which scripts/gen-routes.mjs writes after each build: every run
+ * counts against the account's free daily allowance. Something new that depends on the clock must be added there too.
  */
 import { SCHEDULE } from "./_schedule.generated";
 import { SITE, clock, isScheduled, type Env } from "./_shared";

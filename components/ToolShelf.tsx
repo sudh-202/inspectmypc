@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, useCallback } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Icon from "@/components/Icon";
 import SpotArt, { type SpotName } from "@/components/art/SpotArt";
 import Pip from "@/components/art/Pip";

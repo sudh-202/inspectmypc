@@ -32,7 +32,7 @@ const DIR = path.join(process.cwd(), "content", "blog");
  * Scheduled publishing. Every guide is built into every deploy. Its publishAt decides when it becomes
  * visible: functions/_middleware.ts 404s it, drops it from listings, sitemap and feeds, and unwraps links
  * to it until that moment. Elements that must disappear carry data-publish-at / data-publish-link-at
- * (see components/Scheduled.tsx). Nothing in the build depends on today's date.
+ * (see components/Scheduled.tsx). A guide that is already out when the build runs needs no marker.
  */
 
 function parseFrontmatter(src: string): { data: Record<string, unknown>; body: string } {
@@ -104,7 +104,8 @@ function makeMarked(toc: TocItem[], publishAts: Map<string, string>) {
           const at = publishAts.get(m[1]);
           if (!at) return text;
           const t = title ? ` title="${title}"` : "";
-          return `<a href="${href}"${t} data-publish-link-at="${at}">${text}</a>`;
+          const marker = Date.parse(at) > Date.now() ? ` data-publish-link-at="${at}"` : "";
+          return `<a href="${href}"${t}${marker}>${text}</a>`;
         }
         const external = /^https?:\/\//.test(href) && !href.startsWith("https://inspectmypc.com");
         const t = title ? ` title="${title}"` : "";

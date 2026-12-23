@@ -2,7 +2,7 @@
  * Illustrated explainer blocks used inside long-form prose. They use divs and spans only, because the
  * unlayered .prose-site rules would otherwise restyle lists, links and headings inside them.
  */
-import Link from "next/link";
+import Link from "@/components/Link";
 import { badgeFor } from "@/lib/brandBadge";
 import SpotArt, { type SpotName } from "./art/SpotArt";
 import Pip from "./art/Pip";

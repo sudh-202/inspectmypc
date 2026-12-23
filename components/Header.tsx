@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import Logo from "./Logo";
 import Icon from "./Icon";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import Compare from "@/components/tools/Compare";
 import PageHero from "@/components/PageHero";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { computeScores, type DeviceInfo } from "@/lib/useDevice";
 import { Panel, Row, Button, Note, Stat } from "@/components/ui";
 import { osLabel, ramLabel, gpuLabel, reportText } from "./DeviceReport";

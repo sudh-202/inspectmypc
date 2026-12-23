@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import ToolPage from "@/components/ToolPage";
 import { MouseTest } from "@/components/tools/InputTools";
 import { pageMeta } from "@/lib/seo";
