@@ -186,8 +186,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               Cards from our database with at least the compute and video memory of the listed card from the same brand.
             </p>
             <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
-              <CompatibleGpus tier={g.minimum} label="Minimum" />
-              {g.recommended && <CompatibleGpus tier={g.recommended} label="Recommended" />}
+              <CompatibleGpus tier={g.minimum} label="Minimum" compact={!!analysis} />
+              {g.recommended && <CompatibleGpus tier={g.recommended} label="Recommended" compact={!!analysis} />}
             </div>
             <p className="mt-3 text-xs text-muted">{g.name}&apos;s publisher may support other cards too; this list only covers cards in our database.</p>
           </section>

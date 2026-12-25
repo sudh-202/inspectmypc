@@ -70,129 +70,114 @@ function vendorRank(g: Gpu) {
   return { rank: same.findIndex((x) => x.slug === g.slug) + 1, of: same.length };
 }
 
+/** "a" or "an" for the first word of `w`, including acronyms read letter by letter (an RPG, an FPS, an MMO). */
+const article = (w: string) => (/^[A-Z]{2,}/.test(w) ? ("AEFHILMNORSX".includes(w[0]) ? "an" : "a") : an(w));
+/** Steam developer/publisher names without regional qualifiers or stray punctuation ("SEGA (Japan)", "Evil Landfall?"). */
+const cleanName = (n: string) => n.replace(/\s*\([^)]*\)/g, "").replace(/[?!\s]+$/, "").trim();
+const uniq = (xs: string[]) => xs.filter((x, i) => x && xs.indexOf(x) === i);
+
 export function gameAnalysis(g: Game): Analysis {
   const f = FACTS[g.slug];
   const min = g.minimum, rec = g.recommended;
   const pm = parseTier(min), pr = rec ? parseTier(rec) : null;
   const blocks: Block[] = [];
   const faqs: { q: string; a: string }[] = [];
+  const PLAT: Record<string, string> = { windows: "Windows", mac: "macOS", linux: "Linux" };
 
-  // About
+  // About: the game's own facts
   if (f) {
-    const bits: Rich = [];
-    const genreTxt = list(f.genres.filter((x) => !/free to play|early access/i.test(x)).map((x) => (/^[A-Z]{2,}$/.test(x) ? x : x.toLowerCase())));
-    const who = f.dev.length ? `${g.name} is ${genreTxt ? `${/^[aeiou]/i.test(genreTxt) ? "an" : "a"} ${genreTxt} game` : "a game"} developed by ${list(f.dev)}${f.pub.length && f.pub.join() !== f.dev.join() ? ` and published by ${list(f.pub)}` : ""}${f.released ? `, released on ${f.released}` : ""}.` : "";
-    bits.push(who);
+    const dev = uniq(f.dev.map(cleanName)), pub = uniq(f.pub.map(cleanName));
+    const genres = f.genres.filter((x) => !/free to play|early access/i.test(x)).map((x) => (/^[A-Z]{2,}$/.test(x) ? x : x.toLowerCase()));
+    const genreTxt = list(genres);
+    const parts: string[] = [];
+    if (dev.length) parts.push(`${g.name} is ${genreTxt ? `${article(genreTxt)} ${genreTxt} game` : "a game"} from ${list(dev)}${pub.length && pub.join() !== dev.join() ? `, published by ${list(pub)}` : ""}${f.released ? `, released ${f.released}` : ""}.`);
     const modes = [f.single ? "single-player" : null, f.coop ? "co-op" : f.multi ? "multiplayer" : null].filter(Boolean) as string[];
     const extras = [
-      modes.length ? `It supports ${list(modes)} play` : null,
-      f.platforms.length ? `is available for ${list(f.platforms.map((p) => ({ windows: "Windows", mac: "macOS", linux: "Linux" })[p] ?? p))}` : null,
-      f.langs ? `has ${f.langs} interface languages on Steam` : null,
-      f.controller ? `lists ${f.controller} controller support` : null,
+      modes.length ? `${list(modes)} play` : null,
+      f.platforms.length ? list(f.platforms.map((p) => PLAT[p] ?? p)) : null,
+      f.langs ? `${f.langs} languages` : null,
+      f.controller ? `${f.controller} controller support` : null,
+      f.achievements ? `${f.achievements} achievements` : null,
     ].filter(Boolean) as string[];
-    if (extras.length) bits.push(" " + extras[0] + (extras.length > 1 ? ", " + list(extras.slice(1)) : "") + ".");
-    const price = f.free ? "It is free to play." : f.priceUsd ? `The Steam list price in our data is $${fmt(f.priceUsd, 2)}.` : "";
-    if (price) bits.push(" " + price);
-    if (f.achievements) bits.push(` Steam shows ${f.achievements} achievements.`);
-    blocks.push({ heading: `About ${g.name}`, paras: [bits.filter(Boolean)] });
+    if (extras.length) parts.push(`Steam lists ${list(extras)}${f.free ? ", and it is free to play" : f.priceUsd ? `, at a list price of $${fmt(f.priceUsd, 2)}` : ""}.`);
+    if (parts.length) blocks.push({ heading: `About ${g.name}`, paras: [[parts.join(" ")]] });
   }
 
-  // Requirements in numbers
+  // Numbers: memory, storage, the GPU step
   const paras: Rich[] = [];
-  const ramLine = min.ramGB ? (rec?.ramGB && rec.ramGB !== min.ramGB ? `${g.name} asks for ${min.ramGB} GB of system memory at the minimum and ${rec.ramGB} GB recommended, a ${rec.ramGB > min.ramGB ? `${pctMore(rec.ramGB, min.ramGB)}% step up` : "lower figure than the minimum, which suggests the publisher's numbers are not strictly cumulative"}.` : `${g.name} lists ${min.ramGB} GB of system memory${rec ? " for both the minimum and recommended tiers" : ""}.`) : null;
   const sMin = sizeGB(pm.rows.Storage), sRec = sizeGB(pr?.rows.Storage);
   const ssd = /SSD/i.test([...min.text, ...(rec?.text ?? [])].join(" "));
-  const storageLine = sMin ? `It needs ${fmt(sMin, 1)} GB of free disk space${sRec && Math.abs(sRec - sMin) > 0.5 ? ` at the minimum and ${fmt(sRec, 1)} GB for the recommended setup` : ""}${ssd ? ", and the requirements mention an SSD" : ", and the requirements do not mention an SSD"}.` : null;
-  const os = pm.rows.OS ? `The operating system line reads "${pm.rows.OS.replace(/\s+/g, " ").slice(0, 90)}"${pm.rows.DirectX ? ` and DirectX is listed as ${pm.rows.DirectX.replace(/^DirectX\s*/i, "").replace(/\s+/g, " ").slice(0, 40)}` : ""}.` : null;
-  const memTxt = [ramLine, storageLine, os].filter(Boolean).join(" ");
-  if (memTxt) paras.push([memTxt]);
-
+  const ramBit = min.ramGB ? (rec?.ramGB && rec.ramGB !== min.ramGB ? `${min.ramGB} GB of RAM at the minimum, ${rec.ramGB} GB recommended` : `${min.ramGB} GB of RAM`) : null;
+  const stoBit = sMin ? `${fmt(sMin, 1)} GB of disk space${sRec && Math.abs(sRec - sMin) > 0.5 ? ` (${fmt(sRec, 1)} GB recommended)` : ""}${ssd ? ", with an SSD mentioned" : ""}` : null;
+  if (ramBit || stoBit) paras.push([`${g.name} needs ${list([ramBit, stoBit].filter(Boolean) as string[])}.`]);
   const vMin = weakestPerVendor(min), vRec = weakestPerVendor(rec);
   const gapBits: string[] = [];
   for (const [vendor, a] of vMin) {
     const b = vRec.get(vendor);
     if (b && a.fp32Gflops && b.fp32Gflops && a.slug !== b.slug) {
-      gapBits.push(`on ${vendor}'s side the step from the ${a.name} (${tflops(a)} TFLOPS${a.memoryGB ? `, ${a.memoryGB} GB` : ""}) to the ${b.name} (${tflops(b)} TFLOPS${b.memoryGB ? `, ${b.memoryGB} GB` : ""}) is ${ratio(b.fp32Gflops, a.fp32Gflops)} the peak FP32 compute`);
+      gapBits.push(`${vendor}: ${a.name} (${tflops(a)} TFLOPS${a.memoryGB ? `, ${a.memoryGB} GB` : ""}) to ${b.name} (${tflops(b)} TFLOPS${b.memoryGB ? `, ${b.memoryGB} GB` : ""}), ${ratio(b.fp32Gflops, a.fp32Gflops)} the peak FP32`);
     }
   }
-  if (gapBits.length) paras.push([`Between minimum and recommended, ${list(gapBits)}.`]);
+  if (gapBits.length) paras.push([`Minimum to recommended GPU, ${gapBits.join("; ")}.`]);
   if (paras.length) blocks.push({ heading: `${g.name} requirements in numbers`, paras });
 
-  // Processor and graphics lines as published, and how many card names we can place
-  const lines: Rich[] = [];
-  const clip = (v?: string) => (v ? v.replace(/\s+/g, " ").slice(0, 110) : null);
-  const cpuMin = clip(pm.rows.Processor), cpuRec = clip(pr?.rows.Processor);
-  if (cpuMin) lines.push([`The processor line reads "${cpuMin}" for the minimum${cpuRec && cpuRec !== cpuMin ? ` and "${cpuRec}" for the recommended tier` : ""}.`]);
-  const listed = [...min.gpus, ...(rec?.gpus ?? [])];
-  const placed = listed.filter((x) => x.gpuSlug && GPUS.some((y) => y.slug === x.gpuSlug && y.fp32Gflops));
-  if (listed.length) {
-    const weakest = GPUS.filter((x) => x.fp32Gflops).sort((a, b) => a.fp32Gflops! - b.fp32Gflops!)[0];
-    lines.push([`Of the ${listed.length} graphics card name${listed.length === 1 ? "" : "s"} Steam lists for ${g.name}, ${placed.length === 0 ? "none" : `${placed.length}`} match${placed.length === 1 ? "es" : ""} a card in our database with a published compute figure.${placed.length === listed.length ? "" : ` ${placed.length ? "The rest" : "They"} are older, rarer or not covered by our source, and the weakest card we do list is the ${weakest.name} (${tflops(weakest)} TFLOPS), so for those the counts below cannot be given.`}`]);
-  }
-  if (lines.length) blocks.push({ heading: `${g.name}: the processor and graphics lines`, paras: lines });
-
-  // Where the listed cards sit
+  // Where the listed cards sit; names we cannot place
   const sit: Rich[] = [];
   const shown = new Map<string, Gpu>();
   for (const m of [vMin, vRec]) for (const gpu of m.values()) shown.set(gpu.slug, gpu);
   const sitBits: Rich = [];
   [...shown.values()].slice(0, 4).forEach((gpu, i) => {
     const { rank, of } = vendorRank(gpu);
-    if (i) sitBits.push(" ");
-    sitBits.push("The ", gpuLink(gpu), ` is ranked ${rank} of ${of} ${gpu.vendor} cards in our database by peak FP32${launchYear(gpu) ? ` and launched in ${launchYear(gpu)}` : ""}.`);
+    sitBits.push(i ? "; " : "", gpuLink(gpu), `: ${ord(rank)} of ${of} ${gpu.vendor} cards by FP32${launchYear(gpu) ? `, launched ${launchYear(gpu)}` : ""}`);
   });
-  if (sitBits.length) sit.push(sitBits);
-  const meetMin = gpusMeeting(min), meetRec = gpusMeeting(rec);
-  const counts = (m: ReturnType<typeof gpusMeeting>) => Object.entries(m).map(([v, x]) => `${x.gpus.length} ${v}`);
-  if (Object.keys(meetMin).length)
-    sit.push([`In our database, ${list(counts(meetMin))} card${Object.values(meetMin).reduce((n, x) => n + x.gpus.length, 0) === 1 ? "" : "s"} reach the listed minimum${Object.keys(meetRec).length ? `, and ${list(counts(meetRec))} reach the recommended tier` : ""}.`]);
+  if (sitBits.length) sit.push(["Rank by peak FP32 within the brand: ", ...sitBits, "."]);
+  const listed = [...min.gpus, ...(rec?.gpus ?? [])];
+  const unplaced = uniq(listed.filter((x) => !(x.gpuSlug && GPUS.some((y) => y.slug === x.gpuSlug && y.fp32Gflops))).map((x) => x.name));
+  if (unplaced.length) {
+    const weakest = GPUS.filter((x) => x.fp32Gflops).sort((a, b) => a.fp32Gflops! - b.fp32Gflops!)[0];
+    sit.push([`Not in our compute data: ${list(unplaced)} (the weakest card we do cover is the ${weakest.name}, ${tflops(weakest)} TFLOPS).`]);
+  }
   if (sit.length) blocks.push({ heading: `Where the listed graphics cards sit`, paras: sit });
 
-  // Integrated / laptop / consoles
+  // Integrated graphics and consoles
   const dev: Rich[] = [];
   const refs = [...resolvedReqGpus(min)];
   const minFlops = refs.length ? Math.min(...refs.map((r) => r.gpu.fp32Gflops!)) : null;
   const deck = CONSOLES.find((c) => c.slug === "steam-deck");
-  let igpuVerdict: string | null = null;
+  let igpu: string | null = null;
   if (minFlops && deck?.gpu.tflops) {
-    const r = minFlops / (deck.gpu.tflops * 1000);
     const weakest = refs.find((x) => x.gpu.fp32Gflops === minFlops)!.gpu;
-    igpuVerdict = r >= 3
-      ? `The weakest minimum card, the ${weakest.name}, has ${ratio(minFlops, deck.gpu.tflops * 1000)} the peak FP32 of the Steam Deck's integrated RDNA 2 graphics (${deck.gpu.tflops} TFLOPS), so ordinary integrated graphics are unlikely to meet the minimum.`
-      : r >= 1
-        ? `The weakest minimum card, the ${weakest.name} (${tflops(weakest)} TFLOPS), is only ${ratio(minFlops, deck.gpu.tflops * 1000)} the Steam Deck's integrated RDNA 2 graphics (${deck.gpu.tflops} TFLOPS), so only the strongest recent integrated chips are close and settings will need to be low.`
-        : `The weakest minimum card, the ${weakest.name} (${tflops(weakest)} TFLOPS), has less peak FP32 than the Steam Deck's integrated RDNA 2 graphics (${deck.gpu.tflops} TFLOPS), so modern integrated graphics are within reach of the minimum at low settings.`;
-    dev.push([igpuVerdict]);
+    const r = minFlops / (deck.gpu.tflops * 1000);
+    igpu = `${weakest.name} (${tflops(weakest)} TFLOPS) is ${ratio(minFlops, deck.gpu.tflops * 1000)} the Steam Deck's integrated graphics (${deck.gpu.tflops} TFLOPS): ${r >= 3 ? "integrated graphics are unlikely to reach it" : r >= 1 ? "only the strongest integrated chips come close" : "recent integrated graphics can reach it at low settings"}.`;
+    dev.push([`Weakest minimum card: ${igpu}`]);
   }
-  const tdpRef = refs.find((x) => x.gpu.tdpW);
-  if (tdpRef) dev.push([`${tdpRef.gpu.name}: ${tdpRef.gpu.tdpW} W as a desktop board, usually capped lower in laptops.`]);
-  const tierName = rec ? "recommended" : "minimum";
   const refTier = rec ? vRec : vMin;
+  const tierName = rec ? "recommended" : "minimum";
   const consoleBits: string[] = [];
-  const con = CONSOLES.filter((c) => c.gpu.tflops && refTier.has(c.gpu.vendor) && c.group === "current" && c.slug !== "steam-deck");
-  for (const c of con.slice(0, 2)) {
+  for (const c of CONSOLES.filter((x) => x.gpu.tflops && refTier.has(x.gpu.vendor) && x.group === "current" && x.slug !== "steam-deck").slice(0, 2)) {
     const ref = refTier.get(c.gpu.vendor)!;
     if (!ref.fp32Gflops) continue;
     const r = (c.gpu.tflops! * 1000) / ref.fp32Gflops;
-    consoleBits.push(`The ${c.shortName} (${c.gpu.tflops} TFLOPS, ${c.memory.sizeGB} GB shared memory) has ${ratio(c.gpu.tflops! * 1000, ref.fp32Gflops)} the peak FP32 of the ${tierName} ${ref.name} (${tflops(ref)} TFLOPS), ${r > 1.1 ? "so on raw numbers it sits above that tier" : r < 0.9 ? "so on raw numbers it sits below that tier" : "so on raw numbers it is about level with that tier"}`);
+    consoleBits.push(`${c.shortName} ${c.gpu.tflops} TFLOPS against ${ref.name} ${tflops(ref)} (${ratio(c.gpu.tflops! * 1000, ref.fp32Gflops)}, ${r > 1.1 ? "above" : r < 0.9 ? "below" : "level with"} the ${tierName} card)`);
   }
-  if (consoleBits.length) dev.push([`Against our console data: ${consoleBits.join(". ")}.`]);
-  if (dev.length) blocks.push({ heading: `Integrated graphics, laptops and consoles`, paras: dev });
+  if (consoleBits.length) dev.push([`Consoles on peak FP32: ${consoleBits.join("; ")}.`]);
+  if (dev.length) blocks.push({ heading: `Integrated graphics and consoles`, paras: dev });
 
-  // FAQs
-  const names = (t: ReqTier | null) => (t ? t.gpus.map((x) => x.name).join(" or ") : "");
-  faqs.push({
-    q: `Which graphics cards can run ${g.name}?`,
-    a: `Steam lists ${names(min) || "no specific card"} as the minimum${rec ? ` and ${names(rec)} as recommended` : ""}. ${Object.keys(meetMin).length ? `In our database ${list(counts(meetMin))} card${Object.values(meetMin).reduce((n, x) => n + x.gpus.length, 0) === 1 ? "" : "s"} reach the minimum${Object.keys(meetRec).length ? ` and ${list(counts(meetRec))} the recommended tier` : ""}.` : "Our database does not have a matching card to count."}`,
-  });
-  faqs.push({
-    q: `How much RAM and disk space does ${g.name} need?`,
-    a: `${min.ramGB ? `${min.ramGB} GB of RAM at the minimum${rec?.ramGB ? ` and ${rec.ramGB} GB recommended` : ""}` : "Steam does not list a RAM figure"}${sMin ? `, with ${fmt(sMin, 1)} GB of free storage${sRec && Math.abs(sRec - sMin) > 0.5 ? ` (${fmt(sRec, 1)} GB recommended)` : ""}` : ""}. ${ssd ? "The listed requirements mention an SSD." : "The listed requirements do not mention an SSD."}`,
-  });
-  if (igpuVerdict) faqs.push({ q: `Can ${g.name} run on integrated graphics or a laptop?`, a: `${igpuVerdict}${tdpRef ? ` Laptop cards also tend to run below the ${tdpRef.gpu.tdpW} W of the desktop ${tdpRef.gpu.name}.` : ""}` });
-  if (gapBits.length) faqs.push({ q: `How big is the jump from minimum to recommended in ${g.name}?`, a: `${gapBits[0][0].toUpperCase() + gapBits[0].slice(1)}.${min.ramGB && rec?.ramGB && rec.ramGB !== min.ramGB ? ` System memory goes from ${min.ramGB} GB to ${rec.ramGB} GB.` : ""}` });
-  if (consoleBits.length) faqs.push({ q: `Is ${g.name} better on PC or console?`, a: `On raw compute alone: ${consoleBits[0]}. That is only peak FP32; console versions are tuned separately and may not match the PC settings.` });
-  else if (f) faqs.push({ q: `Which platforms and languages does ${g.name} support?`, a: `Steam lists ${f.platforms.length ? list(f.platforms.map((p) => ({ windows: "Windows", mac: "macOS", linux: "Linux" })[p] ?? p)) : "no platform data"}${f.langs ? ` and ${f.langs} interface languages` : ""}${f.free ? "; it is free to play" : f.priceUsd ? `; the list price in our data is $${fmt(f.priceUsd, 2)}` : ""}.` });
+  // FAQs: answers carry only this game's numbers
+  const meetMin = gpusMeeting(min), meetRec = gpusMeeting(rec);
+  const counts = (m: ReturnType<typeof gpusMeeting>) => Object.entries(m).map(([v, x]) => `${x.gpus.length} ${v}`);
+  const names = (t: ReqTier | null) => (t ? t.gpus.map((x) => x.name).filter(Boolean).join(" or ") : "");
+  const nMin = names(min), nRec = names(rec);
+  const gpuAns = [
+    nMin ? `Minimum: ${nMin}${Object.keys(meetMin).length ? ` (${list(counts(meetMin))} cards in our database reach it)` : ""}.` : null,
+    nRec ? `Recommended: ${nRec}${Object.keys(meetRec).length ? ` (${list(counts(meetRec))} reach it)` : ""}.` : null,
+  ].filter(Boolean) as string[];
+  if (gpuAns.length) faqs.push({ q: `Which graphics cards can run ${g.name}?`, a: gpuAns.join(" ") });
+  if (ramBit || stoBit) faqs.push({ q: `How much RAM and disk space does ${g.name} need?`, a: `${list([ramBit, stoBit].filter(Boolean) as string[])}.` });
+  if (igpu) faqs.push({ q: `Can ${g.name} run on integrated graphics or a laptop?`, a: `${igpu}${refs.find((x) => x.gpu.tdpW) ? ` The desktop ${refs.find((x) => x.gpu.tdpW)!.gpu.name} is rated ${refs.find((x) => x.gpu.tdpW)!.gpu.tdpW} W; laptop versions are usually capped lower.` : ""}` });
+  if (gapBits.length) faqs.push({ q: `How big is the jump from minimum to recommended in ${g.name}?`, a: `${gapBits[0]}.${min.ramGB && rec?.ramGB && rec.ramGB !== min.ramGB ? ` RAM goes from ${min.ramGB} GB to ${rec.ramGB} GB.` : ""}` });
+  if (consoleBits.length) faqs.push({ q: `Is ${g.name} better on PC or console?`, a: `${consoleBits[0]}. Peak FP32 only; console versions are tuned separately.` });
+  else if (f && f.platforms.length) faqs.push({ q: `Which platforms does ${g.name} support?`, a: `Steam lists ${list(f.platforms.map((p) => PLAT[p] ?? p))}${f.langs ? `, with ${f.langs} languages` : ""}${f.free ? "; it is free to play" : f.priceUsd ? `; list price $${fmt(f.priceUsd, 2)}` : ""}.` });
   return { blocks, faqs: faqs.slice(0, 5) };
 }
 
@@ -382,7 +367,8 @@ export function cpuAnalysis(c: Cpu): Analysis {
 
   // Upgrade paths
   const bOf = (x: Cpu) => (own ? blenderCpu(x.slug, own.version)?.median ?? null : null);
-  const better = (x: Cpu) => (own ? (bOf(x) ?? -1) >= own.median * 1.1 : (x.cores ?? 0) > (c.cores ?? 0));
+  // A step-up must be from the same year or newer, have at least as many cores and a clearly higher Blender score (no score, no pick).
+  const better = (x: Cpu) => !!own && (x.year ?? 0) >= (c.year ?? 0) && (x.cores ?? 0) >= (c.cores ?? 0) && (bOf(x) ?? -1) >= own.median * 1.1;
   const gap = (x: Cpu) => (own ? (bOf(x) ?? 1e9) - own.median : (x.cores ?? 0) - (c.cores ?? 0));
   const picks: { why: string; x: Cpu }[] = [];
   const used = new Set([c.slug]);
@@ -393,11 +379,11 @@ export function cpuAnalysis(c: Cpu): Analysis {
   if (c.segment === "desktop" && c.socket) take(`on the same ${c.socket} socket`, CPUS.filter((x) => x.socket === c.socket && x.segment === "desktop"));
   take("a newer chip from the same brand", CPUS.filter((x) => x.vendor === c.vendor && x.segment === c.segment && (x.year ?? 0) > (c.year ?? 0)));
   take("from the rival brand", CPUS.filter((x) => x.vendor !== c.vendor && x.segment === c.segment && x.vendor !== "Apple" && c.vendor !== "Apple"));
-  if (picks.length < 3) take("a further step up", CPUS.filter((x) => x.segment === c.segment));
-  if (picks.length < 3) take("a further step up", CPUS.filter((x) => x.segment === c.segment));
+  take("a further step up", CPUS.filter((x) => x.segment === c.segment));
+  take("a further step up", CPUS.filter((x) => x.segment === c.segment));
   if (picks.length) {
     const r: Rich[] = picks.map(({ why, x }) => [cpuLink(x), `, ${why}, has ${cpuDelta(x, c)} compared with the ${c.name}.`]);
-    blocks.push({ heading: `Upgrade paths from the ${c.name}`, paras: [["Nearest step-ups in our own data (at least 10% more Blender score where we have one), ordered by how small the jump is:"], ...r] });
+    blocks.push({ heading: `Upgrade paths from the ${c.name}`, paras: [["Nearest step-ups in our own data (same year or newer, no fewer cores, at least 10% higher Blender score), ordered by how small the jump is:"], ...r] });
   }
 
   // Pair pages

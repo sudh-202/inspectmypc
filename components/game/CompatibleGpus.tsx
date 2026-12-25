@@ -22,7 +22,7 @@ function Chip({ slug, name }: { slug: string; name: string }) {
   );
 }
 
-export default function CompatibleGpus({ tier, label }: { tier: ReqTier | null; label: string }) {
+export default function CompatibleGpus({ tier, label, compact = false }: { tier: ReqTier | null; label: string; compact?: boolean }) {
   const groups = gpusMeeting(tier);
   const vendors = Object.keys(groups).sort((a, b) => {
     const ia = VENDOR_ORDER.indexOf(a), ib = VENDOR_ORDER.indexOf(b);
@@ -39,8 +39,8 @@ export default function CompatibleGpus({ tier, label }: { tier: ReqTier | null; 
       <div className="mt-4 space-y-3">
         {vendors.map((v) => {
           const { reference, gpus } = groups[v];
-          const first = gpus.slice(0, PREVIEW);
-          const rest = gpus.slice(PREVIEW);
+          const first = gpus.slice(0, compact ? 4 : PREVIEW);
+          const rest = compact ? [] : gpus.slice(PREVIEW);
           return (
             <div key={v} className="min-w-0 rounded-2xl bg-surface-2 p-4">
               <p className="text-sm">
@@ -48,7 +48,7 @@ export default function CompatibleGpus({ tier, label }: { tier: ReqTier | null; 
                 <span className="text-muted">
                   {" "}from{" "}
                   <Link className="text-ink underline decoration-line underline-offset-4 hover:text-accent" href={`/gpu/${reference.slug}/`}>{reference.name}</Link>
-                  , {gpus.length} {gpus.length === 1 ? "card" : "cards"}
+                  {`, ${gpus.length} ${gpus.length === 1 ? "card" : "cards"}`}{compact && gpus.length > 4 ? <>{" "}(<Link className="underline underline-offset-4" href="/gpu/">all in the GPU database</Link>)</> : null}
                 </span>
               </p>
               <ul className="mt-3 flex flex-wrap gap-1.5">
