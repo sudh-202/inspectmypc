@@ -3,6 +3,7 @@ import JsonLd from "@/components/JsonLd";
 import { PairPageBody } from "@/components/CompareTable";
 import { blenderPair, gpuCompareRows, gpuCompareSummary, gpuPairMetaDescription, gpuPairs, pairMetaTitle } from "@/lib/cpuData";
 import { GPUS, gpuBySlug, launchYear, tflops, type Gpu } from "@/lib/gpuData";
+import { gpuPairVerdict } from "@/lib/analysis";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 const GPU_PAIRS = gpuPairs(GPUS);
@@ -64,7 +65,7 @@ export default async function Page({ params }: { params: Promise<{ pair: string 
         intro={intro(a, b)}
         rows={gpuCompareRows(a, b)}
         blender={bl}
-        summary={gpuCompareSummary(a, b)}
+        summary={[...gpuCompareSummary(a, b), ...(gpuPairVerdict(a, b) ? [gpuPairVerdict(a, b)!] : [])]}
         toolHref={`/compare/#t=gpu&a=${a.slug}&b=${b.slug}`}
         related={related}
         sources={

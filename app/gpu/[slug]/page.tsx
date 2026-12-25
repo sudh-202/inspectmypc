@@ -6,8 +6,10 @@ import { GpuVsYours } from "@/components/tools/GpuCompare";
 import { Badge } from "@/components/ui";
 import { GPUS, gpuBySlug, gamesForGpu, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
 import { badgeFor } from "@/lib/brandBadge";
+import AnalysisSection from "@/components/AnalysisSection";
+import { gpuAnalysis } from "@/lib/analysis";
 import { isIndexable } from "@/lib/indexTier";
-import { pageMeta, breadcrumbLd } from "@/lib/seo";
+import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -65,11 +67,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     ["Board power / TDP", g.tdpW ? `${g.tdpW} W` : null],
     ["Launch price (MSRP)", g.msrpUsd ? `$${g.msrpUsd}` : null],
   ];
+  const analysis = isIndexable("gpu", g.slug) ? gpuAnalysis(g) : null;
   const meetsMin = games.filter((x) => x.min);
   const meetsRec = games.filter((x) => x.rec);
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
-      <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "GPU database", path: "/gpu/" }, { name: g.name, path: `/gpu/${g.slug}/` }])]} />
+      <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "GPU database", path: "/gpu/" }, { name: g.name, path: `/gpu/${g.slug}/` }]), ...(analysis?.faqs.length ? [faqLd(analysis.faqs)] : [])]} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
         <Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span>
         <Link href="/gpu/" className="hover:text-ink">GPU database</Link><span className="mx-2">/</span>
@@ -156,6 +159,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               boost clock. Individual partner cards may ship with different clocks and power limits.
             </p>
           </section>
+          {analysis && <AnalysisSection analysis={analysis} title={`${g.name} analysis`} />}
           {isIndexable("gpu", g.slug) && <AdSlot slot="endOfPage" />}
         </div>
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">

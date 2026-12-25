@@ -23,6 +23,8 @@ import {
   similarCpus,
 } from "@/lib/cpuData";
 import { badgeFor } from "@/lib/brandBadge";
+import AnalysisSection from "@/components/AnalysisSection";
+import { cpuAnalysis } from "@/lib/analysis";
 import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
@@ -44,7 +46,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!c) notFound();
   const path = `/cpu/${c.slug}/`;
   const summary = cpuSummary(c);
-  const faqs = cpuFaqs(c);
+  const analysis = isIndexable("cpu", c.slug) ? cpuAnalysis(c) : null;
+  const faqs = [...cpuFaqs(c), ...(analysis?.faqs ?? [])];
   const standing = blenderCpuStanding(c.slug);
   const { sameGen, near } = similarCpus(c);
   const versus = compareSuggestions(c, 6);
@@ -217,6 +220,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </p>
             </section>
           )}
+
+          {analysis && <AnalysisSection analysis={analysis} title={`${c.name} analysis`} showFaq={false} />}
 
           {faqs.length > 0 && (
             <section>

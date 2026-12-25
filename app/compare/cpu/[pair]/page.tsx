@@ -15,6 +15,7 @@ import {
   pairName,
   type Cpu,
 } from "@/lib/cpuData";
+import { cpuPairVerdict } from "@/lib/analysis";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -65,7 +66,7 @@ export default async function Page({ params }: { params: Promise<{ pair: string 
         intro={intro(a, b)}
         rows={cpuCompareRows(a, b)}
         blender={bl}
-        summary={cpuCompareSummary(a, b)}
+        summary={[...cpuCompareSummary(a, b), ...(cpuPairVerdict(a, b) ? [cpuPairVerdict(a, b)!] : [])]}
         toolHref={`/compare/#t=cpu&a=${a.slug}&b=${b.slug}`}
         related={related}
         sources={

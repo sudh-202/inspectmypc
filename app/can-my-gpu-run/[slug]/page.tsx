@@ -10,6 +10,8 @@ import HeroBackdrop from "@/components/game/HeroBackdrop";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
 import { GAMES, gpusMeeting, resolvedReqGpus, type ReqTier } from "@/lib/gpuData";
+import AnalysisSection from "@/components/AnalysisSection";
+import { gameAnalysis } from "@/lib/analysis";
 import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
@@ -104,10 +106,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const g = game(slug);
   if (!g) notFound();
   const tiers = [tierRefs("Minimum", g.minimum), tierRefs("Recommended", g.recommended)].filter(Boolean) as TierRefs[];
-  const faqs = [
+  const analysis = isIndexable("game", g.slug) ? gameAnalysis(g) : null;
+  const faqs = analysis?.faqs ?? [
     { q: `What graphics card do I need to run ${g.name}?`, a: `The minimum requirement on Steam lists ${gpuNames(g.minimum)}.${g.recommended ? ` For the recommended experience the publisher lists ${gpuNames(g.recommended)}.` : ""}` },
     ...(g.minimum.ramGB ? [{ q: `How much RAM does ${g.name} need?`, a: `${g.minimum.ramGB} GB minimum${g.recommended?.ramGB ? `, ${g.recommended.ramGB} GB recommended` : ""}, according to the official Steam requirements.` }] : []),
-    { q: `Can I check if my PC can run ${g.name} without downloading anything?`, a: "Yes. This page reads your graphics card from the browser and compares it with the requirements. Browsers can't see your CPU model or exact RAM, so compare those with the full list yourself." },
   ];
   // The 12 games after this one in the A-Z list (wrapping), so each page links a different set.
   const idx = GAMES.findIndex((x) => x.slug === g.slug);
@@ -217,6 +219,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             </p>
           </div>
         </section>
+
+        {analysis && <AnalysisSection analysis={analysis} title={`${g.name} analysis`} />}
 
         {/* More games. */}
         <section>
