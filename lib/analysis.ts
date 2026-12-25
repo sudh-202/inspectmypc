@@ -115,14 +115,14 @@ export function gameAnalysis(g: Game): Analysis {
       gapBits.push(`on ${vendor}'s side the step from the ${a.name} (${tflops(a)} TFLOPS${a.memoryGB ? `, ${a.memoryGB} GB` : ""}) to the ${b.name} (${tflops(b)} TFLOPS${b.memoryGB ? `, ${b.memoryGB} GB` : ""}) is ${ratio(b.fp32Gflops, a.fp32Gflops)} the peak FP32 compute`);
     }
   }
-  if (gapBits.length) paras.push([`Between minimum and recommended, ${list(gapBits)}. Peak FP32 is a rough yardstick: it ignores drivers, memory bandwidth and the game's own engine.`]);
+  if (gapBits.length) paras.push([`Between minimum and recommended, ${list(gapBits)}.`]);
   if (paras.length) blocks.push({ heading: `${g.name} requirements in numbers`, paras });
 
   // Processor and graphics lines as published, and how many card names we can place
   const lines: Rich[] = [];
   const clip = (v?: string) => (v ? v.replace(/\s+/g, " ").slice(0, 110) : null);
   const cpuMin = clip(pm.rows.Processor), cpuRec = clip(pr?.rows.Processor);
-  if (cpuMin) lines.push([`The processor line reads "${cpuMin}" for the minimum${cpuRec && cpuRec !== cpuMin ? ` and "${cpuRec}" for the recommended tier` : ""}. Browsers cannot read a CPU model, so this one has to be checked by hand.`]);
+  if (cpuMin) lines.push([`The processor line reads "${cpuMin}" for the minimum${cpuRec && cpuRec !== cpuMin ? ` and "${cpuRec}" for the recommended tier` : ""}.`]);
   const listed = [...min.gpus, ...(rec?.gpus ?? [])];
   const placed = listed.filter((x) => x.gpuSlug && GPUS.some((y) => y.slug === x.gpuSlug && y.fp32Gflops));
   if (listed.length) {
@@ -145,7 +145,7 @@ export function gameAnalysis(g: Game): Analysis {
   const meetMin = gpusMeeting(min), meetRec = gpusMeeting(rec);
   const counts = (m: ReturnType<typeof gpusMeeting>) => Object.entries(m).map(([v, x]) => `${x.gpus.length} ${v}`);
   if (Object.keys(meetMin).length)
-    sit.push([`In our database, ${list(counts(meetMin))} card${Object.values(meetMin).reduce((n, x) => n + x.gpus.length, 0) === 1 ? "" : "s"} reach the listed minimum${Object.keys(meetRec).length ? `, and ${list(counts(meetRec))} reach the recommended tier` : ""}. Each count only compares a card with a listed card from the same brand.`]);
+    sit.push([`In our database, ${list(counts(meetMin))} card${Object.values(meetMin).reduce((n, x) => n + x.gpus.length, 0) === 1 ? "" : "s"} reach the listed minimum${Object.keys(meetRec).length ? `, and ${list(counts(meetRec))} reach the recommended tier` : ""}.`]);
   if (sit.length) blocks.push({ heading: `Where the listed graphics cards sit`, paras: sit });
 
   // Integrated / laptop / consoles
@@ -165,7 +165,7 @@ export function gameAnalysis(g: Game): Analysis {
     dev.push([igpuVerdict]);
   }
   const tdpRef = refs.find((x) => x.gpu.tdpW);
-  if (tdpRef) dev.push([`Laptop versions of a card usually run at lower power than the desktop board: the ${tdpRef.gpu.name} is rated ${tdpRef.gpu.tdpW} W, so a laptop that only just matches the listed card name may need lower settings than the table suggests.`]);
+  if (tdpRef) dev.push([`${tdpRef.gpu.name}: ${tdpRef.gpu.tdpW} W as a desktop board, usually capped lower in laptops.`]);
   const tierName = rec ? "recommended" : "minimum";
   const refTier = rec ? vRec : vMin;
   const consoleBits: string[] = [];

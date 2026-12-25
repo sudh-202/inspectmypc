@@ -68,6 +68,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     ["Launch price (MSRP)", g.msrpUsd ? `$${g.msrpUsd}` : null],
   ];
   const analysis = isIndexable("gpu", g.slug) ? gpuAnalysis(g) : null;
+  // Indexable pages list the games where the answer is interesting (below minimum or recommended) plus a rotating few that meet both.
+  const interesting = games.filter((x) => !x.min || !x.rec);
+  const shownGames = analysis ? [...interesting.slice(0, 12), ...games.filter((x) => x.min && x.rec).filter((_, i) => i % 7 === (g.slug.length % 7)).slice(0, 4)] : games;
   const meetsMin = games.filter((x) => x.min);
   const meetsRec = games.filter((x) => x.rec);
   return (
@@ -112,7 +115,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <table className="w-full min-w-[480px] text-sm">
                   <thead className="bg-surface-2 text-left text-muted"><tr><th className="px-3 py-2 font-medium">Game</th><th className="px-3 py-2 font-medium">Minimum</th><th className="px-3 py-2 font-medium">Recommended</th></tr></thead>
                   <tbody>
-                    {games.map(({ game, min, rec }) => (
+                    {shownGames.map(({ game, min, rec }) => (
                       <tr key={game.slug} className="border-t border-line">
                         <td className="px-3 py-2"><Link className="hover:text-accent" href={`/can-my-gpu-run/${game.slug}/`}>{game.name}</Link></td>
                         <td className="px-3 py-2"><Badge tone={min ? "ok" : "bad"}>{min ? "Meets" : "Below"}</Badge></td>
@@ -127,8 +130,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           )}
 
           <section className="prose-site">
-            <h2>What these numbers mean for you</h2>
-            {g.memoryGB != null && (
+            {!analysis && <h2>What these numbers mean for you</h2>}
+            {!analysis && g.memoryGB != null && (
               <p>
                 <strong>{g.memoryGB} GB of video memory</strong>{" "}
                 {g.memoryGB >= 16
@@ -142,18 +145,18 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                         : "is below what most current games ask for."}
               </p>
             )}
-            {g.tdpW != null && (
+            {!analysis && g.tdpW != null && (
               <p>
                 <strong>{g.tdpW} W board power</strong> is what the card can draw under load.{" "}
                 {g.tdpW <= 75 ? "At 75 W or less, many cards in this class can run from the PCIe slot alone without an extra power cable, but check your specific model." : "Make sure your power supply has enough headroom and the right PCIe power connectors; card makers publish a recommended PSU wattage."}
               </p>
             )}
-            <p>
+            {!analysis && <p>
               Real-world speed also depends on drivers, your CPU, resolution and each game&apos;s engine, so use these
               figures to compare cards, then check reviews for the games you play. To see the card in your PC, use the{" "}
               <Link href="/gpu-detector/">GPU detector</Link>, and to measure it, run the{" "}
               <Link href="/check-my-pc-performance/">performance test</Link>.
-            </p>
+            </p>}
             <p className="text-sm text-muted">
               Source: <a href={g.sourceUrl}>Wikipedia</a> (CC BY-SA 4.0) via the gpu-info-api dataset. FP32 uses the
               boost clock. Individual partner cards may ship with different clocks and power limits.

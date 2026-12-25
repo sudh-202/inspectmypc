@@ -193,7 +193,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </section>
         )}
 
-        {/* The rest of the PC. */}
+        {/* The rest of the PC: generic tips only on pages without the page-specific analysis. */}
+        {!analysis && (
         <section>
           <h2 className="text-2xl leading-tight sm:text-3xl">Checking the rest of your PC</h2>
           <p className="mt-1 max-w-3xl text-sm text-muted">The GPU is usually the deciding factor, but not the only one.</p>
@@ -219,6 +220,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             </p>
           </div>
         </section>
+
+        )}
 
         {analysis && <AnalysisSection analysis={analysis} title={`${g.name} analysis`} />}
 
