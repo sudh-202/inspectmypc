@@ -379,8 +379,11 @@ export function cpuAnalysis(c: Cpu): Analysis {
   if (c.segment === "desktop" && c.socket) take(`on the same ${c.socket} socket`, CPUS.filter((x) => x.socket === c.socket && x.segment === "desktop"));
   take("a newer chip from the same brand", CPUS.filter((x) => x.vendor === c.vendor && x.segment === c.segment && (x.year ?? 0) > (c.year ?? 0)));
   take("from the rival brand", CPUS.filter((x) => x.vendor !== c.vendor && x.segment === c.segment && x.vendor !== "Apple" && c.vendor !== "Apple"));
-  take("a further step up", CPUS.filter((x) => x.segment === c.segment));
-  take("a further step up", CPUS.filter((x) => x.segment === c.segment));
+  while (picks.length < 3) {
+    const n0 = picks.length;
+    take("a further step up", CPUS.filter((x) => x.segment === c.segment));
+    if (picks.length === n0) break;
+  }
   if (picks.length) {
     const r: Rich[] = picks.map(({ why, x }) => [cpuLink(x), `, ${why}, has ${cpuDelta(x, c)} compared with the ${c.name}.`]);
     blocks.push({ heading: `Upgrade paths from the ${c.name}`, paras: [["Nearest step-ups in our own data (same year or newer, no fewer cores, at least 10% higher Blender score), ordered by how small the jump is:"], ...r] });
