@@ -50,8 +50,15 @@ export default function Page() {
         <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>,
         and turn off personalised ads in Google&apos;s{" "}
         <a href="https://adssettings.google.com/">Ads Settings</a> or at{" "}
-        <a href="https://www.aboutads.info/choices/">aboutads.info</a>. Where required, you will be asked for consent to
-        personalised ads before they are shown.
+        <a href="https://www.aboutads.info/choices/">aboutads.info</a>.
+      </p>
+      <p>
+        If you visit from the European Economic Area, the United Kingdom or Switzerland, Google shows its own consent
+        message (served by the AdSense tag, not by us) before it uses cookies for ads, and you can accept, decline or
+        manage your choices there. To change your choice later, clear this site&apos;s cookies and site data in your
+        browser and Google will show the message again, or manage personalised ads in Google&apos;s{" "}
+        <a href="https://adssettings.google.com/">Ads Settings</a>. More on how Google handles ads and your data:{" "}
+        <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.
       </p>
       <h2>Hosting</h2>
       <p>
@@ -63,8 +70,6 @@ export default function Page() {
         The performance test keeps your last ten results in your browser&apos;s local storage so you can compare runs.
         You can clear them with the Clear button or by clearing site data in your browser.
       </p>
-      <h2>Advertising</h2>
-      <p>The site doesn&apos;t show ads at the moment. If that changes, we&apos;ll update this policy, and any consent options required in your region, before ads go live.</p>
       <h2>Children</h2>
       <p>The site isn&apos;t directed at children under 13 and we don&apos;t knowingly collect their personal information.</p>
       <h2>Contact</h2>
