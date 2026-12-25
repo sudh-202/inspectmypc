@@ -13,6 +13,8 @@ export function pageMeta(opts: {
   /** Social image: absolute URL or site path. Defaults to the site OG image. */
   image?: { url: string; width: number; height: number; alt?: string };
   noindex?: boolean;
+  /** Indexable for Bing and others, but Googlebot is told noindex (thin template pages). */
+  googlebotNoindex?: boolean;
   keywords?: string[];
 }): Metadata {
   const img = opts.image
@@ -41,7 +43,11 @@ export function pageMeta(opts: {
       description: opts.description,
       images: [img.url],
     },
-    ...(opts.noindex ? { robots: { index: false, follow: true } } : {}),
+    ...(opts.noindex
+      ? { robots: { index: false, follow: true } }
+      : opts.googlebotNoindex
+        ? { robots: { index: true, follow: true, googleBot: { index: false, follow: true } } }
+        : {}),
     ...(opts.keywords?.length ? { keywords: opts.keywords } : {}),
   };
 }

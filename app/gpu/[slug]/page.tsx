@@ -6,6 +6,7 @@ import { GpuVsYours } from "@/components/tools/GpuCompare";
 import { Badge } from "@/components/ui";
 import { GPUS, gpuBySlug, gamesForGpu, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
 import { badgeFor } from "@/lib/brandBadge";
+import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -31,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${g.fullName} Specs${s ? `: ${s}` : ""}`,
     description: `${g.fullName} specifications: ${[g.launch ? `launched ${launchYear(g)}` : null, g.architecture, s, g.bandwidthGBs ? `${g.bandwidthGBs} GB/s bandwidth` : null].filter(Boolean).join(", ")}. Plus games it meets requirements for and similar GPUs.`.slice(0, 300),
     path: `/gpu/${g.slug}/`,
+    googlebotNoindex: !isIndexable("gpu", g.slug),
   });
 }
 
@@ -154,7 +156,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               boost clock. Individual partner cards may ship with different clocks and power limits.
             </p>
           </section>
-          <AdSlot slot="endOfPage" />
+          {isIndexable("gpu", g.slug) && <AdSlot slot="endOfPage" />}
         </div>
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           {similar.length > 0 && (

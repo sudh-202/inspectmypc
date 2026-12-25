@@ -23,6 +23,7 @@ import {
   similarCpus,
 } from "@/lib/cpuData";
 import { badgeFor } from "@/lib/brandBadge";
+import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -34,7 +35,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const c = cpuBySlug(slug)!;
-  return pageMeta({ title: cpuMetaTitle(c), description: cpuMetaDescription(c), path: `/cpu/${c.slug}/` });
+  return pageMeta({ title: cpuMetaTitle(c), description: cpuMetaDescription(c), path: `/cpu/${c.slug}/`, googlebotNoindex: !isIndexable("cpu", c.slug) });
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
@@ -241,7 +242,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             {standing ? <> Benchmark median from <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> (CC0).</> : null}{" "}
             Found a mistake? <Link className="underline" href="/contact/">Tell us</Link>.
           </p>
-          <AdSlot slot="endOfPage" />
+          {isIndexable("cpu", c.slug) && <AdSlot slot="endOfPage" />}
         </div>
 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">

@@ -10,6 +10,7 @@ import HeroBackdrop from "@/components/game/HeroBackdrop";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
 import { GAMES, gpusMeeting, resolvedReqGpus, type ReqTier } from "@/lib/gpuData";
+import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `Can I Run ${g.name}? Requirements Check`,
     description: `Check if your graphics card can run ${g.name}. Minimum GPU: ${gpuNames(g.minimum)}.${g.recommended ? ` Recommended: ${gpuNames(g.recommended)}.` : ""} Official Steam requirements, checked in your browser.`.slice(0, 300),
     path: `/can-my-gpu-run/${g.slug}/`,
+    googlebotNoindex: !isIndexable("game", g.slug),
   });
 }
 
