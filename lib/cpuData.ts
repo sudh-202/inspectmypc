@@ -236,12 +236,6 @@ export function cpuFaqs(c: Cpu): { q: string; a: string }[] {
     });
   const when = launchLabel(c);
   if (when) f.push({ q: `When was the ${n} released?`, a: `The ${n} is listed with a launch date of ${when}${c.msrpUsd != null ? ` and a launch price of $${c.msrpUsd}` : ""}.` });
-  const b = blenderCpu(c.slug);
-  if (b)
-    f.push({
-      q: `What is the Blender benchmark score of the ${n}?`,
-      a: `In Blender Open Data, the median score for the ${n} on Blender ${b.version} is ${b.median} from ${b.n} submitted runs. The score is Cycles render samples per minute, so it reflects all-core rendering speed rather than gaming.`,
-    });
   return f;
 }
 
