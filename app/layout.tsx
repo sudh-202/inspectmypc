@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Pwa from "@/components/Pwa";
+import RegionBar from "@/components/region/RegionBar";
 import { GA_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <RegionBar />
         <Pwa />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
         <Script id="ga" strategy="afterInteractive">
