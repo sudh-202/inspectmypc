@@ -30,7 +30,7 @@ function facts(tab: Tab, d: DeviceInfo): Fact[] {
         ["Device", v(d.ua.deviceType)], ["Operating system", <IconValue stack key="os" icons={[osIcon(d)]}>{osLabel(d)}</IconValue>],
         ["Architecture", <IconValue stack key="arch" icons={[chipIcon(d), archIcon(archLabel(d))]}>{v(archLabel(d))}</IconValue>],
         ["Browser", <IconValue stack key="br" icons={[browserIcon(d.ua.browser)]}>{`${d.ua.browser} ${d.ua.browserVersion?.split(".")[0] ?? ""}`}</IconValue>], ["Engine", v(d.ua.engine)], ["Language", v(d.languages[0])],
-        ["Time zone", <IconValue stack key="tz" icons={[flagFor(d.timezone)]}>{v(d.timezone)}</IconValue>], ["Cookies", d.cookies ? "Enabled" : "Disabled"],
+        ["Time zone", <IconValue stack key="tz" icons={[flagFor(d.timezone)]}>{v(d.timezone?.replace("/", "/\u200b"))}</IconValue>], ["Cookies", d.cookies ? "Enabled" : "Disabled"],
       ];
     case "Display":
       return [

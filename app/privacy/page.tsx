@@ -31,6 +31,11 @@ export default function Page() {
         under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&apos;s privacy policy</a>. We don&apos;t
         receive or store your results.
       </p>
+      <h2>Game pictures</h2>
+      <p>
+        Cover art and banners on the game pages load from Steam&apos;s picture servers, so Steam receives your IP address
+        and browser type when such a picture loads. We don&apos;t send Steam your readings or which page you are on.
+      </p>
       <h2>Analytics</h2>
       <p>
         We use Google Analytics 4 to understand how many people visit and which pages are useful. Google Analytics sets

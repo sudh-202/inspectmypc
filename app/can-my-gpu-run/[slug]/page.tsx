@@ -127,12 +127,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <section className="stage relative -mt-[4.75rem] overflow-hidden pt-[4.75rem]">
         <GameBackdrop appId={g.steamAppId} slug={g.slug} />
         <div className="relative mx-auto flex min-h-[30rem] max-w-7xl flex-col px-4 pt-6 sm:min-h-[36rem] sm:px-6 sm:pt-8">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink/80">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink">
             <Link href="/" className="hover:text-ink hover:underline">Home</Link><span aria-hidden="true">/</span>
             <Link href="/can-my-gpu-run/" className="hover:text-ink hover:underline">Can my GPU run it?</Link><span aria-hidden="true">/</span>
             <span className="min-w-0 break-words text-ink">{g.name}</span>
           </nav>
-          <div className="mt-auto pt-40 sm:pt-56">
+          <div className="shade-copy -mx-4 mt-auto px-4 pt-40 sm:-mx-6 sm:px-6 sm:pt-56">
             <h1 className="max-w-4xl break-words text-[2.4rem] leading-[1] sm:text-6xl lg:text-7xl">Can I run {g.name}?</h1>
             <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4 pb-8">
               <a href="#verdict" className="btn-signal inline-flex rounded-xl px-6 py-3.5 font-bold">Check my PC</a>

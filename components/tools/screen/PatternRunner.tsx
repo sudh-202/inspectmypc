@@ -280,7 +280,7 @@ function HudButton({ onPress, children }: { onPress: () => void; children: React
   return (
     <button
       type="button"
-      className="rounded-md border border-white/25 bg-white/10 px-2.5 py-1 text-xs text-white hover:bg-white/20"
+      className="rounded-md border border-white/25 bg-white/10 min-h-10 px-3 py-1.5 text-sm text-white hover:bg-white/20"
       onClick={(e) => {
         e.stopPropagation();
         e.currentTarget.blur();

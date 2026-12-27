@@ -164,9 +164,9 @@ function Picker({ label, items, value, onChange, placeholder }: { label: string;
                 choose(m);
               }}
               onMouseEnter={() => setActive(n)}
-              className={`flex cursor-pointer items-baseline justify-between gap-3 px-3 py-1.5 text-sm ${n === active ? "bg-accent-soft text-accent" : ""}`}
+              className={`flex cursor-pointer flex-col px-3 py-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3 sm:py-1.5 text-sm ${n === active ? "bg-accent-soft text-accent" : ""}`}
             >
-              <span className="min-w-0 truncate">{m.label}</span>
+              <span className="min-w-0 break-words">{m.label}</span>
               <span className="shrink-0 font-mono text-xs text-muted">{m.sub}</span>
             </li>
           ))}
@@ -236,7 +236,7 @@ function Result({ kind, a, b }: { kind: Kind; a: string; b: string }) {
 function Slot({ kind, slug }: { kind: Kind; slug: string | null }) {
   const n = slug ? names(kind, slug) : null;
   return (
-    <div className={`grid h-36 min-w-0 place-content-center justify-items-center gap-3 rounded-xl px-2 text-center sm:h-44 ${n ? "bg-surface-2" : "border-2 border-dashed border-line"}`}>
+    <div className={`grid min-h-36 min-w-0 place-content-center justify-items-center gap-3 rounded-xl px-2 py-3 text-center sm:min-h-44 ${n ? "bg-surface-2" : "border-2 border-dashed border-line"}`}>
       {n ? (
         <>
           <BrandBadge vendor="" name={n.full} className="!h-16 !w-28 !p-2.5 sm:!h-20 sm:!w-36" />

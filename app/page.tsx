@@ -192,7 +192,7 @@ export default function Home() {
             <h2 className="text-3xl sm:text-5xl">Your readings stay in your&nbsp;tab.</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted">Everything is worked out and shown on your own device. Camera and microphone stop when you leave the page.</p>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              One exception: the internet speed test sends data to Cloudflare&apos;s speed-test servers, only when you press Start. We count page views with Google Analytics. Details are in the{" "}
+              What does go out: the speed test sends test data to Cloudflare when you press Start, Google counts page views and serves the ads, and game pictures load from Steam. Details are in the{" "}
               <Link href="/privacy/" className="font-semibold text-accent underline underline-offset-4">privacy policy</Link>.
             </p>
           </div>

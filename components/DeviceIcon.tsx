@@ -30,7 +30,7 @@ export function IconValue({ icons, size = "md", stack = false, children }: { ico
       <span className="flex shrink-0 flex-wrap items-center gap-1.5">
         {list.map((i) => <DeviceIcon key={i.src + (i.badge ?? "")} icon={i} size={size} />)}
       </span>
-      <span className="min-w-0 break-words">
+      <span className="min-w-0 max-w-full break-words">
         {children}
         {suffix && <span className="whitespace-nowrap font-normal text-muted"> · {suffix}</span>}
       </span>

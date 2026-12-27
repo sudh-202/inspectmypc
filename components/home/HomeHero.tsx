@@ -19,13 +19,13 @@ export default function HomeHero({ children, stats }: { children: ReactNode; sta
         { key: "cpu", part: "Processor", value: d.cores ? `${d.cores} threads` : "Hidden by your browser", href: "/cpu-benchmark/", x: 63.2, y: 40.7, side: "left", phone: true },
         { key: "ram", part: "Memory", value: ramLabel(d.memory, d.ua), href: "/ram-checker/", x: 71, y: 31, side: "right", phone: true },
         { key: "gpu", part: "Graphics", value: gpu, href: "/gpu-detector/", x: 60, y: 64, side: "left", phoneSide: "right", phone: true },
-        { key: "os", part: "System", value: osLabel(d), href: "/check-my-pc/", x: 59, y: 77, side: "left", phone: false },
+        { key: "os", part: "System", value: osLabel(d), href: "/check-my-pc/", x: 59, y: 77, side: "left", phoneSide: "right", phone: false },
       ]
     : [];
 
   return (
     <section id="scan" className="stage relative -mt-[4.75rem] scroll-mt-24 overflow-hidden pt-[4.75rem]">
-      <div className="hero-frame relative h-[17rem] min-[360px]:h-[19rem] sm:h-[26rem] lg:absolute lg:inset-0 lg:h-auto">
+      <div className="hero-frame relative h-[17rem] max-h-[58svh] min-[360px]:h-[19rem] sm:h-[26rem] xl:absolute xl:inset-0 xl:h-auto xl:max-h-none">
         <div className="hero-box">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/home/hero.webp" alt="An open desktop PC with its processor cooler, memory and graphics card lit in amber" width={2016} height={1134} fetchPriority="high" className="power-on block h-full w-full" />
@@ -33,12 +33,12 @@ export default function HomeHero({ children, stats }: { children: ReactNode; sta
           {[32.4, 51.7, 71].map((y, i) => (
             <span key={y} className="hero-fan" style={{ top: `${y}%`, backgroundPosition: `${((83.9 - 4.3) / (100 - 8.6)) * 100}% ${((y - 7.64) / (100 - 15.29)) * 100}%`, animationDuration: `${3.2 + i * 0.35}s` }} aria-hidden="true" />
           ))}
-          <span className="shade shade-hero hidden lg:block" aria-hidden="true" />
+          <span className="shade shade-hero hidden xl:block" aria-hidden="true" />
           {pins.map((p, i) => (
             <Link
               key={p.key}
               href={p.href}
-              className={`pin group absolute z-10 ${p.phone ? "" : "hidden lg:block"}`}
+              className={`pin group absolute z-10 ${p.phone ? "" : "hidden xl:block"}`}
               style={{ left: `${p.x}%`, top: `${p.y}%`, animationDelay: `${0.5 + i * 0.18}s` }}
             >
               <span className="absolute -left-2 -top-2 size-4 rounded-full border-[3px] border-signal bg-bg transition-transform group-hover:scale-125" aria-hidden="true" />
@@ -53,8 +53,8 @@ export default function HomeHero({ children, stats }: { children: ReactNode; sta
           ))}
         </div>
       </div>
-      <div className="pointer-events-none relative mx-auto flex max-w-7xl flex-col px-4 sm:px-6 lg:min-h-[43rem] lg:justify-center">
-        <div className="pointer-events-auto relative z-20 pb-10 pt-8 lg:max-w-[34rem] lg:py-14">{children}</div>
+      <div className="pointer-events-none relative mx-auto flex max-w-7xl flex-col px-4 sm:px-6 xl:min-h-[43rem] xl:justify-center">
+        <div className="pointer-events-auto relative z-20 pb-10 pt-8 max-w-[44rem] xl:max-w-[34rem] xl:py-14">{children}</div>
       </div>
       <div className="relative border-t border-line bg-bg/80">
         <ul className="mx-auto grid max-w-7xl grid-cols-3 gap-y-3 px-4 py-4 sm:grid-cols-6 sm:px-6">

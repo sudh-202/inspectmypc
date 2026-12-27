@@ -221,13 +221,19 @@ html, body { overflow-x: clip; }
 .pin-label { --box: max(100cqw, 177.78cqh); max-width: min(14rem, calc(100cqw - (1 - var(--x)) * var(--box) - 2.5rem)); }
 .pin-label-r { max-width: min(14rem, calc((1 - var(--x)) * var(--box) - 2.5rem)); }
 @media (width < 96rem) { .pin-label-flip { max-width: min(14rem, calc((1 - var(--x)) * var(--box) - 2.5rem)); } }
+/* From 80rem the search box stands on the picture (its right edge is 50% - 4.5rem), so labels on the left stop before it. */
+@media (width >= 80rem) { .pin-label:not(.pin-label-r, .pin-label-flip) { max-width: min(14rem, calc(50cqw + 0.75rem - (1 - var(--x)) * var(--box))); } }
+@media (width >= 96rem) { .pin-label-flip { max-width: min(14rem, calc(50cqw + 0.75rem - (1 - var(--x)) * var(--box))); } }
 .pin { animation: pin-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 @keyframes pin-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* Shades between a stage picture and the text on it. */
 .shade { position: absolute; inset: 0; pointer-events: none; }
-.shade-game { background: linear-gradient(0deg, #0d0d0f 4%, rgba(13, 13, 15, 0.78) 34%, rgba(13, 13, 15, 0.15) 68%, rgba(13, 13, 15, 0.6)); }
-.shade-page { background: linear-gradient(0deg, #0d0d0f, transparent 45%), linear-gradient(90deg, rgba(13, 13, 15, 0.92), rgba(13, 13, 15, 0.55) 45%, transparent 75%); }
+.shade-game { background: linear-gradient(0deg, #0d0d0f 4%, rgba(13, 13, 15, 0.78) 34%, rgba(13, 13, 15, 0.15) 68%, rgba(13, 13, 15, 0.72)); }
+/* Phones: the title may lie on the brightest part of the art, so it brings its own dark ground. */
+.shade-copy { background: linear-gradient(180deg, transparent 5rem, rgba(13, 13, 15, 0.64) 10rem); }
+@media (min-width: 64rem) { .shade-copy { background: none; } }
+.shade-page { background: linear-gradient(0deg, #0d0d0f, rgba(13, 13, 15, 0.7) 45%, rgba(13, 13, 15, 0.6) 72%, rgba(13, 13, 15, 0.25)), linear-gradient(90deg, rgba(13, 13, 15, 0.6), transparent 75%); }
 @media (min-width: 64rem) {
   .shade-page { background: linear-gradient(0deg, #0d0d0f, transparent 40%), linear-gradient(90deg, #0d0d0f 24%, rgba(13, 13, 15, 0.6) 42%, transparent 62%); }
 }
