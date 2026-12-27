@@ -5,6 +5,8 @@ import JsonLd from "@/components/JsonLd";
 import YourGpu from "@/components/game/YourGpu";
 import ComingSoon from "@/components/game/ComingSoon";
 import GameArt from "@/components/GameArt";
+import PopularGames from "@/components/region/PopularGames";
+import { REGION_COUNTRIES } from "@/lib/regionCountries";
 import { GAMES, gameBySlug, gpuBySlug } from "@/lib/gpuData";
 import { POPULAR_GAMES } from "@/lib/popularGames";
 import { searchableGuides } from "@/lib/blog";
@@ -29,17 +31,7 @@ export default function Page() {
       <GameSearch games={GAMES.map((g) => ({ slug: g.slug, name: g.name }))} guides={guides} className="mt-6 max-w-2xl" />
       <div className="mt-4 max-w-3xl"><YourGpu /></div>
       <section className="mt-10">
-        <h2 className="text-2xl leading-tight sm:text-3xl">Popular right now</h2>
-        <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
-          {popular.map((g) => (
-            <li key={g.slug} className="min-w-0">
-              <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
-                <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="rounded-md" />
-                <span className="mt-1.5 block break-words text-sm leading-snug font-semibold decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{g.name}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <PopularGames look="hub" title="Popular right now" note="Big current games, picked by hand." games={popular.map((g) => ({ slug: g.slug, name: g.name, steamAppId: g.steamAppId }))} countries={REGION_COUNTRIES} />
       </section>
       <ComingSoon guides={guides} />
       <h2 className="mt-12 text-2xl leading-tight sm:text-3xl">All {GAMES.length} games, A to Z</h2>

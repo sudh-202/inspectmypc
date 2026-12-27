@@ -10,7 +10,7 @@ export const metadata = pageMeta({
 
 export default function Page() {
   return (
-    <SimplePage title="Privacy policy" path="/privacy/" updated="December 5, 2026">
+    <SimplePage title="Privacy policy" path="/privacy/" updated="December 27, 2026">
       <p>This policy explains what happens to your data when you use inspectmypc.com. The short version: device readings stay on your device; we use Google Analytics to count visits.</p>
       <h2>Device readings</h2>
       <p>
@@ -76,6 +76,11 @@ export default function Page() {
         You can clear them with the Clear button or by clearing site data in your browser. If you pick a graphics card
         on a game page, that choice (card, RAM, laptop or not) is kept the same way until you press Forget it. Neither
         is sent to us.
+      </p>
+      <p>
+        After a few page views the site may ask whether to show what&apos;s popular in your country first. It reads the
+        country from your connection to Cloudflare, which serves this site. Your answer, the country you chose and, until
+        you answer, a count of your page views stay in this browser and are not sent to us.
       </p>
       <h2>Children</h2>
       <p>The site isn&apos;t directed at children under 13 and we don&apos;t knowingly collect their personal information.</p>

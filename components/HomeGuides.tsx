@@ -2,11 +2,18 @@
 
 import Link from "@/components/Link";
 import { slots, type Timed } from "@/components/Scheduled";
+import { usePopular } from "@/lib/region";
 
-export interface HomeGuide extends Timed { slug: string; title: string; description: string; image: string; category: string }
+export interface HomeGuide extends Timed { slug: string; title: string; description: string; image: string; category: string; games: string[] }
 
-/** Lead story, three side stories and three more underneath: the seven newest released guides. Every cell is filled. */
-export function HomeFeature({ posts }: { posts: HomeGuide[] }) {
+/**
+ * Lead story, three side stories and three more underneath: the seven newest released guides. Every cell is filled.
+ * For a visitor who asked for their country's picks, guides about the games popular there come first.
+ */
+export function HomeFeature({ posts: newest }: { posts: HomeGuide[] }) {
+  const popular = usePopular()?.country.games;
+  const local = (p: HomeGuide) => p.games.some((g) => popular?.includes(g));
+  const posts = popular ? [...newest.filter(local), ...newest.filter((p) => !local(p))] : newest;
   const lead = slots(posts, "home-lead", 0, 1);
   const side = slots(posts, "home-side", 1, 3);
   const rest = slots(posts, "home-rest", 4, 3);
