@@ -15,8 +15,8 @@ export function classOf(n: string): Class | null {
   if (m) return +m[1] <= 5 ? "entry-level" : +m[1] === 6 ? "mid-range" : +m[1] === 7 ? "upper mid-range" : "high-end";
   m = n.match(/RX [5-7]([3-9])\d0/);
   if (m) return +m[1] <= 5 ? "entry-level" : +m[1] === 6 ? "mid-range" : +m[1] === 7 ? "upper mid-range" : "high-end";
-  m = n.match(/RX 90([67])0/);
-  if (m) return m[1] === "6" ? "mid-range" : "upper mid-range";
+  m = n.match(/RX 90([567])0/);
+  if (m) return m[1] === "5" ? "entry-level" : m[1] === "6" ? "mid-range" : "upper mid-range";
   m = n.match(/RX [45]([4-9])0/);
   if (m) return +m[1] <= 6 ? "entry-level" : "mid-range";
   m = n.match(/Arc [AB]([357])/);
@@ -34,7 +34,7 @@ export function classOf(n: string): Class | null {
  */
 export function real(g: Gpu) {
   const f = g.fp32Gflops ?? 0;
-  if (g.architecture === "RDNA 3") return f * 0.5;
+  if (g.architecture === "RDNA 3" || g.architecture === "RDNA 4") return f * 0.5;
   if (/Ampere|Ada|Blackwell/.test(g.architecture ?? "")) return f * 0.7;
   if (/GCN/.test(g.architecture ?? "")) return f * 0.75;
   if (g.vendor === "Intel") return f * 0.55;

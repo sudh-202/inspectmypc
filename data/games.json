@@ -26,7 +26,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   },
@@ -77,12 +77,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -196,7 +196,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -220,7 +220,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -250,7 +250,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -299,7 +299,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750 1GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -323,7 +323,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -498,7 +498,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -575,7 +575,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -690,7 +690,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "AMD",
@@ -776,7 +776,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "NVIDIA",
@@ -841,7 +841,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -933,7 +933,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -1002,7 +1002,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -1061,7 +1061,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -1081,7 +1081,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "NVIDIA",
@@ -1111,12 +1111,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -1145,7 +1145,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   }
@@ -1347,7 +1347,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     },
     {
      "vendor": "NVIDIA",
@@ -1588,7 +1588,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -1775,7 +1775,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -1808,12 +1808,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -1875,7 +1875,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT 6GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -1946,7 +1946,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -1956,7 +1956,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -2115,12 +2115,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -2146,7 +2146,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -2207,7 +2207,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -2264,7 +2264,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -2388,12 +2388,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -2411,7 +2411,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "NVIDIA",
@@ -2444,7 +2444,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -2566,7 +2566,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -2632,7 +2632,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -2874,7 +2874,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "NVIDIA",
@@ -2884,7 +2884,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     },
     {
      "vendor": "AMD",
@@ -2976,7 +2976,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -3024,7 +3024,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -3171,7 +3171,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -3360,7 +3360,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT 6GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -3421,12 +3421,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -3511,7 +3511,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -3539,12 +3539,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   },
@@ -3607,7 +3607,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -3703,7 +3703,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -3794,7 +3794,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -3846,12 +3846,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "Intel",
@@ -3921,7 +3921,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -3945,7 +3945,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -4009,7 +4009,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -4122,7 +4122,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -4151,12 +4151,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     }
    ]
   },
@@ -4258,12 +4258,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780 3GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -4317,12 +4317,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -4485,7 +4485,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "AMD",
@@ -4592,12 +4592,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -4673,12 +4673,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "Intel",
@@ -4708,7 +4708,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -4741,7 +4741,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "NVIDIA",
@@ -4751,7 +4751,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -4782,7 +4782,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -4808,12 +4808,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     }
    ]
   },
@@ -4862,12 +4862,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -4977,7 +4977,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -5035,7 +5035,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -5094,7 +5094,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -5120,7 +5120,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -5149,7 +5149,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "Intel",
@@ -5159,7 +5159,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -5324,12 +5324,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     }
    ]
   },
@@ -5351,7 +5351,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     },
     {
      "vendor": "NVIDIA",
@@ -5382,7 +5382,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -5468,7 +5468,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -5494,12 +5494,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -5523,7 +5523,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -5554,7 +5554,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750 1GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -5578,7 +5578,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     },
     {
      "vendor": "Intel",
@@ -5626,12 +5626,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280 3GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "AMD",
@@ -5815,12 +5815,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     },
     {
      "vendor": "Intel",
@@ -5853,12 +5853,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     }
    ]
   },
@@ -5884,7 +5884,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   }
@@ -5917,7 +5917,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -6116,7 +6116,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -6150,7 +6150,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -6243,7 +6243,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -6302,7 +6302,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -6340,7 +6340,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -6496,7 +6496,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -6756,7 +6756,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     },
     {
      "vendor": "AMD",
@@ -6812,7 +6812,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -7018,7 +7018,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -7075,7 +7075,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780 3GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
@@ -7105,7 +7105,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -7134,12 +7134,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -7166,7 +7166,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -7193,12 +7193,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -7223,7 +7223,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -7253,7 +7253,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -7351,7 +7351,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -7384,12 +7384,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -7542,7 +7542,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   }
@@ -7571,7 +7571,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "NVIDIA",
@@ -7581,7 +7581,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -7636,7 +7636,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "Intel",
@@ -7812,7 +7812,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     },
     {
      "vendor": "AMD",
@@ -8070,7 +8070,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   },
@@ -8095,7 +8095,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -8124,7 +8124,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -8275,12 +8275,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "NVIDIA",
@@ -8400,7 +8400,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 9060 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-9060-xt"
     }
    ]
   }
@@ -8426,12 +8426,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -8455,7 +8455,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   }
@@ -8510,7 +8510,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -8537,12 +8537,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -8568,7 +8568,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 64",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-64"
     }
    ]
   }
@@ -8647,7 +8647,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -8677,7 +8677,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "Intel",
@@ -8797,7 +8797,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   }
@@ -8854,7 +8854,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -9025,12 +9025,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   }
@@ -9080,7 +9080,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "AMD",
@@ -9227,12 +9227,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -9259,7 +9259,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   }
@@ -9292,7 +9292,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -9318,7 +9318,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -9457,7 +9457,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -9491,7 +9491,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -9520,12 +9520,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   },
@@ -9551,7 +9551,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -9579,12 +9579,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -9610,7 +9610,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -9643,7 +9643,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   },
@@ -9753,7 +9753,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     }
    ]
   },
@@ -9832,7 +9832,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -9865,7 +9865,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "AMD",
@@ -9927,7 +9927,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750 1GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -9952,7 +9952,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -9984,7 +9984,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750 1GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -10009,7 +10009,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -10040,7 +10040,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -10064,7 +10064,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -10103,7 +10103,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -10157,7 +10157,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     }
    ]
   },
@@ -10234,7 +10234,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -10266,12 +10266,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -10296,7 +10296,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   }
@@ -10331,7 +10331,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -10603,7 +10603,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "NVIDIA",
@@ -10613,12 +10613,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -10639,7 +10639,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "NVIDIA",
@@ -10649,7 +10649,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "AMD",
@@ -10734,7 +10734,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -10798,7 +10798,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   },
@@ -10858,7 +10858,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   },
@@ -10885,7 +10885,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon VII",
-     "gpuSlug": null
+     "gpuSlug": "radeon-vii"
     }
    ]
   }
@@ -10913,7 +10913,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
@@ -10944,7 +10944,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -11001,7 +11001,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -11085,12 +11085,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     }
    ]
   },
@@ -11117,7 +11117,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -11149,7 +11149,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -11265,12 +11265,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -11449,7 +11449,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   },
@@ -11681,7 +11681,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X 3GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   }
@@ -11715,7 +11715,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   },
@@ -11742,7 +11742,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -11902,12 +11902,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -11927,7 +11927,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "NVIDIA",
@@ -11937,7 +11937,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -11965,12 +11965,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -11996,7 +11996,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -12050,7 +12050,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -12082,7 +12082,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -12112,7 +12112,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -12181,7 +12181,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -12295,7 +12295,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -12332,7 +12332,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -12357,7 +12357,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -12441,12 +12441,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   },
@@ -12503,7 +12503,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -12615,12 +12615,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   },
@@ -12647,7 +12647,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -12795,7 +12795,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -12862,7 +12862,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -12920,7 +12920,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "NVIDIA",
@@ -12930,7 +12930,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -12962,7 +12962,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -12988,7 +12988,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -13045,7 +13045,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
@@ -13104,7 +13104,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -13131,7 +13131,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -13165,12 +13165,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -13293,7 +13293,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "AMD",
@@ -13359,7 +13359,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -13416,7 +13416,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "NVIDIA",
@@ -13544,7 +13544,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "NVIDIA",
@@ -13554,12 +13554,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -13578,7 +13578,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "NVIDIA",
@@ -13588,7 +13588,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     },
     {
      "vendor": "AMD",
@@ -13620,12 +13620,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -13682,7 +13682,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -13761,7 +13761,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -13808,7 +13808,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -13922,7 +13922,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "Intel",
@@ -13997,7 +13997,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -14029,7 +14029,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "Intel",
@@ -14061,12 +14061,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -14091,7 +14091,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -14118,12 +14118,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280x",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -14177,12 +14177,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -14262,7 +14262,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -14328,7 +14328,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     },
     {
      "vendor": "NVIDIA",
@@ -14355,7 +14355,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     },
     {
      "vendor": "NVIDIA",
@@ -14389,12 +14389,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -14501,12 +14501,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -14627,7 +14627,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -14679,7 +14679,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -14713,7 +14713,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     }
    ]
   },
@@ -14768,7 +14768,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -14830,7 +14830,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -14931,12 +14931,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -14990,12 +14990,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270x",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -15022,7 +15022,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -15047,7 +15047,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -15320,7 +15320,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -15383,12 +15383,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -15483,7 +15483,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   }
@@ -15587,7 +15587,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -15732,7 +15732,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -15792,7 +15792,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   },
@@ -15818,7 +15818,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -15870,7 +15870,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -15897,12 +15897,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -15959,7 +15959,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -16049,7 +16049,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     }
    ]
   }
@@ -16076,7 +16076,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -16130,7 +16130,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -16186,7 +16186,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "AMD",
@@ -16218,7 +16218,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   }
@@ -16244,7 +16244,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -16268,7 +16268,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -16301,7 +16301,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -16576,7 +16576,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -16630,12 +16630,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280 3GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -16689,12 +16689,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 280 3GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     }
    ]
   },
@@ -16773,7 +16773,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -16872,7 +16872,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     },
     {
      "vendor": "AMD",
@@ -17061,7 +17061,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -17154,7 +17154,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -17231,7 +17231,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -17417,7 +17417,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -17449,7 +17449,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -17497,7 +17497,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -17557,7 +17557,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -17781,7 +17781,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -17952,7 +17952,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -17980,12 +17980,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -18011,7 +18011,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 64",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-64"
     }
    ]
   }
@@ -18037,7 +18037,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "NVIDIA",
@@ -18172,7 +18172,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "Intel",
@@ -18227,7 +18227,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   },
@@ -18353,12 +18353,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -18447,12 +18447,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -18501,12 +18501,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -18609,12 +18609,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -18725,12 +18725,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -18756,7 +18756,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -18808,7 +18808,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
@@ -18877,7 +18877,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -18936,7 +18936,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     }
    ]
   }
@@ -19031,7 +19031,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     },
     {
      "vendor": "NVIDIA",
@@ -19046,12 +19046,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     },
     {
      "vendor": "AMD",
@@ -19080,12 +19080,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "NVIDIA",
@@ -19100,12 +19100,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     },
     {
      "vendor": "AMD",
@@ -19138,12 +19138,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -19169,7 +19169,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     }
    ]
   }
@@ -19197,7 +19197,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "NVIDIA",
@@ -19375,12 +19375,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 2GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -19433,7 +19433,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     },
     {
      "vendor": "NVIDIA",
@@ -19458,7 +19458,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     },
     {
      "vendor": "NVIDIA",
@@ -19556,7 +19556,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -19668,12 +19668,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -19700,7 +19700,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   }
@@ -19796,7 +19796,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -19855,7 +19855,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -19897,7 +19897,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7750",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7750"
     }
    ]
   },
@@ -19917,7 +19917,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -19981,7 +19981,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -20065,7 +20065,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     }
    ]
   },
@@ -20114,7 +20114,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -20257,12 +20257,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7950",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7950"
     }
    ]
   },
@@ -20289,7 +20289,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     }
    ]
   }
@@ -20316,7 +20316,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     },
     {
      "vendor": "AMD",
@@ -20466,12 +20466,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -20518,12 +20518,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -20579,7 +20579,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     },
     {
      "vendor": "NVIDIA",
@@ -20719,7 +20719,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -20783,7 +20783,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -20900,7 +20900,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "AMD",
@@ -20947,7 +20947,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     }
    ]
   },
@@ -20972,7 +20972,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -20997,7 +20997,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     }
    ]
   },
@@ -21044,7 +21044,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     },
     {
      "vendor": "AMD",
@@ -21081,7 +21081,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX Vega 56",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-vega-56"
     },
     {
      "vendor": "Intel",
@@ -21168,7 +21168,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -21281,7 +21281,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 8GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -21343,7 +21343,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     }
    ]
   },
@@ -21424,7 +21424,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     }
    ]
   },
@@ -21449,7 +21449,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   }
@@ -21478,7 +21478,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     },
     {
      "vendor": "NVIDIA",
@@ -21538,12 +21538,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270x"
     }
    ]
   },
@@ -21574,7 +21574,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 390",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-390"
     },
     {
      "vendor": "AMD",
@@ -21613,7 +21613,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5500 XT 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5500-xt"
     },
     {
      "vendor": "Intel",
@@ -21673,12 +21673,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     },
     {
      "vendor": "AMD",
@@ -21709,7 +21709,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   }
@@ -21736,12 +21736,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280X 3GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280x"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780 3GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     }
    ]
   },
@@ -21794,12 +21794,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti 1GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850 1GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -21872,7 +21872,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5600 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5600-xt"
     },
     {
      "vendor": "Intel",
@@ -21905,12 +21905,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 670",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-670"
     },
     {
      "vendor": "AMD",
      "name": "Radeon R9 270",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-270"
     }
    ]
   },
@@ -21936,7 +21936,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -21964,7 +21964,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -22013,7 +22013,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -22065,12 +22065,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7850",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7850"
     }
    ]
   },
@@ -22120,12 +22120,12 @@
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     },
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     }
    ]
   },
@@ -22143,7 +22143,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 380",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-380"
     },
     {
      "vendor": "NVIDIA",
@@ -22176,7 +22176,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GT 1030",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gt-1030"
     },
     {
      "vendor": "NVIDIA",
@@ -22217,7 +22217,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 780",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-780"
     },
     {
      "vendor": "AMD",
@@ -22227,7 +22227,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290X",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290x"
     }
    ]
   }
@@ -22254,7 +22254,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti 2GB",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -22307,7 +22307,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 560",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-560"
     }
    ]
   },
@@ -22393,7 +22393,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -22585,7 +22585,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -22734,7 +22734,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     }
    ]
   }
@@ -22766,7 +22766,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700"
     }
    ]
   },
@@ -22937,7 +22937,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 760",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-760"
     }
    ]
   },
@@ -23043,7 +23043,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750-ti"
     }
    ]
   },
@@ -23268,7 +23268,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 290 4GB",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-290"
     }
    ]
   },
@@ -23355,7 +23355,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 770",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-770"
     },
     {
      "vendor": "AMD",
@@ -23389,7 +23389,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 650 Ti",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-650-ti"
     }
    ]
   },
@@ -23411,7 +23411,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon R9 280",
-     "gpuSlug": null
+     "gpuSlug": "radeon-r9-280"
     },
     {
      "vendor": "NVIDIA",
@@ -23484,7 +23484,7 @@
     {
      "vendor": "AMD",
      "name": "Radeon RX 5700 XT",
-     "gpuSlug": null
+     "gpuSlug": "radeon-rx-5700-xt"
     },
     {
      "vendor": "Intel",
@@ -23572,12 +23572,12 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     },
     {
      "vendor": "AMD",
      "name": "Radeon HD 7870",
-     "gpuSlug": null
+     "gpuSlug": "radeon-hd-7870"
     }
    ]
   },
@@ -23628,7 +23628,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 660",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-660"
     }
    ]
   },
@@ -23726,7 +23726,7 @@
     {
      "vendor": "NVIDIA",
      "name": "GeForce GTX 750",
-     "gpuSlug": null
+     "gpuSlug": "geforce-gtx-750"
     }
    ]
   },
