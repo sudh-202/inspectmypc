@@ -160,7 +160,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <Link href="/check-my-pc-performance/">performance test</Link>.
             </p>}
             <p className="text-sm text-muted">
-              Source: <a href={g.sourceUrl}>Wikipedia</a> (CC BY-SA 4.0) via the gpu-info-api dataset. FP32 uses the
+              Source: <a href={g.sourceUrl}>Wikipedia</a>{" "}(CC BY-SA 4.0) via the gpu-info-api dataset. FP32 uses the
               boost clock. Individual partner cards may ship with different clocks and power limits.
             </p>
           </section>

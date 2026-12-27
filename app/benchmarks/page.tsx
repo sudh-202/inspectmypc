@@ -98,7 +98,7 @@ export default function Page() {
           A sensible order: start with the <Link href="/check-my-pc-performance/">quick PC performance test</Link>, run
           the individual benchmark for whichever part looks weak, then a stress test if you suspect heat. If the
           result still doesn&apos;t make sense, confirm it with the matching desktop tool. To see what hardware the
-          browser detects in the first place, open <Link href="/check-my-pc-specs/">PC specs checker</Link>.
+          browser detects in the first place, open{" "}<Link href="/check-my-pc-specs/">PC specs checker</Link>.
         </p>
       </section>
       </div>

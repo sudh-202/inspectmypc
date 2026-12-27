@@ -246,7 +246,7 @@ export default function CpsTest() {
           {results && results.fast > 0 && (
             <Note tone="warn">
               {results.fast} gap{results.fast > 1 ? "s were" : " was"} shorter than {DOUBLE_CLICK_MS} ms. That can be a switch that double-registers, or very fast
-              multi-finger clicking. Check it with the <Link href="/mouse-test/" className="underline underline-offset-2">mouse test</Link>, which looks for a second press right after release.
+              multi-finger clicking. Check it with the{" "}<Link href="/mouse-test/" className="underline underline-offset-2">mouse test</Link>, which looks for a second press right after release.
             </Note>
           )}
         </div>

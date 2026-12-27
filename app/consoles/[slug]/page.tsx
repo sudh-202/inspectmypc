@@ -185,7 +185,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <h2>How we work this out, and where it stops</h2>
             <p>
               We take two things about the {c.shortName}&apos;s GPU: its architecture family and the compute figure its
-              maker states. We then look in our <Link href="/gpu/">GPU database</Link> for desktop cards from the same
+              maker states. We then look in our{" "}<Link href="/gpu/">GPU database</Link>{" "}for desktop cards from the same
               GPU maker and the same family, and list the nearest by published FP32 compute, provided they are within{" "}
               {BAND_PCT}% either way. The result is calculated from the data each time this page is built. If either
               input is missing or disputed, we name no card.
@@ -206,8 +206,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <p>
               For a PC-side check that uses real requirements, try{" "}
               <Link href="/can-my-gpu-run/">Can my GPU run it?</Link>, which compares your card with the graphics cards
-              publishers list for each game. The <Link href="/gpu-detector/">GPU detector</Link> shows what your browser
-              reports, and the <Link href="/check-my-pc-performance/">performance test</Link> measures it.
+              publishers list for each game. The{" "}<Link href="/gpu-detector/">GPU detector</Link>{" "}shows what your browser
+              reports, and the{" "}<Link href="/check-my-pc-performance/">performance test</Link>{" "}measures it.
             </p>
 
             <h2 id="faq">Frequently asked questions</h2>

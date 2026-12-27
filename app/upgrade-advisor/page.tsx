@@ -35,8 +35,8 @@ export default function Page() {
           </p>
           <p>
             Each part gets one of four labels. <strong>First</strong> is the change you&apos;ll notice most.{" "}
-            <strong>Next</strong> is worth doing after that. <strong>Later</strong> means it can wait or can&apos;t be
-            changed on your kind of machine. <strong>Fine as is</strong> means it isn&apos;t the obvious weak point.
+            <strong>Next</strong> is worth doing after that. <strong>Later</strong>{" "}means it can wait or can&apos;t be
+            changed on your kind of machine.{" "}<strong>Fine as is</strong>{" "}means it isn&apos;t the obvious weak point.
           </p>
           <h2>What it can&apos;t know</h2>
           <ul>
@@ -61,7 +61,7 @@ export default function Page() {
           <p>
             If the advisor puts the processor and graphics first on a laptop, parts can&apos;t fix it. On a desktop, a
             processor upgrade that also needs a new motherboard and memory is most of a new build. In both cases compare
-            what you&apos;d spend with the price of a current machine, and use the <Link href="/compare/">comparison tool</Link> to
+            what you&apos;d spend with the price of a current machine, and use the{" "}<Link href="/compare/">comparison tool</Link>{" "}to
             see how big the step up would be.
           </p>
         </>

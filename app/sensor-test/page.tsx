@@ -30,16 +30,16 @@ export default function Page() {
           <h2>How to read your results</h2>
           <h3>Motion and orientation</h3>
           <p>
-            These are the widely supported browser events. <strong>Orientation</strong> gives three angles: alpha is the
+            These are the widely supported browser events. <strong>Orientation</strong>{" "}gives three angles: alpha is the
             turn around the vertical axis, beta is front-to-back tilt (−180° to 180°) and gamma is left-to-right tilt
             (−90° to 90°). Lay the device flat and beta and gamma should sit near zero, which puts the dot in the
-            middle of the dial. Alpha is only a true compass bearing when <em>Absolute</em> says Yes. Otherwise it is
+            middle of the dial. Alpha is only a true compass bearing when{" "}<em>Absolute</em>{" "}says Yes. Otherwise it is
             relative to wherever the device started.
           </p>
           <p>
-            <strong>Acceleration</strong> is in metres per second squared. The reading that includes gravity should
+            <strong>Acceleration</strong>{" "}is in metres per second squared. The reading that includes gravity should
             show about 9.8 on one axis when the device is still. The reading without gravity sits near zero until you
-            move it. <strong>Rotation rate</strong> is in degrees per second and should be close to zero when the
+            move it.{" "}<strong>Rotation rate</strong>{" "}is in degrees per second and should be close to zero when the
             device is resting.
           </p>
           <h3>Generic Sensor API</h3>
@@ -57,8 +57,8 @@ export default function Page() {
           </p>
           <h3>Touch and vibration</h3>
           <p>
-            <code>maxTouchPoints</code> is the number of simultaneous touches the browser says the screen supports. For
-            a hands-on check of the screen itself, use the <Link href="/touch-screen-test/">touch screen test</Link>. The
+            <code>maxTouchPoints</code>{" "}is the number of simultaneous touches the browser says the screen supports. For
+            a hands-on check of the screen itself, use the{" "}<Link href="/touch-screen-test/">touch screen test</Link>. The
             vibration button asks the browser to buzz for a moment. A page can&apos;t tell whether the motor actually
             ran, so you have to feel it.
           </p>

@@ -29,8 +29,8 @@ export default function Page() {
         <>
           <h2>Decimal versus binary units</h2>
           <p>
-            Two counting systems share the same letters. <strong>Decimal</strong> units (kilobyte, megabyte, gigabyte,
-            terabyte) step up by 1,000, so 1 TB is 1,000,000,000,000 bytes. <strong>Binary</strong> units (kibibyte,
+            Two counting systems share the same letters. <strong>Decimal</strong>{" "}units (kilobyte, megabyte, gigabyte,
+            terabyte) step up by 1,000, so 1 TB is 1,000,000,000,000 bytes.{" "}<strong>Binary</strong>{" "}units (kibibyte,
             mebibyte, gibibyte, tebibyte) step up by 1,024, so 1 TiB is 1,099,511,627,776 bytes. Computers work in
             powers of two, but storage makers use the decimal figure because it is the standard meaning of the prefix
             and gives a bigger number.
@@ -60,8 +60,8 @@ export default function Page() {
             Internet plans are quoted in megabits per second, while downloads are usually shown in megabytes per second.
             Divide megabits by eight to get megabytes. The calculator takes a file size and a speed in either form and
             gives the time at full speed. Real downloads take longer because of overhead, server limits and signal
-            quality. To see your actual speed, use the <Link href="/internet-speed-analysis/">internet speed test</Link>,
-            and to see what your PC has installed, check the <Link href="/check-my-pc-specs/">PC specs</Link> page. RAM is the exception worth remembering: it is built in powers of two, so a 16 GB kit really is 16 GiB and shows its full size.
+            quality. To see your actual speed, use the{" "}<Link href="/internet-speed-analysis/">internet speed test</Link>,
+            and to see what your PC has installed, check the{" "}<Link href="/check-my-pc-specs/">PC specs</Link>{" "}page. RAM is the exception worth remembering: it is built in powers of two, so a 16 GB kit really is 16 GiB and shows its full size.
           </p>
         </>
       }

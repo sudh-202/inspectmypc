@@ -33,7 +33,7 @@ export default function Page() {
           </p>
           <h3>Touch points and the maximum</h3>
           <p>
-            <strong>Most at once</strong> is the highest number of fingers down together during this session. Compare it with the maximum your device reports. If you press five
+            <strong>Most at once</strong>{" "}is the highest number of fingers down together during this session. Compare it with the maximum your device reports. If you press five
             fingers and it stops at three, the screen or the system is dropping contacts. Some operating systems also reserve multi-finger swipes for gestures, which can cancel
             the touches; the Cancelled by system counter shows when that happens.
           </p>
@@ -62,7 +62,7 @@ export default function Page() {
             <li>If a dead zone is consistent, the problem is probably hardware. Check your warranty.</li>
           </ul>
           <p>
-            For the display itself, run the <Link href="/dead-pixel-test/">dead pixel test</Link>. If your device has motion sensors, the <Link href="/sensor-test/">sensor test</Link> covers those.
+            For the display itself, run the <Link href="/dead-pixel-test/">dead pixel test</Link>. If your device has motion sensors, the <Link href="/sensor-test/">sensor test</Link>{" "}covers those.
           </p>
         </>
       }

@@ -309,7 +309,7 @@ function VersionView({ r }: { r: GlReport }) {
   if (!r.supported) {
     return (
       <Note tone="bad">
-        <strong>WebGL {r.version} is not available.</strong> The browser refused to create a context. Check that hardware acceleration is on in the browser settings, update the graphics driver and restart the browser. See the guide below.
+        <strong>WebGL {r.version} is not available.</strong>{" "}The browser refused to create a context. Check that hardware acceleration is on in the browser settings, update the graphics driver and restart the browser. See the guide below.
       </Note>
     );
   }

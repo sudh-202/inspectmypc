@@ -158,7 +158,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             )}
             <p>
               Specs tell you what a processor is, not how fast your own machine runs. To measure the chip in front of
-              you, use the <Link href="/cpu-benchmark/">CPU benchmark</Link> or the{" "}
+              you, use the{" "}<Link href="/cpu-benchmark/">CPU benchmark</Link> or the{" "}
               <Link href="/check-my-pc-performance/">PC performance test</Link>. A browser can count your CPU&apos;s
               threads but can&apos;t read its model name, so check {c.vendor === "Apple" ? "About This Mac" : "Task Manager (Performance, then CPU)"} to
               confirm which chip you have.
@@ -188,7 +188,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   The score is Cycles render samples per minute on the CPU, added up over Blender&apos;s three test
                   scenes (monster, junkshop and classroom), so higher means faster rendering. It&apos;s the median of
                   runs that Blender users submitted to{" "}
-                  <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> (CC0), matched to
+                  <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a>{" "}(CC0), matched to
                   this chip by name and core count. It reflects all-core rendering on those users&apos; systems, with
                   their cooling and memory, and says little about games. Runs from other Blender versions aren&apos;t
                   mixed in, because scores aren&apos;t comparable between versions.
@@ -198,7 +198,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <p className="max-w-3xl text-sm leading-relaxed text-muted">
                 We show no Blender score for the {c.name}.{" "}
                 {fewRuns ? <>Only {fewRuns.n} results for it</> : <>Fewer than three results for it</>} are in the{" "}
-                <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> copy we use. We want at
+                <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a>{" "}copy we use. We want at
                 least {MIN_BLENDER_RUNS}{" "}
                 before we call a score reliable, and we don&apos;t estimate one or take it from
                 another benchmark.

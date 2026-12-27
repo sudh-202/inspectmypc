@@ -86,7 +86,7 @@ export default function QuestionSpread({ benchTools, cpus, gpus, consoles, games
       </div>
       <p className="mt-10 text-sm text-muted">
         Photos: test bench by <a className="underline hover:text-ink" href="https://commons.wikimedia.org/?curid=163662736">ZMASLO</a> (<a className="underline hover:text-ink" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, cropped);
-        screen pixels by <a className="underline hover:text-ink" href="https://commons.wikimedia.org/?curid=119527351">PantheraLeo1359531</a> (<a className="underline hover:text-ink" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped);
+        screen pixels by{" "}<a className="underline hover:text-ink" href="https://commons.wikimedia.org/?curid=119527351">PantheraLeo1359531</a> (<a className="underline hover:text-ink" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped);
         chips by Fritzchens Fritz (CC0).
       </p>
     </>

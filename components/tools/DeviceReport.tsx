@@ -265,7 +265,7 @@ export function ScoreCard() {
       </div>
       <p className="mt-4 text-sm text-muted">
         Scores are a rough guide built only from what your browser reports. They are not a benchmark. For measured
-        numbers, run the <Link className="text-accent underline" href="/check-my-pc-performance/">performance test</Link>.
+        numbers, run the{" "}<Link className="text-accent underline" href="/check-my-pc-performance/">performance test</Link>.
       </p>
     </Panel>
   );

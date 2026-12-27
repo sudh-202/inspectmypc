@@ -175,7 +175,7 @@ export function SharedReportView() {
       <Note>
         These readings were taken by the sender&apos;s browser and travel inside the link itself, after the # sign. That part of a
         link is never sent to our server, so we never see or store the report. Scores are estimates from thread count,
-        browser-reported RAM and GPU class. <Link className="underline" href="/check-my-pc/">Check your own device</Link>.
+        browser-reported RAM and GPU class.{" "}<Link className="underline" href="/check-my-pc/">Check your own device</Link>.
       </Note>
     </div>
   );

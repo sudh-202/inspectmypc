@@ -121,16 +121,16 @@ export default function Page() {
       <section className="prose-site mt-14 max-w-3xl">
         <h2>How to read these specs</h2>
         <p>
-          <strong>Cores</strong> are the physical processing units; <strong>threads</strong> are how many tasks the chip
+          <strong>Cores</strong> are the physical processing units; <strong>threads</strong>{" "}are how many tasks the chip
           can schedule at once. Many recent Intel chips mix fast performance cores with smaller efficiency cores, shown
           as a split such as 8P + 16E, so a core count alone doesn&apos;t tell you how two different designs compare.
-          <strong> Max clock</strong> is the highest boost speed the fastest cores can reach for short bursts. It only
-          compares directly between chips of the same generation. <strong>TDP</strong> is the power level the maker
+          <strong> Max clock</strong>{" "}is the highest boost speed the fastest cores can reach for short bursts. It only
+          compares directly between chips of the same generation.{" "}<strong>TDP</strong>{" "}is the power level the maker
           rates the chip for, which guides cooling. A range, such as 35–54 W, means the laptop maker chooses the setting.
         </p>
         <p>
           A dash means the source doesn&apos;t list that value. We don&apos;t fill gaps with estimates. To measure your
-          own processor rather than read about it, run the <Link href="/cpu-benchmark/">CPU benchmark</Link> or the{" "}
+          own processor rather than read about it, run the{" "}<Link href="/cpu-benchmark/">CPU benchmark</Link> or the{" "}
           <Link href="/check-my-pc-performance/">PC performance test</Link>.
         </p>
         <h2>Sources</h2>

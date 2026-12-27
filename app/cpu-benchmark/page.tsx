@@ -71,9 +71,9 @@ export default function Page() {
           <p>
             Your last ten runs are saved in this browser, so you can test before and after a change such as cleaning
             the fans or switching power plans. If the score falls on repeat runs, the{" "}
-            <Link href="/cpu-stress-test/">CPU stress test</Link> shows whether throughput drops as the machine heats
-            up. For the graphics side, run the <Link href="/gpu-benchmark/">GPU benchmark</Link>, and see every test
-            on the <Link href="/benchmarks/">benchmarks page</Link>.
+            <Link href="/cpu-stress-test/">CPU stress test</Link>{" "}shows whether throughput drops as the machine heats
+            up. For the graphics side, run the{" "}<Link href="/gpu-benchmark/">GPU benchmark</Link>, and see every test
+            on the{" "}<Link href="/benchmarks/">benchmarks page</Link>.
           </p>
         </>
       }

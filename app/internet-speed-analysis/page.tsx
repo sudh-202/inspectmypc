@@ -65,8 +65,8 @@ export default function Page() {
           <h2>Privacy</h2>
           <p>
             This is the only tool on InspectMyPC that sends data off your device. When you press Start, test data goes
-            to and from <code>speed.cloudflare.com</code>, so Cloudflare sees your IP address as with any web request.
-            We don&apos;t store your results. See our <Link href="/privacy/">privacy policy</Link>.
+            to and from{" "}<code>speed.cloudflare.com</code>, so Cloudflare sees your IP address as with any web request.
+            We don&apos;t store your results. See our{" "}<Link href="/privacy/">privacy policy</Link>.
           </p>
         </>
       }

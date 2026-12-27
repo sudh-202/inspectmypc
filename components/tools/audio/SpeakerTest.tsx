@@ -439,7 +439,7 @@ export default function SpeakerTest() {
     <>
       <div className="space-y-4">
         <Note tone="warn">
-          <strong>Protect your hearing.</strong> Nothing plays until you press a button. Turn your system volume down first, then raise the Volume slider a little at a time.
+          <strong>Protect your hearing.</strong>{" "}Nothing plays until you press a button. Turn your system volume down first, then raise the Volume slider a little at a time.
           Pure tones and noise are tiring at any loud level, and bass tones sound much quieter than they are, so don&apos;t chase them with big jumps. Press Stop all, or the Escape
           key, to silence everything at once.
         </Note>
@@ -589,7 +589,7 @@ export default function SpeakerTest() {
         </div>
 
         <Note>
-          <strong>What this can&apos;t tell you.</strong> It plays tones; you judge them by ear. A browser can&apos;t measure what your speakers or headphones actually produce, so there
+          <strong>What this can&apos;t tell you.</strong>{" "}It plays tones; you judge them by ear. A browser can&apos;t measure what your speakers or headphones actually produce, so there
           are no dB or frequency-response numbers here. Room, volume, your hearing, the operating system&apos;s audio effects and equalisers all change what you hear.
         </Note>
       </div>

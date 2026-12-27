@@ -41,9 +41,9 @@ export default function Page() {
           </ul>
           <p>
             <strong>Smooth, efficient</strong> is the best result and usually means a hardware decoder.{" "}
-            <strong>Smooth, not efficient</strong> means it works but likely uses the CPU, so expect more heat and
-            battery drain. <strong>Not smooth</strong> means the format is accepted but you may see dropped frames at
-            that resolution. <strong>Can&apos;t test</strong> means the browser refused to answer.
+            <strong>Smooth, not efficient</strong>{" "}means it works but likely uses the CPU, so expect more heat and
+            battery drain.{" "}<strong>Not smooth</strong>{" "}means the format is accepted but you may see dropped frames at
+            that resolution.{" "}<strong>Can&apos;t test</strong>{" "}means the browser refused to answer.
           </p>
           <h2>Why results differ between browsers and computers</h2>
           <p>

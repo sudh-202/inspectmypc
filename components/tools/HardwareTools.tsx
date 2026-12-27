@@ -253,7 +253,7 @@ export function BatteryTool() {
         ) : (
           <p className="text-sm leading-relaxed">
             Browsers can see charge level and charging state, not wear. To check health (how much capacity the battery
-            has lost), run <code className="rounded bg-surface-2 px-1">powercfg /batteryreport</code> on Windows or open
+            has lost), run{" "}<code className="rounded bg-surface-2 px-1">powercfg /batteryreport</code>{" "}on Windows or open
             System Settings &gt; Battery on a Mac. The guide below walks through both.
           </p>
         )}

@@ -45,13 +45,13 @@ export function BandingTest() {
         <PatternList patterns={BANDING_PATTERNS} onPick={(i) => { setSel(i); runner.current?.start(i); }} />
       </Panel>
       <Note>
-        <strong>How to compare.</strong> View the 256-step gradient full screen. If it looks as stepped as the 64-step version,
+        <strong>How to compare.</strong>{" "}View the 256-step gradient full screen. If it looks as stepped as the 64-step version,
         something between this page and the panel is throwing away levels. If you can only see steps when you switch to 64 or
         32, your display chain is showing all 8 bits. Wide, evenly spaced steps in the dark 0 to 32 gradient are normal: they
         really are single levels stretched across the screen.
       </Note>
       <Note>
-        <strong>This page is 8-bit.</strong> A web canvas is 8-bit sRGB, so it has 256 levels per channel and no more. It can
+        <strong>This page is 8-bit.</strong>{" "}A web canvas is 8-bit sRGB, so it has 256 levels per channel and no more. It can
         show whether your screen handles 8-bit cleanly; it can&apos;t prove a display is 10-bit.
       </Note>
       <PatternRunner ref={runner} patterns={BANDING_PATTERNS} options={BANDING_OPTIONS} values={values} onOption={setOption} label="Color banding test gradients" />

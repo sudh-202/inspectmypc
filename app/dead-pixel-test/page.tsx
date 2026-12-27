@@ -47,8 +47,8 @@ export default function Page() {
           </p>
           <h3>Backlight bleed vs IPS glow</h3>
           <p>
-            On a black screen in a dark room, most LCDs show some light at the edges. <strong>Bleed</strong> stays in
-            the same place and shape when you move your head. <strong>IPS glow</strong> changes and shifts as you move,
+            On a black screen in a dark room, most LCDs show some light at the edges. <strong>Bleed</strong>{" "}stays in
+            the same place and shape when you move your head.{" "}<strong>IPS glow</strong>{" "}changes and shifts as you move,
             and is a normal property of IPS panels viewed at an angle. OLED screens have neither; on OLED, look instead
             for faint image retention on the grey screen.
           </p>
@@ -57,12 +57,12 @@ export default function Page() {
             Sometimes. Stuck pixels can occasionally be revived by rapidly cycling colors over the spot for a while, or
             by very gentle pressure with a soft cloth while the screen is off and on. Results are hit and miss, and
             pressing too hard can damage the panel. A truly dead pixel (black on every color) generally can&apos;t be
-            fixed. Read <Link href="/blog/dead-pixel-vs-stuck-pixel/">dead pixel vs stuck pixel</Link> for the details
+            fixed. Read{" "}<Link href="/blog/dead-pixel-vs-stuck-pixel/">dead pixel vs stuck pixel</Link>{" "}for the details
             and what warranties usually cover.
           </p>
           <p>
-            While you&apos;re checking a new monitor, confirm its <Link href="/refresh-rate-test/">refresh rate</Link> and
-            native <Link href="/screen-resolution/">resolution</Link> too.
+            While you&apos;re checking a new monitor, confirm its <Link href="/refresh-rate-test/">refresh rate</Link>{" "}and
+            native{" "}<Link href="/screen-resolution/">resolution</Link>{" "}too.
           </p>
         </>
       }

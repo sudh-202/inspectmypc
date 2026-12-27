@@ -83,7 +83,7 @@ export default function StorageSpeedTest() {
       {r && !r.verified && <Note tone="warn">The data read back didn&apos;t match what was written. Run the test again; if it repeats, check the drive&apos;s health with its manufacturer&apos;s tool or a SMART utility.</Note>}
 
       <Note>
-        <strong className="font-semibold">Read these numbers with care.</strong> Everything goes through the browser&apos;s storage layer and the operating
+        <strong className="font-semibold">Read these numbers with care.</strong>{" "}Everything goes through the browser&apos;s storage layer and the operating
         system&apos;s file cache, so write speeds are usually lower than, and never directly comparable with, CrystalDiskMark
         or other tools that talk to the drive directly. Reads straight after writes are often served from memory rather than the
         drive, which is why read figures can look impossibly fast. The test measures the drive that holds your browser

@@ -74,8 +74,8 @@ export default function Page() {
           </ul>
           <p>
             For a score you can compare between runs, use the <Link href="/gpu-benchmark/">GPU benchmark</Link>. To
-            load the processor instead, run the <Link href="/cpu-stress-test/">CPU stress test</Link>. The full list
-            is on the <Link href="/benchmarks/">benchmarks page</Link>.
+            load the processor instead, run the{" "}<Link href="/cpu-stress-test/">CPU stress test</Link>. The full list
+            is on the{" "}<Link href="/benchmarks/">benchmarks page</Link>.
           </p>
         </>
       }

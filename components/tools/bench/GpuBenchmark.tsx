@@ -154,7 +154,7 @@ export default function GpuBenchmark({ reference }: { reference?: RefScore[] }) 
       <Note>
         How the frame rate is measured: a browser normally draws once per screen refresh, which would cap every fast GPU
         at 60, 120 or 144 FPS. This test draws frames back to back instead and, after each one, waits until the GPU
-        confirms it has finished (a one-pixel read-back in WebGL 2, <code className="font-mono text-[0.85em]">onSubmittedWorkDone</code> in
+        confirms it has finished (a one-pixel read-back in WebGL 2,{" "}<code className="font-mono text-[0.85em]">onSubmittedWorkDone</code>{" "}in
         WebGPU). The frame time is the time from sending a frame to that confirmation, so it isn&apos;t limited by
         your monitor. It still includes browser overhead, so it is not comparable with 3DMark or in-game frame rates.
       </Note>

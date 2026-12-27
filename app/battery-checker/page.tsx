@@ -29,7 +29,7 @@ export default function Page() {
           <h2>How to read your results</h2>
           <p>
             The percentage and charging badge update live as the OS reports changes. <strong>Time to full</strong>
-            appears while charging and <strong>time remaining</strong> while on battery, once the system has enough
+            appears while charging and <strong>time remaining</strong>{" "}while on battery, once the system has enough
             data, usually a few minutes after you plug in or unplug. Treat them as rough; they jump around when your
             workload changes.
           </p>
@@ -46,20 +46,20 @@ export default function Page() {
             <li>Health % = Full Charge Capacity ÷ Design Capacity × 100. The <strong>Cycle Count</strong> is listed there too on most laptops.</li>
           </ol>
           <p>
-            The report&apos;s <strong>Battery capacity history</strong> table shows how capacity has changed week by
-            week, and <strong>Battery life estimates</strong> compares runtime at full charge against the design
+            The report&apos;s <strong>Battery capacity history</strong>{" "}table shows how capacity has changed week by
+            week, and{" "}<strong>Battery life estimates</strong>{" "}compares runtime at full charge against the design
             capacity.
           </p>
           <h2>On a Mac</h2>
           <p>
             Open System Settings &gt; Battery and click the info button next to Battery Health. It reads Normal or
             Service Recommended, and many Macs show Maximum Capacity as a percentage. For the cycle count, open System
-            Information &gt; Power, or run <code>system_profiler SPPowerDataType</code> in Terminal.
+            Information &gt; Power, or run{" "}<code>system_profiler SPPowerDataType</code>{" "}in Terminal.
           </p>
           <h2>On Linux</h2>
           <p>
-            Run <code>upower -i $(upower -e | grep BAT)</code> and compare <code>energy-full</code> with
-            <code> energy-full-design</code>. The <code>capacity</code> line gives the percentage directly.
+            Run <code>upower -i $(upower -e | grep BAT)</code> and compare <code>energy-full</code>{" "}with
+            <code> energy-full-design</code>. The <code>capacity</code>{" "}line gives the percentage directly.
           </p>
           <h2>What counts as a worn battery?</h2>
           <p>

@@ -39,7 +39,7 @@ export function BacklightBleedTest() {
         </Panel>
       </div>
       <Note>
-        <strong>Photos exaggerate bleed.</strong> A phone camera in a dark room raises its exposure and makes faint glow look
+        <strong>Photos exaggerate bleed.</strong>{" "}A phone camera in a dark room raises its exposure and makes faint glow look
         dramatic. Judge with your eyes; if you photograph it for a return, lock the exposure so the picture matches what you see.
       </Note>
       <PatternRunner ref={runner} patterns={BLEED_PATTERNS} options={BLEED_OPTIONS} values={values} onOption={setOption} label="Backlight bleed test fields" />

@@ -70,9 +70,9 @@ export default function Page() {
           <p>
             If the copy speed looks low for the machine, check in the BIOS that the memory profile is enabled and that
             two sticks sit in the paired slots your motherboard manual names. Run the test before and after to see the
-            difference. The <Link href="/ram-checker/">RAM checker</Link> explains what the browser reports about
-            memory size, and the <Link href="/cpu-benchmark/">CPU benchmark</Link> covers the processor. Every test is
-            on the <Link href="/benchmarks/">benchmarks page</Link>.
+            difference. The{" "}<Link href="/ram-checker/">RAM checker</Link>{" "}explains what the browser reports about
+            memory size, and the{" "}<Link href="/cpu-benchmark/">CPU benchmark</Link>{" "}covers the processor. Every test is
+            on the{" "}<Link href="/benchmarks/">benchmarks page</Link>.
           </p>
         </>
       }

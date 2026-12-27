@@ -63,7 +63,7 @@ export default function Page() {
           <p>
             For a figure you can hold against a manufacturer&apos;s specification, run a desktop tool such as
             CrystalDiskMark on Windows, and check drive health with a SMART utility. For the rest of the machine, try
-            the <Link href="/ram-benchmark/">RAM speed test</Link> and the{" "}
+            the{" "}<Link href="/ram-benchmark/">RAM speed test</Link> and the{" "}
             <Link href="/cpu-benchmark/">CPU benchmark</Link>, or see every test on the{" "}
             <Link href="/benchmarks/">benchmarks page</Link>.
           </p>

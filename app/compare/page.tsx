@@ -130,13 +130,13 @@ export default function Page() {
             <strong>Clock speed</strong>{" "}
             is how fast a core ticks, not how much it gets done per tick. It&apos;s a fair
             comparison between two chips of the same generation and a poor one across generations or brands.{" "}
-            <strong>TDP and base power</strong> describe the heat a cooler has to handle. Lower is easier to cool and
+            <strong>TDP and base power</strong>{" "}describe the heat a cooler has to handle. Lower is easier to cool and
             quieter; higher usually goes with more sustained speed. Neither direction is simply better, so check that
             your cooler and power supply suit the figure.
           </p>
           <p>
-            For graphics cards, <strong>video memory</strong> decides whether high-resolution textures, 3D scenes or AI
-            models fit at all. <strong>FP32 compute</strong>{" "}
+            For graphics cards, <strong>video memory</strong>{" "}decides whether high-resolution textures, 3D scenes or AI
+            models fit at all.{" "}<strong>FP32 compute</strong>{" "}
             is a theoretical peak that orders cards well within one
             brand and generation, but AMD, Nvidia and Intel turn it into frames differently, so the tool doesn&apos;t
             highlight it across brands.
@@ -160,7 +160,7 @@ export default function Page() {
             Processor specifications are parsed from Wikipedia&apos;s processor tables, fetched on{" "}
             {fmtIsoDate(CPU_SOURCE.fetched)} and used under <a href={CPU_SOURCE.licenceUrl}>{CPU_SOURCE.licence}</a>.
             Graphics card specifications also come from Wikipedia, through the gpu-info-api dataset. Benchmark medians
-            come from <a href={BLENDER_INFO.url}>Blender Open Data</a>, released as CC0. Where a source doesn&apos;t
+            come from{" "}<a href={BLENDER_INFO.url}>Blender Open Data</a>, released as CC0. Where a source doesn&apos;t
             list a value, the table says &quot;Not listed&quot; instead of filling the gap.
           </p>
 

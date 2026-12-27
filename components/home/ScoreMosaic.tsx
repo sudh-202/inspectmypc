@@ -47,7 +47,7 @@ export default function ScoreMosaic() {
         </div>
         <p className="mt-6 text-sm leading-relaxed text-muted">
           It is a quick sanity check, not a benchmark: a 35 for gaming on a thin laptop is expected. For measured numbers, the{" "}
-          <Link href="/check-my-pc-performance/" className="text-accent underline underline-offset-4">performance test</Link> runs real CPU and GPU work for about 20 seconds.
+          <Link href="/check-my-pc-performance/" className="text-accent underline underline-offset-4">performance test</Link>{" "}runs real CPU and GPU work for about 20 seconds.
         </p>
       </div>
 

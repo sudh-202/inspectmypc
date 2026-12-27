@@ -30,7 +30,7 @@ export default function Page() {
           <p>
             Support staff usually ask for the browser name and major version (the first number, like 131). The full
             version adds the build and patch numbers, which matter when a bug was fixed in a specific release. The
-            <strong> version source</strong> line tells you how reliable it is: Client Hints come straight from the
+            <strong> version source</strong>{" "}line tells you how reliable it is: Client Hints come straight from the
             browser; the user-agent string can be frozen or edited by extensions.
           </p>
           <h3>Feature support</h3>
@@ -51,7 +51,7 @@ export default function Page() {
             The long line at the bottom is what your browser sends to every site. Modern browsers deliberately freeze
             parts of it: macOS is always 10.15.7, Windows 11 reports as Windows NT 10.0, and Android hides the phone
             model. That&apos;s why tools that read only the user agent often get the OS wrong. To see what else sites
-            can collect, try the <Link href="/device-fingerprint/">device fingerprint viewer</Link>.
+            can collect, try the{" "}<Link href="/device-fingerprint/">device fingerprint viewer</Link>.
           </p>
         </>
       }

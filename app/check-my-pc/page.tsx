@@ -66,7 +66,7 @@ export default function Page() {
             A real health check of a Windows PC also covers drive health, temperatures, driver versions, Windows Update
             and malware. None of that is visible to a website. If the PC feels slow, start with Task Manager&apos;s
             Processes tab sorted by CPU and Memory, then check free disk space; a nearly full system drive slows Windows
-            down noticeably. Our <Link href="/blog/how-to-check-pc-specs/">guide to checking PC specs</Link> lists the
+            down noticeably. Our{" "}<Link href="/blog/how-to-check-pc-specs/">guide to checking PC specs</Link>{" "}lists the
             built-in tools for every operating system.
           </p>
         </>

@@ -29,7 +29,7 @@ export default function Page() {
           <h2>How to read your result</h2>
           <p>
             The browser&apos;s Device Memory API returns one of six values: 0.25, 0.5, 1, 2, 4 or 8 GB. Your real
-            memory is rounded <em>down</em> to the nearest of those, and anything above 8 GB reports as 8. So:
+            memory is rounded{" "}<em>down</em>{" "}to the nearest of those, and anything above 8 GB reports as 8. So:
           </p>
           <table>
             <thead><tr><th>Shows</th><th>You actually have</th><th>Typical for</th></tr></thead>

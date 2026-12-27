@@ -353,7 +353,7 @@ function Predictor() {
           )}
         </Panel>
         <Note tone="warn">
-          <strong>Why this is only a rule of thumb.</strong> It assumes the frame time that depends on resolution grows with the number of pixels. That breaks down when
+          <strong>Why this is only a rule of thumb.</strong>{" "}It assumes the frame time that depends on resolution grows with the number of pixels. That breaks down when
           the game is CPU-bound (resolution changes nothing), when an upscaler such as DLSS, FSR or XeSS is on (see the upscaler tab), when the card runs out of VRAM at a higher resolution
           (FPS can fall far below the range), or when the engine caps the frame rate or syncs to the display. Treat the range as a starting point, then measure in the game.
         </Note>
@@ -399,7 +399,7 @@ function Upscalers() {
 
       <Note>
         These are the vendors&apos; preset ratios for the internal render size. Individual games can round the size or ship their own ratios, and some leave out modes (Ultra Performance is optional in FSR).
-        <strong> The page makes no FPS-gain claim:</strong> how much a smaller render resolution helps depends on whether the game is GPU-bound, and the upscaler itself costs GPU time.
+        <strong> The page makes no FPS-gain claim:</strong>{" "}how much a smaller render resolution helps depends on whether the game is GPU-bound, and the upscaler itself costs GPU time.
         DLAA, FSR Native AA and XeSS Native AA render at 100% and are not listed.
       </Note>
 
@@ -544,7 +544,7 @@ function Analyzer() {
       )}
 
       <Note>
-        <strong>Definitions used here.</strong> Average FPS is frames divided by total time. 1% low is the average of the slowest 1% of frames, shown as FPS (at least one frame);
+        <strong>Definitions used here.</strong>{" "}Average FPS is frames divided by total time. 1% low is the average of the slowest 1% of frames, shown as FPS (at least one frame);
         0.1% low is the same for the slowest 0.1%. This matches the site&apos;s GPU benchmark. Other tools may instead report the 99th-percentile frame time, which is why numbers differ between tools, so that figure is shown too.
         A stutter frame is any frame longer than {STUTTER_FACTOR}× the median frame time. FPS samples are turned into 1000 ÷ FPS milliseconds and counted as one frame each, which is rough for logs that average over a second.
       </Note>

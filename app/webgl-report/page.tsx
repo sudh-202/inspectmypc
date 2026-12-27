@@ -31,19 +31,19 @@ export default function Page() {
           <h3>Renderer and vendor</h3>
           <p>
             Each version lists a <strong>masked</strong> vendor and renderer, which every browser must provide, and an{" "}
-            <strong>unmasked</strong> pair from the <code>WEBGL_debug_renderer_info</code> extension. The masked strings are
+            <strong>unmasked</strong> pair from the <code>WEBGL_debug_renderer_info</code>{" "}extension. The masked strings are
             often generic on purpose, since the exact GPU model is a fingerprinting signal. If the unmasked row says
             &quot;Not exposed&quot;, your browser chose not to reveal more. For a friendlier name and specs, use the{" "}
             <Link href="/gpu-detector/">GPU detector</Link>.
           </p>
           <p>
-            On Windows you will usually see <strong>ANGLE</strong> in the string. ANGLE translates WebGL into Direct3D 11,
+            On Windows you will usually see <strong>ANGLE</strong>{" "}in the string. ANGLE translates WebGL into Direct3D 11,
             Metal or Vulkan, depending on the system. It is normal, and the text in brackets after it is your real GPU
             and the backend in use. Names such as SwiftShader or llvmpipe mean software rendering on the CPU.
           </p>
           <h3>Limits</h3>
           <p>
-            Limits are ceilings a page can ask for. <strong>Max texture size</strong> is the largest image side in pixels,
+            Limits are ceilings a page can ask for. <strong>Max texture size</strong>{" "}is the largest image side in pixels,
             and 16,384 is common on desktop GPUs. Vertex attributes, uniform vectors, varying vectors and texture units
             cap how complex a shader can be. In WebGL 2 you also get 3D textures, array textures, uniform buffers and
             more render targets. A low number is not a fault by itself. It only matters if an app asks for more.
@@ -52,7 +52,7 @@ export default function Page() {
           <p>
             Shader precision shows the range and accuracy of floats and integers. High-precision floats in the fragment
             shader are standard on modern hardware. Extensions add optional features. The checklist shows the commonly
-            used ones, and anything WebGL 2 builds in is marked <em>Built in</em> rather than missing. Compressed texture
+            used ones, and anything WebGL 2 builds in is marked{" "}<em>Built in</em>{" "}rather than missing. Compressed texture
             formats follow the hardware: S3TC and BPTC on desktop GPUs, ETC2 and ASTC on phones and Apple silicon.
           </p>
           <h2>If WebGL is not available</h2>
@@ -66,7 +66,7 @@ export default function Page() {
           </ol>
           <p>
             To see how fast your GPU draws, run the <Link href="/check-my-pc-performance/">performance test</Link>. For the
-            newer graphics API, try the <Link href="/webgpu-check/">WebGPU check</Link>.
+            newer graphics API, try the{" "}<Link href="/webgpu-check/">WebGPU check</Link>.
           </p>
         </>
       }

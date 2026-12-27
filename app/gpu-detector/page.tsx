@@ -30,10 +30,10 @@ export default function Page() {
           <h3>The name and the badge</h3>
           <p>
             The big line is the cleaned-up GPU name. The badge sorts it into one of four groups. <strong>Dedicated
-            graphics card</strong> means a separate NVIDIA GeForce, AMD Radeon RX or Intel Arc chip with its own video
-            memory. <strong>Integrated graphics</strong> means graphics built into the processor (Intel UHD and Iris Xe,
-            AMD Radeon Graphics in Ryzen laptops), which shares system RAM. <strong>Apple silicon GPU</strong> is the
-            graphics part of an M-series chip. <strong>Software rendering</strong> means no GPU is being used at all,
+            graphics card</strong>{" "}means a separate NVIDIA GeForce, AMD Radeon RX or Intel Arc chip with its own video
+            memory.{" "}<strong>Integrated graphics</strong>{" "}means graphics built into the processor (Intel UHD and Iris Xe,
+            AMD Radeon Graphics in Ryzen laptops), which shares system RAM.{" "}<strong>Apple silicon GPU</strong>{" "}is the
+            graphics part of an M-series chip.{" "}<strong>Software rendering</strong>{" "}means no GPU is being used at all,
             usually because acceleration is off or the driver failed; everything graphical will be slow until that&apos;s
             fixed.
           </p>

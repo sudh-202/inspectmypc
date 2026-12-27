@@ -30,7 +30,7 @@ export default function Page() {
           <h2>How to run the test</h2>
           <p>
             First make sure the display is at the refresh rate you intend to use. The measured figure under the animation
-            should match; if not, fix it with the <Link href="/refresh-rate-test/">refresh rate test</Link>. Close heavy
+            should match; if not, fix it with the{" "}<Link href="/refresh-rate-test/">refresh rate test</Link>. Close heavy
             tabs so the late-frame counter stays at zero, then open the test full screen. Pick a speed, follow one block
             with your eyes and look at the area just behind it.
           </p>
@@ -63,7 +63,7 @@ export default function Page() {
           <p>
             This page can&apos;t measure response time, and it won&apos;t give you a number in milliseconds. It also
             can&apos;t see what you see: your judgement of a trail depends on how well your eyes track. For a record you can
-            compare, reviewers use a <strong>pursuit camera</strong>: a camera that slides along a rail at the same speed as the
+            compare, reviewers use a{" "}<strong>pursuit camera</strong>: a camera that slides along a rail at the same speed as the
             moving object, so the photo captures the blur a tracking eye would see. A still photo from a fixed camera with a
             fast shutter shows pixel transitions but not perceived blur.
           </p>
@@ -75,7 +75,7 @@ export default function Page() {
           <p>
             If no overdrive setting gives a clean result at your refresh rate, that is the panel&apos;s limit. On a new
             monitor that is a reason to return it while you can; it isn&apos;t normally a warranty defect. While you&apos;re
-            testing, the full <Link href="/screen-test/">screen test</Link> covers the static checks.
+            testing, the full{" "}<Link href="/screen-test/">screen test</Link>{" "}covers the static checks.
           </p>
         </>
       }

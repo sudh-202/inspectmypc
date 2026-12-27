@@ -30,13 +30,13 @@ export default function Page() {
           <h2>How to run the test</h2>
           <p>
             Bleed only shows in the dark, so close the curtains or wait until evening and turn off the lights. Let the
-            screen warm up for ten minutes. Set brightness to roughly 50%, press <strong>Start black screen</strong>, and
+            screen warm up for ten minutes. Set brightness to roughly 50%, press{" "}<strong>Start black screen</strong>, and
             wait for the hint to fade. Look at the whole panel from where you normally sit, then check again at 100%
             brightness.
           </p>
           <p>
             If your screen has local dimming or dynamic contrast, it may switch the backlight off on pure black and hide
-            the problem. Turn those off for the test, or use the <strong>near black</strong> field, which keeps the backlight
+            the problem. Turn those off for the test, or use the{" "}<strong>near black</strong>{" "}field, which keeps the backlight
             lit. The 5% and 10% greys show clouding: uneven lighter areas away from the edges.
           </p>
           <h2>Backlight bleed or IPS glow?</h2>
@@ -76,7 +76,7 @@ export default function Page() {
           <h2>Limits of a browser test</h2>
           <p>
             This page can only ask every pixel for black; it can&apos;t measure how much light leaks. The judgement is yours.
-            For the rest of the panel, try the <Link href="/screen-uniformity-test/">uniformity test</Link>, the{" "}
+            For the rest of the panel, try the{" "}<Link href="/screen-uniformity-test/">uniformity test</Link>, the{" "}
             <Link href="/dead-pixel-test/">dead pixel test</Link> or the full <Link href="/screen-test/">screen test</Link>.
           </p>
         </>

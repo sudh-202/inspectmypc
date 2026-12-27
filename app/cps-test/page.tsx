@@ -35,7 +35,7 @@ export default function Page() {
           <h2>How to read your results</h2>
           <h3>CPS and the best second</h3>
           <p>
-            <strong>Final CPS</strong> is total clicks divided by the test length. <strong>Peak in any 1 s</strong> is the most clicks inside any rolling one-second window, which is
+            <strong>Final CPS</strong> is total clicks divided by the test length. <strong>Peak in any 1 s</strong>{" "}is the most clicks inside any rolling one-second window, which is
             usually higher than the average because nobody holds their top speed for a full minute.
           </p>
           <h3>The interval graph</h3>
@@ -46,7 +46,7 @@ export default function Page() {
           <h3>Gaps under 30 ms</h3>
           <p>
             Clicks that close together are unusual for a single finger. They can mean a mouse switch that registers twice (a double-click fault) or deliberate multi-finger
-            clicking. When you see the warning, run the <Link href="/mouse-test/">mouse test</Link>, which counts presses that follow a release within 80 ms.
+            clicking. When you see the warning, run the{" "}<Link href="/mouse-test/">mouse test</Link>, which counts presses that follow a release within 80 ms.
           </p>
           <h2>Click techniques</h2>
           <p>

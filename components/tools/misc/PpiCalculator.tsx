@@ -116,7 +116,7 @@ export function PpiCalculator() {
           </div>
           <div className="mt-4">
             <Note>
-              <strong>The browser can&apos;t measure your screen&apos;s physical size.</strong> It only knows pixels. A CSS inch is a fixed reference unit, not a real one, and the monitor&apos;s true dimensions aren&apos;t shared with web pages. Measure the diagonal of the visible area with a tape measure, or take it from the spec sheet, and type it in. Browser zoom and OS scaling change the detected pixel ratio, so reset zoom first.
+              <strong>The browser can&apos;t measure your screen&apos;s physical size.</strong>{" "}It only knows pixels. A CSS inch is a fixed reference unit, not a real one, and the monitor&apos;s true dimensions aren&apos;t shared with web pages. Measure the diagonal of the visible area with a tape measure, or take it from the spec sheet, and type it in. Browser zoom and OS scaling change the detected pixel ratio, so reset zoom first.
             </Note>
           </div>
         </Panel>

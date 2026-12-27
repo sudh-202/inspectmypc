@@ -248,7 +248,7 @@ export default function NetworkLatencyTest() {
               <h3 className="mb-1 text-sm font-semibold">Streaming video</h3>
               <p className="text-sm text-muted">
                 Video from services like Netflix or YouTube is buffered ahead of time, so latency mostly affects how quickly playback starts. Sustained download speed matters more;
-                check it with the <Link href="/internet-speed-analysis/" className="text-accent underline underline-offset-2">Internet Speed Test</Link>.
+                check it with the{" "}<Link href="/internet-speed-analysis/" className="text-accent underline underline-offset-2">Internet Speed Test</Link>.
               </p>
             </div>
           </div>
@@ -257,7 +257,7 @@ export default function NetworkLatencyTest() {
 
       <Note>
         This measures HTTPS request time to the Cloudflare server nearest to you, not a ping to a game server, and not ICMP. Your game or call may reach a different data
-        centre with a different route. See the notes below the tool for how the number is measured and why it can differ from the <code>ping</code> command.
+        centre with a different route. See the notes below the tool for how the number is measured and why it can differ from the{" "}<code>ping</code>{" "}command.
       </Note>
     </div>
   );

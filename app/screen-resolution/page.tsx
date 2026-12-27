@@ -58,15 +58,15 @@ export default function Page() {
           <p>
             Almost every display reports 24-bit (8 bits per color channel, about 16.7 million colors). 30-bit appears
             on some 10-bit setups, though most browsers still report 24 even then. HDR support is a separate question;
-            the <Link href="/hdr-check/">HDR and color check</Link> tests that directly.
+            the{" "}<Link href="/hdr-check/">HDR and color check</Link>{" "}tests that directly.
           </p>
           <h2>Is my monitor running at its native resolution?</h2>
           <p>
             Text that looks soft or slightly blurry on an LCD usually means the resolution doesn&apos;t match the
             panel&apos;s native one. In Windows, Settings &gt; System &gt; Display marks the native resolution as
             Recommended. Change scaling, not resolution, if things look too small. While you&apos;re checking the
-            display, the <Link href="/refresh-rate-test/">refresh rate test</Link> confirms you&apos;re getting the Hz
-            you paid for and the <Link href="/dead-pixel-test/">dead pixel test</Link> checks the panel itself.
+            display, the{" "}<Link href="/refresh-rate-test/">refresh rate test</Link>{" "}confirms you&apos;re getting the Hz
+            you paid for and the{" "}<Link href="/dead-pixel-test/">dead pixel test</Link>{" "}checks the panel itself.
           </p>
         </>
       }

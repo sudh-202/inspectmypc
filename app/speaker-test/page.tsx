@@ -68,7 +68,7 @@ export default function Page() {
             <li>For crackling or dropouts, update the audio driver and close apps that take exclusive control of the device.</li>
           </ul>
           <p>
-            Calls need a working microphone as well, so run the <Link href="/mic-test/">mic test</Link> too.
+            Calls need a working microphone as well, so run the <Link href="/mic-test/">mic test</Link>{" "}too.
           </p>
         </>
       }

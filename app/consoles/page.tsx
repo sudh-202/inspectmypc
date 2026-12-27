@@ -153,21 +153,21 @@ export default function Page() {
       <section className="prose-site mt-14 max-w-3xl">
         <h2>How to read these specs</h2>
         <p>
-          <strong>GPU compute</strong> is peak single-precision (FP32) arithmetic, in trillions of operations per
+          <strong>GPU compute</strong>{" "}is peak single-precision (FP32) arithmetic, in trillions of operations per
           second (TFLOPS). It&apos;s the one number console makers and graphics card listings have in common, which is
           why we use it. It is not a frame rate, and it says nothing about memory speed, drivers or how well a game
           uses the hardware.
         </p>
         <p>
-          <strong>Memory</strong> on a console is one pool shared by the system and the graphics. A PC splits it into
+          <strong>Memory</strong>{" "}on a console is one pool shared by the system and the graphics. A PC splits it into
           system RAM and the card&apos;s own video memory, so the two figures don&apos;t line up one to one.{" "}
-          <strong>Video output</strong> is what the HDMI or USB-C port can send to a screen. Many games render at a
+          <strong>Video output</strong>{" "}is what the HDMI or USB-C port can send to a screen. Many games render at a
           lower resolution and upscale to it.
         </p>
         <h2>How the PC equivalent is worked out</h2>
         <p>
           For each console we take the GPU architecture family and the compute figure its maker states. We then look in
-          our <Link href="/gpu/">GPU database</Link> for desktop cards from the same GPU maker and the same family, and
+          our{" "}<Link href="/gpu/">GPU database</Link>{" "}for desktop cards from the same GPU maker and the same family, and
           list the nearest ones by published FP32 compute, as long as they fall within {BAND_PCT}% either way. The
           calculation runs from the data on this site every time the page is built; nothing is picked by hand.
         </p>
@@ -181,15 +181,15 @@ export default function Page() {
         </ul>
         <p>
           To see how your own card compares, open a console&apos;s page: it reads your GPU in the browser and puts it
-          next to the console&apos;s figure. The <Link href="/gpu-detector/">GPU detector</Link> shows what your browser
-          reports, and <Link href="/can-my-gpu-run/">Can my GPU run it?</Link> checks it against PC game requirements.
+          next to the console&apos;s figure. The{" "}<Link href="/gpu-detector/">GPU detector</Link>{" "}shows what your browser
+          reports, and{" "}<Link href="/can-my-gpu-run/">Can my GPU run it?</Link>{" "}checks it against PC game requirements.
         </p>
         <h2>Sources</h2>
         <p>
           Console figures come from the makers&apos; own pages and announcements. Fields a maker doesn&apos;t publish are
           taken from English Wikipedia (CC BY-SA 4.0) and labelled as such on each console&apos;s page. Desktop card
           figures come from our GPU database, which is derived from Wikipedia&apos;s GPU comparison tables. No prices
-          are listed. Spot an error? <Link href="/contact/">Tell us</Link>.
+          are listed. Spot an error?{" "}<Link href="/contact/">Tell us</Link>.
         </p>
         <ul>
           {SOURCES.map((s) => (

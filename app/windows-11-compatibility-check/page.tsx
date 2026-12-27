@@ -54,16 +54,16 @@ export default function Page() {
           </p>
           <h3>3. UEFI and Secure Boot</h3>
           <p>
-            Run <code>msinfo32</code>. <strong>BIOS Mode</strong> should say UEFI. <strong>Secure Boot State</strong> can
+            Run <code>msinfo32</code>. <strong>BIOS Mode</strong> should say UEFI. <strong>Secure Boot State</strong>{" "}can
             read Off and still be fine; the requirement is that the PC is capable of it. If BIOS Mode says Legacy, the
-            system disk uses the older MBR layout and needs converting to GPT (Windows includes the <code>mbr2gpt</code>
+            system disk uses the older MBR layout and needs converting to GPT (Windows includes the{" "}<code>mbr2gpt</code>
             tool) before switching the firmware to UEFI. Back up first.
           </p>
           <h3>4. Storage</h3>
           <p>You need 64 GB or more. File Explorer &gt; This PC shows each drive&apos;s size and free space; the upgrade itself needs room to download and unpack.</p>
           <h2>The easiest official check</h2>
           <p>
-            Microsoft&apos;s free <strong>PC Health Check</strong> app tests every requirement at once and tells you which
+            Microsoft&apos;s free <strong>PC Health Check</strong>{" "}app tests every requirement at once and tells you which
             one fails. Use this page for a quick look from any browser, and PC Health Check for the final answer.
           </p>
           <p>

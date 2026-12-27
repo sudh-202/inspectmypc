@@ -41,7 +41,7 @@ export default function Page() {
           <p>
             On the full-range gradients at 256 steps, a good display shows a ramp with no hard edges and no colored stripes.
             Looking closely you may just make out very fine, even steps; that is the 8-bit signal itself. On the dark 0 to 32
-            gradients you <em>should</em> see steps, because 33 levels are stretched across the whole screen. What matters
+            gradients you{" "}<em>should</em>{" "}see steps, because 33 levels are stretched across the whole screen. What matters
             there is that the steps are evenly spaced, stay neutral grey, and that the first few above black are visible.
           </p>
           <h2>What a fail looks like</h2>
@@ -64,14 +64,14 @@ export default function Page() {
           <p>
             The page itself is 8-bit sRGB. It can&apos;t send 10-bit values, so it can&apos;t prove a display or connection is
             10-bit, and it can&apos;t tell a true 8-bit panel from a good 6-bit + FRC one. It also can&apos;t read your GPU
-            settings. The <Link href="/hdr-check/">HDR and color check</Link> shows the gamut and color depth your browser reports.
+            settings. The{" "}<Link href="/hdr-check/">HDR and color check</Link>{" "}shows the gamut and color depth your browser reports.
           </p>
           <h2>What to do next</h2>
           <p>
             Change one thing at a time and re-check: GPU range and depth, color profile, monitor picture mode, then a
             different cable or port. If banding survives all of that and a second computer, it&apos;s the panel. That is a
             characteristic of the model more often than a defect in your unit, so a return inside the window is more
-            realistic than a warranty claim. For other checks, see the full <Link href="/screen-test/">screen test</Link>.
+            realistic than a warranty claim. For other checks, see the full{" "}<Link href="/screen-test/">screen test</Link>.
           </p>
         </>
       }

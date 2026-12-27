@@ -28,7 +28,7 @@ export default function Page() {
           <h2>How to read your results</h2>
           <h3>HDR output active</h3>
           <p>
-            This uses the CSS <code>dynamic-range</code> media query, which reports &quot;high&quot; when the browser
+            This uses the CSS <code>dynamic-range</code>{" "}media query, which reports &quot;high&quot; when the browser
             can show HDR content on the current screen. On Windows that normally means Use HDR is switched on for that
             display. A Yes here doesn&apos;t tell you how bright or good the HDR is: monitors range from basic HDR400
             panels to bright mini-LED and OLED screens, and the difference is large.
@@ -40,9 +40,9 @@ export default function Page() {
           </p>
           <h3>Color gamut</h3>
           <p>
-            The widest gamut the display roughly covers. <strong>sRGB</strong> is the web standard most monitors target.
-            <strong> Display P3</strong> is about a quarter larger and common on Apple devices and newer laptops.
-            <strong> Rec. 2020</strong> is the much larger HDR video standard; displays reporting it cover a meaningful
+            The widest gamut the display roughly covers. <strong>sRGB</strong>{" "}is the web standard most monitors target.
+            <strong> Display P3</strong>{" "}is about a quarter larger and common on Apple devices and newer laptops.
+            <strong> Rec. 2020</strong>{" "}is the much larger HDR video standard; displays reporting it cover a meaningful
             part of it, not all of it. The red swatch test lets you see the difference with your own eyes.
           </p>
           <h3>Color depth</h3>

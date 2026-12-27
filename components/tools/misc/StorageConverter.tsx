@@ -215,7 +215,7 @@ export function StorageConverter() {
   return (
     <div className="space-y-4">
       <Note tone="neutral">
-        <strong>Why a 1 TB drive shows about 931 GB in Windows:</strong> the box counts in powers of 1,000 (1 TB = 1,000,000,000,000 bytes), while Windows divides by powers of 1,024 and still writes &quot;GB&quot;.
+        <strong>Why a 1 TB drive shows about 931 GB in Windows:</strong>{" "}the box counts in powers of 1,000 (1 TB = 1,000,000,000,000 bytes), while Windows divides by powers of 1,024 and still writes &quot;GB&quot;.
         The drive isn&apos;t missing anything at this step. <Badge tone="accent">Decimal vs binary</Badge>
       </Note>
       <Converter />

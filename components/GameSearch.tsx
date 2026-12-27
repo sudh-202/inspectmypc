@@ -72,8 +72,8 @@ export default function GameSearch({ games, guides = [], className = "", placeho
               <p className="break-words font-semibold">No match for &ldquo;{typed}&rdquo; yet{fuzzy ? ". Did you mean:" : ""}</p>
               {none && (
                 <p className="mt-1 leading-relaxed text-muted">
-                  You can still <Link className="text-accent underline underline-offset-4" href="/blog/can-my-pc-run-this-game/">compare the specs by hand</Link> or
-                  browse <Link className="text-accent underline underline-offset-4" href="/can-my-gpu-run/">all {games.length} games</Link>.
+                  You can still <Link className="text-accent underline underline-offset-4" href="/blog/can-my-pc-run-this-game/">compare the specs by hand</Link>{" "}or
+                  browse{" "}<Link className="text-accent underline underline-offset-4" href="/can-my-gpu-run/">all {games.length} games</Link>.
                 </p>
               )}
             </div>

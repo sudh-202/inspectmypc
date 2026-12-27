@@ -416,7 +416,7 @@ export default function TouchScreenTest() {
           </div>
           {noTouch && (
             <Note>
-              Your browser reports no touch screen (<code>maxTouchPoints</code> is 0), so only mouse input works here: one point at a time while the button is held. Open this page on a
+              Your browser reports no touch screen (<code>maxTouchPoints</code>{" "}is 0), so only mouse input works here: one point at a time while the button is held. Open this page on a
               phone, tablet or touch laptop for multi-touch.
             </Note>
           )}
@@ -463,7 +463,7 @@ export default function TouchScreenTest() {
       </div>
 
       <Note>
-        <strong>Palm rejection:</strong> if resting your hand adds extra points, or lines jump when your palm touches, that is your device passing palm contact through. Most devices
+        <strong>Palm rejection:</strong>{" "}if resting your hand adds extra points, or lines jump when your palm touches, that is your device passing palm contact through. Most devices
         filter palms in software, and some only when a pen is nearby. The browser only sees what the operating system forwards, so a palm it rejected never shows up here.
         Cancelled touches in the counter are often the system taking over a gesture or rejecting a contact.
       </Note>

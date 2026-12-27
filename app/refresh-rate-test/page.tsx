@@ -56,7 +56,7 @@ export default function Page() {
           </ol>
           <p>
             More detail, including how browser-based tests compare with the OS setting, is in <Link href="/blog/refresh-rate-test-explained/">refresh rate test explained</Link>. While
-            you&apos;re checking the panel, run the <Link href="/dead-pixel-test/">dead pixel test</Link>.
+            you&apos;re checking the panel, run the{" "}<Link href="/dead-pixel-test/">dead pixel test</Link>.
           </p>
         </>
       }

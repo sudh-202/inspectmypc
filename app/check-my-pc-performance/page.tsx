@@ -55,7 +55,7 @@ export default function Page() {
             A WebGL 2 fragment shader runs a 256-step loop on every pixel of a 1024 × 1024 image and the page counts how
             many loop iterations per second your GPU completes. Dedicated graphics cards should beat integrated ones by
             a wide margin. If a gaming laptop scores close to an integrated chip, the browser is probably running on the
-            integrated GPU: check the <Link href="/gpu-detector/">GPU detector</Link> to see which one it&apos;s using.
+            integrated GPU: check the{" "}<Link href="/gpu-detector/">GPU detector</Link>{" "}to see which one it&apos;s using.
           </p>
           <h2>Getting a fair result</h2>
           <ol>
@@ -69,8 +69,8 @@ export default function Page() {
             The history table keeps your last ten runs in this browser. That makes before-and-after checks easy: run it,
             clean the laptop&apos;s fans or change the power plan, run it again. A big gap between plugged-in and
             on-battery runs is normal for laptops. A gap that appears after the machine has been running for a while
-            points to heat. For a broader overview of the machine, see <Link href="/check-my-pc/">Check my PC</Link>, and
-            to see whether your GPU meets a game&apos;s requirements, try <Link href="/can-my-gpu-run/">Can my GPU run
+            points to heat. For a broader overview of the machine, see{" "}<Link href="/check-my-pc/">Check my PC</Link>, and
+            to see whether your GPU meets a game&apos;s requirements, try{" "}<Link href="/can-my-gpu-run/">Can my GPU run
             it?</Link>
           </p>
         </>

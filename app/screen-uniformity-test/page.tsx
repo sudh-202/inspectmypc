@@ -29,7 +29,7 @@ export default function Page() {
         <>
           <h2>How to run the test</h2>
           <p>
-            Set brightness to where you normally use it and open <strong>pure white</strong> full screen. Sit at your usual
+            Set brightness to where you normally use it and open <strong>pure white</strong>{" "}full screen. Sit at your usual
             distance and look straight on. Step down through the greys with the arrow keys. Tint that hides at full white
             often shows on 90% or 75% grey, blotches show best on 50%, and OLED casts show on the darkest field. Then turn on{" "}
             <strong>split view</strong>: with the screen cut into tiles, it&apos;s far easier to say &quot;the left half is
@@ -69,7 +69,7 @@ export default function Page() {
           <p>
             This page can&apos;t measure color. It can&apos;t tell you your white point in kelvin or how far off a patch is. It
             guarantees that every pixel is asked for the same value, so what you see differently is the screen. For other
-            panel checks, run the <Link href="/backlight-bleed-test/">backlight bleed test</Link>, the{" "}
+            panel checks, run the{" "}<Link href="/backlight-bleed-test/">backlight bleed test</Link>, the{" "}
             <Link href="/dead-pixel-test/">dead pixel test</Link> or the full <Link href="/screen-test/">screen test</Link>.
           </p>
         </>

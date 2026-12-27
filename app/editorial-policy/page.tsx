@@ -56,21 +56,21 @@ export default function Page() {
 
       <h2 id="ai">How we use AI</h2>
       <p>
-        <strong>Texts:</strong> guides are written and checked by the InspectMyPC team with AI help. AI can make mistakes, so
+        <strong>Texts:</strong>{" "}guides are written and checked by the InspectMyPC team with AI help. AI can make mistakes, so
         guides name their sources and you can check them. The specs, requirements and scores in our tables are not written by AI.
         They are copied from the sources above.
       </p>
       <p>
-        <strong>Pictures:</strong> some pictures, such as the open PC on the home page, were made with Google&apos;s Gemini.
+        <strong>Pictures:</strong>{" "}some pictures, such as the open PC on the home page, were made with Google&apos;s Gemini.
         They show an idea and never a real product. The other pictures are photos with a free licence, official game art,
         and screenshots of our own tools.
       </p>
 
       <h2 id="corrections">How we correct mistakes</h2>
       <p>
-        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with the page and, if you can, a link to the right
+        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>{" "}with the page and, if you can, a link to the right
         value. We compare it with the source. If we are wrong, we correct the data itself, so every page that uses it is
-        corrected too. The <Link href="/contact/">contact page</Link> lists what to send.
+        corrected too. The{" "}<Link href="/contact/">contact page</Link>{" "}lists what to send.
       </p>
 
       <h2 id="ads">Ads</h2>

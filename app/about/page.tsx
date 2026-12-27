@@ -33,7 +33,7 @@ export default function Page() {
       <p>
         The tools run in your browser tab, and your readings stay there. We have no server that receives them. The speed
         and ping tests are the exception: they have to send data to Cloudflare to measure your connection. The{" "}
-        <Link href="/privacy/">privacy policy</Link> has the details, including the cookies used for visitor counts and ads.
+        <Link href="/privacy/">privacy policy</Link>{" "}has the details, including the cookies used for visitor counts and ads.
       </p>
 
       <h2>What a browser can&apos;t see</h2>
@@ -52,13 +52,13 @@ export default function Page() {
       </ul>
       <p>
         If a source has no value, we write &quot;Not listed&quot;. How we check the data, estimate gaming speed and use AI is
-        in our <Link href="/editorial-policy/">editorial policy</Link>.
+        in our{" "}<Link href="/editorial-policy/">editorial policy</Link>.
       </p>
 
       <h2>Who writes the guides</h2>
       <p>
         The InspectMyPC team writes and checks the guides, with help from AI. The{" "}
-        <Link href="/editorial-policy/#ai">editorial policy</Link> says what we use AI for.
+        <Link href="/editorial-policy/#ai">editorial policy</Link>{" "}says what we use AI for.
       </p>
 
       <h2>Who pays for the site</h2>

@@ -42,17 +42,17 @@ export function BurnInTest() {
 
       <Panel title="Pixel refresher (optional)">
         <Note tone="warn">
-          <strong>Photosensitivity warning.</strong> This fills the whole screen with changing colors or rapidly flickering
+          <strong>Photosensitivity warning.</strong>{" "}This fills the whole screen with changing colors or rapidly flickering
           static. Don&apos;t run it if you or anyone who can see the screen has photosensitive epilepsy or is sensitive to
           flashing light. Stop straight away if you feel dizzy or unwell: press Esc, or look away and close the tab.
         </Note>
         <div className="mt-4 space-y-2 text-sm leading-relaxed">
           <p>
-            <strong>What it can do:</strong> exercising every pixel for a while may help temporary image retention on an LCD clear
+            <strong>What it can do:</strong>{" "}exercising every pixel for a while may help temporary image retention on an LCD clear
             sooner. Often just using the screen normally, or switching it off, works as well.
           </p>
           <p>
-            <strong>What it can&apos;t do:</strong> it will not repair permanent OLED burn-in. Burn-in is worn subpixels, and
+            <strong>What it can&apos;t do:</strong>{" "}it will not repair permanent OLED burn-in. Burn-in is worn subpixels, and
             driving them harder wears them more. For an OLED, use the panel refresh or pixel refresh built into the TV or monitor,
             which measures and compensates for wear in a way a web page can&apos;t.
           </p>
@@ -91,7 +91,7 @@ export function BurnInTest() {
       </Panel>
 
       <Note>
-        <strong>What a browser can&apos;t tell you.</strong> This page can&apos;t detect burn-in or measure how worn a panel is.
+        <strong>What a browser can&apos;t tell you.</strong>{" "}This page can&apos;t detect burn-in or measure how worn a panel is.
         It shows flat fields; you do the looking.
       </Note>
 

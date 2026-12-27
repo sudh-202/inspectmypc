@@ -31,12 +31,12 @@ export default function Page() {
           <p>
             Blue means held right now. Green means it has registered at least once. Anything still grey after you&apos;ve
             pressed it is the problem key. Laptops without a number pad or with a compact layout won&apos;t have every
-            key on the diagram, so a full score isn&apos;t expected; just make sure every key you <em>have</em> turns
+            key on the diagram, so a full score isn&apos;t expected; just make sure every key you{" "}<em>have</em>{" "}turns
             green.
           </p>
           <h3>Rollover and ghosting</h3>
           <p>
-            <strong>Max held at once</strong> is the highest number of keys the page saw down at the same time. Press
+            <strong>Max held at once</strong>{" "}is the highest number of keys the page saw down at the same time. Press
             combinations you use in games, such as W + A + Shift + Space, or a chord of letters if you type fast.
             Ghosting is when a key you press doesn&apos;t register (or a key you didn&apos;t press appears) because of the
             keyboard&apos;s internal wiring. If one key in a combo won&apos;t light up but works on its own, you&apos;ve
@@ -51,7 +51,7 @@ export default function Page() {
           </p>
           <h3>Event log</h3>
           <p>
-            <code>key</code> is the character your layout produces and <code>code</code> is the physical key. They
+            <code>key</code> is the character your layout produces and <code>code</code>{" "}is the physical key. They
             differ on non-US layouts (for example, the key labelled Z on a German keyboard reports code KeyY). If a key
             produces the wrong character, check the keyboard layout in your OS settings before blaming the hardware.
           </p>

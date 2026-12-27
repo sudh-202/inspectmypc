@@ -100,7 +100,7 @@ export default function GpuPicker({ current, onDone, submit = "Check this card" 
           )}
           <p className="mt-2 text-xs leading-relaxed text-muted">
             Not sure? In Windows press Ctrl + Shift + Esc, open Performance and click GPU. On a laptop with two, take the one that isn&apos;t called Intel or
-            AMD Radeon Graphics. More help: <Link className="underline underline-offset-4" href="/blog/how-to-check-gpu-windows-11/">how to check your GPU</Link>.
+            AMD Radeon Graphics. More help:{" "}<Link className="underline underline-offset-4" href="/blog/how-to-check-gpu-windows-11/">how to check your GPU</Link>.
           </p>
         </div>
       )}

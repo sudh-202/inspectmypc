@@ -54,7 +54,7 @@ export default function Page() {
         <h2>How the check works</h2>
         <p>
           Your browser reports the name of the graphics card it&apos;s using. We match it to our{" "}
-          <Link href="/gpu/">GPU database</Link> and compare its published speed and video memory with the card
+          <Link href="/gpu/">GPU database</Link>{" "}and compare its published speed and video memory with the card
           the publisher lists from the same brand, so an NVIDIA card is compared with the NVIDIA requirement and an AMD
           card with the AMD one. When only another brand&apos;s card is listed, we still compare but label the result as
           a rough guide, because speed figures on paper don&apos;t translate well between brands.

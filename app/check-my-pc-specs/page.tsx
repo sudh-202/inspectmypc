@@ -29,31 +29,31 @@ export default function Page() {
           <p>Each card above covers one area. A dash means the browser didn&apos;t report that value, which is normal for some fields in Firefox and Safari.</p>
           <h3>System</h3>
           <p>
-            <strong>Operating system</strong> in Chrome and Edge comes from Client Hints, which can tell Windows 10 from
+            <strong>Operating system</strong>{" "}in Chrome and Edge comes from Client Hints, which can tell Windows 10 from
             Windows 11 and give the real macOS version. Other browsers rely on the user-agent string, which is frozen
             (macOS always reads 10.15.7, and Windows 10 and 11 look identical), so the sheet shows the safe answer
-            rather than a wrong one. <strong>Architecture</strong> tells you x86 (Intel/AMD) or ARM (Apple silicon,
+            rather than a wrong one.{" "}<strong>Architecture</strong>{" "}tells you x86 (Intel/AMD) or ARM (Apple silicon,
             Snapdragon), plus 32- or 64-bit.
           </p>
           <h3>Hardware</h3>
           <p>
-            <strong>CPU logical processors</strong> is the thread count. Most modern Intel and AMD chips run two threads
+            <strong>CPU logical processors</strong>{" "}is the thread count. Most modern Intel and AMD chips run two threads
             per performance core, so 12 usually means a 6-core CPU; Apple silicon and Intel&apos;s efficiency cores run
-            one thread each, so the number equals the core count there. <strong>RAM</strong> is rounded and capped at 8
-            GB. The <strong>GPU renderer string</strong> is the raw text from the graphics driver; the GPU line above it
+            one thread each, so the number equals the core count there.{" "}<strong>RAM</strong>{" "}is rounded and capped at 8
+            GB. The{" "}<strong>GPU renderer string</strong>{" "}is the raw text from the graphics driver; the GPU line above it
             is the cleaned-up name, linked to its full specs when it&apos;s in our database.
           </p>
           <h3>Display</h3>
           <p>
             <strong>Screen (CSS pixels)</strong> is the size after Windows or macOS scaling, and <strong>physical
-            pixels</strong> multiplies by the pixel ratio to estimate the panel&apos;s real resolution. A 1920 × 1080
+            pixels</strong>{" "}multiplies by the pixel ratio to estimate the panel&apos;s real resolution. A 1920 × 1080
             laptop at 125% scaling shows 1536 × 864 CSS pixels and a ratio of 1.25. Browser zoom also changes the ratio,
             so press Ctrl + 0 first.
           </p>
           <h3>Network, battery and storage</h3>
           <p>
             Network values are the browser&apos;s estimate, not a measurement; run the <Link href="/internet-speed-analysis/">speed
-            test</Link> for real numbers. Battery is only available in Chromium browsers. The storage quota is how much
+            test</Link>{" "}for real numbers. Battery is only available in Chromium browsers. The storage quota is how much
             this browser would let a single website store, which grows with free disk space but isn&apos;t the drive size.
           </p>
           <h2>Getting the specs a browser can&apos;t see</h2>

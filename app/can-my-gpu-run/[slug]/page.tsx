@@ -90,7 +90,7 @@ const TIPS: { title: string; body: ReactNode }[] = [
     body: (
       <>
         Find your processor model in Windows Settings &gt; System &gt; About and compare it with the processor row
-        above. Our guide <Link className={LINK} href="/blog/what-cpu-do-i-have/">What CPU do I have?</Link> helps.
+        above. Our guide{" "}<Link className={LINK} href="/blog/what-cpu-do-i-have/">What CPU do I have?</Link>{" "}helps.
       </>
     ),
   },
@@ -225,9 +225,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="mt-6 max-w-3xl">
             <p className="min-w-0 leading-relaxed text-muted">
               Meeting the minimum generally means the game runs at low settings and modest resolution. If you&apos;re near
-              the line, the <Link className={LINK} href="/check-my-pc-performance/">performance test</Link> can
+              the line, the{" "}<Link className={LINK} href="/check-my-pc-performance/">performance test</Link>{" "}can
               confirm your GPU isn&apos;t being held back by power settings, and the{" "}
-              <Link className={LINK} href="/gpu-detector/">GPU detector</Link> confirms the browser is
+              <Link className={LINK} href="/gpu-detector/">GPU detector</Link>{" "}confirms the browser is
               using your dedicated card.
             </p>
           </div>

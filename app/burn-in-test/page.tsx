@@ -29,7 +29,7 @@ export default function Page() {
         <>
           <h2>How to run the test</h2>
           <p>
-            Start with <strong>50% grey</strong> in a dim room. Mid grey is where a retained image shows most clearly. Look
+            Start with <strong>50% grey</strong>{" "}in a dim room. Mid grey is where a retained image shows most clearly. Look
             where static things normally sit: the edges of the screen, the taskbar or dock, the top bar, the corners where
             channel logos and game maps live. Then step through red, green and blue. Each color lights one set of
             subpixels, so an outline that appears on only one of them tells you which has worn. Finish on white to check for
@@ -38,7 +38,7 @@ export default function Page() {
           <h2>What a pass and a fail look like</h2>
           <p>
             A pass is a field that looks flat, with no shapes you recognize. Slight unevenness without a recognizable outline
-            is a uniformity matter; the <Link href="/screen-uniformity-test/">uniformity test</Link> is the better tool for
+            is a uniformity matter; the{" "}<Link href="/screen-uniformity-test/">uniformity test</Link>{" "}is the better tool for
             that. A fail is a shape you can name: a clock, a row of icons, a letterbox bar, a health meter.
           </p>
           <h2>Retention, burn-in and persistence are different things</h2>

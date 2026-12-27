@@ -29,12 +29,12 @@ export default function Page() {
         <>
           <h2>How to read your results</h2>
           <p>
-            <strong>PPI</strong> (pixels per inch) is how many pixels fit along one inch of the panel. It is the
+            <strong>PPI</strong>{" "}(pixels per inch) is how many pixels fit along one inch of the panel. It is the
             diagonal of the resolution in pixels divided by the diagonal of the screen in inches. The same resolution
             on a bigger screen has a lower PPI, which is why a 27 inch 1080p monitor looks coarser than a 24 inch one.
           </p>
           <p>
-            <strong>Pixel pitch</strong> is the same idea turned around: the size of one pixel in millimetres, which
+            <strong>Pixel pitch</strong>{" "}is the same idea turned around: the size of one pixel in millimetres, which
             is 25.4 divided by the PPI. Physical width and height come from the diagonal and the shape of the
             resolution, and assume square pixels on a flat panel.
           </p>
@@ -54,7 +54,7 @@ export default function Page() {
           <p>
             A web page can read your resolution but not your screen&apos;s real size. A CSS pixel is defined against a
             fixed reference, not your actual panel, and the monitor&apos;s physical dimensions aren&apos;t exposed to
-            sites. So this tool never claims to measure your display. The <em>Use this screen&apos;s resolution</em>{" "}
+            sites. So this tool never claims to measure your display. The{" "}<em>Use this screen&apos;s resolution</em>{" "}
             button fills in the pixel count only. For the other numbers, measure the visible diagonal or use the spec
             sheet.
           </p>

@@ -96,7 +96,7 @@ export function GhostingTest() {
         </Panel>
       </div>
       <Note>
-        <strong>This doesn&apos;t measure response time.</strong> No web page can give you a figure in milliseconds; that needs a
+        <strong>This doesn&apos;t measure response time.</strong>{" "}No web page can give you a figure in milliseconds; that needs a
         light sensor on the panel. What you get here is motion that moves an exact whole number of pixels every frame, so any
         trail, smear or halo you see comes from the display.
       </Note>

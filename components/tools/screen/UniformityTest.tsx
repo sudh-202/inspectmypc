@@ -43,7 +43,7 @@ export function UniformityTest() {
         </Panel>
       </div>
       <Note>
-        <strong>This is a visual check, not a measurement.</strong> A website can&apos;t read the color your screen actually
+        <strong>This is a visual check, not a measurement.</strong>{" "}A website can&apos;t read the color your screen actually
         emits. That takes a colorimeter. What this page does is show perfectly flat fields, so anything uneven you see is real.
       </Note>
       <PatternRunner ref={runner} patterns={UNIFORMITY_PATTERNS} options={UNIFORMITY_OPTIONS} values={values} onOption={setOption} label="Screen uniformity test fields" />

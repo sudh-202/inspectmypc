@@ -28,23 +28,23 @@ export default function Page() {
           <h2>How to read your results</h2>
           <h3>Status</h3>
           <p>
-            There are three outcomes. <strong>Available</strong> means the browser handed this page a GPU adapter, so
-            WebGPU apps should run. <strong>Present but blocked</strong> means the API exists but your GPU or driver
-            isn&apos;t allowed, often for stability reasons. <strong>Not supported</strong> means the browser
+            There are three outcomes. <strong>Available</strong>{" "}means the browser handed this page a GPU adapter, so
+            WebGPU apps should run.{" "}<strong>Present but blocked</strong>{" "}means the API exists but your GPU or driver
+            isn&apos;t allowed, often for stability reasons.{" "}<strong>Not supported</strong>{" "}means the browser
             doesn&apos;t have WebGPU at all or has it switched off.
           </p>
           <h3>Adapter info</h3>
           <p>
             Vendor and architecture are deliberately coarse, for example &quot;nvidia&quot; and &quot;ampere&quot;, or
             &quot;apple&quot; and &quot;metal-3&quot;, to limit fingerprinting. Some browsers fill in device and
-            description too. For the exact GPU model, use the <Link href="/gpu-detector/">GPU detector</Link>.
+            description too. For the exact GPU model, use the{" "}<Link href="/gpu-detector/">GPU detector</Link>.
           </p>
           <h3>Features</h3>
           <p>
             Optional features are extras a GPU may support. A few that matter in practice: <code>shader-f16</code>
-            enables half-precision math, which speeds up in-browser AI models; <code>texture-compression-bc</code> is
-            the compressed texture format on desktop GPUs, while <code>-etc2</code> and <code>-astc</code> are common on
-            mobile and Apple silicon; <code>timestamp-query</code> lets developers measure GPU timing.
+            enables half-precision math, which speeds up in-browser AI models; <code>texture-compression-bc</code>{" "}is
+            the compressed texture format on desktop GPUs, while{" "}<code>-etc2</code> and <code>-astc</code>{" "}are common on
+            mobile and Apple silicon;{" "}<code>timestamp-query</code>{" "}lets developers measure GPU timing.
           </p>
           <h3>Limits</h3>
           <p>

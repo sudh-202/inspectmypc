@@ -55,7 +55,7 @@ export default function Page() {
             A browser normally draws once per screen refresh, so counting animation frames would show 60 on every
             60 Hz monitor. Instead, this test sends frames back to back and, after each one, waits for the GPU to
             confirm the work is finished: it reads one pixel back in WebGL 2, and waits on{" "}
-            <code>onSubmittedWorkDone</code> in WebGPU. The time from sending a frame to that confirmation is the
+            <code>onSubmittedWorkDone</code>{" "}in WebGPU. The time from sending a frame to that confirmation is the
             frame time. That wait adds a fraction of a millisecond per frame, which matters only on very fast cards.
           </p>
           <h2>What the browser can&apos;t see</h2>
@@ -68,9 +68,9 @@ export default function Page() {
           <h2>What to do next</h2>
           <p>
             If the score looks low for your card, check which GPU the browser is using with the{" "}
-            <Link href="/gpu-detector/">GPU detector</Link> and make sure hardware acceleration is on. To see whether
-            performance holds up as the card heats, run the <Link href="/gpu-stress-test/">GPU stress test</Link>. To
-            check a specific game&apos;s requirements, use <Link href="/can-my-gpu-run/">Can my GPU run it?</Link>{" "}
+            <Link href="/gpu-detector/">GPU detector</Link>{" "}and make sure hardware acceleration is on. To see whether
+            performance holds up as the card heats, run the{" "}<Link href="/gpu-stress-test/">GPU stress test</Link>. To
+            check a specific game&apos;s requirements, use{" "}<Link href="/can-my-gpu-run/">Can my GPU run it?</Link>{" "}
             Every test on the site is listed on the <Link href="/benchmarks/">benchmarks page</Link>.
           </p>
         </>

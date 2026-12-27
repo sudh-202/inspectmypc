@@ -57,11 +57,11 @@ export default function Page() {
             A web page can draw exact pixel values, but it can&apos;t see the light coming off your screen. So this test
             can&apos;t measure brightness, contrast ratio, color accuracy or response time, and the gamma check is a rough
             guide rather than a reading. Your eyes are the instrument. Patterns are 8-bit sRGB, so HDR and 10-bit behaviour
-            aren&apos;t covered; the <Link href="/hdr-check/">HDR check</Link> reports what your system exposes.
+            aren&apos;t covered; the{" "}<Link href="/hdr-check/">HDR check</Link>{" "}reports what your system exposes.
           </p>
           <p>
             Pixel-exact patterns also depend on a 1:1 path to the panel. Scaled resolutions, TV overscan and chroma
-            subsampling all blur them. That is itself a useful result. Confirm your <Link href="/screen-resolution/">screen resolution</Link> if
+            subsampling all blur them. That is itself a useful result. Confirm your{" "}<Link href="/screen-resolution/">screen resolution</Link>{" "}if
             lines look soft.
           </p>
               </div>

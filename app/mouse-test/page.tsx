@@ -28,7 +28,7 @@ export default function Page() {
           <h2>How to read your results</h2>
           <h3>Clicks and fast doubles</h3>
           <p>
-            Each button has its own counter. <strong>Fast doubles</strong> counts presses that arrive less than 80 ms
+            Each button has its own counter. <strong>Fast doubles</strong>{" "}counts presses that arrive less than 80 ms
             after the same button was released. A deliberate double-click by a fast human is usually well above that,
             so a fast double almost always means the switch bounced. If you see one or two during a long session, keep
             testing; if they climb steadily, the switch is failing. The recent click gaps list shows the time between

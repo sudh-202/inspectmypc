@@ -69,25 +69,25 @@ export default function Page() {
       <section className="prose-site mt-14 max-w-3xl">
         <h2>How to read these specs</h2>
         <p>
-          <strong>Memory</strong> (VRAM) holds textures and frame data. Running out forces the card to borrow slower system
+          <strong>Memory</strong>{" "}(VRAM) holds textures and frame data. Running out forces the card to borrow slower system
           memory, which shows up as stutter, so it matters most at high resolutions and texture settings.
-          <strong> Bandwidth</strong> is how fast the GPU can read that memory. <strong>FP32</strong> is the card&apos;s
+          <strong> Bandwidth</strong> is how fast the GPU can read that memory. <strong>FP32</strong>{" "}is the card&apos;s
           peak single-precision compute at its boost clock; it&apos;s a reasonable way to rank cards within one brand
           and similar generations, but architectures differ in how much of that peak games actually use, so don&apos;t
-          compare FP32 across brands or far-apart generations too literally. <strong>Power</strong> is the board power
+          compare FP32 across brands or far-apart generations too literally.{" "}<strong>Power</strong>{" "}is the board power
           or TDP the manufacturer quotes, which drives how big a power supply you need.
         </p>
         <p>
-          Not sure which card you have? The <Link href="/gpu-detector/">GPU detector</Link> reads it from your browser,
-          and <Link href="/can-my-gpu-run/">Can my GPU run it?</Link> compares it with official game requirements.
+          Not sure which card you have? The <Link href="/gpu-detector/">GPU detector</Link>{" "}reads it from your browser,
+          and{" "}<Link href="/can-my-gpu-run/">Can my GPU run it?</Link>{" "}compares it with official game requirements.
         </p>
         <h2>Source</h2>
         <p>
           Figures are derived from Wikipedia&apos;s comparison tables of <a href="https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units">NVIDIA</a>,{" "}
           <a href="https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units">AMD</a> and{" "}
           <a href="https://en.wikipedia.org/wiki/Intel_Arc">Intel</a> GPUs (CC BY-SA 4.0), via the open{" "}
-          <a href="https://github.com/voidful/gpu-info-api">gpu-info-api</a> dataset. Values missing from the source are
-          shown as a dash rather than estimated. Spot an error? <Link href="/contact/">Tell us</Link>.
+          <a href="https://github.com/voidful/gpu-info-api">gpu-info-api</a>{" "}dataset. Values missing from the source are
+          shown as a dash rather than estimated. Spot an error?{" "}<Link href="/contact/">Tell us</Link>.
         </p>
       </section>
       <AdSlot slot="listing" />

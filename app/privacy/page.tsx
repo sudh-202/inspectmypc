@@ -28,7 +28,7 @@ export default function Page() {
       <p>
         When you press Start on the internet speed test, your browser downloads and uploads test data to Cloudflare&apos;s
         speed-test service (speed.cloudflare.com). Like any web request, this shares your IP address with Cloudflare,
-        under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&apos;s privacy policy</a>. We don&apos;t
+        under{" "}<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&apos;s privacy policy</a>. We don&apos;t
         receive or store your results.
       </p>
       <h2>Game pictures</h2>
