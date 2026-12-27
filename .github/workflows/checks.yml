@@ -41,3 +41,12 @@ jobs:
       - run: npm ci
       # Also runs the game, schedule, route and ad checks (prebuild and postbuild).
       - run: npm run build
+      # The finished site, ready to upload to Cloudflare from the Mac without building there.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: |
+            out
+            functions/_schedule.generated.ts
+          include-hidden-files: true
+          retention-days: 5

@@ -46,6 +46,9 @@ Store screenshots and press images published by the game's own publisher, croppe
 | will-ghost-of-yotei-come-to-pc | Ghost of Yotei | Sony Interactive Entertainment | https://www.playstation.com/en-us/games/ghost-of-yotei/ |
 | will-gta-6-come-to-pc | Grand Theft Auto VI | Rockstar Games | https://www.rockstargames.com/VI/media/screenshots |
 | will-marvels-wolverine-come-to-pc | Marvel's Wolverine | Sony Interactive Entertainment | https://www.playstation.com/en-us/games/marvels-wolverine/ |
+| can-my-pc-run-dark-heresy | Warhammer 40,000: Dark Heresy | Owlcat Games | https://store.steampowered.com/app/3710600/ |
+| can-my-pc-run-stranger-than-heaven | STRANGER THAN HEAVEN | SEGA | https://store.steampowered.com/app/4260840/ |
+| counter-strike-2-on-integrated-graphics | Counter-Strike 2 | Valve | https://store.steampowered.com/app/730/ |
 
 The `library_600x900` posters in the winter sale cover come from the store pages of: Cyberpunk 2077, Elden Ring, Baldur's Gate 3, Red Dead Redemption 2, Hogwarts Legacy, Horizon Forbidden West, GTA V Enhanced, Hollow Knight, It Takes Two, Kingdom Come: Deliverance II, DOOM: The Dark Ages, Indiana Jones and the Great Circle, Forza Horizon 5, Crusader Kings III, Resident Evil 4, Age of Empires IV, Two Point Hospital, Half-Life: Alyx.
 
@@ -140,6 +143,29 @@ Cropped to size from Wikimedia Commons. The site names the photographer under ea
 | images/blog/switch-2-vs-steam-deck.webp | Nintendo Switch 2 above, Steam Deck below | PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Andocken_der_Joy-Con_2_an_die_Nintendo_Switch_2-Konsole_20250606_C1411ALT4.webm |
 | images/blog/switch-2-vs-steam-deck.webp | Nintendo Switch 2 above, Steam Deck below | ChrisRebb | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Steam_Deck_LCD.png |
 | images/blog/xbox-series-x-vs-series-s-specs.webp | Xbox Series X and Xbox Series S standing side by side | Newfiebluejay | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Xbox_Series_X_and_S_with_controllers_(transparent_background)_(cropped).png |
+| images/blog/keyboard-keys-not-working.webp | Keyboard with two keys taken off | Daniel beardsmore | Public domain | https://commons.wikimedia.org/wiki/File:Dell_RT7D50_--_unstabilised_numeric_keypad_keys.jpg |
+| images/blog/keyboard-typing-double-letters.webp | Key switches of a keyboard with some caps removed | Darklanlan | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Alps_plate_spring_switch_in_IBM_5576-002_keyboard.jpg |
+| images/blog/keyboard-typing-wrong-characters.webp | German keyboard with the letters Ü, Ö and Ä | Karl432 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Keyboard_of_Lenovo_ThinkPad_W_500_(German_version;_detail_of_the_right_part_with_numeric_keypad_emulation).jpg |
+| images/blog/numpad-not-working-windows-11.webp | Num Lock key with its green light on | Me (User:Ysangkok). Artwork made by NCR, because they made t | Public domain | https://commons.wikimedia.org/wiki/File:Keyboard_keys_with_light.jpg |
+| images/blog/mac-keyboard-not-working.webp | White Apple Magic Keyboard | GilesMunn | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_Profile.jpg |
+| images/blog/test-laptop-keyboard-before-buying.webp | Laptop keyboard seen from above | NH655 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:American_keyboard_for_laptop.jpg |
+| images/blog/lines-on-laptop-screen.webp | Laptop with vertical lines over half of its screen | Atomicdragon136 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Laptop_LCD_with_a_faulty_connector.jpg |
+| images/blog/check-used-monitor-before-buying.webp | Faulty monitor with blue, green and red bands | Jtoller7619 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ghosting_effect_and_splitting_up_the_vga_screen.jpg |
+| images/blog/dead-pixel-warranty.webp | Grid of screen pixels with one that shows the wrong color | Junyu-K | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:202506_LED%E9%9B%BB%E8%A6%96%E7%89%86%E7%9A%84%E8%9E%A2%E5%B9%95%E5%A3%9E%E9%BB%9E_02.jpg |
+| images/blog/backlight-bleed-vs-ips-glow.webp | Demonstration screen lit from its edges, brightest at the top and bottom | RobertKuhlmann | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:LCD-Hintergrundbeleuchtung_mit_Edge-LEDs.JPG |
+| images/blog/webcam-not-working-windows-11.webp | HP webcam on a wooden desk | Nenad Stojkovic | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Hp_web_camera_closeup.jpg |
+| images/blog/website-cannot-access-camera-or-microphone.webp | Logitech webcam on the top edge of a screen | Peterhcharlton | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Webcam_on_computer_screen.jpg |
+| images/blog/mouse-scroll-wheel-jumping.webp | Scroll wheel and switches on the board of an open mouse | Raimond Spekking | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Arcoxia_Mini_Optical_Mouse_-_scroll_wheel-2349.jpg |
+| images/blog/headset-mic-not-detected.webp | White headset with its microphone and cable | RuinDig/Yuki Uchida | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:ELECOM---HS-ARMA100WH_01.jpg |
+| images/blog/sound-only-from-one-side.webp | Black headphones in front of a DJ player | Vladislav Pashaiev | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Headphones_(219748761).jpeg |
+| images/blog/mic-too-quiet-windows-11.webp | USB microphone on its stand | Guillaume Pasquier from Geneva | CC0 | https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg |
+| images/blog/xbox-controller-not-detected-on-pc.webp | Gold and black Xbox controller seen from the side | Serhio Magpie | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Gold_Shadow_Special_Edition_(angled_right).jpg |
+| images/blog/test-used-graphics-card-before-buying.webp | Graphics card with three fans | VladoKosto | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:XFX_Radeon_RX_6750_XT.jpg |
+| images/blog/how-much-ram-pc-games-ask-for.webp | Two memory modules for a gaming PC | Open Grid Scheduler / Grid Engine | CC0 | https://commons.wikimedia.org/wiki/File:AMDRadeonMemory.JPG |
+| images/blog/fortnite-pc-requirements.webp | Fans of a graphics card inside a PC case | Keijiro Takahashi | CC0 | https://commons.wikimedia.org/wiki/File:Graphics_Card_Upgrading_-_49259431802.jpg |
+| images/blog/controller-vibration-not-working-pc.webp | See-through Xbox controller on a dark table | Ahri Boy | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Xbox_One_Controller_Clear.jpg |
+| images/blog/what-is-a-good-cps.webp | Finger on the button of a computer mouse | Nenad Stojkovic | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Hand_on_the_computer_mouse_-_50202556601.jpg |
+| images/blog/touch-screen-not-working-windows-11.webp | Finger tapping the touch screen of a Windows laptop | Intel Free Press | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Touch_on_Laptop_Screens.jpg |
 | images/hero/bench.webp | Desktop graphics card running on an open test bench | ZMASLO | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Nowe_GPU_Intela_-_jest_lepiej,_ale_nie_idealnie..._(2160p_30fps_VP9_LQ-128kbit_AAC)-00.05.23.017.png |
 | images/hero/versus.webp | Processor and graphics card on a motherboard | 4300streetcar | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Intel_Core_i7-12700K_installed_in_a_computer.jpg |
 | images/hero/case.webp | Open desktop PC case with fan, cables and motherboard | PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Motherboard_MSI_Trident_X_9th_20201120_DSC6186.jpg |

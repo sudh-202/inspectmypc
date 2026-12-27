@@ -688,5 +688,254 @@
  },
  "steam-on-chromebook-requirements": {
   "alt": "Hollow Knight, a game light enough for many Chromebooks"
+ },
+ "can-my-pc-run-dark-heresy": {
+  "alt": "Kroot fighter above a battle among giant bones in Warhammer 40,000: Dark Heresy"
+ },
+ "can-my-pc-run-stranger-than-heaven": {
+  "alt": "Lit gate to the Kamurocho district in Stranger Than Heaven"
+ },
+ "counter-strike-2-on-integrated-graphics": {
+  "alt": "Rifle firing down an alley in Counter-Strike 2"
+ },
+ "keyboard-keys-not-working": {
+  "alt": "Keyboard with two keys taken off",
+  "credits": [
+   {
+    "author": "Daniel beardsmore",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dell_RT7D50_--_unstabilised_numeric_keypad_keys.jpg"
+   }
+  ]
+ },
+ "keyboard-typing-double-letters": {
+  "alt": "Key switches of a keyboard with some caps removed",
+  "credits": [
+   {
+    "author": "Darklanlan",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alps_plate_spring_switch_in_IBM_5576-002_keyboard.jpg"
+   }
+  ]
+ },
+ "keyboard-typing-wrong-characters": {
+  "alt": "German keyboard with the letters Ü, Ö and Ä",
+  "credits": [
+   {
+    "author": "Karl432",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keyboard_of_Lenovo_ThinkPad_W_500_(German_version;_detail_of_the_right_part_with_numeric_keypad_emulation).jpg"
+   }
+  ]
+ },
+ "numpad-not-working-windows-11": {
+  "alt": "Num Lock key with its green light on",
+  "credits": [
+   {
+    "author": "Me (User:Ysangkok). Artwork made by NCR, because they made t",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Keyboard_keys_with_light.jpg"
+   }
+  ]
+ },
+ "mac-keyboard-not-working": {
+  "alt": "White Apple Magic Keyboard",
+  "credits": [
+   {
+    "author": "GilesMunn",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_Profile.jpg"
+   }
+  ]
+ },
+ "test-laptop-keyboard-before-buying": {
+  "alt": "Laptop keyboard seen from above",
+  "credits": [
+   {
+    "author": "NH655",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:American_keyboard_for_laptop.jpg"
+   }
+  ]
+ },
+ "lines-on-laptop-screen": {
+  "alt": "Laptop with vertical lines over half of its screen",
+  "credits": [
+   {
+    "author": "Atomicdragon136",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laptop_LCD_with_a_faulty_connector.jpg"
+   }
+  ]
+ },
+ "check-used-monitor-before-buying": {
+  "alt": "Faulty monitor with blue, green and red bands",
+  "credits": [
+   {
+    "author": "Jtoller7619",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ghosting_effect_and_splitting_up_the_vga_screen.jpg"
+   }
+  ]
+ },
+ "dead-pixel-warranty": {
+  "alt": "Grid of screen pixels with one that shows the wrong color",
+  "credits": [
+   {
+    "author": "Junyu-K",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:202506_LED%E9%9B%BB%E8%A6%96%E7%89%86%E7%9A%84%E8%9E%A2%E5%B9%95%E5%A3%9E%E9%BB%9E_02.jpg"
+   }
+  ]
+ },
+ "backlight-bleed-vs-ips-glow": {
+  "alt": "Demonstration screen lit from its edges, brightest at the top and bottom",
+  "credits": [
+   {
+    "author": "RobertKuhlmann",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LCD-Hintergrundbeleuchtung_mit_Edge-LEDs.JPG"
+   }
+  ]
+ },
+ "webcam-not-working-windows-11": {
+  "alt": "HP webcam on a wooden desk",
+  "credits": [
+   {
+    "author": "Nenad Stojkovic",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hp_web_camera_closeup.jpg"
+   }
+  ]
+ },
+ "mouse-scroll-wheel-jumping": {
+  "alt": "Scroll wheel and switches on the board of an open mouse",
+  "credits": [
+   {
+    "author": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arcoxia_Mini_Optical_Mouse_-_scroll_wheel-2349.jpg"
+   }
+  ]
+ },
+ "headset-mic-not-detected": {
+  "alt": "White headset with its microphone and cable",
+  "credits": [
+   {
+    "author": "RuinDig/Yuki Uchida",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ELECOM---HS-ARMA100WH_01.jpg"
+   }
+  ]
+ },
+ "sound-only-from-one-side": {
+  "alt": "Black headphones in front of a DJ player",
+  "credits": [
+   {
+    "author": "Vladislav Pashaiev",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Headphones_(219748761).jpeg"
+   }
+  ]
+ },
+ "mic-too-quiet-windows-11": {
+  "alt": "USB microphone on its stand",
+  "credits": [
+   {
+    "author": "Guillaume Pasquier from Geneva",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg"
+   }
+  ]
+ },
+ "website-cannot-access-camera-or-microphone": {
+  "alt": "Logitech webcam on the top edge of a screen",
+  "credits": [
+   {
+    "author": "Peterhcharlton",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Webcam_on_computer_screen.jpg"
+   }
+  ]
+ },
+ "xbox-controller-not-detected-on-pc": {
+  "alt": "Gold and black Xbox controller seen from the side",
+  "credits": [
+   {
+    "author": "Serhio Magpie",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Gold_Shadow_Special_Edition_(angled_right).jpg"
+   }
+  ]
+ },
+ "test-used-graphics-card-before-buying": {
+  "alt": "Graphics card with three fans",
+  "credits": [
+   {
+    "author": "VladoKosto",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:XFX_Radeon_RX_6750_XT.jpg"
+   }
+  ]
+ },
+ "how-much-ram-pc-games-ask-for": {
+  "alt": "Two memory modules for a gaming PC",
+  "credits": [
+   {
+    "author": "Open Grid Scheduler / Grid Engine",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMDRadeonMemory.JPG"
+   }
+  ]
+ },
+ "fortnite-pc-requirements": {
+  "alt": "Fans of a graphics card inside a PC case",
+  "credits": [
+   {
+    "author": "Keijiro Takahashi",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Graphics_Card_Upgrading_-_49259431802.jpg"
+   }
+  ]
+ },
+ "controller-vibration-not-working-pc": {
+  "alt": "See-through Xbox controller on a dark table",
+  "credits": [
+   {
+    "author": "Ahri Boy",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_One_Controller_Clear.jpg"
+   }
+  ]
+ },
+ "what-is-a-good-cps": {
+  "alt": "Finger on the button of a computer mouse",
+  "credits": [
+   {
+    "author": "Nenad Stojkovic",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hand_on_the_computer_mouse_-_50202556601.jpg"
+   }
+  ]
+ },
+ "touch-screen-not-working-windows-11": {
+  "alt": "Finger tapping the touch screen of a Windows laptop",
+  "credits": [
+   {
+    "author": "Intel Free Press",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Touch_on_Laptop_Screens.jpg"
+   }
+  ]
+ },
+ "valorant-system-requirements-vanguard": {
+  "alt": "TPM security chip on a motherboard",
+  "credits": [
+   {
+    "author": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg"
+   }
+  ]
  }
 }
