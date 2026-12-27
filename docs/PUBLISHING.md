@@ -53,6 +53,12 @@ the page behind every visible link.
 
 1. Write `content/blog/<slug>.md` with frontmatter (`title`, `description`, `publishDate`, `order`, `category`,
    `tools`, ...). Do not set `publishAt` by hand unless you want a specific time.
+   Two optional fields connect a guide to the game pages:
+   - `searchNames: ["GTA 6", "Grand Theft Auto VI"]`: the game search offers the guide for these names, and the guide
+     is listed under "Coming soon and just announced" on `/can-my-gpu-run/`.
+   - `games: ["resident-evil-requiem"]`: slugs from `data/games.json`. That game page links to the guide and the guide
+     shows a card for the game page. An unknown slug stops the build.
+   Both follow `publishAt` like every other mention of a guide.
 2. `node scripts/schedule-posts.mjs --start YYYY-MM-DD` assigns `publishAt` (3 a day at 05:30, 13:30, 17:00 UTC)
    to every guide that has none and is not already live, in `order` order. Add `--dry-run` to preview.
 3. `npm run build`, commit (including `functions/_schedule.generated.ts`), then deploy once:

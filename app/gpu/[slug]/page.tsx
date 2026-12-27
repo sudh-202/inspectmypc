@@ -108,8 +108,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <section>
               <h2 className="mb-1 text-xl font-semibold">Can the {g.name} run these games?</h2>
               <p className="mb-3 text-sm text-muted">
-                Compared with the {g.vendor} card each publisher lists on Steam, using published FP32 compute and
-                video memory. {meetsMin.length} of {games.length} minimum and {meetsRec.length} recommended specs met.
+                Compared with the {g.vendor} card each publisher lists on Steam, by published speed and video
+                memory. It meets the minimum in {meetsMin.length} of {games.length} games and the recommended card in {meetsRec.length}.
               </p>
               <div className="overflow-x-auto rounded-xl border border-line bg-surface">
                 <table className="w-full min-w-[480px] text-sm">
@@ -118,7 +118,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                     {shownGames.map(({ game, min, rec }) => (
                       <tr key={game.slug} className="border-t border-line">
                         <td className="px-3 py-2"><Link className="hover:text-accent" href={`/can-my-gpu-run/${game.slug}/`}>{game.name}</Link></td>
-                        <td className="px-3 py-2"><Badge tone={min ? "ok" : "bad"}>{min ? "Meets" : "Below"}</Badge></td>
+                        <td className="px-3 py-2">{min == null ? <span className="text-muted" title="The minimum card isn't in our data">Not sure</span> : <Badge tone={min ? "ok" : "bad"}>{min ? "Meets" : "Below"}</Badge>}</td>
                         <td className="px-3 py-2">{rec == null ? <span className="text-muted">—</span> : <Badge tone={rec ? "ok" : "warn"}>{rec ? "Meets" : "Below"}</Badge>}</td>
                       </tr>
                     ))}
@@ -162,13 +162,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               boost clock. Individual partner cards may ship with different clocks and power limits.
             </p>
           </section>
-          {analysis && <AnalysisSection analysis={analysis} title={`${g.name} analysis`} />}
+          {analysis && <AnalysisSection analysis={analysis} title={`${g.name} in practice`} />}
           {isIndexable("gpu", g.slug) && <AdSlot slot="endOfPage" />}
         </div>
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           {similar.length > 0 && (
             <div>
-              <p className="mb-2 text-xs font-medium text-muted">Similar compute</p>
+              <p className="mb-2 text-xs font-medium text-muted">Similar speed (TFLOPS)</p>
               <ul className="space-y-1.5 text-sm">
                 {similar.map((s) => (
                   <li key={s.slug} className="flex justify-between gap-3">

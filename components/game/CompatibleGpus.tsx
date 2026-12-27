@@ -1,6 +1,6 @@
 import Link from "@/components/Link";
 import { ChevronDown } from "lucide-react";
-import { gpusMeeting, VENDOR_ORDER, type ReqTier } from "@/lib/gpuData";
+import type { MeetGroup, ReqTier } from "@/lib/gpuData";
 
 /*
  * Graphics cards that meet one requirement tier, summarised per brand: the starting card, a count, the first few
@@ -22,14 +22,11 @@ function Chip({ slug, name }: { slug: string; name: string }) {
   );
 }
 
-export default function CompatibleGpus({ tier, label, compact = false }: { tier: ReqTier | null; label: string; compact?: boolean }) {
-  const groups = gpusMeeting(tier);
-  const vendors = Object.keys(groups).sort((a, b) => {
-    const ia = VENDOR_ORDER.indexOf(a), ib = VENDOR_ORDER.indexOf(b);
-    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
-  });
-  if (!vendors.length) return null;
-  const total = vendors.reduce((n, v) => n + groups[v].gpus.length, 0);
+export default function CompatibleGpus({ groups, tier, label, compact = false }: { groups: MeetGroup[]; tier: ReqTier | null; label: string; compact?: boolean }) {
+  if (!groups.length) return null;
+  const total = groups.reduce((n, g) => n + g.gpus.length, 0);
+  // Brands the publisher names here that we can't count, because none of their listed cards is in our data.
+  const uncounted = (tier?.gpus ?? []).filter((r) => !groups.some((g) => g.vendor === r.vendor));
   return (
     <div className="min-w-0 rounded-3xl border border-line bg-surface p-5 sm:p-7">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -37,8 +34,7 @@ export default function CompatibleGpus({ tier, label, compact = false }: { tier:
         <span className="font-mono text-xs text-muted">{total} cards</span>
       </div>
       <div className="mt-4 space-y-3">
-        {vendors.map((v) => {
-          const { reference, gpus } = groups[v];
+        {groups.map(({ vendor: v, reference, gpus, fromRecommended }) => {
           const first = gpus.slice(0, compact ? 4 : PREVIEW);
           const rest = compact ? [] : gpus.slice(PREVIEW);
           return (
@@ -51,6 +47,13 @@ export default function CompatibleGpus({ tier, label, compact = false }: { tier:
                   {`, ${gpus.length} ${gpus.length === 1 ? "card" : "cards"}`}{compact && gpus.length > 4 ? <>{" "}(<Link className="underline underline-offset-4" href="/gpu/">all in the GPU database</Link>)</> : null}
                 </span>
               </p>
+              {fromRecommended && (
+                <p className="mt-1.5 text-xs leading-relaxed text-muted">
+                  {fromRecommended.listed.length > 0
+                    ? `The listed minimum, ${fromRecommended.listed.join(" or ")}, isn't in our data. These reach the recommended level; slower ${v} cards may pass too.`
+                    : `The publisher names no ${v} card for the minimum. These meet the recommended requirement, so they pass; slower ones may pass too.`}
+                </p>
+              )}
               <ul className="mt-3 flex flex-wrap gap-1.5">
                 {first.map((x) => <Chip key={x.slug} slug={x.slug} name={x.name} />)}
               </ul>
@@ -70,6 +73,7 @@ export default function CompatibleGpus({ tier, label, compact = false }: { tier:
           );
         })}
       </div>
+      {uncounted.length > 0 && <p className="mt-3 text-xs text-muted">Not counted, because it isn&apos;t in our data: {uncounted.map((r) => r.name).join(", ")}.</p>}
     </div>
   );
 }

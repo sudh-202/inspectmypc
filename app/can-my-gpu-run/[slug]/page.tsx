@@ -4,14 +4,16 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import GameArt from "@/components/GameArt";
 import Icon from "@/components/Icon";
-import type { TierRefs } from "@/components/tools/GpuCompare";
+import type { TierRefs } from "@/lib/gpuVerdict";
 import GameVerdict from "@/components/game/GameVerdict";
 import HeroBackdrop from "@/components/game/HeroBackdrop";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
-import { GAMES, gpusMeeting, resolvedReqGpus, type ReqTier } from "@/lib/gpuData";
+import { GAMES, gameMeeting, resolvedReqGpus, type ReqTier } from "@/lib/gpuData";
 import AnalysisSection from "@/components/AnalysisSection";
-import { gameAnalysis } from "@/lib/analysis";
+import { gameAnalysis, deckTimes, gamePlatforms } from "@/lib/gameText";
+import { postsForGame } from "@/lib/blog";
+import { GuideLinks } from "@/components/Scheduled";
 import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 
@@ -105,7 +107,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const g = game(slug);
   if (!g) notFound();
-  const tiers = [tierRefs("Minimum", g.minimum), tierRefs("Recommended", g.recommended)].filter(Boolean) as TierRefs[];
   const analysis = isIndexable("game", g.slug) ? gameAnalysis(g) : null;
   const faqs = analysis?.faqs ?? [
     { q: `What graphics card do I need to run ${g.name}?`, a: `The minimum requirement on Steam lists ${gpuNames(g.minimum)}.${g.recommended ? ` For the recommended experience the publisher lists ${gpuNames(g.recommended)}.` : ""}` },
@@ -115,7 +116,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const idx = GAMES.findIndex((x) => x.slug === g.slug);
   const others = Array.from({ length: Math.min(12, GAMES.length - 1) }, (_, i) => GAMES[(idx + 1 + i) % GAMES.length]);
   const facts = quickFacts(g.minimum, g.recommended);
-  const hasCompatible = Object.keys(gpusMeeting(g.minimum)).length > 0 || Object.keys(gpusMeeting(g.recommended)).length > 0;
+  const meeting = gameMeeting(g);
+  const guides = postsForGame(g.slug).map((p) => ({ slug: p.slug, title: p.title, publishAt: p.publishAt }));
 
   return (
     <div className="pb-16">
@@ -165,7 +167,26 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <div className="mx-auto max-w-6xl space-y-12 px-4 sm:px-6 sm:space-y-16">
         {/* The answer. */}
         <section id="verdict" aria-label={`Can your PC run ${g.name}?`} className="scroll-mt-24">
-          <GameVerdict game={g.name} tiers={tiers} />
+          <GameVerdict
+            game={g.name}
+            min={tierRefs("Minimum", g.minimum)}
+            rec={tierRefs("Recommended", g.recommended)}
+            platforms={gamePlatforms(g)}
+            storeUrl={g.sourceUrl}
+            deckTimes={deckTimes(g)}
+          />
+          {guides.length > 0 && (
+            <GuideLinks
+              items={guides}
+              max={3}
+              group="game-guides"
+              heading={`Our guide to ${g.name} on PC`}
+              wrapperClass="mt-4 rounded-2xl border border-line bg-surface p-4 sm:px-7 sm:py-5"
+              headingClass="text-sm text-muted"
+              ulClass="mt-1 space-y-1"
+              linkClass="font-display text-lg font-bold leading-snug underline decoration-line underline-offset-4 hover:text-accent"
+            />
+          )}
         </section>
 
         {/* Requirements, side by side. */}
@@ -179,15 +200,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </section>
 
         {/* Which cards qualify. */}
-        {hasCompatible && (
+        {meeting.min.length > 0 && (
           <section>
             <h2 className="text-2xl leading-tight sm:text-3xl">Which graphics cards can run {g.name}?</h2>
             <p className="mt-1 max-w-3xl text-sm text-muted">
-              Cards from our database with at least the compute and video memory of the listed card from the same brand.
+              At least as fast on paper as the publisher&apos;s card of the same brand, with as much video memory.
             </p>
             <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
-              <CompatibleGpus tier={g.minimum} label="Minimum" compact={!!analysis} />
-              {g.recommended && <CompatibleGpus tier={g.recommended} label="Recommended" compact={!!analysis} />}
+              <CompatibleGpus groups={meeting.min} tier={g.minimum} label="Minimum" compact={!!analysis} />
+              {meeting.rec.length > 0 && <CompatibleGpus groups={meeting.rec} tier={g.recommended} label="Recommended" compact={!!analysis} />}
             </div>
             <p className="mt-3 text-xs text-muted">{g.name}&apos;s publisher may support other cards too; this list only covers cards in our database.</p>
           </section>
@@ -223,7 +244,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
         )}
 
-        {analysis && <AnalysisSection analysis={analysis} title={`${g.name} analysis`} />}
+        {analysis && <AnalysisSection analysis={analysis} title={`${g.name} on your PC`} />}
 
         {/* More games. */}
         <section>

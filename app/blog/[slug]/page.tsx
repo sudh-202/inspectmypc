@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
+import GuideGames from "@/components/game/GuideGames";
 import { getPosts, getPost, relatedPosts, formatDate } from "@/lib/blog";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 import { TOOLS, SITE_URL, abs } from "@/lib/site";
@@ -84,18 +85,26 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </ol>
             </nav>
           )}
-          <AdSlot slot="intro" />
+          <GuideGames slugs={p.games} guide={p.slug} />
           {(() => {
+            // The first ad comes after the opening section, the second about halfway and never in the section right after.
             const idx = [...p.html.matchAll(/<h2[ >]/g)].map((m) => m.index!);
-            const cut = idx.length >= 4 ? idx[Math.floor(idx.length / 2)] : -1;
-            return cut > 0 ? (
+            const first = idx.findIndex((i) => i > 0);
+            const start = first < 0 ? p.html.length : idx[first];
+            const half = Math.floor(idx.length / 2);
+            const cut = idx.length >= 4 && half >= first + 2 ? idx[half] : p.html.length;
+            return (
               <>
-                <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html.slice(0, cut) }} />
-                <AdSlot slot="inArticle" />
-                <div className="prose-site" dangerouslySetInnerHTML={{ __html: p.html.slice(cut) }} />
+                <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html.slice(0, start) }} />
+                <AdSlot slot="intro" />
+                {start < p.html.length && <div className="prose-site mt-9" dangerouslySetInnerHTML={{ __html: p.html.slice(start, cut) }} />}
+                {cut < p.html.length && (
+                  <>
+                    <AdSlot slot="inArticle" />
+                    <div className="prose-site mt-9" dangerouslySetInnerHTML={{ __html: p.html.slice(cut) }} />
+                  </>
+                )}
               </>
-            ) : (
-              <div className="prose-site mt-8" dangerouslySetInnerHTML={{ __html: p.html }} />
             );
           })()}
           <AdSlot slot="endOfPage" />
