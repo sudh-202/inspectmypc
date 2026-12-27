@@ -1,0 +1,27 @@
+{
+  "why": "The 20 comparisons Google may index and that may carry ads. Google refused the site for near-identical pages, so only matchups that settle a real buying question are kept: chips on sale now or still very common in gaming PCs, from two brands in the same price class or from neighbouring generations. The other pairs stay online for visitors and for Bing (lib/indexTier.ts). This is an editorial choice, not a traffic ranking.",
+  "cpu": [
+    { "slug": "ryzen-7-9800x3d-vs-core-ultra-9-285k", "why": "Current top gaming chip of AMD against Intel's current flagship" },
+    { "slug": "ryzen-7-9800x3d-vs-ryzen-7-7800x3d", "why": "Newest X3D gaming chip or the one before it" },
+    { "slug": "ryzen-7-7800x3d-vs-core-i7-14700k", "why": "Popular high-end gaming choice of each brand" },
+    { "slug": "ryzen-7-7800x3d-vs-ryzen-7-5800x3d", "why": "Is a new AM5 board worth it over the best-known AM4 gaming chip" },
+    { "slug": "ryzen-9-9950x-vs-core-ultra-9-285k", "why": "Current flagships for rendering and other heavy work" },
+    { "slug": "ryzen-7-9700x-vs-core-ultra-7-265k", "why": "Current upper mid-range, AMD against Intel" },
+    { "slug": "ryzen-5-9600x-vs-core-ultra-5-245k", "why": "Current mid-range, AMD against Intel" },
+    { "slug": "core-i5-14600k-vs-ryzen-5-9600x", "why": "Mid-range gaming chips of both brands, one generation apart" },
+    { "slug": "ryzen-5-7600-vs-core-i5-13400f", "why": "Budget gaming PCs, AMD against Intel" },
+    { "slug": "ryzen-5-5600x-vs-core-i5-12400f", "why": "Common six-core chips in older and low-cost gaming PCs" }
+  ],
+  "gpu": [
+    { "slug": "geforce-rtx-5070-ti-vs-geforce-rtx-4070-ti-super", "why": "Current high-end card against the one it replaced" },
+    { "slug": "geforce-rtx-5070-vs-geforce-rtx-4070-super", "why": "Current upper mid-range card against the one it replaced" },
+    { "slug": "geforce-rtx-5060-vs-geforce-rtx-4060", "why": "Current mainstream card against the one it replaced" },
+    { "slug": "geforce-rtx-4080-super-vs-radeon-rx-7900-xtx", "why": "High-end rivals of the same generation" },
+    { "slug": "geforce-rtx-4070-super-vs-radeon-rx-7900-gre", "why": "Upper mid-range rivals of the same generation" },
+    { "slug": "geforce-rtx-4070-vs-radeon-rx-7800-xt", "why": "1440p rivals of the same generation" },
+    { "slug": "geforce-rtx-4060-vs-radeon-rx-7600", "why": "1080p rivals of the same generation" },
+    { "slug": "arc-b580-vs-geforce-rtx-4060", "why": "Intel's budget card against the mainstream GeForce" },
+    { "slug": "geforce-rtx-4060-vs-geforce-rtx-3060", "why": "Neighbouring generations of the mainstream GeForce, with less memory on the newer one" },
+    { "slug": "geforce-rtx-3060-vs-radeon-rx-6600", "why": "Common cards in older and low-cost gaming PCs" }
+  ]
+}

@@ -1,5 +1,7 @@
 export const SITE_URL = "https://inspectmypc.com";
 export const SITE_NAME = "InspectMyPC";
+/** The byline of every guide. An organisation in structured data, never a person. */
+export const AUTHOR_NAME = "InspectMyPC team";
 export const GA_ID = "G-HS4KFGPHS4";
 export const CONTACT_EMAIL = "support@inspectmypc.com";
 

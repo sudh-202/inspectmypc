@@ -1,5 +1,5 @@
 import { GPUS, gamesForGpu, isRuledOut, needsRt, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
-import { CPUS, CPU_PAIRS, blenderCpu, blenderPair, gpuPairs, ghz, type Cpu } from "@/lib/cpuData";
+import { CPUS, CPU_PAIRS, blenderCpu, blenderPair, gpuPairs, ghz, sameSpeed, type Cpu } from "@/lib/cpuData";
 import { isIndexable } from "@/lib/indexTier";
 import { an, classOf, list, real } from "@/lib/cardText";
 
@@ -236,24 +236,32 @@ export const richToPlain = plain;
 
 // ------------------------------------------------------------------ compare pairs
 
-type Metric = { label: string; a: number | null | undefined; b: number | null | undefined; higher: boolean; unit?: string; d?: number };
+type Metric = {
+  label: string; a: number | null | undefined; b: number | null | undefined; higher: boolean; unit?: string; d?: number;
+  /** A speed: two values that sameSpeed() calls the same are level, so this line agrees with the text above it. */
+  speed?: boolean;
+  /** What the figure is measured on, after the numbers. */
+  scale?: string;
+};
 
-/** One "who wins at what" sentence for a pair page, read from the same fields as the spec table (no percent claims). */
+/** One "who wins at what" sentence for a pair page, from the same data as the spec table and the lines above it. */
 function verdict(A: string, B: string, ms: Metric[]) {
   const aWins: string[] = [], bWins: string[] = [], level: string[] = [];
   for (const m of ms) {
     if (m.a == null || m.b == null) continue;
     const f = (v: number) => `${fmt(v, m.d ?? 0)}${m.unit ?? ""}`;
     const name = m.higher ? m.label : `a lower ${m.label}`;
-    if (m.a === m.b) level.push(`${m.label} (${f(m.a)})`);
-    else if ((m.a > m.b) === m.higher) aWins.push(`${name} (${f(m.a)} against ${f(m.b)})`);
-    else bWins.push(`${name} (${f(m.b)} against ${f(m.a)})`);
+    const scale = m.scale ? `, ${m.scale}` : "";
+    if (f(m.a) === f(m.b)) level.push(`${m.label} (${f(m.a)}${scale})`);
+    else if (m.speed && sameSpeed(m.a, m.b)) level.push(`${m.label} (${f(m.a)} and ${f(m.b)}${scale})`);
+    else if ((m.a > m.b) === m.higher) aWins.push(`${name} (${f(m.a)} against ${f(m.b)}${scale})`);
+    else bWins.push(`${name} (${f(m.b)} against ${f(m.a)}${scale})`);
   }
   const parts: string[] = [];
   if (aWins.length) parts.push(`the ${A} comes out ahead on ${list(aWins)}`);
   if (bWins.length) parts.push(`the ${B} comes out ahead on ${list(bWins)}`);
   if (!parts.length && !level.length) return null;
-  return `Who wins at what, on these figures: ${parts.length ? parts.join(", while ") : "neither chip leads on any listed figure"}${level.length ? `; they are level on ${list(level)}` : ""}. Where one side is better on price or power but behind on speed, which one wins depends on what you value, and none of this replaces testing in your own software.`;
+  return `Who wins at what, on these figures: ${parts.length ? parts.join(", while ") : "neither chip leads on any listed figure"}${level.length ? `; they are about level on ${list(level)}` : ""}. Where one side is better on price or power but behind on speed, which one wins depends on what you value, and none of this replaces testing in your own software.`;
 }
 
 export function cpuPairVerdict(a: Cpu, b: Cpu) {
@@ -263,7 +271,7 @@ export function cpuPairVerdict(a: Cpu, b: Cpu) {
     { label: "thread count", a: a.threads, b: b.threads, higher: true },
     { label: "L3 cache", a: a.l3MB, b: b.l3MB, higher: true, unit: " MB" },
     { label: "boost clock", a: a.maxGhz, b: b.maxGhz, higher: true, unit: " GHz", d: 2 },
-    { label: "Blender median", a: bp?.a.median, b: bp?.b.median, higher: true, d: 0 },
+    { label: "Blender median", a: bp?.a.median, b: bp?.b.median, higher: true, speed: true },
     { label: "rated power", a: a.tdpW, b: b.tdpW, higher: false, unit: " W" },
     { label: "launch price", a: a.msrpUsd, b: b.msrpUsd, higher: false, unit: " USD" },
   ]);
@@ -273,10 +281,10 @@ export function gpuPairVerdict(a: Gpu, b: Gpu) {
   const bp = blenderPair("gpu", a.slug, b.slug);
   const ppw = (g: Gpu) => (g.perf && g.tdpW ? (g.perf * 100) / g.tdpW : null);
   return verdict(a.name, b.name, [
-    { label: "estimated gaming speed (RTX 5090 = 100)", a: a.perf, b: b.perf, higher: true },
+    { label: "estimated gaming speed", a: a.perf, b: b.perf, higher: true, speed: true, scale: "where an RTX 5090 is 100" },
     { label: "video memory", a: a.memoryGB, b: b.memoryGB, higher: true, unit: " GB" },
     { label: "memory bandwidth", a: a.bandwidthGBs, b: b.bandwidthGBs, higher: true, unit: " GB/s" },
-    { label: "Blender median", a: bp?.a.median, b: bp?.b.median, higher: true, d: 0 },
+    { label: "Blender median", a: bp?.a.median, b: bp?.b.median, higher: true, speed: true },
     { label: "gaming speed per 100 W", a: ppw(a), b: ppw(b), higher: true, d: 1 },
     { label: "board power", a: a.tdpW, b: b.tdpW, higher: false, unit: " W" },
     { label: "launch price", a: a.msrpUsd, b: b.msrpUsd, higher: false, unit: " USD" },

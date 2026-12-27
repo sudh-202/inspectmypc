@@ -1,4 +1,5 @@
 import AdSlot from "./AdSlot";
+import { PageAds } from "./Ads";
 import Link from "@/components/Link";
 import type { BlenderScore, CompareRow } from "@/lib/cpuData";
 import { BrandBadge } from "./Explainers";
@@ -81,7 +82,8 @@ export function BlenderBars({ kind, aName, bName, a, b }: { kind: "cpu" | "gpu";
       <p className="mt-3 text-xs leading-relaxed text-muted">
         Median of runs submitted by Blender users to{" "}
         <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> (CC0). The score is Cycles{" "}
-        {kind === "cpu" ? "CPU" : "GPU"} render samples per minute, added up over three test scenes, so higher means faster
+        {kind === "cpu" ? "CPU" : "GPU"}{" "}
+        render samples per minute, added up over three test scenes, so higher means faster
         rendering. Both medians come from the same Blender version. It&apos;s a rendering result, not a gaming benchmark
         {kind === "gpu" ? ", and each card is measured on its own vendor's render backend" : ""}.
       </p>
@@ -102,9 +104,27 @@ export function SummaryList({ items }: { items: string[] }) {
   );
 }
 
+/** What the speeds in a summary are and are not. Goes under every list made by cpuCompareSummary or gpuCompareSummary. */
+export function SpeedNote({ kind, blender, className = "" }: { kind: "cpu" | "gpu"; blender: boolean; className?: string }) {
+  return (
+    <p className={`text-sm text-muted ${className}`}>
+      The specs come from the table above.{" "}
+      {kind === "gpu"
+        ? <>The gaming speed is an average and our own estimate, so a single game can differ. <Link className="underline" href="/editorial-policy/#numbers">How we work it out</Link>.</>
+        : blender
+          ? "The speed difference is measured in 3D rendering only. We have no figure for games."
+          : "We have no speed test of both processors, so we don't say which one is faster."}{" "}
+      We show no frame rates, because we have not measured any. Before you buy, read a review that tests the games or
+      programs you use.
+    </p>
+  );
+}
+
 /** Shared body of the curated /compare/cpu/… and /compare/gpu/… pages. Everything shown is passed in from real data. */
 export function PairPageBody(props: {
   kind: "cpu" | "gpu";
+  /** Only the featured pairs carry ads (lib/indexTier.ts). */
+  ads: boolean;
   a: { name: string; full: string; href: string; blurb: string };
   b: { name: string; full: string; href: string; blurb: string };
   intro: string;
@@ -119,6 +139,7 @@ export function PairPageBody(props: {
   const noun = kind === "cpu" ? "processor" : "graphics card";
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
+      <PageAds allowed={props.ads} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
         <Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span>
         <Link href="/compare/" className="hover:text-ink">Compare</Link><span className="mx-2">/</span>
@@ -137,19 +158,15 @@ export function PairPageBody(props: {
             <BlenderBars kind={kind} aName={a.name} bName={b.name} a={props.blender.a} b={props.blender.b} />
           ) : (
             <p className="text-sm text-muted">
-              No Blender benchmark bars for this pair: Blender Open Data doesn&apos;t have enough runs for both on the
-              same Blender version, and we don&apos;t substitute other benchmarks.
+              No Blender benchmark bars for this pair: Blender Open Data doesn&apos;t have at least five runs of
+              each on the same Blender version, and we don&apos;t use other benchmarks instead.
             </p>
           )}
 
           <section>
             <h2 className="mb-3 text-xl font-semibold">What the numbers say</h2>
             <SummaryList items={props.summary} />
-            <p className="mt-3 text-sm text-muted">
-              Every line above is read from the spec table. There are no game frame rates or &quot;percent faster&quot;
-              claims here, because we have no licensed, measured data for them. For speed in the software you use,
-              check reviews that test it directly.
-            </p>
+            <SpeedNote kind={kind} blender={!!props.blender} className="mt-3" />
           </section>
 
           <section>
@@ -166,7 +183,7 @@ export function PairPageBody(props: {
           </section>
 
           <p className="max-w-3xl text-sm leading-relaxed text-muted">{props.sources}</p>
-          <AdSlot slot="endOfPage" />
+          {props.ads && <AdSlot slot="endOfPage" />}
         </div>
 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">

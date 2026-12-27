@@ -4,6 +4,7 @@ import { PairPageBody } from "@/components/CompareTable";
 import { blenderPair, gpuCompareRows, gpuCompareSummary, gpuPairMetaDescription, gpuPairs, pairMetaTitle } from "@/lib/cpuData";
 import { GPUS, gpuBySlug, launchYear, tflops, type Gpu } from "@/lib/gpuData";
 import { gpuPairVerdict } from "@/lib/analysis";
+import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 const GPU_PAIRS = gpuPairs(GPUS);
@@ -24,7 +25,7 @@ function load(slug: string) {
 export async function generateMetadata({ params }: { params: Promise<{ pair: string }> }) {
   const { pair } = await params;
   const { p, a, b } = load(pair)!;
-  return pageMeta({ title: pairMetaTitle(a.name, b.name), description: gpuPairMetaDescription(a, b), path: `/compare/gpu/${p.slug}/` });
+  return pageMeta({ title: pairMetaTitle(a.name, b.name), description: gpuPairMetaDescription(a, b), path: `/compare/gpu/${p.slug}/`, googlebotNoindex: !isIndexable("compare", p.slug) });
 }
 
 /** One card described from its own fields; parts the source doesn't list are left out. */
@@ -60,6 +61,7 @@ export default async function Page({ params }: { params: Promise<{ pair: string 
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Compare", path: "/compare/" }, { name: `${a.name} vs ${b.name}`, path }])]} />
       <PairPageBody
         kind="gpu"
+        ads={isIndexable("compare", p.slug)}
         a={{ name: a.name, full: a.fullName, href: `/gpu/${a.slug}/`, blurb: blurb(a) }}
         b={{ name: b.name, full: b.fullName, href: `/gpu/${b.slug}/`, blurb: blurb(b) }}
         intro={intro(a, b)}
