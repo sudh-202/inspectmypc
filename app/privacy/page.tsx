@@ -68,7 +68,9 @@ export default function Page() {
       <h2>Local storage</h2>
       <p>
         The performance test keeps your last ten results in your browser&apos;s local storage so you can compare runs.
-        You can clear them with the Clear button or by clearing site data in your browser.
+        You can clear them with the Clear button or by clearing site data in your browser. If you pick a graphics card
+        on a game page, that choice (card, RAM, laptop or not) is kept the same way until you press Forget it. Neither
+        is sent to us.
       </p>
       <h2>Children</h2>
       <p>The site isn&apos;t directed at children under 13 and we don&apos;t knowingly collect their personal information.</p>
