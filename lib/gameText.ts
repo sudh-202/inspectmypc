@@ -1,5 +1,5 @@
 import factsRaw from "@/data/game-facts.json";
-import { gameMeeting, gpuBySlug, launchYear, resolvedReqGpus, tflops, type Game, type Gpu, type ReqGpu, type ReqTier } from "@/lib/gpuData";
+import { gameMeeting, gpuBySlug, launchYear, needsRt, resolvedReqGpus, tflops, type Game, type Gpu, type ReqGpu, type ReqTier } from "@/lib/gpuData";
 import { NEWER, an, classOf, list, real, short, type Class } from "@/lib/cardText";
 import { CONSOLES } from "@/lib/consoleData";
 import type { Analysis, Block, Rich } from "@/lib/analysis";
@@ -23,7 +23,7 @@ export function gamePlatforms(g: Game): string[] | null {
 
 /** Speed of the weakest minimum card we know as a multiple of the Steam Deck's graphics. */
 export function deckTimes(g: Game): number | null {
-  const speeds = resolvedReqGpus(g.minimum).map((r) => r.gpu.fp32Gflops!);
+  const speeds = resolvedReqGpus(g.minimum).map((r) => real(r.gpu));
   // An unknown card in the list may well be the weakest one, so say nothing rather than overstate the requirement.
   const old = g.minimum.gpus.some((r) => !gpuBySlug(r.gpuSlug)?.fp32Gflops && (nameYear(r) ?? 9999) < 2014);
   return speeds.length && !old ? Math.min(...speeds) / DECK : null;
@@ -92,7 +92,7 @@ function perBrand(t: ReqTier | null): Card[] {
   if (!t) return [];
   return ["NVIDIA", "AMD", "Intel"].flatMap((v) => {
     const mine = t.gpus.filter((r) => r.vendor === v && r.name).map(card);
-    const known = mine.filter((c) => c.gpu?.fp32Gflops).sort((a, b) => a.gpu!.fp32Gflops! - b.gpu!.fp32Gflops!);
+    const known = mine.filter((c) => c.gpu?.fp32Gflops).sort((a, b) => a.gpu!.perf! - b.gpu!.perf!);
     return known[0] ?? mine[0] ?? [];
   });
 }
@@ -150,7 +150,7 @@ export function gameAnalysis(g: Game): Analysis {
   const disk = ssd(min), diskRec = ssd(rec);
   const c = cpu(min);
   const text = [...min.text, ...(rec?.text ?? [])].join(" ");
-  const rayTracing = /ray.?tracing.?capable|raytracing-capable/i.test(row(min, /^Graphics/i));
+  const rayTracing = needsRt(g);
   const secure = /secure boot/i.test(text);
   const vram = min.vramGB ?? low?.gpu?.memoryGB ?? null;
   const tMin = target(min), tRec = target(rec);
@@ -255,7 +255,8 @@ export function gameAnalysis(g: Game): Analysis {
   if (ram && ram > 8) faqs.push({ q: `Is 8 GB of RAM enough for ${name}?`, a: `No. The publisher asks for at least ${ram} GB${ramRec && ramRec > ram ? ` and recommends ${ramRec} GB` : ""}. With 8 GB, expect stutter or a game that won't start.` });
   else if (ram && ramRec && ramRec > ram && ramRec > 8) faqs.push({ q: `Is ${Math.max(ram, 8)} GB of RAM enough for ${name}?`, a: `Yes to get in: the minimum is ${ram} GB. The recommended figure is ${ramRec} GB.` });
   const edge = edgeCards(g);
-  if (edge.fail) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `Not by the official numbers. The ${short(edge.fail.name)} is below the ${low?.name ?? cardNames} on ${edge.fail.fp32Gflops! < edge.bar!.fp32Gflops! ? "speed" : "video memory"}${level >= 2 && !rayTracing ? ", so at best you get low settings at a reduced resolution" : ""}.` });
+  if (edge.fail && !(rayTracing && !edge.fail.rt)) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `Not by the official numbers. The ${short(edge.fail.name)} is below the ${low?.name ?? cardNames} on ${real(edge.fail) < real(edge.bar!) ? "speed" : "video memory"}${level >= 2 && !rayTracing ? ", so at best you get low settings at a reduced resolution" : ""}.` });
+  else if (edge.fail) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `No. ${name} requires ray tracing hardware, and the ${short(edge.fail.name)} has none.` });
   if (edge.pass) faqs.push({ q: `Is the ${short(edge.pass.name)} good enough for ${name}?`, a: edge.full ? `Yes. It clears the recommended ${high?.name}, so you can start from the settings the publisher recommends.` : `Yes, for the minimum. It passes the ${low?.name} but not the recommended ${high?.name ?? "card"}, so start with low or medium settings and work up.` });
   if (f) faqs.push(f.platforms.includes("mac")
     ? { q: `Is there a Mac version of ${name}?`, a: `Yes, Steam lists macOS${f.platforms.includes("linux") ? ", Linux" : ""} and Windows. The check on this page is for Windows PCs; the Mac requirements are on the store page.` }

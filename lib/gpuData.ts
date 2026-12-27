@@ -17,6 +17,10 @@ export interface Gpu {
   bandwidthGBs: number | null;
   tdpW: number | null;
   fp32Gflops: number | null;
+  /** Relative gaming speed, comparable across brands and generations (scripts/add-perf.py). */
+  perf: number | null;
+  /** Has ray tracing hardware. */
+  rt: boolean;
   coreConfig: string | null;
   coreConfigFormat: string | null;
   msrpUsd: number | null;
@@ -50,6 +54,11 @@ export function gameBySlug(slug: string) {
 
 export const VENDOR_ORDER = ["NVIDIA", "AMD", "Intel"];
 
+/** True when the publisher requires ray tracing hardware for the minimum, not merely for the ray tracing option. */
+export function needsRt(game: Game) {
+  return game.minimum.text.some((l) => /ray.?tracing.?capable|ray.?tracing required|ray.?tracing capable gpu is required/i.test(l));
+}
+
 export function launchYear(g: Gpu) {
   return g.launch ? g.launch.slice(0, 4) : null;
 }
@@ -71,15 +80,15 @@ export function resolvedReqGpus(tier: ReqTier | null) {
  * against a listed card from the same vendor (cross-vendor FP32 comparisons
  * are unreliable, so we don't make them here).
  */
-export function gpusMeeting(tier: ReqTier | null) {
+export function gpusMeeting(tier: ReqTier | null, rt = false) {
   const out: Record<string, { reference: Gpu; gpus: Gpu[] }> = {};
   for (const r of resolvedReqGpus(tier)) {
     const ref = r.gpu;
-    if (out[ref.vendor] && (out[ref.vendor].reference.fp32Gflops ?? 0) <= (ref.fp32Gflops ?? 0)) continue;
+    if (out[ref.vendor] && (out[ref.vendor].reference.perf ?? 0) <= (ref.perf ?? 0)) continue;
     out[ref.vendor] = {
       reference: ref,
-      gpus: GPUS.filter((g) => g.vendor === ref.vendor && (g.fp32Gflops ?? 0) >= (ref.fp32Gflops ?? Infinity) && (!ref.memoryGB || !g.memoryGB || g.memoryGB >= ref.memoryGB))
-        .sort((a, b) => (a.fp32Gflops ?? 0) - (b.fp32Gflops ?? 0)),
+      gpus: GPUS.filter((g) => g.vendor === ref.vendor && (!rt || g.rt) && (g.perf ?? 0) >= (ref.perf ?? Infinity) && (!ref.memoryGB || !g.memoryGB || g.memoryGB >= ref.memoryGB))
+        .sort((a, b) => (a.perf ?? 0) - (b.perf ?? 0)),
     };
   }
   return out;
@@ -112,11 +121,12 @@ const meetingCache = new Map<string, GameMeeting>();
 export function gameMeeting(game: Game): GameMeeting {
   const cached = meetingCache.get(game.slug);
   if (cached) return cached;
-  const m = gpusMeeting(game.minimum), r = gpusMeeting(game.recommended);
+  const rt = needsRt(game);
+  const m = gpusMeeting(game.minimum, rt), r = gpusMeeting(game.recommended, rt);
   const rec = Object.entries(r).map(([vendor, x]) => ({ vendor, ...x })).sort(byVendor);
   const min: MeetGroup[] = Object.entries(m).map(([vendor, x]) => {
     const more = (r[vendor]?.gpus ?? []).filter((g) => !x.gpus.includes(g));
-    return { vendor, reference: x.reference, gpus: more.length ? [...x.gpus, ...more].sort((a, b) => (a.fp32Gflops ?? 0) - (b.fp32Gflops ?? 0)) : x.gpus };
+    return { vendor, reference: x.reference, gpus: more.length ? [...x.gpus, ...more].sort((a, b) => (a.perf ?? 0) - (b.perf ?? 0)) : x.gpus };
   });
   for (const x of rec) {
     if (m[x.vendor]) continue;
@@ -135,6 +145,7 @@ export function gamesForGpu(g: Gpu): { game: Game; min: boolean | null; rec: boo
   if (!g.fp32Gflops) return [];
   return GAMES.flatMap((game) => {
     const { min, rec } = gameMeeting(game);
+    if (needsRt(game) && !g.rt) return [{ game, min: false, rec: game.recommended ? false : null }];
     const a = min.find((x) => x.vendor === g.vendor), b = rec.find((x) => x.vendor === g.vendor);
     if (!a) return [];
     const inMin = a.gpus.includes(g);
@@ -145,6 +156,6 @@ export function gamesForGpu(g: Gpu): { game: Game; min: boolean | null; rec: boo
 export function similarGpus(g: Gpu, n = 6) {
   if (!g.fp32Gflops) return [];
   return GPUS.filter((x) => x.slug !== g.slug && x.fp32Gflops)
-    .sort((a, b) => Math.abs(Math.log(a.fp32Gflops! / g.fp32Gflops!)) - Math.abs(Math.log(b.fp32Gflops! / g.fp32Gflops!)))
+    .sort((a, b) => Math.abs(Math.log(a.perf! / g.perf!)) - Math.abs(Math.log(b.perf! / g.perf!)))
     .slice(0, n);
 }

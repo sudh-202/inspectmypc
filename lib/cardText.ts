@@ -29,16 +29,11 @@ export function classOf(n: string): Class | null {
 }
 
 /**
- * Published speed scaled so that generations line up better: newer designs publish figures that games only partly
- * reach. Used to pick example cards and to sort games into light and heavy, never shown.
+ * Gaming speed (`perf`) on a teraflop-like scale, for picking example cards and sorting games into light and heavy.
+ * Never shown.
  */
 export function real(g: Gpu) {
-  const f = g.fp32Gflops ?? 0;
-  if (g.architecture === "RDNA 3" || g.architecture === "RDNA 4") return f * 0.5;
-  if (/Ampere|Ada|Blackwell/.test(g.architecture ?? "")) return f * 0.7;
-  if (/GCN/.test(g.architecture ?? "")) return f * 0.75;
-  if (g.vendor === "Intel") return f * 0.55;
-  return f;
+  return (g.perf ?? 0) * 290;
 }
 
 export const NEWER = ["geforce-rtx-3050", "geforce-rtx-5050", "geforce-rtx-4060", "geforce-rtx-5060", "geforce-rtx-4070", "geforce-rtx-5070", "geforce-rtx-4070-ti-super", "geforce-rtx-5080", "radeon-rx-6600", "radeon-rx-7600", "radeon-rx-7700-xt", "radeon-rx-7800-xt", "radeon-rx-7900-xt"]

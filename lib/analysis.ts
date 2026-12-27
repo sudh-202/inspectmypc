@@ -1,4 +1,4 @@
-import { GPUS, gamesForGpu, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
+import { GPUS, gamesForGpu, needsRt, similarGpus, tflops, launchYear, type Gpu } from "@/lib/gpuData";
 import { CPUS, CPU_PAIRS, blenderCpu, blenderPair, gpuPairs, ghz, type Cpu } from "@/lib/cpuData";
 import { isIndexable } from "@/lib/indexTier";
 import { an, classOf, list, real } from "@/lib/cardText";
@@ -54,6 +54,8 @@ export function gpuAnalysis(g: Gpu): Analysis {
     else if (below.length <= judged.length * 0.4) p.push([`Expect low to medium settings in recent games. The ${n} is ${what}: it reaches the recommended level in ${count}, but gets past the minimum in most of them.`]);
     else p.push([`Best kept for older and lighter games. The ${n}, ${what}, misses even the minimum card in ${below.length} of ${judged.length} popular games we can compare it with.`]);
     if (between.length) p.push([`In between are games where it passes the minimum but not the recommended card, such as `, ...names(between, 3), `. Start those on medium and lower shadows and resolution before textures.`]);
+    const noRt = g.rt ? [] : below.filter((x) => needsRt(x.game));
+    if (noRt.length) p.push([`It has no ray tracing hardware, so games that require it, such as `, ...names(noRt, 2), `, will not run on it at any setting.`]);
     if (below.length) p.push([below.length === 1 ? "One game is out of reach by the official numbers: " : "By the official numbers it falls short for ", ...names(below, 3), "."]);
     else if (meetsRec.length) p.push([`Among the games it handles as recommended are `, ...names(meetsRec, 4), "."]);
     blocks.push({ heading: `Is the ${n} good for gaming?`, paras: p });
@@ -116,7 +118,7 @@ export function gpuAnalysis(g: Gpu): Analysis {
 
   // FAQs
   const heavy = judged.filter((x) => HEAVY.includes(x.game.slug)).slice(0, 2);
-  for (const x of heavy) faqs.push({ q: `Can the ${n} run ${x.game.name}?`, a: x.rec == null ? `${x.min ? "Yes, it meets the minimum graphics card" : "Not by the official requirements"}. We can't judge the recommended level, because the ${g.vendor} card the publisher lists there isn't in our data.` : x.rec ? `Yes, and it reaches the recommended graphics card. RAM, processor and storage still have to fit.` : x.min ? `Yes. It meets the minimum graphics card but not the recommended one, so plan on lower settings.` : `Not by the official requirements: it is below the ${g.vendor} card the publisher lists as the minimum.` });
+  for (const x of heavy) faqs.push({ q: `Can the ${n} run ${x.game.name}?`, a: needsRt(x.game) && !g.rt ? `No: the game requires ray tracing hardware, and the ${n} has none.` : x.rec == null ? `${x.min ? "Yes, it meets the minimum graphics card" : "Not by the official requirements"}. We can't judge the recommended level, because the ${g.vendor} card the publisher lists there isn't in our data.` : x.rec ? `Yes, and it reaches the recommended graphics card. RAM, processor and storage still have to fit.` : x.min ? `Yes. It meets the minimum graphics card but not the recommended one, so plan on lower settings.` : `Not by the official requirements: it is below the ${g.vendor} card the publisher lists as the minimum.` });
   if (own) faqs.push({ q: `What is a worthwhile upgrade from the ${n}?`, a: `Within ${g.vendor}, the ${own.name} from ${launchYear(own)}${own.tdpW && g.tdpW ? own.tdpW > g.tdpW + 25 ? `. It needs more power, ${own.tdpW} W against ${g.tdpW} W, so check the power supply first` : `. At ${own.tdpW} W it needs ${own.tdpW < g.tdpW - 25 ? "less" : "about the same"} power` : ""}.` });
   if (g.tdpW && g.tdpW > 75) faqs.push({ q: `Will my power supply handle ${an(n)} ${n}?`, a: `The card can draw ${g.tdpW} W by itself, and the processor and the rest come on top. Follow the wattage printed on the box or product page of your exact model.` });
   return { blocks, faqs };
@@ -267,13 +269,13 @@ export function cpuPairVerdict(a: Cpu, b: Cpu) {
 
 export function gpuPairVerdict(a: Gpu, b: Gpu) {
   const bp = blenderPair("gpu", a.slug, b.slug);
-  const ppw = (g: Gpu) => (g.fp32Gflops && g.tdpW ? g.fp32Gflops / g.tdpW : null);
+  const ppw = (g: Gpu) => (g.perf && g.tdpW ? (g.perf * 100) / g.tdpW : null);
   return verdict(a.name, b.name, [
-    { label: "peak FP32 compute", a: a.fp32Gflops, b: b.fp32Gflops, higher: true, unit: " GFLOPS" },
+    { label: "estimated gaming speed (RTX 5090 = 100)", a: a.perf, b: b.perf, higher: true },
     { label: "video memory", a: a.memoryGB, b: b.memoryGB, higher: true, unit: " GB" },
     { label: "memory bandwidth", a: a.bandwidthGBs, b: b.bandwidthGBs, higher: true, unit: " GB/s" },
     { label: "Blender median", a: bp?.a.median, b: bp?.b.median, higher: true, d: 0 },
-    { label: "FP32 per watt", a: ppw(a), b: ppw(b), higher: true, unit: " GFLOPS/W", d: 1 },
+    { label: "gaming speed per 100 W", a: ppw(a), b: ppw(b), higher: true, d: 1 },
     { label: "board power", a: a.tdpW, b: b.tdpW, higher: false, unit: " W" },
     { label: "launch price", a: a.msrpUsd, b: b.msrpUsd, higher: false, unit: " USD" },
   ]);

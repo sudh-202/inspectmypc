@@ -49,12 +49,12 @@ function Shell({ tone, icon, kicker, title, children }: { tone: Tone; icon?: Luc
 
 const LINK = "text-accent underline underline-offset-4";
 
-/** The published speed figures of two cards, in words. */
+/** The estimated gaming speed of two cards, in words. */
 function speed(ratio: number, ref: string) {
-  if (ratio < 0.97) return <>has about <b className="font-semibold text-ink">{Math.round(ratio * 100)}%</b> of the speed of the {ref} on paper</>;
-  if (ratio <= 1.04) return <>is about <b className="font-semibold text-ink">as fast</b> on paper as the {ref}</>;
-  if (ratio < 1.9) return <>is about <b className="font-semibold text-ink">{Math.round((ratio - 1) * 100)}% faster</b> on paper than the {ref}</>;
-  return <>is about <b className="font-semibold text-ink">{ratio < 10 ? ratio.toFixed(1).replace(/\.0$/, "") : Math.round(ratio)} times as fast</b> on paper as the {ref}</>;
+  if (ratio < 0.97) return <>has about <b className="font-semibold text-ink">{Math.round(ratio * 100)}%</b> of the gaming speed of the {ref}</>;
+  if (ratio <= 1.04) return <>is about <b className="font-semibold text-ink">as fast</b> in games as the {ref}</>;
+  if (ratio < 1.9) return <>is about <b className="font-semibold text-ink">{Math.round((ratio - 1) * 100)}% faster</b> in games than the {ref}</>;
+  return <>is about <b className="font-semibold text-ink">{ratio < 10 ? ratio.toFixed(1).replace(/\.0$/, "") : Math.round(ratio)} times as fast</b> in games as the {ref}</>;
 }
 
 function ramLine(need: number, own: number | null, reported: number | null) {
@@ -137,13 +137,14 @@ export default function GameVerdict({ game, min, rec, platforms, storeUrl, deckT
 
   const laptop = choice ? choice.laptop : !!found?.laptopVariant;
   const own = choice?.ramGB ?? null;
-  const verdicts = judgeGame({ vendor: card.vendor, fp32Gflops: card.fp32Gflops!, memoryGB: card.memoryGB }, { min, rec });
+  const verdicts = judgeGame({ vendor: card.vendor, perf: card.perf!, rt: card.rt, memoryGB: card.memoryGB }, { min, rec });
   const results = ([[min, verdicts.min], [rec, verdicts.rec]] as [TierRefs | null, TierVerdict | null][]).filter((x): x is [TierRefs, TierVerdict] => !!x[0] && !!x[1]);
   const m = verdicts.min?.verdict ?? "unknown", r = verdicts.rec?.verdict;
   const ramShort = own != null && min?.ramGB != null && own < min.ramGB;
   const ramLow = own != null && rec?.ramGB != null && own < rec.ramGB;
   const [tone, title]: [Tone, string] =
-    ramShort && m === "meets" ? ["warn", "The graphics card is fine, the RAM is short"]
+    verdicts.min?.noRt ? ["bad", "No: needs ray tracing hardware"]
+    : ramShort && m === "meets" ? ["warn", "The graphics card is fine, the RAM is short"]
       : r === "meets" ? (ramLow ? ["ok", "Yes, though more RAM is recommended"] : ["ok", "Yes, at recommended settings"])
         : m === "meets" ? ["ok", "Yes, at minimum settings"]
           : m === "borderline" ? ["warn", "Borderline, close to the minimum"]
@@ -179,12 +180,14 @@ export default function GameVerdict({ game, min, rec, platforms, storeUrl, deckT
                 <p className="font-display font-bold">{t.label}</p>
                 <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${TONE_SOFT[btone]}`}>{badge}</span>
               </div>
-              {v.viaRecommended && v.verdict === "meets" ? (
+              {v.noRt ? (
+                <p className="mt-3 text-sm leading-relaxed text-muted">{game} requires a graphics card with ray tracing hardware, and the {card.name} has none. Lower settings do not change that.</p>
+              ) : v.viaRecommended && v.verdict === "meets" ? (
                 <p className="mt-3 text-sm leading-relaxed text-muted">Your card meets the recommended requirement, so it meets this one too.</p>
               ) : v.ref && pct != null ? (
                 <>
                   {/* Meter: the tick in the middle is the listed card; the bar is your card, capped at 2x. */}
-                  <div className="relative mt-3 h-2 rounded-full bg-bg" role="img" aria-label={`Your card has ${pct}% of the published speed of the ${v.ref.name}`}>
+                  <div className="relative mt-3 h-2 rounded-full bg-bg" role="img" aria-label={`Your card has ${pct}% of the estimated gaming speed of the ${v.ref.name}`}>
                     <div className={`h-full rounded-full ${TONE_FILL[btone]}`} style={{ width: `${Math.min(pct, 200) / 2}%` }} />
                     <div className="absolute -top-1 left-1/2 h-4 w-0.5 -translate-x-1/2 rounded bg-ink/70" />
                   </div>
@@ -211,8 +214,9 @@ export default function GameVerdict({ game, min, rec, platforms, storeUrl, deckT
 
       <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs leading-relaxed text-muted sm:max-w-xl">
-          We compare the speed and video memory the makers publish. That works well within one brand and is not a
-          game benchmark. Processor and storage aren&apos;t checked, because browsers can&apos;t see them.
+          We compare video memory and estimated gaming speed, based on Tom&apos;s Hardware&apos;s published 1080p tests and,
+          for untested cards, on their specs. It is not a benchmark of this game. Processor and storage aren&apos;t checked,
+          because browsers can&apos;t see them.
         </p>
         <Link href="/check-my-pc-performance/" className="btn-signal shrink-0 rounded-xl px-5 py-3 text-center font-bold">
           Test my PC&apos;s performance
