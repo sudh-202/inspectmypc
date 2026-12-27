@@ -1,0 +1,420 @@
+{
+ "photos": {
+  "bench": {
+   "src": "/images/hero/bench.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Desktop graphics card running on an open test bench",
+   "author": "ZMASLO",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nowe_GPU_Intela_-_jest_lepiej,_ale_nie_idealnie..._(2160p_30fps_VP9_LQ-128kbit_AAC)-00.05.23.017.png"
+  },
+  "versus": {
+   "src": "/images/hero/versus.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Processor and graphics card on a motherboard",
+   "author": "4300streetcar",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7-12700K_installed_in_a_computer.jpg"
+  },
+  "case": {
+   "src": "/images/hero/case.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Open desktop PC case with fan, cables and motherboard",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Motherboard_MSI_Trident_X_9th_20201120_DSC6186.jpg"
+  },
+  "motherboard": {
+   "src": "/images/hero/motherboard.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Asus motherboard seen from above",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Asus-ROG-Strix-Z390-F-Gaming-Motherboard_20201120_DSC6025.jpg"
+  },
+  "firmware": {
+   "src": "/images/hero/firmware.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Firmware setup menu photographed on a laptop screen",
+   "author": "Vitaly Zdanevich",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThinkPad_T430_1vyrain_BIOS_-_Advanced_-_Processor_Power_Management_-_Cpu_C1C3_UnDemotion_Enable_(cpu_power_acpi_heat_thermal_battery_performance).webp"
+  },
+  "upgrade": {
+   "src": "/images/hero/upgrade.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Processor with a bare chip lying on its lid",
+   "author": "FritzchensFritz",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:AMD@5nmCCD(6nmIOD)@Zen4@Raphael@Ryzen_5_7600@100-000001015_BQ_2246SUY_9LS4795W20142_DSC04997-DSC04997-DSC04997-DSC04997.jpg"
+  },
+  "socket": {
+   "src": "/images/hero/socket.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Empty processor socket on a red motherboard",
+   "author": "Lolling",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Socket_775_on_MSI_MS-7383_20140325.jpg"
+  },
+  "card": {
+   "src": "/images/hero/card.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Asus Radeon RX 6600 XT graphics card with its box",
+   "author": "Chi Ho Chan from Hong Kong",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Asus_AMD_RX_6600_XT_graphics_card,_with_box_(52000061935).jpg"
+  },
+  "memory": {
+   "src": "/images/hero/memory.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Memory module with its row of chips and gold contacts",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg"
+  },
+  "drive": {
+   "src": "/images/hero/drive.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "M.2 solid state drive on a white background",
+   "author": "4300streetcar",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Western_Digital_SN850X_NVME_solid_state_drive_8TB_back_side.jpg"
+  },
+  "cooler": {
+   "src": "/images/hero/cooler.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Liquid cooler mounted on a processor",
+   "author": "Chi Ho Chan from Hong Kong",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Corsair_H100i_240mm_CPU_cooler._On_MSI_Z590_Torpedo_motherboard._(51987363353).jpg"
+  },
+  "fans": {
+   "src": "/images/hero/fans.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "The two fans of a graphics card",
+   "author": "Telaneo",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_front-2.jpg"
+  },
+  "glow": {
+   "src": "/images/hero/glow.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Graphics card with coloured lighting in a dark case",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zusatz_Palit_GeForce_RTX_5090_20250531_HOF4308_RAW-Export.png"
+  },
+  "geforce": {
+   "src": "/images/hero/geforce.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "GeForce RTX lettering on the edge of a graphics card",
+   "author": "nubobo",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GEFORCE_RTX_(45870974095).jpg"
+  },
+  "die": {
+   "src": "/images/hero/die.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Microscope photo of a graphics chip",
+   "author": "Martijn Boer",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nvidia_G70_die_shot_-_39293832484.jpg"
+  },
+  "board": {
+   "src": "/images/hero/board.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Bare graphics card board with memory chips around the main chip",
+   "author": "GBPublic_PR",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_GeForce_GTX_780_PCB-Front.jpg"
+  },
+  "phone": {
+   "src": "/images/hero/phone.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Smartphone on a wooden table",
+   "author": "www.Pixel.la Free Stock Photos",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple-iphone-smartphone-desk_(24243796611).jpg"
+  },
+  "ssd": {
+   "src": "/images/hero/ssd.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "M.2 solid state drive with its label",
+   "author": "4300streetcar",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Western_Digital_SN850X_NVME_solid_state_drive_8TB_front_side.jpg"
+  },
+  "laptop-memory": {
+   "src": "/images/hero/laptop-memory.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Memory module in a laptop slot",
+   "author": "Diego Torres Silvestre",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Crucial_CT4G4SFS8213_on_laptop_motherboard_20171218.jpg"
+  },
+  "battery": {
+   "src": "/images/hero/battery.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Open laptop with its battery and cooling fans",
+   "author": "Ogidya",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Framework_Laptop_13_-_2023_AMD_Ryzen_-_Internal_motherboard_and_component_view.jpg"
+  },
+  "desk": {
+   "src": "/images/hero/desk.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Desktop display and laptop on a white desk",
+   "author": "Patryk Sobczak",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg"
+  },
+  "curved": {
+   "src": "/images/hero/curved.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Curved monitor on a desk",
+   "author": "U.S. Space Force photo by Ethan Johnson",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_NSSI_celebrates_formal_opening_of_West_campus_(7506072).jpg"
+  },
+  "pixels": {
+   "src": "/images/hero/pixels.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Close-up of the pixels of a screen",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pixel_Nintendo_3DS_(azurblau)_A016_-_20220620_210316.png"
+  },
+  "ultrawide": {
+   "src": "/images/hero/ultrawide.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Ultrawide monitor in a dark room with purple light behind it",
+   "author": "Redd Angelo",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Desktop_purple_neon_light_(Unsplash).jpg"
+  },
+  "gradient": {
+   "src": "/images/hero/gradient.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Half-closed MacBook glowing in the dark",
+   "author": "Wesson Wang",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colorful_MacBook_keyboard_(Unsplash).jpg"
+  },
+  "display": {
+   "src": "/images/hero/display.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Large display and keyboard on a wooden desk",
+   "author": "Luke Chesser",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg"
+  },
+  "photo-laptop": {
+   "src": "/images/hero/photo-laptop.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Laptop showing a photo on a desk at night",
+   "author": "Radek Grzybowski",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk.jpg"
+  },
+  "webcam": {
+   "src": "/images/hero/webcam.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Logitech webcam in front of a lit keyboard",
+   "author": "Pmwiki1",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg"
+  },
+  "speakers": {
+   "src": "/images/hero/speakers.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Laptop between two studio speakers",
+   "author": "Gerald Moore",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Clapton_Bedroom_Studio_Mark_I_(by_Gerald_Moore,_3975519483).jpg"
+  },
+  "touch": {
+   "src": "/images/hero/touch.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Phone held in front of a laptop",
+   "author": "Familydestinationsguide.com Images",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Writing_a_Review_of_a_Holiday.jpg"
+  },
+  "keyboard-dark": {
+   "src": "/images/hero/keyboard-dark.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Keyboard on a dark desk",
+   "author": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_keyboard_placed_on_a_black_desk_in_a_modern_workspace.jpg"
+  },
+  "keys-blue": {
+   "src": "/images/hero/keys-blue.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Blue backlit keys",
+   "author": "Dāvis Mosāns from Salaspils, Latvia",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ROCCAT%E2%84%A2_Ryos_MK_Pro_%E2%80%93_Mechanical_Gaming_Keyboard_(11947206086).jpg"
+  },
+  "mouse": {
+   "src": "/images/hero/mouse.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Logitech mouse",
+   "author": "Xanor",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Logitech_MX-518.JPG"
+  },
+  "mouse-white": {
+   "src": "/images/hero/mouse-white.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "White gaming mouse",
+   "author": "PantheraLeo1359531",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trust_Gaming_GXT_110W_Felox_20250713_HOF9234_RAW-Export.png"
+  },
+  "microphone": {
+   "src": "/images/hero/microphone.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Studio microphone",
+   "author": "Jonathan Velasquez",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Silver_and_black_studio_microphone_condenser.jpg"
+  },
+  "keyboard": {
+   "src": "/images/hero/keyboard.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Keyboard with rainbow backlight",
+   "author": "Kurt Kaiser",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_keyboard_rainbow.jpg"
+  },
+  "controller": {
+   "src": "/images/hero/controller.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Gold and black Xbox controller with both sticks raised",
+   "author": "Serhio Magpie",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Gold_Shadow_Special_Edition_(angled).jpg"
+  },
+  "ethernet": {
+   "src": "/images/hero/ethernet.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Two yellow Ethernet plugs",
+   "author": "Wikideas1",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp"
+  },
+  "cables": {
+   "src": "/images/hero/cables.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Network tool kit with cable tester",
+   "author": "www.heimnetzwerke.net",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_(RJ45,_RJ11),_LSA-Tool_and_crimping_tool.jpg"
+  },
+  "laptop": {
+   "src": "/images/hero/laptop.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Laptop with a web page open next to a notebook",
+   "author": "www.Pixel.la Free Stock Photos",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple-camera-desk-office_(24031346580).jpg"
+  },
+  "keys": {
+   "src": "/images/hero/keys.webp",
+   "width": 960,
+   "height": 640,
+   "alt": "Black laptop keys",
+   "author": "cogdogblog",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_QWERTY_keyboard_of_a_MacBook_(4747609195).jpg"
+  }
+ },
+ "tools": {
+  "/check-my-pc/": "case",
+  "/check-my-pc-specs/": "motherboard",
+  "/check-my-pc-performance/": "bench",
+  "/windows-11-compatibility-check/": "firmware",
+  "/upgrade-advisor/": "upgrade",
+  "/cpu-benchmark/": "socket",
+  "/gpu-benchmark/": "card",
+  "/ram-benchmark/": "memory",
+  "/storage-speed-test/": "drive",
+  "/cpu-stress-test/": "cooler",
+  "/gpu-stress-test/": "fans",
+  "/fps-calculator/": "glow",
+  "/gpu-detector/": "geforce",
+  "/webgpu-check/": "die",
+  "/webgl-report/": "board",
+  "/sensor-test/": "phone",
+  "/storage-converter/": "ssd",
+  "/ram-checker/": "laptop-memory",
+  "/battery-checker/": "battery",
+  "/screen-resolution/": "desk",
+  "/refresh-rate-test/": "curved",
+  "/dead-pixel-test/": "pixels",
+  "/hdr-check/": "ultrawide",
+  "/screen-test/": "display",
+  "/screen-uniformity-test/": "desk",
+  "/backlight-bleed-test/": "ultrawide",
+  "/ghosting-test/": "curved",
+  "/color-banding-test/": "gradient",
+  "/burn-in-test/": "pixels",
+  "/ppi-calculator/": "display",
+  "/video-codec-support/": "photo-laptop",
+  "/webcam-test/": "webcam",
+  "/speaker-test/": "speakers",
+  "/touch-screen-test/": "touch",
+  "/input-lag-test/": "keyboard-dark",
+  "/reaction-time-test/": "keys-blue",
+  "/cps-test/": "mouse",
+  "/mic-test/": "microphone",
+  "/keyboard-tester/": "keyboard",
+  "/mouse-test/": "mouse-white",
+  "/gamepad-tester/": "controller",
+  "/network-latency-test/": "ethernet",
+  "/internet-speed-analysis/": "cables",
+  "/browser-checker/": "laptop",
+  "/device-fingerprint/": "keys"
+ }
+}

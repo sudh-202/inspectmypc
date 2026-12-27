@@ -36,6 +36,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!p) notFound();
   const tools = p.tools.map((t) => TOOLS.find((x) => x.path === t)).filter(Boolean) as typeof TOOLS;
   const more = relatedPosts(p).map((m) => ({ slug: m.slug, title: m.title, publishAt: m.publishAt }));
+  const credits = p.imageCredits ?? [];
   const mins = Math.max(1, Math.round(p.words / 230));
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
@@ -74,7 +75,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </p>
           <figure className="mt-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-2xl border border-line object-cover" />
+            <img src={p.image} alt={p.imageAlt} width={1600} height={900} fetchPriority="high" className="aspect-video w-full rounded-md object-cover" />
+            {credits.length > 0 && (
+              <figcaption className="mt-2 text-sm text-muted">
+                {credits.length > 1 ? "Photos: " : "Photo: "}
+                {credits.map((c, i) => (
+                  <span key={c.page}>{i > 0 && "; "}<a href={c.page} className="underline hover:text-ink">{c.author}</a>, {c.licence}</span>
+                ))}
+              </figcaption>
+            )}
           </figure>
           {p.toc.length >= 3 && (
             <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-line bg-surface p-4 sm:p-5 lg:hidden">

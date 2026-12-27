@@ -30,7 +30,7 @@ const rows = fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
   const date = String(d.publishDate ?? d.date ?? "");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`${f}: publishDate must be YYYY-MM-DD`);
   const publishAt = new Date(d.publishAt ? String(d.publishAt) : `${date}T00:00:00.000Z`).toISOString();
-  const image = String(d.image ?? `/images/blog/${slug}.webp?v=3`);
+  const image = String(d.image ?? `/images/blog/${slug}.webp?v=4`);
   return {
     slug,
     path: `/blog/${slug}/`,

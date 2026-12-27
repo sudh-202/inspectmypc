@@ -11,13 +11,13 @@ export default function GuideGames({ slugs, guide }: { slugs: string[]; guide: s
     return g;
   });
   return (
-    <ul className="mt-8 grid gap-3">
+    <ul className="mt-8 divide-y divide-line border-y border-line">
       {games.map((g) => (
         <li key={g.slug}>
-          <Link href={`/can-my-gpu-run/${g.slug}/`} className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-3 transition-colors hover:border-accent">
-            <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="w-28 shrink-0 rounded-xl sm:w-40" />
+          <Link href={`/can-my-gpu-run/${g.slug}/`} className="group flex items-center gap-4 py-4">
+            <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="w-28 shrink-0 rounded-md sm:w-40" />
             <span className="min-w-0">
-              <span className="block break-words font-display font-bold leading-snug group-hover:text-accent">Can I run {g.name}?</span>
+              <span className="block break-words font-display font-bold leading-snug decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">Can I run {g.name}?</span>
               <span className="mt-1 block text-sm text-muted">Check your graphics card against the official requirements.</span>
             </span>
           </Link>

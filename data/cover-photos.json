@@ -1,0 +1,692 @@
+{
+ "amd-ryzen-names-explained": {
+  "alt": "AMD Ryzen 5 processor seen from above",
+  "credits": [
+   {
+    "author": "Fritzchens Fritz",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_2600_(39851733273).jpg"
+   }
+  ]
+ },
+ "can-a-macbook-play-games": {
+  "alt": "Half-closed MacBook glowing in the dark",
+  "credits": [
+   {
+    "author": "Wesson Wang",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorful_MacBook_keyboard_(Unsplash).jpg"
+   }
+  ]
+ },
+ "can-my-pc-run-this-game": {
+  "alt": "GeForce graphics card glowing inside a dark gaming PC",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zusatz_Palit_GeForce_RTX_5090_20250531_HOF4309_RAW-Export.png"
+   }
+  ]
+ },
+ "change-refresh-rate-mac": {
+  "alt": "Large display and keyboard on a wooden desk",
+  "credits": [
+   {
+    "author": "Luke Chesser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg"
+   }
+  ]
+ },
+ "check-cpu-temperature-windows-11": {
+  "alt": "Liquid cooler mounted on a processor",
+  "credits": [
+   {
+    "author": "Chi Ho Chan from Hong Kong",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corsair_H100i_240mm_CPU_cooler._On_MSI_Z590_Torpedo_motherboard._(51987363353).jpg"
+   }
+  ]
+ },
+ "check-directx-version-dxdiag": {
+  "alt": "Gigabyte GTX 1660 Ti graphics card",
+  "credits": [
+   {
+    "author": "Chi Ho Chan from Hong Kong",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gigabyte_GTX_1660_Ti_graphics_card_(51993493927).jpg"
+   }
+  ]
+ },
+ "check-hardware-specs-linux": {
+  "alt": "Laptop with lines of text on a dark terminal",
+  "credits": [
+   {
+    "author": "Ehud Neuhaus paramir",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Two_Loves_(Unsplash).jpg"
+   }
+  ]
+ },
+ "check-hdr-support-windows-11": {
+  "alt": "Ultrawide monitor in a dark room with purple light behind it",
+  "credits": [
+   {
+    "author": "Redd Angelo",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Desktop_purple_neon_light_(Unsplash).jpg"
+   }
+  ]
+ },
+ "check-power-supply-wattage": {
+  "alt": "Power connector with braided cables for a graphics card",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zusatz_Palit_GeForce_RTX_5090_20250531_HOF4283_RAW-Export.png"
+   }
+  ]
+ },
+ "check-ram-dual-channel": {
+  "alt": "Memory module with its row of chips and gold contacts",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg"
+   }
+  ]
+ },
+ "check-webgpu-support": {
+  "alt": "Microscope photo of a graphics chip",
+  "credits": [
+   {
+    "author": "Martijn Boer",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_G70_die_shot_-_39293832484.jpg"
+   }
+  ]
+ },
+ "controller-stick-drift-test": {
+  "alt": "Gold and black Xbox controller with both sticks raised",
+  "credits": [
+   {
+    "author": "Serhio Magpie",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Gold_Shadow_Special_Edition_(angled).jpg"
+   }
+  ]
+ },
+ "core-i5-vs-i7-for-gaming": {
+  "alt": "Close-up of the lettering on an Intel Core i7 processor",
+  "credits": [
+   {
+    "author": "Laineema",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7_2600K_CPU.jpg"
+   }
+  ]
+ },
+ "cpu-gpu-bottleneck-explained": {
+  "alt": "Processor and graphics card on a motherboard",
+  "credits": [
+   {
+    "author": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7-12700K_installed_in_a_computer.jpg"
+   }
+  ]
+ },
+ "dead-pixel-vs-stuck-pixel": {
+  "alt": "Close-up of the pixels of a screen",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pixel_Nintendo_3DS_(azurblau)_A016_-_20220620_210316.png"
+   }
+  ]
+ },
+ "find-laptop-model-number": {
+  "alt": "Corner of a laptop with its processor and Windows stickers",
+  "credits": [
+   {
+    "author": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Windows_7_Laptop_-_Intel_Core_i7_Inside_(53371113076).jpg"
+   }
+  ]
+ },
+ "gpu-tier-list-by-generation": {
+  "alt": "White and black graphics cards side by side",
+  "credits": [
+   {
+    "author": "极客湾Geekerwan",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Arc_B580%E8%AF%84%E6%B5%8B%EF%BC%9A%E6%84%8F%E5%A4%96%E5%9C%B0%E8%BF%98%E4%B8%8D%E9%94%99%EF%BC%81_(2160p_60fps_AV1-128kbit_AAC)-00.00.23.539.png"
+   }
+  ]
+ },
+ "how-much-ram-for-gaming": {
+  "alt": "Green DDR4 memory module",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png"
+   }
+  ]
+ },
+ "how-much-vram-do-i-have": {
+  "alt": "Bare graphics card board with memory chips around the main chip",
+  "credits": [
+   {
+    "author": "GBPublic_PR",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_GeForce_GTX_780_PCB-Front.jpg"
+   }
+  ]
+ },
+ "how-to-check-battery-health": {
+  "alt": "Open laptop with its battery and cooling fans",
+  "credits": [
+   {
+    "author": "Ogidya",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Framework_Laptop_13_-_2023_AMD_Ryzen_-_Internal_motherboard_and_component_view.jpg"
+   }
+  ]
+ },
+ "how-to-check-free-ram-slots": {
+  "alt": "Memory module in a laptop slot",
+  "credits": [
+   {
+    "author": "Diego Torres Silvestre",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crucial_CT4G4SFS8213_on_laptop_motherboard_20171218.jpg"
+   }
+  ]
+ },
+ "how-to-check-gpu-windows-11": {
+  "alt": "Graphics card held in one hand",
+  "credits": [
+   {
+    "author": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:High-performance_graphics_card_held_in_hand_showcasing_advanced_technology_and_design.jpg"
+   }
+  ]
+ },
+ "how-to-check-mac-specs": {
+  "alt": "Apple silicon chip, front and back",
+  "credits": [
+   {
+    "author": "Sonic8400",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_M1_-_APL1102_-_IHS_removed.jpg"
+   }
+  ]
+ },
+ "how-to-check-motherboard-model": {
+  "alt": "Asus motherboard seen from above",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Asus-ROG-Strix-Z390-F-Gaming-Motherboard_20201120_DSC6025.jpg"
+   }
+  ]
+ },
+ "how-to-check-pc-specs": {
+  "alt": "Open desktop PC case with fan, cables and motherboard",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motherboard_MSI_Trident_X_9th_20201120_DSC6186.jpg"
+   }
+  ]
+ },
+ "how-to-check-ram-speed-windows-11": {
+  "alt": "Laptop memory module with its speed label",
+  "credits": [
+   {
+    "author": "Padgriffin",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CXMT_DDR5_SODIMM.png"
+   }
+  ]
+ },
+ "how-to-check-specs-on-chromebook": {
+  "alt": "Rockchip processor of a Chromebook on its board",
+  "credits": [
+   {
+    "author": "Mbrickn",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockchip_RK3288-C.jpg"
+   }
+  ]
+ },
+ "how-to-check-tpm-2-0": {
+  "alt": "Firmware setup menu photographed on a laptop screen",
+  "credits": [
+   {
+    "author": "Vitaly Zdanevich",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ThinkPad_T430_1vyrain_BIOS_-_Advanced_-_Processor_Power_Management_-_Cpu_C1C3_UnDemotion_Enable_(cpu_power_acpi_heat_thermal_battery_performance).webp"
+   }
+  ]
+ },
+ "how-to-increase-fps-low-end-pc": {
+  "alt": "Inside of a desktop PC with an MSI graphics card",
+  "credits": [
+   {
+    "author": "Kurt Kaiser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inside_a_desktop_computer_with_MSI_graphics_card.jpg"
+   }
+  ]
+ },
+ "how-to-test-webcam-and-microphone": {
+  "alt": "Logitech webcam in front of a lit keyboard",
+  "credits": [
+   {
+    "author": "Pmwiki1",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg"
+   }
+  ]
+ },
+ "integrated-vs-dedicated-graphics-laptop": {
+  "alt": "Bare laptop processor on a blue motherboard",
+  "credits": [
+   {
+    "author": "Diego Torres Silvestre from Sao Paulo, Brazil",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i3_6006U_(39434855884).jpg"
+   }
+  ]
+ },
+ "intel-cpu-generation": {
+  "alt": "Intel Core i7-13700K processor",
+  "credits": [
+   {
+    "author": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7_13700K.jpg"
+   }
+  ]
+ },
+ "is-8gb-ram-enough-windows-11": {
+  "alt": "Memory module and heat pipe inside a laptop",
+  "credits": [
+   {
+    "author": "Diego Torres Silvestre from Sao Paulo, Brazil",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooling_(40130138952).jpg"
+   }
+  ]
+ },
+ "is-8gb-vram-enough": {
+  "alt": "Asus Radeon RX 6600 XT graphics card with its box",
+  "credits": [
+   {
+    "author": "Chi Ho Chan from Hong Kong",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Asus_AMD_RX_6600_XT_graphics_card,_with_box_(52000061935).jpg"
+   }
+  ]
+ },
+ "is-gtx-1650-still-good-for-gaming": {
+  "alt": "Bare NVIDIA Turing chips, the family the GTX 1650 belongs to",
+  "credits": [
+   {
+    "author": "Fritzchens Fritz from Berlin",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Turing_Chips_TU104_TU106_TU116_DSC08376-DSC08460_-_ZS-DMap_(50914796021).jpg"
+   }
+  ]
+ },
+ "is-integrated-graphics-good-for-gaming": {
+  "alt": "Bare Steam Deck chip, with processor and graphics on one piece of silicon",
+  "credits": [
+   {
+    "author": "FritzchensFritz",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMD@7nmTSMC@DAPU_VanGogh@Zen2_RDNA2@Valve_Steamdeck_LCD@100-000000405_2242SSY_9KP1485V20241_DSC07478-DSC07478-DSC07478-DSC07478.jpg"
+   }
+  ]
+ },
+ "is-my-pc-good-for-gaming": {
+  "alt": "Desk with two monitors and green light",
+  "credits": [
+   {
+    "author": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
+   }
+  ]
+ },
+ "keyboard-ghosting-test": {
+  "alt": "Keyboard with rainbow backlight",
+  "credits": [
+   {
+    "author": "Kurt Kaiser",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Computer_keyboard_rainbow.jpg"
+   }
+  ]
+ },
+ "laptop-gpu-tgp-explained": {
+  "alt": "Laptop motherboard with copper heat pipe and fan",
+  "credits": [
+   {
+    "author": "Joost J. Bakker IJmuiden",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motherboard_and_Core_I5_Processor_(51885149444).jpg"
+   }
+  ]
+ },
+ "laptop-gpu-vs-desktop-gpu": {
+  "alt": "Desktop graphics card running on an open test bench",
+  "credits": [
+   {
+    "author": "ZMASLO",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nowe_GPU_Intela_-_jest_lepiej,_ale_nie_idealnie..._(2160p_30fps_VP9_LQ-128kbit_AAC)-00.05.23.017.png"
+   }
+  ]
+ },
+ "laptop-overheating-loud-fan": {
+  "alt": "Cooling fan of a laptop, taken out of the case",
+  "credits": [
+   {
+    "author": "Joost J. Bakker IJmuiden",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motherboard_and_Core_I5_Processor_(2)_(51885476425).jpg"
+   }
+  ]
+ },
+ "microphone-not-working-windows-11": {
+  "alt": "Studio microphone",
+  "credits": [
+   {
+    "author": "Jonathan Velasquez",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Silver_and_black_studio_microphone_condenser.jpg"
+   }
+  ]
+ },
+ "monitor-stuck-at-60hz": {
+  "alt": "Curved monitor on a desk",
+  "credits": [
+   {
+    "author": "U.S. Space Force photo by Ethan Johnson",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:The_NSSI_celebrates_formal_opening_of_West_campus_(7506072).jpg"
+   }
+  ]
+ },
+ "mouse-double-clicking-fix": {
+  "alt": "Logitech mouse",
+  "credits": [
+   {
+    "author": "Xanor",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Logitech_MX-518.JPG"
+   }
+  ]
+ },
+ "nvidia-gpu-names-explained": {
+  "alt": "GeForce RTX lettering on the edge of a graphics card",
+  "credits": [
+   {
+    "author": "nubobo",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GEFORCE_RTX_(45870974095).jpg"
+   }
+  ]
+ },
+ "ps5-controller-not-working-on-pc": {
+  "alt": "Blue DualSense controller",
+  "credits": [
+   {
+    "author": "Sonson2",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:DualSense_Wireless_Controller_Cobalt_Blue.jpg"
+   }
+  ]
+ },
+ "ps5-gpu-pc-equivalent": {
+  "alt": "Bare PlayStation 5 chip",
+  "credits": [
+   {
+    "author": "FritzchensFritz",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMD@7nm@Zen2_RDNA_APU@Oberon@PlayStation5@CXD90060GG_100-000000189_WM33440U00089_S_DSC02793-DSC02955.jpg"
+   }
+  ]
+ },
+ "ps5-pro-pc-equivalent": {
+  "alt": "PlayStation 5 Pro next to a monitor",
+  "credits": [
+   {
+    "author": "BeatEmUps",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.00.19.200.png"
+   }
+  ]
+ },
+ "safe-gpu-temperature-gaming": {
+  "alt": "The two fans of a graphics card",
+  "credits": [
+   {
+    "author": "Telaneo",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_front-2.jpg"
+   }
+  ]
+ },
+ "teraflops-explained-consoles": {
+  "alt": "Microscope photo of the PlayStation 5 chip",
+  "credits": [
+   {
+    "author": "FritzchensFritz",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMD@7nm@Zen2_RDNA_APU@Oberon@PlayStation5@CXD90060GG_100-000000189_WM33440U00089_S_DSC03857-DSC04020.jpg"
+   }
+  ]
+ },
+ "test-used-laptop-before-buying": {
+  "alt": "Used ThinkPad laptop on a table",
+  "credits": [
+   {
+    "author": "Robert",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ThinkPad_X201i_(1).jpg"
+   }
+  ]
+ },
+ "what-cpu-do-i-have": {
+  "alt": "Empty processor socket on a red motherboard",
+  "credits": [
+   {
+    "author": "Lolling",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Socket_775_on_MSI_MS-7383_20140325.jpg"
+   }
+  ]
+ },
+ "what-is-my-screen-resolution": {
+  "alt": "Desktop display and laptop on a white desk",
+  "credits": [
+   {
+    "author": "Patryk Sobczak",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg"
+   }
+  ]
+ },
+ "what-ram-do-i-have": {
+  "alt": "Laptop memory module standing at an angle",
+  "credits": [
+   {
+    "author": "Angelarmandol",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:IBMddr2.JPG"
+   }
+  ]
+ },
+ "why-is-my-pc-so-slow": {
+  "alt": "Old Dell office PC with its monitor on top",
+  "credits": [
+   {
+    "author": "Wiki.cullin",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dell_OptiPlex_990_Small_Form_Factor_desktop_computer.jpg"
+   }
+  ]
+ },
+ "wifi-vs-ethernet-for-gaming": {
+  "alt": "Two yellow Ethernet plugs",
+  "credits": [
+   {
+    "author": "Wikideas1",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp"
+   }
+  ]
+ },
+ "windows-10-end-of-support-old-pc": {
+  "alt": "Old desktop PC on a small desk by a window",
+  "credits": [
+   {
+    "author": "I.Sáček, senior",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyrec054.JPG"
+   }
+  ]
+ },
+ "xbox-series-s-pc-equivalent": {
+  "alt": "Back of an Xbox wireless controller with its triggers",
+  "credits": [
+   {
+    "author": "Serhio Magpie",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Gold_Shadow_Special_Edition_(top).jpg"
+   }
+  ]
+ },
+ "ssd-or-hdd-windows-11": {
+  "alt": "M.2 solid state drive on a white background",
+  "credits": [
+   {
+    "author": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Digital_SN850X_NVME_solid_state_drive_8TB_back_side.jpg"
+   }
+  ]
+ },
+ "ps5-pro-vs-xbox-series-x": {
+  "alt": "PlayStation 5 Pro on the left, Xbox Series X on the right",
+  "credits": [
+   {
+    "author": "BeatEmUps",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.02.23.200.png"
+   },
+   {
+    "author": "Ian Hughes",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"
+   }
+  ]
+ },
+ "ps5-vs-gaming-pc": {
+  "alt": "PlayStation 5 on the left, the inside of a gaming PC on the right",
+  "credits": [
+   {
+    "author": "Howardcorn33",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"
+   },
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zusatz_Palit_GeForce_RTX_5090_20250531_HOF4299_RAW-Export.png"
+   }
+  ]
+ },
+ "ps5-vs-ps5-pro-specs": {
+  "alt": "PlayStation 5 on the left, PlayStation 5 Pro on the right",
+  "credits": [
+   {
+    "author": "Howardcorn33",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+   },
+   {
+    "author": "BeatEmUps",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.02.26.400.png"
+   }
+  ]
+ },
+ "switch-2-vs-ps5": {
+  "alt": "Nintendo Switch 2 in the hand on the left, a PlayStation 5 disc slot on the right",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andocken_der_Joy-Con_2_an_die_Nintendo_Switch_2-Konsole_20250606_C1411ALT4.webm"
+   },
+   {
+    "author": "BeatEmUps",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.16.07.200.png"
+   }
+  ]
+ },
+ "switch-2-vs-steam-deck": {
+  "alt": "Nintendo Switch 2 above, Steam Deck below",
+  "credits": [
+   {
+    "author": "PantheraLeo1359531",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andocken_der_Joy-Con_2_an_die_Nintendo_Switch_2-Konsole_20250606_C1411ALT4.webm"
+   },
+   {
+    "author": "ChrisRebb",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steam_Deck_LCD.png"
+   }
+  ]
+ },
+ "how-to-check-thermal-throttling": {
+  "alt": "CPU stress test with its throughput graph"
+ },
+ "is-my-pc-windows-11-compatible": {
+  "alt": "Our Windows 11 check with its list of requirements"
+ },
+ "refresh-rate-test-explained": {
+  "alt": "Our refresh rate test measuring a 120 Hz screen"
+ },
+ "what-is-a-good-ping-for-gaming": {
+  "alt": "Our ping test with a graph of 50 response times"
+ },
+ "xbox-series-x-vs-series-s-specs": {
+  "alt": "Xbox Series X and Xbox Series S standing side by side",
+  "credits": [
+   {
+    "author": "Newfiebluejay",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_and_S_with_controllers_(transparent_background)_(cropped).png"
+   }
+  ]
+ },
+ "steam-on-chromebook-requirements": {
+  "alt": "Hollow Knight, a game light enough for many Chromebooks"
+ }
+}

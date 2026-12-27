@@ -18,7 +18,7 @@ export default function Page() {
   const guides = searchableGuides();
   const popular = POPULAR_GAMES.map((s) => gameBySlug(s)).filter((g) => !!g);
   return (
-    <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
+    <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-12">
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Can my GPU run it?", path: PATH }])]} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span className="text-ink">Can my GPU run it?</span></nav>
       <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">Can my GPU run it?</h1>
@@ -34,8 +34,8 @@ export default function Page() {
           {popular.map((g) => (
             <li key={g.slug} className="min-w-0">
               <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
-                <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="rounded-xl border border-line transition-transform group-hover:-translate-y-0.5" />
-                <span className="mt-1.5 block break-words text-sm leading-snug font-medium group-hover:text-accent">{g.name}</span>
+                <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="rounded-md" />
+                <span className="mt-1.5 block break-words text-sm leading-snug font-semibold decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{g.name}</span>
               </Link>
             </li>
           ))}
@@ -43,14 +43,14 @@ export default function Page() {
       </section>
       <ComingSoon guides={guides} />
       <h2 className="mt-12 text-2xl leading-tight sm:text-3xl">All {GAMES.length} games, A to Z</h2>
-      <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-5 grid gap-x-8 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
         {GAMES.map((g) => {
           const min = g.minimum.gpus.map((x) => gpuBySlug(x.gpuSlug)?.name ?? x.name).join(" / ");
           return (
-            <Link key={g.slug} href={`/can-my-gpu-run/${g.slug}/`} className="group block overflow-hidden rounded-2xl border border-line bg-surface transition-transform hover:-translate-y-0.5">
-              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} />
-              <span className="block p-4">
-                <span className="block font-display font-extrabold group-hover:underline">Can I run {g.name}?</span>
+            <Link key={g.slug} href={`/can-my-gpu-run/${g.slug}/`} className="group block">
+              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="rounded-md" />
+              <span className="mt-3 block">
+                <span className="block font-display text-lg font-bold leading-snug decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">Can I run {g.name}?</span>
                 <span className="mt-1 block text-sm text-muted">Minimum GPU: {min}</span>
               </span>
             </Link>

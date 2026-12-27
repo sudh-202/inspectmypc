@@ -2,7 +2,6 @@ import Link from "@/components/Link";
 import { ChevronDown, ScanSearch } from "lucide-react";
 import BackToTop from "./BackToTop";
 import Logo from "./Logo";
-import Pip from "./art/Pip";
 import ThemeToggle from "./ThemeToggle";
 import { TOOLS, CATEGORY_LABELS, CONTACT_EMAIL, type ToolCategory } from "@/lib/site";
 
@@ -55,18 +54,11 @@ const link = "text-muted transition-colors hover:text-ink hover:underline underl
 
 function ScanCta() {
   return (
-    <div className="relative mb-12 overflow-hidden rounded-3xl border border-line bg-bg p-5 sm:p-8">
-      {/* Soft glow from the signal and accent tokens; decorative only. */}
-      <div aria-hidden="true" className="pointer-events-none absolute -left-20 -top-24 size-72 rounded-full bg-signal/25 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-28 -right-16 size-72 rounded-full bg-accent/15 blur-3xl" />
-
-      <div className="relative flex flex-col gap-5 md:flex-row md:items-center md:gap-8">
-        <div className="flex min-w-0 flex-1 items-center gap-4 sm:gap-6">
-          <Pip mood="wow" className="size-16 shrink-0 sm:size-20 md:size-24" />
-          <div className="min-w-0">
-            <p className="font-display text-xl font-extrabold leading-tight sm:text-2xl md:text-3xl">Curious what&apos;s inside your PC?</p>
-            <p className="mt-1.5 max-w-xl text-sm text-muted">Ten seconds, no download, nothing uploaded. Pip will read what your browser can see.</p>
-          </div>
+    <div className="mb-12 border-b border-line pb-10">
+      <div className="flex flex-col gap-5 md:flex-row md:items-center md:gap-8">
+        <div className="min-w-0 flex-1">
+          <p className="font-display text-2xl font-extrabold leading-tight sm:text-3xl">Curious what&apos;s inside your PC?</p>
+          <p className="mt-1.5 max-w-xl text-muted">Ten seconds, no download, nothing uploaded.</p>
         </div>
         <Link
           href="/check-my-pc/"

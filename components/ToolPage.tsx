@@ -2,13 +2,7 @@ import Link from "@/components/Link";
 import JsonLd from "./JsonLd";
 import Icon from "./Icon";
 import AdSlot from "./AdSlot";
-import { HeroArt } from "./PageHero";
-import type { SpotName } from "./art/SpotArt";
-import type { ToolCategory } from "@/lib/site";
-
-const CATEGORY_ART: Record<ToolCategory, SpotName> = {
-  system: "chip", benchmark: "dial", hardware: "gpu", display: "pixels", input: "audio", network: "wifi", privacy: "keys",
-};
+import { HeroPhoto, photoForTool } from "./PageHero";
 import { breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, tool as getTool } from "@/lib/site";
 import { postsForTool } from "@/lib/blog";
@@ -30,8 +24,6 @@ export default function ToolPage(props: {
   faqs: Faq[];
   related?: string[];
   schemaDescription: string;
-  /** Illustration for the hero; defaults to the tool category's art. */
-  art?: SpotName;
 }) {
   const t = getTool(props.path);
   const related = (props.related ?? []).map(getTool);
@@ -50,31 +42,24 @@ export default function ToolPage(props: {
           faqLd(props.faqs),
         ]}
       />
-      <div className="bench-grid relative border-b border-line">
+      <div className="border-b border-line">
         <div className="mx-auto max-w-7xl px-4 pb-8 pt-7 sm:px-6 sm:pb-10 sm:pt-10">
           <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1.5 text-sm text-muted">
             <Link href="/" className="hover:text-ink hover:underline">Home</Link>
             <span aria-hidden="true">/</span>
-            <span className="rounded-full bg-surface-2 px-2.5 py-0.5 text-xs font-semibold text-ink">{CATEGORY_LABELS[t.category]}</span>
+            <span>{CATEGORY_LABELS[t.category]}</span>
             <span aria-hidden="true">/</span>
             <span className="text-ink">{t.name}</span>
           </nav>
-          <div className="grid items-center gap-6 md:grid-cols-[minmax(0,1fr)_20rem] lg:grid-cols-[minmax(0,1fr)_24rem]">
-          <div className="flex items-start gap-4 sm:gap-5">
-            <span className="mt-1 hidden size-14 shrink-0 place-items-center rounded-2xl border border-line bg-signal text-signal-ink sm:grid">
-              <Icon name={t.icon} className="size-7" />
-            </span>
+          <div className="grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_17rem] lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
             <div className="min-w-0">
               <h1 className="text-[2rem] leading-[1.02] sm:text-5xl">{props.h1}</h1>
               <div className="mt-3 max-w-3xl text-lg text-muted">{props.intro}</div>
             </div>
-          </div>
-          <div className="hidden md:block">
-            <HeroArt art={props.art ?? CATEGORY_ART[t.category]} compact />
-          </div>
+            {/* On a phone the tool itself comes first, so the picture is left out there (lazy, so it is not loaded either). */}
+            <HeroPhoto name={photoForTool(t.path)} className="hidden md:block" />
           </div>
         </div>
-        <div className="ruler absolute inset-x-0 bottom-0" />
       </div>
       <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6">
         <section aria-label={t.name + " tool"}>{props.children}</section>
@@ -85,9 +70,9 @@ export default function ToolPage(props: {
         <article className="prose-site min-w-0">{props.guide}
           <AdSlot slot="endOfPage" />
           <h2 id="faq">Frequently asked questions</h2>
-          <div className="not-prose space-y-2">
+          <div className="not-prose divide-y divide-line border-y border-line">
             {props.faqs.map((f) => (
-              <details key={f.q} className="group rounded-2xl border border-line bg-surface px-4 py-3">
+              <details key={f.q} className="group py-3.5">
                 <summary className="cursor-pointer list-none font-medium [&::-webkit-details-marker]:hidden">
                   <span className="mr-2 inline-block text-accent transition-transform group-open:rotate-90">›</span>
                   {f.q}

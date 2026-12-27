@@ -32,7 +32,7 @@ const TONE_ICON: Record<Tone, LucideIcon> = { ok: CircleCheck, warn: TriangleAle
 function Shell({ tone, icon, kicker, title, children }: { tone: Tone; icon?: LucideIcon; kicker: ReactNode; title: ReactNode; children?: ReactNode }) {
   const I = icon ?? TONE_ICON[tone];
   return (
-    <div className="card-lift rounded-3xl border border-line bg-surface p-5 sm:p-7">
+    <div className="rounded-md border border-line bg-surface p-5 sm:p-7">
       <div className="flex items-start gap-4">
         <span className={`grid size-12 shrink-0 place-items-center rounded-2xl sm:size-14 ${TONE_SOFT[tone]}`}>
           <I className="size-6 sm:size-7" aria-hidden="true" strokeWidth={2} />

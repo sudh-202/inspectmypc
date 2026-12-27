@@ -1,9 +1,6 @@
 import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
-import Icon from "@/components/Icon";
 import PageHero from "@/components/PageHero";
-import SpotArt, { type SpotName } from "@/components/art/SpotArt";
-import Pip from "@/components/art/Pip";
 import { BrowserVsDesktop } from "@/components/Explainers";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 import { abs, tool } from "@/lib/site";
@@ -12,15 +9,11 @@ const PATH = "/benchmarks/";
 const DESC = "Free PC benchmarks and stress tests that run in your browser: CPU, GPU, RAM and disk speed, plus CPU and GPU stress tests. No download, nothing uploaded.";
 export const metadata = pageMeta({ title: "PC Benchmarks Online — CPU, GPU, RAM & Disk Tests", description: DESC, path: PATH });
 
-type Look = { art: SpotName; card: string; span: string };
-const LOOK: Record<string, Look> = {
-  "/cpu-benchmark/": { art: "chip", card: "bg-accent-soft", span: "lg:col-span-3" },
-  "/gpu-benchmark/": { art: "gpu", card: "bg-ink text-bg", span: "lg:col-span-3" },
-  "/ram-benchmark/": { art: "chip", card: "bg-surface", span: "lg:col-span-2" },
-  "/storage-speed-test/": { art: "dial", card: "bg-surface", span: "lg:col-span-2" },
-  "/check-my-pc-performance/": { art: "dial", card: "bg-ok-soft", span: "lg:col-span-2" },
-  "/cpu-stress-test/": { art: "chip", card: "bg-warn-soft", span: "lg:col-span-3" },
-  "/gpu-stress-test/": { art: "gpu", card: "bg-warn-soft", span: "lg:col-span-3" },
+/** Screenshots of the tests at work (public/images/tools), with the size of each file. */
+const SHOTS: Record<string, { size: [number, number]; alt: string }> = {
+  "/gpu-stress-test/": { size: [900, 504], alt: "The 3D scene the GPU stress test draws: ringed spheres and cubes on a checkered floor" },
+  "/cpu-stress-test/": { size: [900, 486], alt: "Throughput graph and one yellow bar per CPU thread" },
+  "/storage-speed-test/": { size: [900, 486], alt: "Read and write results from the disk speed test" },
 };
 const ORDER = ["/cpu-benchmark/", "/gpu-benchmark/", "/ram-benchmark/", "/storage-speed-test/", "/check-my-pc-performance/", "/cpu-stress-test/", "/gpu-stress-test/"];
 
@@ -35,7 +28,9 @@ const ITEMS: { path: string; measures: string; time: string }[] = [
 ];
 
 export default function Page() {
-  const items = ORDER.map((p) => ITEMS.find((i) => i.path === p)!).map((it) => ({ ...it, info: tool(it.path), look: LOOK[it.path] }));
+  const items = ORDER.map((p) => ITEMS.find((i) => i.path === p)!).map((it) => ({ ...it, info: tool(it.path) }));
+  const [lead, ...others] = Object.keys(SHOTS).map((p) => items.find((i) => i.path === p)!);
+  const plain = items.filter((i) => !SHOTS[i.path]);
   return (
     <>
       <JsonLd
@@ -51,9 +46,8 @@ export default function Page() {
       <PageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Benchmarks" }]}
         title="Benchmarks and stress tests"
-        art="dial"
-        mood="wow"
-        chips={["7 tests", "Under a minute", "No install", "Nothing uploaded"]}
+        photo="bench"
+        facts="7 tests, most of them under a minute. No install, nothing uploaded."
         intro={<>Real work on your processor, graphics card, memory and drive, run from inside the browser. Every test says plainly what a browser can and can&apos;t measure.</>}
       >
         <Link href="/check-my-pc-performance/" className="btn-signal inline-flex rounded-full px-5 py-3 text-sm font-bold">Run the quick test</Link>
@@ -62,48 +56,38 @@ export default function Page() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <h2 className="mt-14 text-2xl sm:text-3xl">Pick a test</h2>
-        <ul className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 lg:grid-cols-6">
-          {items.map((it) => (
-            <li key={it.path} className={it.look.span}>
-              <Link href={it.path} className={`group relative flex h-full flex-col overflow-hidden rounded-[1.6rem] border border-line p-5 transition-transform hover:-translate-y-0.5 sm:p-6 ${it.look.card}`}>
-                <div className="flex items-start justify-between gap-3">
-                  <span className="grid size-11 place-items-center rounded-2xl bg-signal text-signal-ink">
-                    <Icon name={it.info.icon} className="size-5" />
-                  </span>
-                  <SpotArt name={it.look.art} className="-mr-2 -mt-2 h-20 w-auto opacity-90 sm:h-24" />
-                </div>
-                <span className="mt-3 block font-display text-xl font-extrabold leading-tight">{it.info.name}</span>
-                <span className="mt-2 block text-sm leading-relaxed opacity-75">{it.measures}</span>
-                <span className="mt-auto pt-4">
-                  <span className="inline-flex rounded-full bg-bg/60 px-3 py-1 text-xs font-semibold text-ink">{it.time}</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-6 grid gap-x-10 gap-y-10 lg:grid-cols-12">
+          <Shot it={lead} className="lg:col-span-7" />
+          <ul className="divide-y divide-line self-start border-y border-line lg:col-span-5">
+            {plain.map((it) => (
+              <li key={it.path}>
+                <Link href={it.path} className="group block py-4">
+                  <span className="block font-display text-xl font-bold leading-snug decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{it.info.name}</span>
+                  <span className="mt-1 block leading-relaxed text-muted">{it.measures}</span>
+                  <span className="mt-1 block text-sm text-muted">{it.time}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {others.map((it) => <Shot key={it.path} it={it} className="lg:col-span-6" />)}
+        </div>
 
-        <section className="mt-14 grid grid-cols-[minmax(0,1fr)] items-center gap-6 rounded-[2rem] border border-line bg-surface p-5 sm:p-8 lg:grid-cols-[14rem_minmax(0,1fr)]">
-          <Pip mood="thinking" className="mx-auto h-36 w-auto lg:h-44" />
-          <div>
-            <h2 className="text-2xl sm:text-3xl">Not sure which to run?</h2>
-            <ol className="mt-5 grid gap-3 md:grid-cols-3">
-              {[
-                { t: "Start broad", d: "The quick performance test checks CPU, memory and GPU in about 20 seconds.", href: "/check-my-pc-performance/" },
-                { t: "Zoom in", d: "Run the full benchmark for whichever part scored lowest.", href: "/cpu-benchmark/" },
-                { t: "Add heat", d: "Suspect throttling? A stress test shows whether speed drops as it warms up.", href: "/cpu-stress-test/" },
-              ].map((s, i) => (
-                <li key={s.t}>
-                  <Link href={s.href} className="flex h-full gap-3 rounded-2xl bg-surface-2 p-4 hover:ring-1 hover:ring-accent">
-                    <span className="grid size-8 shrink-0 place-items-center rounded-full bg-ink font-display text-sm font-extrabold text-bg">{i + 1}</span>
-                    <span>
-                      <span className="block font-semibold">{s.t}</span>
-                      <span className="mt-1 block text-sm text-muted">{s.d}</span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </div>
+        <section className="mt-16">
+          <h2 className="text-2xl sm:text-3xl">Not sure which to run?</h2>
+          <ol className="mt-5 grid gap-x-10 gap-y-6 md:grid-cols-3">
+            {[
+              { t: "Start broad", d: "The quick performance test checks CPU, memory and GPU in about 20 seconds.", href: "/check-my-pc-performance/" },
+              { t: "Zoom in", d: "Run the full benchmark for whichever part scored lowest.", href: "/cpu-benchmark/" },
+              { t: "Add heat", d: "Suspect throttling? A stress test shows whether speed drops as it warms up.", href: "/cpu-stress-test/" },
+            ].map((s, i) => (
+              <li key={s.t} className="border-t-[3px] border-signal pt-3">
+                <Link href={s.href} className="group block">
+                  <span className="block font-display text-lg font-bold decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{i + 1}. {s.t}</span>
+                  <span className="mt-1 block leading-relaxed text-muted">{s.d}</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
         </section>
 
       <section className="prose-site mt-14 max-w-5xl">
@@ -119,5 +103,18 @@ export default function Page() {
       </section>
       </div>
     </>
+  );
+}
+
+function Shot({ it, className }: { it: { path: string; measures: string; time: string; info: { name: string } }; className: string }) {
+  const { size, alt } = SHOTS[it.path];
+  return (
+    <Link href={it.path} className={`group block ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/images/tools${it.path.slice(0, -1)}.webp`} alt={alt} width={size[0]} height={size[1]} loading="lazy" decoding="async" className="block h-auto w-full rounded-md border border-line" />
+      <span className="mt-3.5 block font-display text-xl font-bold leading-snug decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{it.info.name}</span>
+      <span className="mt-1 block leading-relaxed text-muted">{it.measures}</span>
+      <span className="mt-1 block text-sm text-muted">{it.time}</span>
+    </Link>
   );
 }

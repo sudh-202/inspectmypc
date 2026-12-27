@@ -19,9 +19,9 @@ function twoLines(s: string, max = 17): string[] {
 const fit = (s: string, max: number) => Math.min(max, Math.round(540 / (Math.max(1, s.length) * 0.66)));
 
 /**
- * Hero picture: a real photo of a processor with its lid off. The blank metal lid is engraved with this
- * visitor's own machine, read in the browser. The skew matches the lid's perspective in the photo
- * (photo coordinates, 1510 x 890), so the lettering scales with the picture at any width.
+ * Hero picture: a photo of a processor's blank metal lid, engraved with this visitor's own machine as read in the
+ * browser. Only the lid is shown, because the board and chip under it would belong to one brand. The skew matches
+ * the lid's perspective in the photo (photo coordinates, 912 x 790), so the lettering scales with the picture.
  */
 export default function HeroChip() {
   const d = useDevice();
@@ -44,20 +44,18 @@ export default function HeroChip() {
 
   return (
     <figure>
-      <div className="relative -mr-[24%] w-[124%] sm:-mr-[10%] sm:w-[110%] lg:-mr-[16%] lg:w-[116%]">
+      <div className="relative mx-auto max-w-[27rem] sm:max-w-[33rem] lg:max-w-[38rem]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/home/chip.webp"
-          srcSet="/images/home/chip-900.webp 900w, /images/home/chip.webp 1510w"
-          sizes="(min-width: 1024px) 760px, 110vw"
-          alt="A desktop processor with its metal lid lifted off, showing the silicon chip underneath"
-          width={1510}
-          height={890}
+          src="/images/home/lid.webp"
+          alt="The blank metal lid of a desktop processor"
+          width={912}
+          height={790}
           fetchPriority="high"
           className="hero-chip block h-auto w-full"
         />
-        <svg viewBox="0 0 1510 890" className="absolute inset-0 h-full w-full" aria-hidden="true">
-          <g key={d ? "read" : "blank"} transform="matrix(0.972 -0.236 0.262 0.965 150 345)" className={`font-display ${d ? "engrave" : ""}`} style={{ fontStretch: "112%" }}>
+        <svg viewBox="0 0 912 790" className="absolute inset-0 h-full w-full" aria-hidden="true">
+          <g key={d ? "read" : "blank"} transform="matrix(0.972 -0.236 0.262 0.965 150 255)" className={`font-display ${d ? "engrave" : ""}`} style={{ fontStretch: "112%" }}>
             {placed.map((l) => (
               <g key={l.y} fontSize={l.size} fontWeight={l.weight} letterSpacing="-0.01em">
                 <text x="1.5" y={l.y + 2.5} fill="#ffffff" fillOpacity="0.95">{l.t}</text>
@@ -67,8 +65,8 @@ export default function HeroChip() {
           </g>
         </svg>
       </div>
-      <figcaption className="mt-3 max-w-md text-sm leading-snug text-muted">
-        The engraving is what this browser says about your machine. The chip is a real Ryzen 3 with its lid off, photographed by{" "}
+      <figcaption className="mx-auto mt-3 max-w-[38rem] text-sm leading-snug text-muted">
+        Engraved with what your browser says about this machine. Photo by{" "}
         <a href="https://commons.wikimedia.org/?curid=65898394" className="underline hover:text-ink">Fritzchens Fritz</a>.
       </figcaption>
     </figure>

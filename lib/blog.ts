@@ -1,9 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { Marked } from "marked";
+import coverPhotos from "@/data/cover-photos.json";
 import guideCategories from "@/data/guide-categories.json";
 
 export interface TocItem { id: string; text: string }
+
+interface CoverPhoto { alt: string; credits?: { author: string; licence: string; page: string }[] }
+const COVERS = coverPhotos as Record<string, CoverPhoto>;
 
 export interface Post {
   slug: string;
@@ -24,6 +28,8 @@ export interface Post {
   games: string[];
   image: string;
   imageAlt: string;
+  /** Photographers to name under the cover, where the licence asks for it (data/cover-photos.json). */
+  imageCredits?: CoverPhoto["credits"];
   body: string; // markdown
   html: string;
   toc: TocItem[];
@@ -176,7 +182,7 @@ function loadAll(): Post[] {
       const date = String(data.publishDate ?? data.date);
       const toc: TocItem[] = [];
       const html = prosCons(makeMarked(toc, publishAts).parse(body) as string);
-      const cover = `/images/blog/${slug}.webp?v=3`;
+      const cover = `/images/blog/${slug}.webp?v=4`;
       return {
         slug,
         title: String(data.title ?? slug),
@@ -191,7 +197,8 @@ function loadAll(): Post[] {
         searchNames: arr(data.searchNames),
         games: arr(data.games),
         image: String(data.image ?? cover),
-        imageAlt: String(data.imageAlt ?? `${data.title ?? slug}: InspectMyPC guide cover`),
+        imageAlt: String(COVERS[slug]?.alt ?? data.imageAlt ?? `${data.title ?? slug}: InspectMyPC guide cover`),
+        imageCredits: COVERS[slug]?.credits,
         body,
         html,
         toc: toc.filter((t) => !/^(faq|frequently asked questions)$/i.test(t.text)),

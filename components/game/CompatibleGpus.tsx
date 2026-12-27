@@ -28,7 +28,7 @@ export default function CompatibleGpus({ groups, tier, label, compact = false }:
   // Brands the publisher names here that we can't count, because none of their listed cards is in our data.
   const uncounted = (tier?.gpus ?? []).filter((r) => !groups.some((g) => g.vendor === r.vendor));
   return (
-    <div className="min-w-0 rounded-3xl border border-line bg-surface p-5 sm:p-7">
+    <div className="min-w-0">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h3 className="text-lg leading-snug">Graphics cards that meet the {label.toLowerCase()} requirement</h3>
         <span className="font-mono text-xs text-muted">{total} cards</span>
@@ -38,7 +38,7 @@ export default function CompatibleGpus({ groups, tier, label, compact = false }:
           const first = gpus.slice(0, compact ? 4 : PREVIEW);
           const rest = compact ? [] : gpus.slice(PREVIEW);
           return (
-            <div key={v} className="min-w-0 rounded-2xl bg-surface-2 p-4">
+            <div key={v} className="min-w-0 border-t border-line pt-3">
               <p className="text-sm">
                 <span className="font-display font-bold">{v}</span>
                 <span className="text-muted">

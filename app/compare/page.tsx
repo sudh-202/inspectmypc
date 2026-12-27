@@ -53,10 +53,8 @@ export default function Page() {
       <PageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Compare" }]}
         title="Compare CPUs and GPUs"
-        art="versus"
-        tone="ok"
-        mood="thinking"
-        chips={[`${CPUS.length} processors`, `${GPUS.length} graphics cards`, "Published specs only"]}
+        photo="versus"
+        facts={`${CPUS.length} processors and ${GPUS.length} graphics cards, published specs only.`}
         intro={<>Pick two processors or two graphics cards and see their published specs side by side, with a measured Blender rendering median where enough public runs exist. No made-up scores, no guessed frame rates.</>}
       />
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -123,9 +121,9 @@ export default function Page() {
           </p>
 
           <h2 id="faq">Frequently asked questions</h2>
-          <div className="not-prose space-y-2">
+          <div className="not-prose divide-y divide-line border-y border-line">
             {FAQS.map((f) => (
-              <details key={f.q} className="group rounded-lg border border-line bg-surface px-4 py-3">
+              <details key={f.q} className="group py-3.5">
                 <summary className="cursor-pointer list-none font-medium [&::-webkit-details-marker]:hidden">
                   <span className="mr-2 inline-block text-accent transition-transform group-open:rotate-90">›</span>
                   {f.q}
@@ -138,19 +136,19 @@ export default function Page() {
 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           <div>
-            <p className="mb-2 text-xs font-medium text-muted">Databases</p>
-            <ul className="space-y-1.5 text-sm">
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/cpu/">CPU database ({CPUS.length})</Link></li>
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu/">GPU database ({GPUS.length})</Link></li>
+            <p className="mb-2 font-display text-sm font-extrabold">Databases</p>
+            <ul>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/cpu/">CPU database ({CPUS.length})</Link></li>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/gpu/">GPU database ({GPUS.length})</Link></li>
             </ul>
           </div>
           <div>
-            <p className="mb-2 text-xs font-medium text-muted">Measure your own</p>
-            <ul className="space-y-1.5 text-sm">
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/cpu-benchmark/">CPU benchmark</Link></li>
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu-benchmark/">GPU benchmark</Link></li>
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/gpu-detector/">GPU detector</Link></li>
-              <li><Link className="block rounded-xl border border-line bg-surface px-3.5 py-2.5 font-medium hover:border-accent hover:text-accent" href="/check-my-pc-performance/">PC performance test</Link></li>
+            <p className="mb-2 font-display text-sm font-extrabold">Measure your own</p>
+            <ul>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/cpu-benchmark/">CPU benchmark</Link></li>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/gpu-benchmark/">GPU benchmark</Link></li>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/gpu-detector/">GPU detector</Link></li>
+              <li><Link className="block py-1.5 font-medium underline-offset-4 decoration-signal decoration-[3px] hover:underline" href="/check-my-pc-performance/">PC performance test</Link></li>
             </ul>
           </div>
         </aside>
@@ -158,8 +156,8 @@ export default function Page() {
 
       <div className="mx-auto mt-14 max-w-6xl px-4 sm:px-6">
         <section>
-          <h2 className="mb-3 text-xl font-semibold">Processor comparisons</h2>
-          <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="mb-5 text-2xl sm:text-3xl">Processor comparisons</h2>
+          <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
             {CPU_PAIRS.map((p) => (
               <li key={p.slug}>
                 <PairCard href={`/compare/cpu/${p.slug}/`} a={{ name: pairName(cpuBySlug(p.a)!), vendor: cpuBySlug(p.a)!.vendor }} b={{ name: pairName(cpuBySlug(p.b)!), vendor: cpuBySlug(p.b)!.vendor }} />
@@ -168,8 +166,8 @@ export default function Page() {
           </ul>
         </section>
         <section className="mt-10">
-          <h2 className="mb-3 text-xl font-semibold">Graphics card comparisons</h2>
-          <ul className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="mb-5 text-2xl sm:text-3xl">Graphics card comparisons</h2>
+          <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
             {GPU_PAIRS.map((p) => (
               <li key={p.slug}>
                 <PairCard href={`/compare/gpu/${p.slug}/`} a={{ name: gpuBySlug(p.a)!.name, vendor: gpuBySlug(p.a)!.vendor }} b={{ name: gpuBySlug(p.b)!.name, vendor: gpuBySlug(p.b)!.vendor }} />

@@ -18,8 +18,8 @@ export default function ComingSoon({ guides }: { guides: Guide[] }) {
           <li key={g.slug} className="min-w-0" {...attrs}>
             <Link href={`/blog/${g.slug}/`} className="group block">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={g.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[460/215] w-full rounded-xl border border-line object-cover transition-transform group-hover:-translate-y-0.5" />
-              <span className="mt-1.5 block break-words text-sm leading-snug font-medium group-hover:text-accent">{g.names[0]}</span>
+              <img src={g.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[460/215] w-full rounded-md object-cover" />
+              <span className="mt-1.5 block break-words text-sm leading-snug font-semibold decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{g.names[0]}</span>
               <span className="mt-0.5 line-clamp-2 block text-xs text-muted">{g.title}</span>
             </Link>
           </li>

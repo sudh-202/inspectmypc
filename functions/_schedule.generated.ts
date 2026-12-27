@@ -19,7 +19,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/dead-pixel-vs-stuck-pixel/",
     "title": "Dead Pixel vs Stuck Pixel: How to Tell and What You Can Fix",
     "description": "Dead pixel vs stuck pixel: how to spot each with a full-screen color test, which ones you can fix, and how to check your monitor's pixel warranty.",
-    "image": "https://inspectmypc.com/images/blog/dead-pixel-vs-stuck-pixel.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/dead-pixel-vs-stuck-pixel.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -28,7 +28,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-much-vram-do-i-have/",
     "title": "How Much VRAM Do I Have? How to Check Your GPU's Video Memory",
     "description": "Check how much VRAM your graphics card has on Windows, Mac, or Linux, understand dedicated vs shared GPU memory, and see why browsers can't report it.",
-    "image": "https://inspectmypc.com/images/blog/how-much-vram-do-i-have.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-much-vram-do-i-have.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -37,7 +37,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-battery-health/",
     "title": "How to Check Your Laptop Battery Health on Windows, Mac, and Linux",
     "description": "Check laptop battery health with powercfg /batteryreport on Windows, Battery Health on macOS, or upower on Linux, and learn to calculate battery wear.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-battery-health.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-battery-health.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -46,7 +46,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-gpu-windows-11/",
     "title": "How to Check What GPU You Have on Windows 11 (5 Ways)",
     "description": "How to check your GPU on Windows 11 or 10 with Task Manager, Device Manager, dxdiag and Settings, and why browsers sometimes show the wrong card.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-gpu-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-gpu-windows-11.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -55,7 +55,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-pc-specs/",
     "title": "How to Check Your PC Specs on Windows, Mac, Linux and Chromebook",
     "description": "How to check your full PC specs (CPU, RAM, GPU, storage, motherboard) on Windows 11, macOS, Linux and ChromeOS, plus a quick browser method.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-pc-specs.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-pc-specs.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -64,7 +64,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-test-webcam-and-microphone/",
     "title": "How to Test Your Webcam and Microphone (and Fix Them When They Don't Work)",
     "description": "Test your webcam and mic in a browser, Windows, or macOS in under a minute, plus a checklist for when your camera or microphone isn't working.",
-    "image": "https://inspectmypc.com/images/blog/how-to-test-webcam-and-microphone.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-test-webcam-and-microphone.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -73,7 +73,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-my-pc-windows-11-compatible/",
     "title": "Is My PC Windows 11 Compatible? How to Check Every Requirement",
     "description": "Check if your PC can run Windows 11: the official requirements, how to verify TPM 2.0, Secure Boot and your CPU, and what to do if it fails the check.",
-    "image": "https://inspectmypc.com/images/blog/is-my-pc-windows-11-compatible.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-my-pc-windows-11-compatible.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -82,7 +82,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/refresh-rate-test-explained/",
     "title": "Refresh Rate Test Explained: Why Your 144 Hz Monitor Shows 60 Hz",
     "description": "How to check your monitor's refresh rate, how an online Hz test works, and how to fix a 144 Hz or 165 Hz monitor stuck at 60 Hz in Windows or macOS.",
-    "image": "https://inspectmypc.com/images/blog/refresh-rate-test-explained.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/refresh-rate-test-explained.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -91,7 +91,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/what-cpu-do-i-have/",
     "title": "What CPU Do I Have? How to Find Your Exact Processor Model",
     "description": "Find your exact CPU model on Windows, macOS, or Linux in seconds, learn to read Intel and AMD model numbers, and see why browsers only show core counts.",
-    "image": "https://inspectmypc.com/images/blog/what-cpu-do-i-have.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/what-cpu-do-i-have.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -100,7 +100,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/what-ram-do-i-have/",
     "title": "What RAM Do I Have? How to Check Size, Type (DDR4/DDR5) and Speed",
     "description": "Find out how much RAM you have, whether it's DDR4 or DDR5, and its speed on Windows, Mac and Linux, plus why browser RAM checks stop at 8 GB.",
-    "image": "https://inspectmypc.com/images/blog/what-ram-do-i-have.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/what-ram-do-i-have.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
@@ -109,7 +109,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-specs-on-chromebook/",
     "title": "How to Check Specs on a Chromebook (CPU, RAM, Storage)",
     "description": "How to check specs on a Chromebook: use the Diagnostics app, chrome://system and Storage management to find your CPU, RAM and storage without extensions.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-specs-on-chromebook.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-specs-on-chromebook.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-07T00:00:00.000Z"
   },
@@ -118,7 +118,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-my-pc-good-for-gaming/",
     "title": "Is My PC Good for Gaming? A 5-Minute Check",
     "description": "Is my PC good for gaming? Run a 5-minute browser check, then match your graphics card, RAM and CPU to tiers built from real published game requirements.",
-    "image": "https://inspectmypc.com/images/blog/is-my-pc-good-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-my-pc-good-for-gaming.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-07T00:00:00.000Z"
   },
@@ -127,7 +127,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-this-game/",
     "title": "Can My PC Run This Game? How to Compare System Requirements",
     "description": "How to check if your PC can run a game: get your specs without installing anything, compare them line by line, and read minimum vs recommended correctly.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-this-game.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-this-game.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-08T00:00:00.000Z"
   },
@@ -136,7 +136,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-mac-specs/",
     "title": "How to Check Your Mac Specs: Chip, RAM, GPU and Model Year",
     "description": "How to check Mac specs in About This Mac, System Settings and System Report: find your chip, memory, graphics and model year on Apple silicon or Intel.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-mac-specs.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-mac-specs.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-08T00:00:00.000Z"
   },
@@ -145,7 +145,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-much-ram-for-gaming/",
     "title": "How Much RAM Do You Need for Gaming in 2027?",
     "description": "How much RAM for gaming in 2027? 16 GB runs nearly everything and 32 GB is what new releases recommend. See real Steam requirements and published tests.",
-    "image": "https://inspectmypc.com/images/blog/how-much-ram-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-much-ram-for-gaming.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-09T00:00:00.000Z"
   },
@@ -154,7 +154,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-ram-speed-windows-11/",
     "title": "How to Check RAM Speed on Windows 11 (MHz vs MT/s)",
     "description": "How to check RAM speed on Windows 11 with Task Manager or PowerShell, why some tools show half the number, and how to tell if XMP or EXPO is switched on.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-ram-speed-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-ram-speed-windows-11.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-09T00:00:00.000Z"
   },
@@ -163,7 +163,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-gpu-pc-equivalent/",
     "title": "What PC Graphics Card Is the PS5 Equivalent To?",
     "description": "The PS5 GPU equivalent on PC is closest to a Radeon RX 6700, or roughly an RTX 2070 Super from Nvidia. See the published specs side by side and the caveats.",
-    "image": "https://inspectmypc.com/images/blog/ps5-gpu-pc-equivalent.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-gpu-pc-equivalent.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-10T00:00:00.000Z"
   },
@@ -172,7 +172,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-vs-gaming-pc/",
     "title": "PS5 vs Gaming PC: Which Is Better Value Over 5 Years?",
     "description": "PS5 vs gaming PC over five years: a simple cost formula for hardware, online subscription, games and upgrades, plus how to check the PC you already own.",
-    "image": "https://inspectmypc.com/images/blog/ps5-vs-gaming-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-vs-gaming-pc.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-10T00:00:00.000Z"
   },
@@ -181,7 +181,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/cpu-gpu-bottleneck-explained/",
     "title": "CPU vs GPU Bottleneck: How to Tell Which One Is Holding You Back",
     "description": "CPU bottleneck explained: two tests that show whether your CPU or GPU is limiting your frame rate, a table for reading the results, and what to do next.",
-    "image": "https://inspectmypc.com/images/blog/cpu-gpu-bottleneck-explained.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/cpu-gpu-bottleneck-explained.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-11T00:00:00.000Z"
   },
@@ -190,7 +190,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/why-is-my-pc-so-slow/",
     "title": "Why Is My PC So Slow All of a Sudden? 10 Checks",
     "description": "Why is my PC so slow all of a sudden? Ten checks in order, from a two-minute Task Manager look to startup apps, storage, updates, heat and malware.",
-    "image": "https://inspectmypc.com/images/blog/why-is-my-pc-so-slow.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/why-is-my-pc-so-slow.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-11T00:00:00.000Z"
   },
@@ -199,7 +199,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-8gb-vram-enough/",
     "title": "Is 8GB VRAM Enough for Gaming at 1080p?",
     "description": "Is 8GB VRAM enough? At 1080p, mostly yes. See what Steam requirement pages, Nvidia and AMD say, where 8GB runs out, and when 16GB is worth paying for.",
-    "image": "https://inspectmypc.com/images/blog/is-8gb-vram-enough.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-8gb-vram-enough.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-12T00:00:00.000Z"
   },
@@ -208,7 +208,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/test-used-laptop-before-buying/",
     "title": "How to Test a Used Laptop Before You Buy It (Checklist)",
     "description": "How to test a used laptop before buying: a 15-minute, no-install checklist for the screen, keyboard, camera, battery, storage and the seller's account locks.",
-    "image": "https://inspectmypc.com/images/blog/test-used-laptop-before-buying.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/test-used-laptop-before-buying.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-12T00:00:00.000Z"
   },
@@ -217,7 +217,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-motherboard-model/",
     "title": "How to Check Your Motherboard Model Without Opening the PC",
     "description": "How to check your motherboard model in Windows 11 without opening the case: msinfo32, a PowerShell command, and what to do when a prebuilt PC hides the answer.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-motherboard-model.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-motherboard-model.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-13T05:30:00.000Z"
   },
@@ -226,7 +226,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/integrated-vs-dedicated-graphics-laptop/",
     "title": "Integrated or Dedicated GPU? How to Tell What Your Laptop Uses",
     "description": "How to tell if your laptop has dedicated graphics: check Task Manager for GPU 0 and GPU 1, see why a browser shows Intel UHD, and make a game use the right GPU.",
-    "image": "https://inspectmypc.com/images/blog/integrated-vs-dedicated-graphics-laptop.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/integrated-vs-dedicated-graphics-laptop.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-13T13:30:00.000Z"
   },
@@ -235,7 +235,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/monitor-stuck-at-60hz/",
     "title": "144Hz Monitor Stuck at 60Hz? How to Fix It on Windows",
     "description": "144Hz monitor only showing 60Hz? Check the Windows setting, monitor menu, cable and port limits and driver, then confirm the fix with a refresh rate test.",
-    "image": "https://inspectmypc.com/images/blog/monitor-stuck-at-60hz.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/monitor-stuck-at-60hz.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-13T17:00:00.000Z"
   },
@@ -244,7 +244,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-free-ram-slots/",
     "title": "How Many RAM Slots Do I Have Free? Check Without Opening",
     "description": "How to check how many RAM slots you have free on Windows 11 without opening the case, why Task Manager's count can mislead, and how to spot soldered laptop RAM.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-free-ram-slots.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-free-ram-slots.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-14T05:30:00.000Z"
   },
@@ -253,7 +253,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-thermal-throttling/",
     "title": "Is My Laptop Thermal Throttling? How to Check and Fix It",
     "description": "How to tell if your laptop is thermal throttling: a repeat-run benchmark test, the HWiNFO flags, how thermal differs from power limits, and the fixes that help.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-thermal-throttling.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-thermal-throttling.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-14T13:30:00.000Z"
   },
@@ -262,7 +262,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/controller-stick-drift-test/",
     "title": "How to Test Controller Stick Drift on PC (Xbox, PS5, Switch)",
     "description": "How to test stick drift on PC with a gamepad tester: what the numbers mean, software fixes to try first, and what to do for Xbox, PS5 and Switch controllers.",
-    "image": "https://inspectmypc.com/images/blog/controller-stick-drift-test.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/controller-stick-drift-test.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-14T17:00:00.000Z"
   },
@@ -271,7 +271,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-controller-not-working-on-pc/",
     "title": "PS5 Controller Not Working on PC? Fixes That Work",
     "description": "PS5 controller not working on PC? Check whether Windows sees it first, then fix Bluetooth, USB, Steam Input and game support problems, step by step.",
-    "image": "https://inspectmypc.com/images/blog/ps5-controller-not-working-on-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-controller-not-working-on-pc.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-15T05:30:00.000Z"
   },
@@ -280,7 +280,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ssd-or-hdd-windows-11/",
     "title": "Do I Have an SSD or HDD? 4 Ways to Check on Windows 11",
     "description": "How to check if you have an SSD or HDD on Windows 11: four built-in methods, how to tell NVMe from SATA, and why the difference matters when you upgrade.",
-    "image": "https://inspectmypc.com/images/blog/ssd-or-hdd-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ssd-or-hdd-windows-11.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-15T13:30:00.000Z"
   },
@@ -289,7 +289,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-check-tpm-2-0/",
     "title": "How to Check if TPM 2.0 Is Enabled (and Turn It On)",
     "description": "How to check if TPM 2.0 is enabled with tpm.msc, Windows Security or PowerShell, plus the BIOS menu names for Intel PTT and AMD fTPM on common motherboards.",
-    "image": "https://inspectmypc.com/images/blog/how-to-check-tpm-2-0.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-tpm-2-0.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-15T17:00:00.000Z"
   },
@@ -298,7 +298,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/windows-10-end-of-support-old-pc/",
     "title": "Windows 10 Support Ended: What to Do If Your PC Can't Upgrade",
     "description": "Your PC can't upgrade to Windows 11? Find out if the blocker is fixable, what Windows 10 ESU covers until October 2027, and the options for an unsupported CPU.",
-    "image": "https://inspectmypc.com/images/blog/windows-10-end-of-support-old-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/windows-10-end-of-support-old-pc.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-16T05:30:00.000Z"
   },
@@ -307,7 +307,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/gpu-tier-list-by-generation/",
     "title": "GPU Tier List: Where Your Graphics Card Sits by Generation",
     "description": "A GPU tier list built from published specs: see where your graphics card sits by generation and class, from GTX 10 to RTX 50, Radeon RX and Intel Arc.",
-    "image": "https://inspectmypc.com/images/blog/gpu-tier-list-by-generation.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/gpu-tier-list-by-generation.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-16T13:30:00.000Z"
   },
@@ -316,7 +316,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-pro-pc-equivalent/",
     "title": "PS5 Pro PC Equivalent: Which GPU and CPU Match It?",
     "description": "The PS5 Pro has no exact PC equivalent. See its specs next to RX and RTX candidates, why its teraflops are quoted three ways, and which CPU matches it.",
-    "image": "https://inspectmypc.com/images/blog/ps5-pro-pc-equivalent.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-pro-pc-equivalent.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-16T17:00:00.000Z"
   },
@@ -325,7 +325,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/xbox-series-x-vs-series-s-specs/",
     "title": "Xbox Series X vs Series S: Specs Difference Explained",
     "description": "Xbox Series X vs Series S specs side by side: 12 vs 4 teraflops, 16 vs 10 GB of memory, 4K vs 1440p, the disc drive and the closest PC graphics cards.",
-    "image": "https://inspectmypc.com/images/blog/xbox-series-x-vs-series-s-specs.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/xbox-series-x-vs-series-s-specs.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-17T05:30:00.000Z"
   },
@@ -334,7 +334,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/switch-2-vs-steam-deck/",
     "title": "Switch 2 vs Steam Deck: Specs and Power Compared",
     "description": "Switch 2 vs Steam Deck compared on screen, chip, memory, battery and weight, with official specs kept apart from clock speeds Nintendo hasn't confirmed.",
-    "image": "https://inspectmypc.com/images/blog/switch-2-vs-steam-deck.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/switch-2-vs-steam-deck.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-17T13:30:00.000Z"
   },
@@ -343,7 +343,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/what-is-a-good-ping-for-gaming/",
     "title": "What Is a Good Ping for Gaming? Ping, Jitter and Packet Loss",
     "description": "What is a good ping for gaming? Under 50 ms is good, 100 ms is noticeable. See how jitter and packet loss matter, how to test them and what to fix first.",
-    "image": "https://inspectmypc.com/images/blog/what-is-a-good-ping-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/what-is-a-good-ping-for-gaming.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-17T17:00:00.000Z"
   },
@@ -352,7 +352,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/safe-gpu-temperature-gaming/",
     "title": "What's a Safe GPU Temperature While Gaming?",
     "description": "What's a safe GPU temperature while gaming? There's no single number. See NVIDIA's published maximums, AMD's junction reading and what to do if yours runs hot.",
-    "image": "https://inspectmypc.com/images/blog/safe-gpu-temperature-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/safe-gpu-temperature-gaming.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-18T05:30:00.000Z"
   },
@@ -361,7 +361,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/laptop-gpu-vs-desktop-gpu/",
     "title": "Laptop GPU vs Desktop GPU: Why the Same Name Isn't the Same",
     "description": "Laptop GPU vs desktop GPU: a laptop RTX 4070 isn't a desktop RTX 4070. See NVIDIA's published cores, memory and power for same-name pairs and why power matters.",
-    "image": "https://inspectmypc.com/images/blog/laptop-gpu-vs-desktop-gpu.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/laptop-gpu-vs-desktop-gpu.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-18T13:30:00.000Z"
   },
@@ -370,7 +370,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/nvidia-gpu-names-explained/",
     "title": "NVIDIA GPU Names Explained: RTX, 60 vs 70, Ti and Super",
     "description": "NVIDIA GPU naming explained: what RTX and GTX mean, how the generation and tier digits work, what Ti and Super add, and why an RTX 4070 isn't an RTX 3080.",
-    "image": "https://inspectmypc.com/images/blog/nvidia-gpu-names-explained.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/nvidia-gpu-names-explained.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-18T17:00:00.000Z"
   },
@@ -379,7 +379,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-ram-dual-channel/",
     "title": "Is My RAM Running in Dual Channel? How to Check",
     "description": "How to check if RAM is dual channel on Windows 11: count your sticks in Task Manager, read CPU-Z's Channel # field, and fix the slots if it says single.",
-    "image": "https://inspectmypc.com/images/blog/check-ram-dual-channel.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-ram-dual-channel.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-19T05:30:00.000Z"
   },
@@ -388,7 +388,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/find-laptop-model-number/",
     "title": "How to Find Your Laptop Model Number on Windows",
     "description": "How to find your laptop model number on Windows 11: System Information, a PowerShell command that replaces WMIC, and where Dell, HP, Lenovo and ASUS keep it.",
-    "image": "https://inspectmypc.com/images/blog/find-laptop-model-number.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/find-laptop-model-number.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-19T13:30:00.000Z"
   },
@@ -397,7 +397,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-hdr-support-windows-11/",
     "title": "Does My Monitor Support HDR? How to Check on Windows 11",
     "description": "Does my monitor support HDR? Check Windows 11 Settings, confirm with dxdiag, learn what HDR10 and DisplayHDR 400 mean, and fix HDR that looks washed out.",
-    "image": "https://inspectmypc.com/images/blog/check-hdr-support-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-hdr-support-windows-11.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-19T17:00:00.000Z"
   },
@@ -406,7 +406,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/keyboard-ghosting-test/",
     "title": "Keyboard Ghosting: Why Some Keys Don't Register Together",
     "description": "Keyboard ghosting explained: why keys don't register together, how rollover and anti-ghosting work, and a WASD, Shift and Space test you can run in a minute.",
-    "image": "https://inspectmypc.com/images/blog/keyboard-ghosting-test.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/keyboard-ghosting-test.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-20T05:30:00.000Z"
   },
@@ -415,7 +415,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/mouse-double-clicking-fix/",
     "title": "Mouse Double-Clicking on One Click? How to Test and Fix It",
     "description": "Mouse double clicking when you click once? Run our mouse test, rule out Windows 11 settings and USB issues, then pick cleaning, warranty or a replacement.",
-    "image": "https://inspectmypc.com/images/blog/mouse-double-clicking-fix.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/mouse-double-clicking-fix.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-20T13:30:00.000Z"
   },
@@ -424,7 +424,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/microphone-not-working-windows-11/",
     "title": "Microphone Not Working on Windows 11? Step-by-Step Fix",
     "description": "Microphone not working on Windows 11? Use our mic test as a checkpoint, then fix privacy settings, the input device, drivers and Teams, one step at a time.",
-    "image": "https://inspectmypc.com/images/blog/microphone-not-working-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/microphone-not-working-windows-11.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-20T17:00:00.000Z"
   },
@@ -433,7 +433,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-8gb-ram-enough-windows-11/",
     "title": "Is 8GB RAM Enough for Windows 11 in 2027?",
     "description": "Is 8GB RAM enough for Windows 11? For browsing, Office and streaming, yes. See Microsoft's minimum, 2026 tests, where 8GB runs out, and who needs 16GB.",
-    "image": "https://inspectmypc.com/images/blog/is-8gb-ram-enough-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-8gb-ram-enough-windows-11.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-21T05:30:00.000Z"
   },
@@ -442,7 +442,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/core-i5-vs-i7-for-gaming/",
     "title": "Core i5 vs i7 for Gaming: Do You Need the i7?",
     "description": "Core i5 vs i7 for gaming: usually no, the graphics card matters more, and generation beats the badge. See cores, cache and review findings, plus Ryzen 5 vs 7.",
-    "image": "https://inspectmypc.com/images/blog/core-i5-vs-i7-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/core-i5-vs-i7-for-gaming.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-21T13:30:00.000Z"
   },
@@ -451,7 +451,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-pro-vs-xbox-series-x/",
     "title": "PS5 Pro vs Xbox Series X: Specs Compared Side by Side",
     "description": "PS5 Pro vs Xbox Series X specs side by side: 60 vs 52 compute units, 16.7 or 18.05 vs 12 teraflops, memory, CPU, and why Sony's figures get quoted three ways.",
-    "image": "https://inspectmypc.com/images/blog/ps5-pro-vs-xbox-series-x.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-pro-vs-xbox-series-x.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-21T17:00:00.000Z"
   },
@@ -460,7 +460,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/switch-2-vs-ps5/",
     "title": "Switch 2 vs PS5: How Much More Powerful Is the PS5?",
     "description": "Switch 2 vs PS5: the PS5 is far stronger on paper, roughly 3x docked and 6x handheld in compute. See the specs and what Nintendo hasn't confirmed.",
-    "image": "https://inspectmypc.com/images/blog/switch-2-vs-ps5.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/switch-2-vs-ps5.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-22T05:30:00.000Z"
   },
@@ -469,7 +469,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/xbox-series-s-pc-equivalent/",
     "title": "Xbox Series S PC Equivalent: What GPU Matches It?",
     "description": "Xbox Series S GPU equivalent: the Radeon RX 6400 and RX 6500 XT are closest by design, while RX 5500 XT and GTX 1650 Super get named too. See the specs and why.",
-    "image": "https://inspectmypc.com/images/blog/xbox-series-s-pc-equivalent.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/xbox-series-s-pc-equivalent.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-22T13:30:00.000Z"
   },
@@ -478,7 +478,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/ps5-vs-ps5-pro-specs/",
     "title": "PS5 vs PS5 Pro: Every Spec Difference Explained",
     "description": "PS5 vs PS5 Pro specs: 36 vs 60 compute units, 10.3 vs 16.7 or 18.05 teraflops, 2 GB of extra DDR5, 2 TB storage, PSSR and which figures Sony never published.",
-    "image": "https://inspectmypc.com/images/blog/ps5-vs-ps5-pro-specs.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/ps5-vs-ps5-pro-specs.webp?v=4",
     "category": "Consoles",
     "publishAt": "2026-12-22T17:00:00.000Z"
   },
@@ -487,7 +487,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-a-macbook-play-games/",
     "title": "Can a MacBook Play Games? What Apple Silicon Can Run",
     "description": "Can a MacBook play games? Yes, through native Mac games, Windows translation tools or cloud gaming. See what each route needs and where it falls short.",
-    "image": "https://inspectmypc.com/images/blog/can-a-macbook-play-games.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-a-macbook-play-games.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-23T05:30:00.000Z"
   },
@@ -496,7 +496,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/steam-on-chromebook-requirements/",
     "title": "Can My Chromebook Run Steam? Requirements Explained",
     "description": "Can a Chromebook run Steam? Google's Steam beta was set to end January 1, 2026. See the requirements it listed, why articles disagree, and what to use now.",
-    "image": "https://inspectmypc.com/images/blog/steam-on-chromebook-requirements.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/steam-on-chromebook-requirements.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-23T13:30:00.000Z"
   },
@@ -505,7 +505,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/intel-cpu-generation/",
     "title": "What Generation Is My Intel CPU? How to Read the Model Number",
     "description": "How to check your Intel processor generation: read the digits after i3, i5, i7 or i9, decode Core Ultra series and suffixes, and see which gens run Windows 11.",
-    "image": "https://inspectmypc.com/images/blog/intel-cpu-generation.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/intel-cpu-generation.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-23T17:00:00.000Z"
   },
@@ -514,7 +514,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/amd-ryzen-names-explained/",
     "title": "AMD Ryzen Names Explained: How to Tell the Generation",
     "description": "AMD Ryzen naming explained: how to read desktop and laptop model numbers, what X, G, F, X3D, U and HS mean, and why Ryzen 7000 laptops mix Zen versions.",
-    "image": "https://inspectmypc.com/images/blog/amd-ryzen-names-explained.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/amd-ryzen-names-explained.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-24T05:30:00.000Z"
   },
@@ -523,7 +523,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-directx-version-dxdiag/",
     "title": "How to Check Your DirectX Version (dxdiag Explained)",
     "description": "How to check your DirectX version with dxdiag: open it, read the System and Display tabs, tell DirectX 12 from feature level 12_1, and save a report to share.",
-    "image": "https://inspectmypc.com/images/blog/check-directx-version-dxdiag.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-directx-version-dxdiag.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-24T13:30:00.000Z"
   },
@@ -532,7 +532,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-power-supply-wattage/",
     "title": "What Power Supply Do I Have? Check Without Opening the PC",
     "description": "How to check what power supply you have: why Windows can't show PSU wattage, where to find it without opening the PC, and how to read it before a GPU upgrade.",
-    "image": "https://inspectmypc.com/images/blog/check-power-supply-wattage.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-power-supply-wattage.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-24T17:00:00.000Z"
   },
@@ -541,7 +541,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/laptop-gpu-tgp-explained/",
     "title": "Laptop GPU TGP Explained: How to Check Your GPU's Wattage",
     "description": "What laptop GPU TGP means, why two laptops with the same GPU name differ, and how to check your GPU's wattage on a spec sheet or in NVIDIA Control Panel.",
-    "image": "https://inspectmypc.com/images/blog/laptop-gpu-tgp-explained.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/laptop-gpu-tgp-explained.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-25T05:30:00.000Z"
   },
@@ -550,7 +550,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-webgpu-support/",
     "title": "Does My Browser Support WebGPU? How to Check and Enable It",
     "description": "Does my browser support WebGPU? Check in one click, see which Chrome, Edge, Firefox and Safari versions ship it, and fix the 'supported but no adapter' error.",
-    "image": "https://inspectmypc.com/images/blog/check-webgpu-support.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-webgpu-support.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-25T13:30:00.000Z"
   },
@@ -559,7 +559,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/change-refresh-rate-mac/",
     "title": "How to Change Refresh Rate on a Mac (ProMotion and 120Hz)",
     "description": "How to change refresh rate on a Mac: the System Settings steps, ProMotion on MacBook Pro, external 144Hz monitors, and what to try when the option is missing.",
-    "image": "https://inspectmypc.com/images/blog/change-refresh-rate-mac.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/change-refresh-rate-mac.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-25T17:00:00.000Z"
   },
@@ -568,7 +568,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/laptop-overheating-loud-fan/",
     "title": "Laptop Overheating and Fan Loud? Causes and Fixes",
     "description": "Laptop overheating and the fan loud all the time? Work out whether it's normal, then fix it by symptom: idle noise, gaming heat, battery, dust and airflow.",
-    "image": "https://inspectmypc.com/images/blog/laptop-overheating-loud-fan.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/laptop-overheating-loud-fan.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-26T05:30:00.000Z"
   },
@@ -577,7 +577,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-cpu-temperature-windows-11/",
     "title": "How to Check CPU Temperature on Windows 11",
     "description": "How to check CPU temperature on Windows 11: Task Manager can't, so use UEFI, Intel XTU, HWiNFO or Core Temp, then judge the reading against your chip's limit.",
-    "image": "https://inspectmypc.com/images/blog/check-cpu-temperature-windows-11.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-cpu-temperature-windows-11.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-26T13:30:00.000Z"
   },
@@ -586,7 +586,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/check-hardware-specs-linux/",
     "title": "How to Check Hardware Specs on Linux (CPU, RAM, GPU)",
     "description": "How to check hardware specs on Linux: lscpu for the CPU, free -h for RAM, lspci for the GPU, plus lshw, dmidecode and inxi, and a no-terminal option.",
-    "image": "https://inspectmypc.com/images/blog/check-hardware-specs-linux.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/check-hardware-specs-linux.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-26T17:00:00.000Z"
   },
@@ -595,7 +595,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-integrated-graphics-good-for-gaming/",
     "title": "Is Integrated Graphics Good Enough for Gaming?",
     "description": "Is integrated graphics good for gaming? Yes for esports and older games, no for ray-traced new releases. See publisher minimums and dual-channel RAM.",
-    "image": "https://inspectmypc.com/images/blog/is-integrated-graphics-good-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-integrated-graphics-good-for-gaming.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-27T05:30:00.000Z"
   },
@@ -604,7 +604,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/how-to-increase-fps-low-end-pc/",
     "title": "How to Increase FPS on a Low-End PC (Windows 11)",
     "description": "How to increase FPS on a low-end PC: find your real limit first, then fix in-game settings, render scale, background load, drivers and Windows 11 options.",
-    "image": "https://inspectmypc.com/images/blog/how-to-increase-fps-low-end-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/how-to-increase-fps-low-end-pc.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-27T13:30:00.000Z"
   },
@@ -613,7 +613,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/wifi-vs-ethernet-for-gaming/",
     "title": "Wi-Fi vs Ethernet for Gaming: Does a Cable Really Help?",
     "description": "Wi-Fi vs Ethernet for gaming: what HP, Xbox, NVIDIA and Microsoft say, why wired is steadier, and how to test both on your own PC with a speed and ping test.",
-    "image": "https://inspectmypc.com/images/blog/wifi-vs-ethernet-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/wifi-vs-ethernet-for-gaming.webp?v=4",
     "category": "Troubleshooting",
     "publishAt": "2026-12-27T17:00:00.000Z"
   },
@@ -622,7 +622,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/is-gtx-1650-still-good-for-gaming/",
     "title": "Is the GTX 1650 Still Good for Gaming? A Spec-Based Look",
     "description": "Is the GTX 1650 good for gaming in 2026? A spec check against Steam minimums: 4 GB VRAM, no ray tracing, which games fit, and how it compares with an RTX 3050.",
-    "image": "https://inspectmypc.com/images/blog/is-gtx-1650-still-good-for-gaming.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/is-gtx-1650-still-good-for-gaming.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-28T05:30:00.000Z"
   },
@@ -631,7 +631,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/teraflops-explained-consoles/",
     "title": "What Are Teraflops and Do They Matter for Consoles?",
     "description": "What are teraflops? The shader cores x 2 x clock formula for PS5, Xbox and Steam Deck, why TFLOPS don't compare across GPU designs, and the PS5 Pro figures.",
-    "image": "https://inspectmypc.com/images/blog/teraflops-explained-consoles.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/teraflops-explained-consoles.webp?v=4",
     "category": "Hardware explained",
     "publishAt": "2026-12-28T13:30:00.000Z"
   },
@@ -640,7 +640,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/what-is-my-screen-resolution/",
     "title": "What Is My Screen Resolution? Native vs Scaled Explained",
     "description": "What is my screen resolution? How to check it on Windows, Mac and phones, why browsers report a smaller scaled number, and native vs scaled resolution.",
-    "image": "https://inspectmypc.com/images/blog/what-is-my-screen-resolution.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/what-is-my-screen-resolution.webp?v=4",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-28T17:00:00.000Z"
   },
@@ -649,7 +649,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/will-gta-6-come-to-pc/",
     "title": "Will GTA 6 Come to PC? Expected Date and Specs",
     "description": "GTA 6 has no official PC version yet. See Rockstar's own console-to-PC gaps, our estimated release window, and the PC specs we would plan for right now.",
-    "image": "https://inspectmypc.com/images/blog/will-gta-6-come-to-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/will-gta-6-come-to-pc.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2026-12-29T05:30:00.000Z"
   },
@@ -658,7 +658,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/steam-winter-sale-2026-games-your-pc-can-run/",
     "title": "Steam Winter Sale 2026: Best Deals Your PC Can Actually Run",
     "description": "20 Steam Winter Sale 2026 deals sorted by PC: integrated graphics, GTX 1650, RTX 3060 and above. US prices, official minimum cards and what to check first.",
-    "image": "https://inspectmypc.com/images/blog/steam-winter-sale-2026-games-your-pc-can-run.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/steam-winter-sale-2026-games-your-pc-can-run.webp?v=4",
     "category": "Deals and sales",
     "publishAt": "2026-12-29T09:00:00.000Z"
   },
@@ -667,7 +667,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/game-awards-2026-winners-on-pc/",
     "title": "Game Awards 2026 Winners You Can Play on PC",
     "description": "Twelve Game Awards 2026 winners run on PC, but Game of the Year GTA 6 does not. See the graphics card and RAM each one needs, from old laptops to an RTX 4060.",
-    "image": "https://inspectmypc.com/images/blog/game-awards-2026-winners-on-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/game-awards-2026-winners-on-pc.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-29T13:30:00.000Z"
   },
@@ -676,7 +676,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/which-pc-part-to-upgrade-first-2027-games/",
     "title": "Which PC Part to Upgrade First for 2027 Games",
     "description": "Windows 11, SSD, 16 GB of RAM, then the graphics card: what to upgrade first for 2027 PC games, worked out from the official requirements of six big releases.",
-    "image": "https://inspectmypc.com/images/blog/which-pc-part-to-upgrade-first-2027-games.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/which-pc-part-to-upgrade-first-2027-games.webp?v=4",
     "category": "Upgrades and buying",
     "publishAt": "2026-12-29T17:00:00.000Z"
   },
@@ -685,7 +685,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-metro-2039/",
     "title": "Can My PC Run Metro 2039? Ray Tracing and Expected Specs",
     "description": "Metro 2039 needs a ray tracing capable card, so most GTX PCs are out. Which cards qualify, plus our estimate of the PC specs until 4A Games publishes them.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-metro-2039.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-metro-2039.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2026-12-30T05:30:00.000Z"
   },
@@ -694,7 +694,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-modern-warfare-4/",
     "title": "Can My PC Run Modern Warfare 4? Secure Boot Explained",
     "description": "Modern Warfare 4 runs on cards as old as a GTX 970, but your PC also needs TPM 2.0 and Secure Boot. Check both in two minutes, then compare your specs.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-modern-warfare-4.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-modern-warfare-4.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-30T13:30:00.000Z"
   },
@@ -703,7 +703,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/pc-games-announced-game-awards-2026/",
     "title": "PC Games Announced at The Game Awards 2026: Dates, Specs",
     "description": "24 new games were announced around The Game Awards 2026. See which have real PC specs on Steam, which are still blank, and our estimates for the big names.",
-    "image": "https://inspectmypc.com/images/blog/pc-games-announced-game-awards-2026.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/pc-games-announced-game-awards-2026.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2026-12-30T17:00:00.000Z"
   },
@@ -712,7 +712,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-fable/",
     "title": "Can My PC Run Fable (2027)? Specs for Every Tier",
     "description": "Fable needs an RTX 2060 or RX 6600, 12 GB of RAM and 135 GB of SSD space at minimum. See which cards reach 60 fps, and where common gaming PCs stand.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-fable.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-fable.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2026-12-31T05:30:00.000Z"
   },
@@ -721,7 +721,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-resident-evil-requiem/",
     "title": "Can My PC Run Resident Evil Requiem? 30 vs 60 FPS",
     "description": "Resident Evil Requiem needs a GTX 1660 for 30 fps or an RTX 2060 Super for 60 fps, and both targets use upscaling. See what that means for your own PC.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-resident-evil-requiem.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-resident-evil-requiem.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-31T13:30:00.000Z"
   },
@@ -730,7 +730,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/game-awards-nominees-low-end-pc/",
     "title": "Game Awards 2026 Nominees for a Low-End PC or GTX 1650",
     "description": "25 Game Awards 2026 nominees a weak PC can play: ten for integrated graphics and basic laptops, fifteen for a GTX 1650, with the RAM and disk space each needs.",
-    "image": "https://inspectmypc.com/images/blog/game-awards-nominees-low-end-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/game-awards-nominees-low-end-pc.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2026-12-31T17:00:00.000Z"
   },
@@ -739,7 +739,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-the-witcher-4/",
     "title": "Can My PC Run The Witcher 4? Expected Specs and Date",
     "description": "The Witcher 4 is due in 2028 and its PC requirements still say TBA. Our estimate of the specs, the reasoning behind it, and when an upgrade makes sense.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-witcher-4.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-witcher-4.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-01T05:30:00.000Z"
   },
@@ -748,7 +748,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-crimson-desert/",
     "title": "Can My PC Run Crimson Desert? Intel Arc and Storage",
     "description": "Crimson Desert runs from a GTX 1060 up and has worked on Intel Arc since April 2026. The surprise is storage: 180 GB on an SSD. See which tier your PC fits.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-crimson-desert.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-crimson-desert.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-01T13:30:00.000Z"
   },
@@ -757,7 +757,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/biggest-pc-games-early-2027-requirements/",
     "title": "Biggest PC Games of Early 2027 and What They Need",
     "description": "PC games due January to May 2027 with official specs in one table: Tomb Raider, Fable, Exodus, Final Fantasy VII and more, plus estimates where none exist.",
-    "image": "https://inspectmypc.com/images/blog/biggest-pc-games-early-2027-requirements.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/biggest-pc-games-early-2027-requirements.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-01T17:00:00.000Z"
   },
@@ -766,7 +766,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-marvels-iron-man/",
     "title": "Can My PC Run Marvel's Iron Man? Expected Specs",
     "description": "Marvel's Iron Man is coming to PC in 2027, but its Steam specs still say TBD. Here is our estimate of the requirements and release window, with the reasons.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-marvels-iron-man.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-marvels-iron-man.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-02T05:30:00.000Z"
   },
@@ -775,7 +775,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-007-first-light/",
     "title": "Can My PC Run 007 First Light? Every Tier, by Card",
     "description": "007 First Light starts at a GTX 1660 for 1080p at 30 fps and an RTX 3060 Ti for 60 fps. Find your card in one table, and see what path tracing really costs.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-007-first-light.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-007-first-light.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-02T13:30:00.000Z"
   },
@@ -784,7 +784,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/pc-games-that-require-ray-tracing/",
     "title": "PC Games That Require a Ray Tracing Graphics Card",
     "description": "Six PC games won't accept a GTX card because they need ray tracing hardware. See the list, which graphics cards qualify, and where ray tracing stays optional.",
-    "image": "https://inspectmypc.com/images/blog/pc-games-that-require-ray-tracing.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/pc-games-that-require-ray-tracing.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-02T17:00:00.000Z"
   },
@@ -793,7 +793,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-tomb-raider-legacy-of-atlantis/",
     "title": "Can My PC Run Tomb Raider: Legacy of Atlantis?",
     "description": "Tomb Raider: Legacy of Atlantis raised its PC specs. It now needs an RTX 2070 or RX 5700, Windows 11 and an SSD. See what changed and if your PC still fits.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-tomb-raider-legacy-of-atlantis.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-tomb-raider-legacy-of-atlantis.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-03T05:30:00.000Z"
   },
@@ -802,7 +802,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-control-resonant/",
     "title": "Can My PC Run Control Resonant? RT and Path Tracing Too",
     "description": "Control Resonant needs a GTX 1070 for 1080p at 30 fps, and that already includes upscaling. See what each ray tracing tier needs and which cards miss out.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-control-resonant.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-control-resonant.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-03T13:30:00.000Z"
   },
@@ -811,7 +811,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/will-ghost-of-yotei-come-to-pc/",
     "title": "Will Ghost of Yōtei Come to PC? Our Estimate",
     "description": "Ghost of Yōtei has no PC version, and Bloomberg reports Sony dropped it. See our estimated date and specs if that changes, and whether you can run Tsushima.",
-    "image": "https://inspectmypc.com/images/blog/will-ghost-of-yotei-come-to-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/will-ghost-of-yotei-come-to-pc.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-03T17:00:00.000Z"
   },
@@ -820,7 +820,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-the-blood-of-dawnwalker/",
     "title": "The Blood of Dawnwalker PC: Is a GTX 1060 Enough?",
     "description": "A 6 GB GTX 1060 meets Dawnwalker's minimum, but only for 1080p Low at 30 fps with upscaling. See what each tier needs and which settings to lower first.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-blood-of-dawnwalker.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-blood-of-dawnwalker.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-04T05:30:00.000Z"
   },
@@ -829,7 +829,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-forza-horizon-6/",
     "title": "Can My PC Run Forza Horizon 6? Why a GTX 1080 May Not",
     "description": "Forza Horizon 6 lists a GTX 1650 as its minimum, yet a faster GTX 1080 isn't supported. See which cards are cut off and what Horizon 5 players should check.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-forza-horizon-6.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-forza-horizon-6.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-04T13:30:00.000Z"
   },
@@ -838,7 +838,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/will-marvels-wolverine-come-to-pc/",
     "title": "Will Marvel's Wolverine Come to PC? Our Estimate",
     "description": "Marvel's Wolverine is PS5 only, and reports say Sony has stopped such PC ports. See the odds, our estimated date and specs if that changes, and what to play.",
-    "image": "https://inspectmypc.com/images/blog/will-marvels-wolverine-come-to-pc.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/will-marvels-wolverine-come-to-pc.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-04T17:00:00.000Z"
   },
@@ -847,7 +847,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-final-fantasy-vii-revelation/",
     "title": "Can My PC Run Final Fantasy VII Revelation?",
     "description": "FF7 Revelation needs Windows 11, 250 GB of SSD space and an RTX 2060 or RX 6600. A checklist to see if your PC is ready before 8 April 2027.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-final-fantasy-vii-revelation.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-final-fantasy-vii-revelation.webp?v=4",
     "category": "Upcoming games",
     "publishAt": "2027-01-05T05:30:00.000Z"
   },
@@ -856,7 +856,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-gears-of-war-e-day/",
     "title": "Can My PC Run Gears of War: E-Day? Check Ray Tracing",
     "description": "Gears of War: E-Day won't accept a graphics card without ray tracing hardware, so even a GTX 1080 Ti is out. Find your card on the yes and no list here.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-gears-of-war-e-day.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-gears-of-war-e-day.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-05T13:30:00.000Z"
   },
@@ -865,7 +865,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "path": "/blog/can-my-pc-run-phantom-blade-zero/",
     "title": "Can My PC Run Phantom Blade Zero? Specs Explained",
     "description": "Phantom Blade Zero needs a GTX 1660 or RX 5500 XT, 16 GB of RAM and an SSD. Ray tracing is optional. See how common graphics cards measure up to the list.",
-    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-phantom-blade-zero.webp?v=3",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-phantom-blade-zero.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-05T17:00:00.000Z"
   }

@@ -3,10 +3,8 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import GameArt from "@/components/GameArt";
-import Icon from "@/components/Icon";
 import type { TierRefs } from "@/lib/gpuVerdict";
 import GameVerdict from "@/components/game/GameVerdict";
-import HeroBackdrop from "@/components/game/HeroBackdrop";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
 import { GAMES, UNSUPPORTED, gameMeeting, needsRt, resolvedReqGpus, type Game, type ReqTier } from "@/lib/gpuData";
@@ -61,31 +59,29 @@ function storageSize(line: string | undefined) {
   return m ? `${m[1]} ${m[2].toUpperCase()}` : null;
 }
 
-interface Fact { icon: string; label: string; value: string; sub?: string }
+interface Fact { label: string; value: string; sub?: string }
 
 function quickFacts(min: ReqTier, rec: ReqTier | null): Fact[] {
   const facts: Fact[] = [];
   const more = (t: ReqTier) => (t.gpus.length > 1 ? "or equivalent" : undefined);
-  if (min.gpus[0]) facts.push({ icon: "gamepad", label: "Minimum GPU", value: min.gpus[0].name, sub: more(min) });
-  if (rec?.gpus[0]) facts.push({ icon: "zap", label: "Recommended GPU", value: rec.gpus[0].name, sub: more(rec) });
+  if (min.gpus[0]) facts.push({ label: "Minimum GPU", value: min.gpus[0].name, sub: more(min) });
+  if (rec?.gpus[0]) facts.push({ label: "Recommended GPU", value: rec.gpus[0].name, sub: more(rec) });
   if (min.ramGB) {
     facts.push({
-      icon: "memory-stick",
       label: "Memory",
       value: `${min.ramGB} GB`,
       sub: rec?.ramGB && rec.ramGB !== min.ramGB ? `${rec.ramGB} GB recommended` : undefined,
     });
   }
   const size = storageSize(parseTier(min).rows.Storage);
-  if (size) facts.push({ icon: "hard-drive", label: "Storage", value: size });
+  if (size) facts.push({ label: "Storage", value: size });
   return facts;
 }
 
 const LINK = "text-accent underline underline-offset-4";
 
-const TIPS: { icon: string; title: string; body: ReactNode }[] = [
+const TIPS: { title: string; body: ReactNode }[] = [
   {
-    icon: "cpu",
     title: "Processor",
     body: (
       <>
@@ -95,12 +91,10 @@ const TIPS: { icon: string; title: string; body: ReactNode }[] = [
     ),
   },
   {
-    icon: "memory-stick",
     title: "Memory",
     body: <>Check installed RAM in Task Manager &gt; Performance &gt; Memory, because browsers can&apos;t report more than 8 GB.</>,
   },
   {
-    icon: "hard-drive",
     title: "Storage",
     body: <>Many newer games also list an SSD. Installing to a hard drive can mean long loads and stutter even when the rest of the PC qualifies.</>,
   },
@@ -126,18 +120,17 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <div className="pb-16">
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Can my GPU run it?", path: "/can-my-gpu-run/" }, { name: g.name, path: `/can-my-gpu-run/${g.slug}/` }]), faqLd(faqs)]} />
 
-      {/* Hero: blurred game art behind the title, crisp poster beside it. */}
-      <section className="relative isolate overflow-hidden">
-        <HeroBackdrop appId={g.steamAppId} slug={g.slug} title={g.name} />
-        <div className="relative mx-auto max-w-6xl px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-14">
+      {/* Hero: the question on the left, the game's official store art on the right. */}
+      <section>
+        <div className="mx-auto max-w-6xl px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-14">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
             <Link href="/" className="hover:text-ink">Home</Link><span aria-hidden="true">/</span>
             <Link href="/can-my-gpu-run/" className="hover:text-ink">Can my GPU run it?</Link><span aria-hidden="true">/</span>
             <span className="min-w-0 break-words text-ink">{g.name}</span>
           </nav>
-          <div className="mt-6 grid grid-cols-[minmax(0,1fr)] items-center gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] md:gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)]">
-            <div className="mx-auto w-full max-w-md md:order-2 md:max-w-none">
-              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} className="card-lift rounded-2xl border border-line" />
+          <div className="mt-6 grid grid-cols-[minmax(0,1fr)] items-center gap-6 md:grid-cols-2 md:gap-10 lg:gap-14">
+            <div className="w-full md:order-2">
+              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} large className="rounded-md" />
             </div>
             <div className="min-w-0 md:order-1">
               <h1 className="break-words text-[2rem] leading-[1.02] sm:text-5xl">Can I run {g.name}?</h1>
@@ -146,18 +139,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 Nothing to download.
               </p>
               {facts.length > 0 && (
-                <ul className="mt-5 grid grid-cols-2 gap-2 sm:gap-3 xl:grid-cols-4">
+                <dl className="mt-6 divide-y divide-line border-y border-line">
                   {facts.map((f) => (
-                    <li key={f.label} className="min-w-0 rounded-2xl border border-line bg-surface/80 p-3 backdrop-blur">
-                      <p className="flex items-center gap-1.5 text-xs text-muted">
-                        <Icon name={f.icon} className="size-3.5 shrink-0 text-accent" />
-                        {f.label}
-                      </p>
-                      <p className="mt-1 break-words font-display text-sm leading-snug font-bold">{f.value}</p>
-                      {f.sub && <p className="mt-0.5 text-xs text-muted">{f.sub}</p>}
-                    </li>
+                    <div key={f.label} className="grid grid-cols-[8.5rem_minmax(0,1fr)] gap-x-4 py-2.5">
+                      <dt className="text-muted">{f.label}</dt>
+                      <dd className="break-words font-semibold">{f.value}{f.sub && <span className="block text-sm font-normal text-muted">{f.sub}</span>}</dd>
+                    </div>
                   ))}
-                </ul>
+                </dl>
               )}
               <a href="#verdict" className="btn-signal mt-6 inline-flex rounded-xl px-5 py-3 font-bold">
                 Check my PC
@@ -184,7 +173,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               max={3}
               group="game-guides"
               heading={`Our guide to ${g.name} on PC`}
-              wrapperClass="mt-4 rounded-2xl border border-line bg-surface p-4 sm:px-7 sm:py-5"
+              wrapperClass="mt-6 border-l-[3px] border-signal pl-5"
               headingClass="text-sm text-muted"
               ulClass="mt-1 space-y-1"
               linkClass="font-display text-lg font-bold leading-snug underline decoration-line underline-offset-4 hover:text-accent"
@@ -193,7 +182,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </section>
 
         {/* Requirements, side by side. */}
-        <section className="rounded-3xl border border-line bg-surface p-5 sm:p-7">
+        <section>
           <h2 className="text-2xl leading-tight sm:text-3xl">{g.name} system requirements</h2>
           <p className="mt-1 mb-5 text-sm text-muted">Minimum and recommended PC specs, as listed by the publisher.</p>
           <RequirementsTable minimum={g.minimum} recommended={g.recommended} />
@@ -222,19 +211,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <section>
           <h2 className="text-2xl leading-tight sm:text-3xl">Checking the rest of your PC</h2>
           <p className="mt-1 max-w-3xl text-sm text-muted">The GPU is usually the deciding factor, but not the only one.</p>
-          <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
+          <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-x-10 gap-y-6 md:grid-cols-3">
             {TIPS.map((t) => (
-              <div key={t.title} className="min-w-0 rounded-3xl border border-line bg-surface p-5 sm:p-6">
-                <span className="grid size-11 place-items-center rounded-2xl bg-accent-soft text-accent">
-                  <Icon name={t.icon} className="size-5" />
-                </span>
-                <h3 className="mt-4 text-lg">{t.title}</h3>
+              <div key={t.title} className="min-w-0 border-t-[3px] border-signal pt-3">
+                <h3 className="text-lg">{t.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{t.body}</p>
               </div>
             ))}
           </div>
-          <div className="mt-4 flex flex-col gap-3 rounded-2xl bg-surface-2 p-4 text-sm sm:flex-row sm:items-center sm:gap-4">
-            <Icon name="gauge" className="size-5 shrink-0 text-accent" />
+          <div className="mt-6 max-w-3xl">
             <p className="min-w-0 leading-relaxed text-muted">
               Meeting the minimum generally means the game runs at low settings and modest resolution. If you&apos;re near
               the line, the <Link className={LINK} href="/check-my-pc-performance/">performance test</Link> can
@@ -259,8 +244,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             {others.map((o) => (
               <li key={o.slug} className="min-w-0">
                 <Link href={`/can-my-gpu-run/${o.slug}/`} className="group block">
-                  <GameArt appId={o.steamAppId} slug={o.slug} title={o.name} className="rounded-2xl border border-line transition-transform group-hover:-translate-y-0.5" />
-                  <span className="mt-2 block break-words text-sm leading-snug font-medium group-hover:text-accent">{o.name}</span>
+                  <GameArt appId={o.steamAppId} slug={o.slug} title={o.name} className="rounded-md" />
+                  <span className="mt-2 block break-words text-sm leading-snug font-semibold decoration-signal decoration-[3px] underline-offset-4 group-hover:underline">{o.name}</span>
                 </Link>
               </li>
             ))}

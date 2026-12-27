@@ -1,32 +1,38 @@
 "use client";
 
 import { useState } from "react";
-import GameCover from "./art/GameCover";
 import headers from "@/data/game-headers.json";
+import noCapsule from "@/data/games-without-capsule.json";
 
 /** Newer Steam apps serve their header from a hashed path; those URLs were read from the store API (data/game-headers.json). */
 const HEADER_OVERRIDE = headers as Record<string, string>;
+const CDN = "https://cdn.cloudflare.steamstatic.com/steam/apps";
 
 /**
- * Store header image for a game, loaded straight from Steam's CDN (not copied to this site), with the
- * generated cover underneath as the fallback if the image is missing or blocked.
+ * Official store art for a game, loaded straight from Steam's CDN (not copied to this site). `large` asks for the
+ * 616 px capsule where Steam has one. If the picture is missing or blocked, the game's name is shown instead.
  */
-export default function GameArt({ appId, slug, title, className = "" }: { appId?: number; slug: string; title: string; className?: string }) {
-  const [failed, setFailed] = useState(false);
+export default function GameArt({ appId, slug, title, className = "", large = false }: { appId?: number; slug: string; title: string; className?: string; large?: boolean }) {
+  const [failed, setFailed] = useState(0);
+  const header = HEADER_OVERRIDE[String(appId)] ?? `${CDN}/${appId}/header.jpg`;
+  const sources = !appId ? [] : large && !(noCapsule as number[]).includes(appId) ? [`${CDN}/${appId}/capsule_616x353.jpg`, header] : [header];
+  const src = sources[failed];
   return (
-    <div className={`relative aspect-[460/215] w-full overflow-hidden ${className}`}>
-      <GameCover seed={slug} title={title} className="absolute inset-0 block h-full w-full" />
-      {appId && !failed && (
+    <div data-game={slug} className={`relative w-full overflow-hidden bg-[#19191d] ${large && sources.length > 1 ? "aspect-[616/353]" : "aspect-[460/215]"} ${className}`}>
+      <span aria-hidden="true" className="absolute inset-0 grid place-items-center p-4 text-center font-display text-lg font-bold leading-tight text-white">{title}</span>
+      {src && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={HEADER_OVERRIDE[String(appId)] ?? `https://cdn.cloudflare.steamstatic.com/steam/apps/${appId}/header.jpg`}
+          key={src}
+          src={src}
           alt={`${title} cover art`}
-          width={460}
-          height={215}
-          loading="lazy"
+          width={large ? 616 : 460}
+          height={large ? 353 : 215}
+          loading={large ? "eager" : "lazy"}
+          fetchPriority={large ? "high" : "auto"}
           decoding="async"
           referrerPolicy="no-referrer"
-          onError={() => setFailed(true)}
+          onError={() => setFailed(failed + 1)}
           className="absolute inset-0 h-full w-full object-cover"
         />
       )}

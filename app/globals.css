@@ -13,14 +13,14 @@
   --ink: #15161b;
   --muted: #555862;
   --line: #c6c9d0;
-  --accent: #8a5700;
+  --accent: #855300;
   --accent-soft: #f4e2b8;
   --on-accent: #fff8e6;
   --signal: #f5a800;
   --signal-ink: #1c1300;
-  --ok: #0a7a52;
+  --ok: #0a6b46;
   --ok-soft: #d6ebe0;
-  --warn: #b04a08;
+  --warn: #9c4006;
   --warn-soft: #f8dfcc;
   --bad: #b3261e;
   --bad-soft: #f6d9d5;
@@ -78,6 +78,9 @@
 }
 
 @theme inline {
+  /* Panels and pictures share one small radius with the photographs; pills and buttons keep their own. */
+  --radius-2xl: 0.5rem;
+  --radius-3xl: 0.625rem;
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);

@@ -1,6 +1,5 @@
 import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
-import Icon from "@/components/Icon";
 import ReportShowcase from "@/components/ReportShowcase";
 import { pageMeta, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
@@ -146,7 +145,7 @@ export default function Home() {
           {wall.map((g) => (
             <li key={g.slug}>
               <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
-                <div className="overflow-hidden rounded-2xl border border-line transition-transform group-hover:-translate-y-0.5">
+                <div className="overflow-hidden rounded-md">
                   <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} />
                 </div>
                 <p className="mt-2.5 font-semibold leading-snug group-hover:text-accent">{g.name} system requirements</p>
@@ -174,7 +173,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Guides: the six newest released ones. Scheduled guides are in the HTML but hidden at the edge until their publish time. */}
+      {/* Guides: the seven newest released ones. Scheduled guides are in the HTML but hidden at the edge until their publish time. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -200,18 +199,17 @@ export default function Home() {
             </p>
             <Link href="/check-my-pc/" className="btn-signal mt-6 inline-flex rounded-xl px-5 py-3 font-bold">Scan this PC</Link>
           </div>
-          <ul className="grid gap-4 sm:grid-cols-2">
+          <ul className="grid gap-x-8 gap-y-7 sm:grid-cols-2">
             {[
-              ["cpu", "CPU", "You get the thread count (for example 12 on a 6-core, 12-thread chip), not the model name or clock speed."],
-              ["memory-stick", "RAM", "Chromium rounds memory down to 0.25, 0.5, 1, 2, 4 or 8 GB and never reports more than 8. Firefox and Safari report nothing."],
-              ["box", "GPU", "Usually the real model name, but Safari and some privacy settings show a generic label, and laptops often show the integrated chip."],
-              ["hard-drive", "Storage", "The browser reports how much it would let a website store, not the size of your drive."],
-              ["monitor", "Screen", "Resolution, pixel density and colour depth are all readable, so the screen tools can be precise."],
-              ["fingerprint", "Not visible at all", "TPM, Secure Boot, motherboard, drive health, temperatures and exact RAM speed need the operating system's own tools."],
-            ].map(([icon, title, text]) => (
-              <li key={title} className="rounded-2xl border border-line bg-surface p-5">
-                <span className="grid size-10 place-items-center rounded-xl bg-surface-2 text-accent"><Icon name={icon} className="size-5" /></span>
-                <h3 className="mt-3 text-lg font-bold">{title}</h3>
+              ["CPU", "You get the thread count (for example 12 on a 6-core, 12-thread chip), not the model name or clock speed."],
+              ["RAM", "Chromium rounds memory down to 0.25, 0.5, 1, 2, 4 or 8 GB and never reports more than 8. Firefox and Safari report nothing."],
+              ["GPU", "Usually the real model name, but Safari and some privacy settings show a generic label, and laptops often show the integrated chip."],
+              ["Storage", "The browser reports how much it would let a website store, not the size of your drive."],
+              ["Screen", "Resolution, pixel density and colour depth are all readable, so the screen tools can be precise."],
+              ["Not visible at all", "TPM, Secure Boot, motherboard, drive health, temperatures and exact RAM speed need the operating system's own tools."],
+            ].map(([title, text]) => (
+              <li key={title} className="border-t border-line pt-3">
+                <h3 className="text-lg font-bold">{title}</h3>
                 <p className="mt-1 text-sm leading-relaxed text-muted">{text}</p>
               </li>
             ))}
@@ -221,7 +219,7 @@ export default function Home() {
 
       {/* How scores work. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
-        <div className="grid gap-8 rounded-3xl border border-line bg-surface p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
           <div>
             <h2 className="text-3xl sm:text-4xl">How to read the device scores</h2>
             <p className="mt-4 leading-relaxed text-muted">
@@ -232,13 +230,13 @@ export default function Home() {
               For measured numbers, the <Link href="/check-my-pc-performance/" className="text-accent underline">performance test</Link> runs real CPU and GPU workloads for about 20 seconds.
             </p>
           </div>
-          <ul className="grid content-start gap-3">
+          <ul className="divide-y divide-line self-start border-y border-line">
             {[
               ["CPU threads", "4 threads is about 50, 16 threads is about 94."],
               ["Browser RAM", "8 GB (meaning 8 GB or more) is the top value, at 85."],
               ["GPU compute", "From our GPU database on a log scale: four times the compute adds 25 points."],
             ].map(([t, d]) => (
-              <li key={t} className="rounded-2xl bg-surface-2 p-4">
+              <li key={t} className="py-4">
                 <p className="font-bold">{t}</p>
                 <p className="mt-0.5 text-sm text-muted">{d}</p>
               </li>
@@ -250,16 +248,15 @@ export default function Home() {
       {/* Who uses it. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
         <h2 className="text-3xl sm:text-4xl">Who uses a browser-based PC check</h2>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            ["gamepad", "Before buying a game", "Confirm your GPU and memory, then compare with the publisher's requirements.", "/can-my-gpu-run/", "Can my GPU run it?"],
-            ["smartphone", "Remote help", "Ask someone to open the page and press Copy report, instead of walking them through dxdiag by phone.", "/check-my-pc/", "Open the report"],
-            ["monitor", "Buying used", "Run the dead pixel, keyboard and battery checks on the spot before you pay.", "/dead-pixel-test/", "Dead pixel test"],
-            ["camera", "Before a call or exam", "Check the webcam, microphone and connection a minute before you join.", "/webcam-test/", "Webcam test"],
-          ].map(([icon, title, text, href, cta]) => (
-            <li key={title} className="flex flex-col rounded-2xl border border-line bg-surface p-5">
-              <span className="grid size-10 place-items-center rounded-xl bg-signal text-signal-ink"><Icon name={icon} className="size-5" /></span>
-              <h3 className="mt-3 text-lg font-bold">{title}</h3>
+            ["Before buying a game", "Confirm your GPU and memory, then compare with the publisher's requirements.", "/can-my-gpu-run/", "Can my GPU run it?"],
+            ["Remote help", "Ask someone to open the page and press Copy report, instead of walking them through dxdiag by phone.", "/check-my-pc/", "Open the report"],
+            ["Buying used", "Run the dead pixel, keyboard and battery checks on the spot before you pay.", "/dead-pixel-test/", "Dead pixel test"],
+            ["Before a call or exam", "Check the webcam, microphone and connection a minute before you join.", "/webcam-test/", "Webcam test"],
+          ].map(([title, text, href, cta]) => (
+            <li key={title} className="flex flex-col border-t-[3px] border-signal pt-3">
+              <h3 className="text-lg font-bold">{title}</h3>
               <p className="mt-1 flex-1 text-sm leading-relaxed text-muted">{text}</p>
               <Link href={href} className="mt-4 text-sm font-semibold text-accent hover:underline">{cta}</Link>
             </li>
@@ -286,12 +283,12 @@ export default function Home() {
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-12">
           <div>
             <h2 id="faq" className="text-3xl sm:text-4xl">Frequently asked questions</h2>
-            <div className="mt-8 space-y-3">
+            <div className="mt-8 divide-y divide-line border-y border-line">
               {FAQS.map((f) => (
-                <details key={f.q} className="group rounded-2xl border border-line bg-surface px-5 py-4 open:border-ink/40">
+                <details key={f.q} className="group py-4">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
                     {f.q}
-                    <span className="grid size-7 shrink-0 place-items-center rounded-full bg-surface-2 text-accent transition-transform group-open:rotate-45">+</span>
+                    <span className="shrink-0 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
                 </details>
@@ -299,7 +296,7 @@ export default function Home() {
             </div>
           </div>
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
-            <div className="rounded-3xl border border-line bg-surface p-5">
+            <div className="border-t border-line pt-5">
               <div className="flex items-center gap-3">
                 <div>
                   <p className="font-display text-lg font-bold leading-tight">Ready to look?</p>
@@ -308,7 +305,7 @@ export default function Home() {
               </div>
               <Link href="/check-my-pc/" className="btn-signal mt-4 flex justify-center rounded-xl px-5 py-3 font-bold">Scan this PC</Link>
             </div>
-            <div className="rounded-3xl border border-line bg-surface p-5">
+            <div className="border-t border-line pt-5">
               <p className="font-display text-lg font-bold">Latest guides</p>
               <HomeAside posts={allPosts} />
               <Link href="/blog/" className="mt-2 inline-block text-sm font-semibold text-accent hover:underline">All guides</Link>
