@@ -145,7 +145,6 @@ function Picker({ label, items, value, onChange, placeholder }: { label: string;
           }}
           className="w-full min-w-0 rounded-lg border border-line bg-bg px-3 py-2 text-sm outline-none placeholder:text-muted focus:border-accent"
         />
-        {selected && <BrandBadge vendor="" name={selected.label} small />}
         {selected && (
           <button type="button" onClick={() => onChange(null)} className="shrink-0 rounded-lg border border-line bg-surface px-3 text-sm text-muted hover:bg-surface-2" aria-label={`Clear ${label}`}>
             Clear
@@ -233,6 +232,23 @@ function Result({ kind, a, b }: { kind: Kind; a: string; b: string }) {
   );
 }
 
+/** One corner of the ring: the picked chip under its maker's logo, or an empty place. */
+function Slot({ kind, slug }: { kind: Kind; slug: string | null }) {
+  const n = slug ? names(kind, slug) : null;
+  return (
+    <div className={`grid h-36 min-w-0 place-content-center justify-items-center gap-3 rounded-xl px-2 text-center sm:h-44 ${n ? "bg-surface-2" : "border-2 border-dashed border-line"}`}>
+      {n ? (
+        <>
+          <BrandBadge vendor="" name={n.full} className="!h-16 !w-28 !p-2.5 sm:!h-20 sm:!w-36" />
+          <span className="break-words font-display text-base font-extrabold leading-tight sm:text-xl">{n.name}</span>
+        </>
+      ) : (
+        <span className="text-sm text-muted">Pick a {kind === "cpu" ? "processor" : "card"}</span>
+      )}
+    </div>
+  );
+}
+
 export default function Compare() {
   const hash = useSyncExternalStore(subscribe, () => window.location.hash, () => "");
   const st = useMemo(() => parse(hash), [hash]);
@@ -271,7 +287,12 @@ export default function Compare() {
             </button>
           ))}
         </div>
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="mb-4 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3 sm:gap-6" aria-hidden="true">
+          <Slot kind={st.t} slug={st.a} />
+          <span className="grid size-11 place-items-center rounded-full bg-signal font-display text-sm font-extrabold text-signal-ink sm:size-14 sm:text-lg">VS</span>
+          <Slot kind={st.t} slug={st.b} />
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-x-[6.5rem]">
           <Picker
             key={`${st.t}-a`}
             label={st.t === "cpu" ? "First processor" : "First graphics card"}
@@ -325,17 +346,17 @@ export default function Compare() {
           <p className="text-sm text-muted">
             Choose two {st.t === "cpu" ? "processors" : "graphics cards"} above, or start from a common matchup:
           </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {popular.map((p) => (
-              <button
-                key={p.slug}
-                type="button"
-                onClick={() => write({ t: st.t, a: p.a, b: p.b })}
-                className="rounded-full border border-line bg-bg px-3 py-1.5 text-sm hover:border-accent hover:text-accent"
-              >
-                {names(st.t, p.a).name} vs {names(st.t, p.b).name}
-              </button>
-            ))}
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {popular.map((p) => {
+              const A = names(st.t, p.a), B = names(st.t, p.b);
+              return (
+                <button key={p.slug} type="button" onClick={() => write({ t: st.t, a: p.a, b: p.b })} className="flex items-center gap-2.5 rounded-xl border border-line bg-bg px-3 py-3 text-left text-sm font-semibold leading-tight hover:border-signal">
+                  <BrandBadge vendor="" name={A.full} small />
+                  <span className="min-w-0 flex-1 text-center">{A.name} <span className="font-normal text-muted">vs</span> {B.name}</span>
+                  <BrandBadge vendor="" name={B.full} small />
+                </button>
+              );
+            })}
           </div>
         </Panel>
       )}

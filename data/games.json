@@ -7438,7 +7438,7 @@
     "Additional Notes: 1080P / 30FPS (Graphics Quality Preset “Low”), SSD Required. Graphics Cards with Shader Model 6.6 support and OS with DirectX 12 Ultimate support required. 12GB VRAM or above recommended to play on 4k resolution."
    ],
    "ramGB": 16,
-   "vramGB": 12,
+   "vramGB": null,
    "gpus": [
     {
      "vendor": "AMD",
@@ -7469,7 +7469,7 @@
     "Additional Notes: 1080p / 60FPS (Graphics Quality Preset “Medium”), SSD Required. 12GB VRAM or above recommended to play on 4k resolution."
    ],
    "ramGB": 16,
-   "vramGB": 12,
+   "vramGB": null,
    "gpus": [
     {
      "vendor": "AMD",

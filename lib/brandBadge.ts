@@ -24,8 +24,8 @@ const RULES: Array<[RegExp, string, string]> = [
   [/snapdragon/i, "snapdragon.svg", "Snapdragon"],
   [/\bapple\b|\bM[1-9]\b/i, "apple.svg", "Apple"],
   // GPUs
-  [/geforce\s*rtx|\brtx\b/i, "nvidia-geforce-rtx.svg", "NVIDIA GeForce RTX"],
-  [/geforce\s*gtx|\bgtx\b/i, "nvidia-geforce-gtx.webp", "NVIDIA GeForce GTX"],
+  [/geforce\s*rtx|\brtx\b/i, "nvidia.svg", "NVIDIA GeForce RTX"],
+  [/geforce\s*gtx|\bgtx\b/i, "nvidia.svg", "NVIDIA GeForce GTX"],
   [/radeon/i, "amd-radeon.png", "AMD Radeon"],
   [/\barc\b/i, "intel-arc.webp", "Intel Arc"],
 ];

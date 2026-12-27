@@ -1,8 +1,8 @@
 import Link from "@/components/Link";
 import JsonLd from "@/components/JsonLd";
 import Compare from "@/components/tools/Compare";
-import PageHero from "@/components/PageHero";
-import { BlenderExplainer, PairCard, ReadComparison } from "@/components/Explainers";
+import StageHero from "@/components/StageHero";
+import { BlenderExplainer, CheckYourOwn, PairCard, ReadComparison } from "@/components/Explainers";
 import { BLENDER_INFO, CPUS, CPU_PAIRS, CPU_SOURCE, cpuBySlug, fmtIsoDate, gpuPairs, pairName } from "@/lib/cpuData";
 import { GPUS, gpuBySlug } from "@/lib/gpuData";
 import { pageMeta, breadcrumbLd, faqLd, webAppLd } from "@/lib/seo";
@@ -50,18 +50,66 @@ export default function Page() {
           faqLd(FAQS),
         ]}
       />
-      <PageHero
+      <StageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Compare" }]}
-        title="Compare CPUs and GPUs"
-        photo="versus"
-        facts={`${CPUS.length} processors and ${GPUS.length} graphics cards, published specs only.`}
-        intro={<>Pick two processors or two graphics cards and see their published specs side by side, with a measured Blender rendering median where enough public runs exist. No made-up scores, no guessed frame rates.</>}
+        title="Put two chips head to head"
+        img="/images/home/versus.webp"
+        alt="Two processors standing face to face, one lit amber and one lit blue"
+        intro={<>{CPUS.length} processors and {GPUS.length} graphics cards. Published specs and a measured Blender result. No made-up scores.</>}
       />
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <section aria-label="Comparison tool" className="mt-8"><Compare /></section>
+      <div className="relative z-10 mx-auto -mt-16 max-w-7xl px-4 sm:px-6">
+        <section aria-label="Compare CPUs and GPUs"><Compare /></section>
       </div>
 
-      <div className="mx-auto mt-16 grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_280px]">
+      <div className="mx-auto mt-20 max-w-7xl px-4 sm:px-6">
+        <section>
+          <h2 className="text-3xl sm:text-4xl">Processor comparisons</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {CPU_PAIRS.slice(0, 8).map((p) => (
+              <li key={p.slug}>
+                <PairCard href={`/compare/cpu/${p.slug}/`} a={{ name: pairName(cpuBySlug(p.a)!), vendor: cpuBySlug(p.a)!.vendor }} b={{ name: pairName(cpuBySlug(p.b)!), vendor: cpuBySlug(p.b)!.vendor }} />
+              </li>
+            ))}
+          </ul>
+          <details className="group mt-3">
+            <summary className="cursor-pointer list-none rounded-xl border border-line py-3.5 text-center font-semibold hover:border-ink group-open:hidden [&::-webkit-details-marker]:hidden">Show all {CPU_PAIRS.length} processor matchups</summary>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {CPU_PAIRS.slice(8).map((p) => (
+                <li key={p.slug}>
+                  <PairCard href={`/compare/cpu/${p.slug}/`} a={{ name: pairName(cpuBySlug(p.a)!), vendor: cpuBySlug(p.a)!.vendor }} b={{ name: pairName(cpuBySlug(p.b)!), vendor: cpuBySlug(p.b)!.vendor }} />
+                </li>
+              ))}
+            </ul>
+          </details>
+        </section>
+        <section className="mt-14">
+          <h2 className="text-3xl sm:text-4xl">Graphics card comparisons</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {GPU_PAIRS.slice(0, 8).map((p) => (
+              <li key={p.slug}>
+                <PairCard href={`/compare/gpu/${p.slug}/`} a={{ name: gpuBySlug(p.a)!.name, vendor: gpuBySlug(p.a)!.vendor }} b={{ name: gpuBySlug(p.b)!.name, vendor: gpuBySlug(p.b)!.vendor }} />
+              </li>
+            ))}
+          </ul>
+          <details className="group mt-3">
+            <summary className="cursor-pointer list-none rounded-xl border border-line py-3.5 text-center font-semibold hover:border-ink group-open:hidden [&::-webkit-details-marker]:hidden">Show all {GPU_PAIRS.length} graphics card matchups</summary>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {GPU_PAIRS.slice(8).map((p) => (
+                <li key={p.slug}>
+                  <PairCard href={`/compare/gpu/${p.slug}/`} a={{ name: gpuBySlug(p.a)!.name, vendor: gpuBySlug(p.a)!.vendor }} b={{ name: gpuBySlug(p.b)!.name, vendor: gpuBySlug(p.b)!.vendor }} />
+                </li>
+              ))}
+            </ul>
+          </details>
+        </section>
+        <section className="mt-14">
+          <h2 className="text-3xl sm:text-4xl">Check your own hardware</h2>
+          <p className="mt-3 max-w-2xl text-muted">A spec sheet describes a chip, not your machine. These three measure or name what you have.</p>
+          <div className="mt-6"><CheckYourOwn /></div>
+        </section>
+      </div>
+
+      <div className="mx-auto mt-20 grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_280px]">
         <article className="prose-site min-w-0">
           <h2>How to read a comparison</h2>
           <ReadComparison />
@@ -104,13 +152,6 @@ export default function Page() {
             it&apos;s a good guide for 3D and video work and only a loose one for games or everyday use. Graphics
             cards are measured on their own vendor&apos;s backend (OptiX for Nvidia, HIP for AMD, oneAPI for Intel).
           </p>
-          <h2>Check your own hardware</h2>
-          <p>
-            A spec sheet describes a chip, not your machine. To see what your computer actually does, run the{" "}
-            <Link href="/cpu-benchmark/">CPU benchmark</Link> and <Link href="/gpu-benchmark/">GPU benchmark</Link>, or
-            let the <Link href="/gpu-detector/">GPU detector</Link> name your graphics card. Full spec sheets live in
-            the <Link href="/cpu/">CPU database</Link> and the <Link href="/gpu/">GPU database</Link>.
-          </p>
           <h2>Where the data comes from</h2>
           <p>
             Processor specifications are parsed from Wikipedia&apos;s processor tables, fetched on{" "}
@@ -152,29 +193,6 @@ export default function Page() {
             </ul>
           </div>
         </aside>
-      </div>
-
-      <div className="mx-auto mt-14 max-w-6xl px-4 sm:px-6">
-        <section>
-          <h2 className="mb-5 text-2xl sm:text-3xl">Processor comparisons</h2>
-          <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-            {CPU_PAIRS.map((p) => (
-              <li key={p.slug}>
-                <PairCard href={`/compare/cpu/${p.slug}/`} a={{ name: pairName(cpuBySlug(p.a)!), vendor: cpuBySlug(p.a)!.vendor }} b={{ name: pairName(cpuBySlug(p.b)!), vendor: cpuBySlug(p.b)!.vendor }} />
-              </li>
-            ))}
-          </ul>
-        </section>
-        <section className="mt-10">
-          <h2 className="mb-5 text-2xl sm:text-3xl">Graphics card comparisons</h2>
-          <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-            {GPU_PAIRS.map((p) => (
-              <li key={p.slug}>
-                <PairCard href={`/compare/gpu/${p.slug}/`} a={{ name: gpuBySlug(p.a)!.name, vendor: gpuBySlug(p.a)!.vendor }} b={{ name: gpuBySlug(p.b)!.name, vendor: gpuBySlug(p.b)!.vendor }} />
-              </li>
-            ))}
-          </ul>
-        </section>
       </div>
     </>
   );

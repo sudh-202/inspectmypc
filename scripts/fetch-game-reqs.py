@@ -366,6 +366,9 @@ def parse_vram(lines):
     for ln in lines:
         for rx in VRAM_RX:
             for m in rx.finditer(ln):
+                # "12GB VRAM or above recommended to play on 4k resolution" is advice for 4K, not this tier's line.
+                if re.match(r"[^.]*\b(?:play(?:ing)?|run(?:ning)?)\b[^.]*\b(?:4k|2160p)\b", ln[m.end():], re.I):
+                    continue
                 vals.append(gb(m.group(1), m.group(2)))
     return num(min(vals)) if vals else None
 

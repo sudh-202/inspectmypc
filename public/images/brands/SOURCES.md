@@ -19,3 +19,5 @@ Base URL: https://commons.wikimedia.org/wiki/File:
 | nvidia-geforce-rtx.svg | GeForce_RTX_20_Series_logo_with_slogan.svg |
 | nvidia-geforce-gtx.webp | GTX_10_series_logo_with_slogan.svg (500px PNG render) |
 | amd-radeon.png | AMD_Radeon_logo_2019.png |
+| nvidia.svg | NVIDIA_logo.svg |
+| blender.svg | Blender_logo_no_text.svg |

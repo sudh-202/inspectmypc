@@ -153,6 +153,7 @@ h2, h3 { font-weight: 750; }
 .prose-site { line-height: 1.7; font-size: 1.0625rem; }
 .prose-site > * + * { margin-top: 1.1em; }
 .prose-site h2 { font-size: 1.5rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.015em; margin-top: 2.2em; }
+.prose-site > h2:first-child { margin-top: 0; }
 .prose-site h3 { font-size: 1.15rem; line-height: 1.35; font-weight: 620; margin-top: 1.8em; }
 .prose-site h2 + *, .prose-site h3 + * { margin-top: 0.6em; }
 .prose-site a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
@@ -201,8 +202,46 @@ html, body { overflow-x: clip; }
 .ad-wrap { margin: 0; max-height: 0 !important; overflow: hidden; }
 .ad-wrap[data-filled] { margin: 2rem 0; max-height: none !important; overflow: visible; }
 
-/* Home hero: contact shadow under the photographed chip, and the one-time engraving of the visitor's machine. */
-.hero-chip { filter: drop-shadow(0 26px 22px rgba(21, 22, 27, 0.28)); }
-.engrave { animation: engrave 1.1s cubic-bezier(0.3, 0.7, 0.2, 1) both; }
-@keyframes engrave { from { clip-path: inset(-10% 100% -10% -2%); } to { clip-path: inset(-10% -10% -10% -2%); } }
-@media (prefers-reduced-motion: reduce) { .engrave { animation: none; } }
+/* A stage is a full-bleed picture with text on it. It is dark in both themes, so it carries the dark tokens itself. */
+.stage {
+  --bg: #0d0d0f; --surface: #19191d; --surface-2: #222327; --ink: #f3f3f5; --muted: #b4b6be; --line: #34353c;
+  --accent: #ffb81f; --accent-soft: #2d2410; --on-accent: #1c1300; --signal: #ffb81f; --signal-ink: #1c1300;
+  --ok: #4fcf9b; --ok-soft: #112a20; --warn: #ff9a55; --warn-soft: #30200f; --bad: #ff7d70; --bad-soft: #321614;
+  color-scheme: dark; background: var(--bg); color: var(--ink);
+}
+
+/* Home hero. The picture box is always 16:9 and covers its frame from the right, so pins placed in percent stay on the parts. */
+.hero-frame { container-type: size; }
+.hero-box { position: absolute; right: 0; top: 50%; translate: 0 -50%; aspect-ratio: 16 / 9; width: max(100cqw, 177.78cqh); }
+.hero-fan { position: absolute; left: 83.9%; width: 8.6%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: url(/images/home/hero.webp) no-repeat; background-size: 1162.8% auto; animation: spin 3.4s linear infinite; }
+@keyframes spin { to { rotate: 360deg; } }
+.power-on { animation: power-on 1.5s 0.1s both; }
+@keyframes power-on { 0% { filter: brightness(0.16) saturate(0.2); } 18% { filter: brightness(0.7); } 26% { filter: brightness(0.25) saturate(0.4); } 100% { filter: none; } }
+/* A label never grows past the edge of the picture, whatever the part is called. */
+.pin-label { --box: max(100cqw, 177.78cqh); max-width: min(14rem, calc(100cqw - (1 - var(--x)) * var(--box) - 2.5rem)); }
+.pin-label-r { max-width: min(14rem, calc((1 - var(--x)) * var(--box) - 2.5rem)); }
+@media (width < 96rem) { .pin-label-flip { max-width: min(14rem, calc((1 - var(--x)) * var(--box) - 2.5rem)); } }
+.pin { animation: pin-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes pin-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Shades between a stage picture and the text on it. */
+.shade { position: absolute; inset: 0; pointer-events: none; }
+.shade-game { background: linear-gradient(0deg, #0d0d0f 4%, rgba(13, 13, 15, 0.78) 34%, rgba(13, 13, 15, 0.15) 68%, rgba(13, 13, 15, 0.6)); }
+.shade-page { background: linear-gradient(0deg, #0d0d0f, transparent 45%), linear-gradient(90deg, rgba(13, 13, 15, 0.92), rgba(13, 13, 15, 0.55) 45%, transparent 75%); }
+.shade-hero { background: linear-gradient(90deg, #0d0d0f 22%, rgba(13, 13, 15, 0.5) 38%, transparent 50%); }
+.shade-jar { background: linear-gradient(90deg, #0d0d0f 25%, rgba(13, 13, 15, 0.6) 48%, transparent 65%); }
+.shade-card { background: radial-gradient(115% 100% at 0% 100%, rgba(13, 13, 15, 0.96) 12%, rgba(13, 13, 15, 0.72) 42%, transparent 72%); }
+
+/* Faults on the little monitors of the screen test page: shown or hidden by the switch above them. */
+.fault { transition: opacity 0.35s ease; }
+[data-fault="off"] .fault { opacity: 0; }
+[data-fault="on"] .healthy { opacity: 0; }
+.healthy { transition: opacity 0.35s ease; }
+.ghost-run { animation: ghost-run 2.6s linear infinite; }
+@keyframes ghost-run { from { left: -25%; } to { left: 105%; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .power-on, .pin, .hero-fan { animation: none; }
+  .ghost-run { animation: none; left: 45%; }
+}
+

@@ -34,11 +34,19 @@ export function BrandBadge({ vendor, name, small = false, className = "" }: { ve
   );
 }
 
-/** One line of a comparison list. */
+/** A matchup: each chip under its own maker's logo, facing the other. */
 export function PairCard({ href, a, b }: { href: string; a: { name: string; vendor: string }; b: { name: string; vendor: string } }) {
+  const side = (c: { name: string; vendor: string }) => (
+    <span className="flex min-w-0 flex-col items-center gap-2.5 text-center">
+      <BrandBadge vendor={c.vendor} name={`${c.vendor} ${c.name}`} className="!h-14 !w-24 !p-2" />
+      <span className="break-words text-sm font-semibold leading-tight text-ink">{c.name}</span>
+    </span>
+  );
   return (
-    <Link href={href} className="group block border-t border-line py-3 leading-snug decoration-signal decoration-[3px] underline-offset-4 hover:underline">
-      <span className="font-semibold text-ink">{a.name}</span> <span className="text-muted">vs</span> <span className="font-semibold text-ink">{b.name}</span>
+    <Link href={href} className="group grid h-full grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-start gap-2 rounded-xl border border-line bg-surface px-3 py-5 transition-colors hover:border-signal">
+      {side(a)}
+      <span className="mt-4 grid size-7 place-items-center rounded-full bg-signal font-display text-[11px] font-extrabold text-signal-ink" aria-label="versus">vs</span>
+      {side(b)}
     </Link>
   );
 }
@@ -104,27 +112,6 @@ export function BrowserVsDesktop() {
   );
 }
 
-/* ---------- Screen test: how to run ---------- */
-const SCREEN_STEPS: { title: string; text: string }[] = [
-  { title: "Prepare", text: "Wipe the screen, set native resolution and 100% zoom." },
-  { title: "Warm up", text: "Give the panel a few minutes. Dim the room for dark patterns." },
-  { title: "Go full screen", text: "Press Start full-screen test." },
-  { title: "Step through", text: "Arrow keys, space or a tap move to the next pattern." },
-];
-
-export function ScreenSteps() {
-  return (
-    <div className="my-6 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
-      {SCREEN_STEPS.map((s, i) => (
-        <div key={s.title} className="border-t-[3px] border-signal pt-3">
-          <span className="block font-display font-bold text-ink">{i + 1}. {s.title}</span>
-          <span className="mt-1 block text-[0.95rem] leading-snug text-muted">{s.text}</span>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 /* ---------- Compare: how to read a comparison ---------- */
 const ROWS: { label: string; a: string; b: string; win: "a" | "b" | null; note?: string }[] = [
   { label: "Cores / threads", a: "8 / 16", b: "6 / 12", win: "a" },
@@ -167,7 +154,11 @@ export function BlenderExplainer() {
   return (
     <div className="my-6 rounded-md border border-line bg-surface p-5 sm:p-6">
       <div className="flex flex-col gap-4">
-        <span className="text-sm text-muted">Three fixed scenes, rendered with Cycles. The number is the median of public runs.</span>
+        <span className="flex items-center gap-4">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img data-badge src="/images/brands/blender.svg" alt="Blender logo" width={72} height={59} loading="lazy" className="h-14 w-auto shrink-0" />
+          <span><span className="block font-display text-xl font-extrabold leading-tight">Blender Benchmark</span><span className="mt-0.5 block text-sm text-muted">Three fixed scenes, one number: the median of public runs.</span></span>
+        </span>
         {bars.map((b) => (
           <span key={b.name} className="block">
             <span className="flex justify-between text-sm"><span className="font-semibold">{b.name}</span><span className="tabular-nums text-muted">{b.v} samples/min</span></span>
@@ -179,5 +170,28 @@ export function BlenderExplainer() {
         <span className="text-sm text-muted">Higher is faster. 412 vs 298 means Chip A finishes the same render about 38% faster.</span>
       </div>
     </div>
+  );
+}
+
+/* ---------- Compare: check your own hardware ---------- */
+const OWN: { href: string; img: string; alt: string; title: string; text: string }[] = [
+  { href: "/cpu-benchmark/", img: "/images/tools/cpu-stress-test.webp", alt: "Throughput graph with one bar per processor thread", title: "CPU benchmark", text: "One thread, then all of them." },
+  { href: "/gpu-benchmark/", img: "/images/tools/gpu-stress-test.webp", alt: "The 3D scene the graphics test draws", title: "GPU benchmark", text: "Three 3D scenes at 1080p." },
+  { href: "/gpu-detector/", img: "/images/tools/gpu-detector.webp", alt: "The detector naming a graphics chip", title: "GPU detector", text: "Names the card in this PC." },
+];
+
+export function CheckYourOwn() {
+  return (
+    <ul className="grid gap-4 sm:grid-cols-3">
+      {OWN.map((o) => (
+        <li key={o.href}>
+          <Link href={o.href} className="group block overflow-hidden rounded-xl border border-line bg-surface transition-colors hover:border-signal">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={o.img} alt={o.alt} width={640} height={400} loading="lazy" decoding="async" className="block aspect-[16/10] w-full bg-[#19191d] object-cover object-left-top" />
+            <span className="block p-4"><span className="block font-display text-lg font-bold leading-tight">{o.title}</span><span className="mt-1 block text-sm text-muted">{o.text}</span></span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }

@@ -1,8 +1,10 @@
 import Link from "@/components/Link";
-import ToolPage from "@/components/ToolPage";
+import JsonLd from "@/components/JsonLd";
+import AdSlot from "@/components/AdSlot";
 import { ScreenTest } from "@/components/tools/screen/ScreenTest";
-import { pageMeta } from "@/lib/seo";
-import { ScreenSteps } from "@/components/Explainers";
+import { GuideLinks } from "@/components/Scheduled";
+import { postsForTool } from "@/lib/blog";
+import { breadcrumbLd, faqLd, pageMeta, webAppLd } from "@/lib/seo";
 
 const PATH = "/screen-test/";
 const DESC = "Free online screen test: full-screen monitor test patterns for dead pixels, uniformity, gradients, gamma, sharpness, overscan, color bars and motion.";
@@ -17,25 +19,22 @@ const FAQS = [
 ];
 
 export default function Page() {
+  const posts = postsForTool(PATH).map((p) => ({ slug: p.slug, title: p.title, publishAt: p.publishAt }));
   return (
-    <ToolPage
-      path={PATH}
-      h1="Screen test"
-      intro={<>Every monitor test pattern in one full-screen runner: solid colors, uniformity greys, gradients, black and white levels, gamma, sharpness, geometry, color bars and motion. Nothing to install.</>}
-      schemaDescription={DESC}
-      faqs={FAQS}
-      related={["/dead-pixel-test/", "/screen-uniformity-test/", "/backlight-bleed-test/", "/ghosting-test/", "/color-banding-test/", "/refresh-rate-test/"]}
-      guide={
-        <>
-          <h2>How to run the screen test</h2>
-          <ScreenSteps />
-          <p>
-            Wipe the screen with a dry microfibre cloth, set the display to its native resolution, and put browser zoom at
-            100%. Let the screen warm up for a few minutes. Press <strong>Start full-screen test</strong>, then use the arrow
-            keys or space to move through the patterns. The hint fades after two seconds; move the mouse to bring it back.
-            For black and dark patterns, dim the room.
-          </p>
-          <h2>What each group shows, and what a pass looks like</h2>
+    <>
+      <JsonLd data={[webAppLd({ name: "Screen Test", description: DESC, path: PATH }), breadcrumbLd([{ name: "Home", path: "/" }, { name: "Screen Test", path: PATH }]), faqLd(FAQS)]} />
+      <ScreenTest />
+      <div className="mx-auto mt-10 max-w-3xl px-4"><AdSlot slot="belowTool" /></div>
+
+      <div className="mx-auto mt-20 grid max-w-7xl gap-12 px-4 pb-8 sm:px-6 lg:grid-cols-2 lg:gap-16">
+        <section>
+          <h2 className="text-3xl">Reading the results</h2>
+          <div className="mt-6 divide-y divide-line border-y border-line">
+            <details className="group py-4">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-lg">What each group shows, and what a pass looks like</h3><span className="shrink-0 text-2xl leading-none text-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <div className="prose-site mt-3 text-muted">
           <ul>
             <li><strong>Solid colors.</strong> A pass is a clean field with no dots. A dark dot on white is a dead pixel; a bright or colored dot on black is stuck. The <Link href="/dead-pixel-test/">dead pixel test</Link> explains the difference.</li>
             <li><strong>Uniformity greys.</strong> Expect a little darkening toward the edges. Distinct blotches, stripes or a tinted patch are faults. The <Link href="/screen-uniformity-test/">uniformity test</Link> has split and grid modes for pinning them down.</li>
@@ -47,7 +46,13 @@ export default function Page() {
             <li><strong>Color bars and viewing angle.</strong> Every bar should be distinct. The viewing-angle pattern shows how much the picture shifts when you look from off-centre.</li>
             <li><strong>Motion.</strong> Moving bars show trailing and stutter. The <Link href="/ghosting-test/">ghosting test</Link> goes further, and the <Link href="/refresh-rate-test/">refresh rate test</Link> confirms your Hz.</li>
           </ul>
-          <h2>What a browser test can&apos;t tell you</h2>
+              </div>
+            </details>
+            <details className="group py-4">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-lg">What a browser test can&apos;t tell you</h3><span className="shrink-0 text-2xl leading-none text-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <div className="prose-site mt-3 text-muted">
           <p>
             A web page can draw exact pixel values, but it can&apos;t see the light coming off your screen. So this test
             can&apos;t measure brightness, contrast ratio, color accuracy or response time, and the gamma check is a rough
@@ -59,7 +64,13 @@ export default function Page() {
             subsampling all blur them. That is itself a useful result. Confirm your <Link href="/screen-resolution/">screen resolution</Link> if
             lines look soft.
           </p>
-          <h2>If you find a problem</h2>
+              </div>
+            </details>
+            <details className="group py-4">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-lg">If you find a problem</h3><span className="shrink-0 text-2xl leading-none text-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <div className="prose-site mt-3 text-muted">
           <p>
             Note which pattern shows it and where on the screen, and take a photo from your normal viewing distance. On a new
             display, act inside the retailer&apos;s return window, which is usually easier than a warranty claim. Check the
@@ -67,10 +78,28 @@ export default function Page() {
             a panel. Faults that appear on every input and in the monitor&apos;s own menu are in the panel; faults that
             vanish with a different cable, port or computer are not.
           </p>
-        </>
-      }
-    >
-      <ScreenTest />
-    </ToolPage>
+              </div>
+            </details>
+          </div>
+          {posts.length > 0 && (
+            <GuideLinks items={posts} max={4} group="tool-guides" heading="Guides" headingClass="mb-2 mt-8 font-display text-lg font-bold" ulClass="space-y-2" linkClass="font-semibold leading-snug underline decoration-line underline-offset-4 hover:text-accent" />
+          )}
+        </section>
+        <section>
+          <h2 id="faq" className="text-3xl">Frequently asked questions</h2>
+          <div className="mt-6 divide-y divide-line border-y border-line">
+            {FAQS.map((f) => (
+              <details key={f.q} className="group py-4">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
+                  {f.q}<span className="shrink-0 text-2xl leading-none text-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      </div>
+      <div className="mx-auto max-w-3xl px-4"><AdSlot slot="endOfPage" /></div>
+    </>
   );
 }

@@ -54,7 +54,6 @@ The `library_600x900` posters in the winter sale cover come from the store pages
 | File | Photo | Author | Licence | Source |
 |---|---|---|---|---|
 | images/blog/which-pc-part-to-upgrade-first-2027-games.webp | Ryzen processor with a bare silicon chip lying on its lid | FritzchensFritz | CC0 | https://commons.wikimedia.org/wiki/File:AMD@5nmCCD(6nmIOD)@Zen4@Raphael@Ryzen_5_7600@100-000001015_BQ_2246SUY_9LS4795W20142_DSC04997-DSC04997-DSC04997-DSC04997.jpg |
-| images/home/lid.webp | Metal lid of a processor, cut out, print removed | Fritzchens Fritz from Berlin | CC0 | https://commons.wikimedia.org/wiki/File:AMD@14nm@Zen(Zeppelin)@Summit_Ridge@Ryzen_3_1200@YD1200BBM4KAE_UA_1724PGT_9GW9105S70241_DSC01421_(36260250762).jpg |
 | images/home/how-fast.webp | Graphics card on an open test bench | ZMASLO | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:RTX_5060_Ti_16GB_-_czy_ta_karta_ma_sens%EF%BC%9F-00.14.38.460.png |
 | images/home/screen.webp | Close-up of screen pixels | PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Pixel_Nintendo_3DS_(azurblau)_A016_-_20220620_210316.png |
 | images/home/chips.webp | Three bare NVIDIA Turing chips | Fritzchens Fritz from Berlin | CC0 | https://commons.wikimedia.org/wiki/File:Turing_Chips_TU104_TU106_TU116_DSC08376-DSC08460_-_ZS-DMap_(50914796021).jpg |
@@ -184,3 +183,13 @@ Cropped to size from Wikimedia Commons. The site names the photographer under ea
 | images/hero/keys.webp | Black laptop keys | cogdogblog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:US_QWERTY_keyboard_of_a_MacBook_(4747609195).jpg |
 
 Other guide covers: `how-to-check-thermal-throttling`, `is-my-pc-windows-11-compatible`, `refresh-rate-test-explained` and `what-is-a-good-ping-for-gaming` are screenshots of our own tools (27 December 2026). `steam-on-chromebook-requirements` is a store screenshot of Hollow Knight, Team Cherry, https://store.steampowered.com/app/367520/.
+
+## Generated pictures
+
+Made for this site with Gemini (Nano Banana) on 27 December 2026. They show an idea, never a real product, and carry no brand marks. Originals and prompts: `/Volumes/External Storage/Images/inspectmypc-visual/round-3/`. `use-game`, `use-call`, `versus` and `monitor` are stand-in photos (the test bench, webcam, versus and ultrawide pictures credited above) until their generated versions are ready.
+
+`images/home/`: `hero` (open PC in the home banner), `cansee` (board half behind frosted glass), `intab` (laptop under a glass jar), `use-game`, `use-used`, `use-call`, `use-remote` (who uses the check), `versus` (compare banner), `monitor` (screen test banner).
+
+## Game page banners
+
+The wide picture on each game page is the publisher's own Steam library art, loaded from Steam's servers and not copied to this site.

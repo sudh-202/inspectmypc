@@ -3,11 +3,14 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import GameArt from "@/components/GameArt";
+import GameBackdrop from "@/components/game/GameBackdrop";
+import { BrandBadge } from "@/components/Explainers";
 import type { TierRefs } from "@/lib/gpuVerdict";
 import GameVerdict from "@/components/game/GameVerdict";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
 import { GAMES, UNSUPPORTED, gameMeeting, needsRt, resolvedReqGpus, type Game, type ReqTier } from "@/lib/gpuData";
+import Icon from "@/components/Icon";
 import AnalysisSection from "@/components/AnalysisSection";
 import { gameAnalysis, deckTimes, gamePlatforms } from "@/lib/gameText";
 import { postsForGame } from "@/lib/blog";
@@ -59,22 +62,22 @@ function storageSize(line: string | undefined) {
   return m ? `${m[1]} ${m[2].toUpperCase()}` : null;
 }
 
-interface Fact { label: string; value: string; sub?: string }
+interface Fact { label: string; value: string; sub?: string; gpu?: boolean; icon: string }
 
 function quickFacts(min: ReqTier, rec: ReqTier | null): Fact[] {
   const facts: Fact[] = [];
   const more = (t: ReqTier) => (t.gpus.length > 1 ? "or equivalent" : undefined);
-  if (min.gpus[0]) facts.push({ label: "Minimum GPU", value: min.gpus[0].name, sub: more(min) });
-  if (rec?.gpus[0]) facts.push({ label: "Recommended GPU", value: rec.gpus[0].name, sub: more(rec) });
+  if (min.gpus[0]) facts.push({ label: "Minimum GPU", value: min.gpus[0].name, sub: more(min), gpu: true, icon: "box" });
+  if (rec?.gpus[0]) facts.push({ label: "Recommended GPU", value: rec.gpus[0].name, sub: more(rec), gpu: true, icon: "box" });
   if (min.ramGB) {
     facts.push({
-      label: "Memory",
+      label: "Memory", icon: "memory-stick",
       value: `${min.ramGB} GB`,
       sub: rec?.ramGB && rec.ramGB !== min.ramGB ? `${rec.ramGB} GB recommended` : undefined,
     });
   }
   const size = storageSize(parseTier(min).rows.Storage);
-  if (size) facts.push({ label: "Storage", value: size });
+  if (size) facts.push({ label: "Storage", icon: "hard-drive", value: size });
   return facts;
 }
 
@@ -120,43 +123,41 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <div className="pb-16">
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Can my GPU run it?", path: "/can-my-gpu-run/" }, { name: g.name, path: `/can-my-gpu-run/${g.slug}/` }]), faqLd(faqs)]} />
 
-      {/* Hero: the question on the left, the game's official store art on the right. */}
-      <section>
-        <div className="mx-auto max-w-6xl px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-14">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
-            <Link href="/" className="hover:text-ink">Home</Link><span aria-hidden="true">/</span>
-            <Link href="/can-my-gpu-run/" className="hover:text-ink">Can my GPU run it?</Link><span aria-hidden="true">/</span>
+      {/* Banner: the game's own wide store art, the question over it, and the answer in short along its foot. */}
+      <section className="stage relative -mt-[4.75rem] overflow-hidden pt-[4.75rem]">
+        <GameBackdrop appId={g.steamAppId} slug={g.slug} />
+        <div className="relative mx-auto flex min-h-[30rem] max-w-7xl flex-col px-4 pt-6 sm:min-h-[36rem] sm:px-6 sm:pt-8">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink/80">
+            <Link href="/" className="hover:text-ink hover:underline">Home</Link><span aria-hidden="true">/</span>
+            <Link href="/can-my-gpu-run/" className="hover:text-ink hover:underline">Can my GPU run it?</Link><span aria-hidden="true">/</span>
             <span className="min-w-0 break-words text-ink">{g.name}</span>
           </nav>
-          <div className="mt-6 grid grid-cols-[minmax(0,1fr)] items-center gap-6 md:grid-cols-2 md:gap-10 lg:gap-14">
-            <div className="w-full md:order-2">
-              <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} large className="rounded-md" />
-            </div>
-            <div className="min-w-0 md:order-1">
-              <h1 className="break-words text-[2rem] leading-[1.02] sm:text-5xl">Can I run {g.name}?</h1>
-              <p className="mt-3 max-w-2xl text-base text-muted sm:text-lg">
-                Your graphics card checked against {g.name}&apos;s official Steam requirements, right in your browser.
-                Nothing to download.
-              </p>
-              {facts.length > 0 && (
-                <dl className="mt-6 divide-y divide-line border-y border-line">
-                  {facts.map((f) => (
-                    <div key={f.label} className="grid grid-cols-[8.5rem_minmax(0,1fr)] gap-x-4 py-2.5">
-                      <dt className="text-muted">{f.label}</dt>
-                      <dd className="break-words font-semibold">{f.value}{f.sub && <span className="block text-sm font-normal text-muted">{f.sub}</span>}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
-              <a href="#verdict" className="btn-signal mt-6 inline-flex rounded-xl px-5 py-3 font-bold">
-                Check my PC
-              </a>
+          <div className="mt-auto pt-40 sm:pt-56">
+            <h1 className="max-w-4xl break-words text-[2.4rem] leading-[1] sm:text-6xl lg:text-7xl">Can I run {g.name}?</h1>
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4 pb-8">
+              <a href="#verdict" className="btn-signal inline-flex rounded-xl px-6 py-3.5 font-bold">Check my PC</a>
+              <p className="max-w-md text-ink/85">Your graphics card against the official Steam requirements, right in your browser.</p>
             </div>
           </div>
         </div>
+        {facts.length > 0 && (
+          <div className="relative border-t border-line bg-bg/85">
+            <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-5 px-4 py-6 sm:px-6 lg:auto-cols-fr lg:grid-flow-col lg:grid-cols-none">
+              {facts.map((f) => (
+                <div key={f.label} className="min-w-0">
+                  <dt className="text-sm text-muted">{f.label}</dt>
+                  <dd className="mt-2 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3">
+                    {f.gpu ? <BrandBadge vendor="" name={f.value} small /> : <Icon name={f.icon} className="size-7 shrink-0 text-accent" />}
+                    <span className="min-w-0 break-words font-display text-lg font-bold leading-tight">{f.value}{f.sub && <span className="mt-0.5 block font-sans text-sm font-normal text-muted">{f.sub}</span>}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
       </section>
 
-      <div className="mx-auto max-w-6xl space-y-12 px-4 sm:px-6 sm:space-y-16">
+      <div className="mx-auto mt-10 max-w-7xl space-y-14 px-4 sm:mt-14 sm:px-6 sm:space-y-20">
         {/* The answer. */}
         <section id="verdict" aria-label={`Can your PC run ${g.name}?`} className="scroll-mt-24">
           <GameVerdict
@@ -232,7 +233,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
         )}
 
-        {analysis && <AnalysisSection analysis={analysis} title={`${g.name} on your PC`} />}
+        {analysis && <AnalysisSection wide analysis={analysis} title={`${g.name} on your PC`} />}
 
         {/* More games. */}
         <section>

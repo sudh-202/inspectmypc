@@ -101,7 +101,7 @@ export default function Header() {
         onPointerEnter={(e) => e.pointerType === "mouse" && cancelClose()}
         onPointerLeave={(e) => e.pointerType === "mouse" && scheduleClose()}
       >
-        <div className="flex h-14 items-center gap-2 rounded-full border border-line bg-surface/85 pl-1.5 pr-1.5 shadow-[0_10px_30px_-14px_rgba(0,0,0,0.35)] backdrop-blur-xl supports-[backdrop-filter]:bg-surface/70">
+        <div className="flex h-14 items-center gap-2 rounded-full border border-line bg-surface/95 pl-1.5 pr-1.5 shadow-[0_10px_30px_-14px_rgba(0,0,0,0.35)] backdrop-blur-xl supports-[backdrop-filter]:bg-surface/90">
           <Link href="/" className="group flex shrink-0 items-center gap-2 rounded-full pr-2 text-ink" aria-label="InspectMyPC home">
             <span className="grid size-11 place-items-center rounded-full bg-surface-2">
               <Logo className="size-8 transition-transform group-hover:-rotate-6" />
