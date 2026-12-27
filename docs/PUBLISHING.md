@@ -59,6 +59,8 @@ the page behind every visible link.
    - `games: ["resident-evil-requiem"]`: slugs from `data/games.json`. That game page links to the guide and the guide
      shows a card for the game page. An unknown slug stops the build.
    Both follow `publishAt` like every other mention of a guide.
+   The guide shows under its frontmatter `category`, unless `data/guide-categories.json` puts its slug elsewhere (new
+   game guides: add the slug there under "Upcoming games", and move it to "Can my PC run it" once the game is out).
 2. `node scripts/schedule-posts.mjs --start YYYY-MM-DD` assigns `publishAt` (3 a day at 05:30, 13:30, 17:00 UTC)
    to every guide that has none and is not already live, in `order` order. Add `--dry-run` to preview.
 3. `npm run build`, commit (including `functions/_schedule.generated.ts`), then deploy once:

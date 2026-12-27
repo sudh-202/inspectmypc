@@ -20,7 +20,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Dead Pixel vs Stuck Pixel: How to Tell and What You Can Fix",
     "description": "Dead pixel vs stuck pixel: how to spot each with a full-screen color test, which ones you can fix, and how to check your monitor's pixel warranty.",
     "image": "https://inspectmypc.com/images/blog/dead-pixel-vs-stuck-pixel.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
   {
@@ -65,7 +65,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How to Test Your Webcam and Microphone (and Fix Them When They Don't Work)",
     "description": "Test your webcam and mic in a browser, Windows, or macOS in under a minute, plus a checklist for when your camera or microphone isn't working.",
     "image": "https://inspectmypc.com/images/blog/how-to-test-webcam-and-microphone.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
   {
@@ -74,7 +74,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is My PC Windows 11 Compatible? How to Check Every Requirement",
     "description": "Check if your PC can run Windows 11: the official requirements, how to verify TPM 2.0, Secure Boot and your CPU, and what to do if it fails the check.",
     "image": "https://inspectmypc.com/images/blog/is-my-pc-windows-11-compatible.webp?v=3",
-    "category": "How-to",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
   {
@@ -83,7 +83,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Refresh Rate Test Explained: Why Your 144 Hz Monitor Shows 60 Hz",
     "description": "How to check your monitor's refresh rate, how an online Hz test works, and how to fix a 144 Hz or 165 Hz monitor stuck at 60 Hz in Windows or macOS.",
     "image": "https://inspectmypc.com/images/blog/refresh-rate-test-explained.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-05T00:00:00.000Z"
   },
   {
@@ -119,7 +119,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is My PC Good for Gaming? A 5-Minute Check",
     "description": "Is my PC good for gaming? Run a 5-minute browser check, then match your graphics card, RAM and CPU to tiers built from real published game requirements.",
     "image": "https://inspectmypc.com/images/blog/is-my-pc-good-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-07T00:00:00.000Z"
   },
   {
@@ -128,7 +128,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Can My PC Run This Game? How to Compare System Requirements",
     "description": "How to check if your PC can run a game: get your specs without installing anything, compare them line by line, and read minimum vs recommended correctly.",
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-this-game.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-08T00:00:00.000Z"
   },
   {
@@ -146,7 +146,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How Much RAM Do You Need for Gaming in 2027?",
     "description": "How much RAM for gaming in 2027? 16 GB runs nearly everything and 32 GB is what new releases recommend. See real Steam requirements and published tests.",
     "image": "https://inspectmypc.com/images/blog/how-much-ram-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -200,7 +200,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is 8GB VRAM Enough for Gaming at 1080p?",
     "description": "Is 8GB VRAM enough? At 1080p, mostly yes. See what Steam requirement pages, Nvidia and AMD say, where 8GB runs out, and when 16GB is worth paying for.",
     "image": "https://inspectmypc.com/images/blog/is-8gb-vram-enough.webp?v=3",
-    "category": "Gaming",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-12T00:00:00.000Z"
   },
   {
@@ -209,7 +209,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How to Test a Used Laptop Before You Buy It (Checklist)",
     "description": "How to test a used laptop before buying: a 15-minute, no-install checklist for the screen, keyboard, camera, battery, storage and the seller's account locks.",
     "image": "https://inspectmypc.com/images/blog/test-used-laptop-before-buying.webp?v=3",
-    "category": "How-to",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-12T00:00:00.000Z"
   },
   {
@@ -227,7 +227,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Integrated or Dedicated GPU? How to Tell What Your Laptop Uses",
     "description": "How to tell if your laptop has dedicated graphics: check Task Manager for GPU 0 and GPU 1, see why a browser shows Intel UHD, and make a game use the right GPU.",
     "image": "https://inspectmypc.com/images/blog/integrated-vs-dedicated-graphics-laptop.webp?v=3",
-    "category": "How-to",
+    "category": "Hardware explained",
     "publishAt": "2026-12-13T13:30:00.000Z"
   },
   {
@@ -236,7 +236,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "144Hz Monitor Stuck at 60Hz? How to Fix It on Windows",
     "description": "144Hz monitor only showing 60Hz? Check the Windows setting, monitor menu, cable and port limits and driver, then confirm the fix with a refresh rate test.",
     "image": "https://inspectmypc.com/images/blog/monitor-stuck-at-60hz.webp?v=3",
-    "category": "Troubleshooting",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-13T17:00:00.000Z"
   },
   {
@@ -245,7 +245,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How Many RAM Slots Do I Have Free? Check Without Opening",
     "description": "How to check how many RAM slots you have free on Windows 11 without opening the case, why Task Manager's count can mislead, and how to spot soldered laptop RAM.",
     "image": "https://inspectmypc.com/images/blog/how-to-check-free-ram-slots.webp?v=3",
-    "category": "How-to",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-14T05:30:00.000Z"
   },
   {
@@ -263,7 +263,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How to Test Controller Stick Drift on PC (Xbox, PS5, Switch)",
     "description": "How to test stick drift on PC with a gamepad tester: what the numbers mean, software fixes to try first, and what to do for Xbox, PS5 and Switch controllers.",
     "image": "https://inspectmypc.com/images/blog/controller-stick-drift-test.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-14T17:00:00.000Z"
   },
   {
@@ -272,7 +272,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "PS5 Controller Not Working on PC? Fixes That Work",
     "description": "PS5 controller not working on PC? Check whether Windows sees it first, then fix Bluetooth, USB, Steam Input and game support problems, step by step.",
     "image": "https://inspectmypc.com/images/blog/ps5-controller-not-working-on-pc.webp?v=3",
-    "category": "Troubleshooting",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-15T05:30:00.000Z"
   },
   {
@@ -281,7 +281,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Do I Have an SSD or HDD? 4 Ways to Check on Windows 11",
     "description": "How to check if you have an SSD or HDD on Windows 11: four built-in methods, how to tell NVMe from SATA, and why the difference matters when you upgrade.",
     "image": "https://inspectmypc.com/images/blog/ssd-or-hdd-windows-11.webp?v=3",
-    "category": "How-to",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-15T13:30:00.000Z"
   },
   {
@@ -299,7 +299,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Windows 10 Support Ended: What to Do If Your PC Can't Upgrade",
     "description": "Your PC can't upgrade to Windows 11? Find out if the blocker is fixable, what Windows 10 ESU covers until October 2027, and the options for an unsupported CPU.",
     "image": "https://inspectmypc.com/images/blog/windows-10-end-of-support-old-pc.webp?v=3",
-    "category": "Troubleshooting",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-16T05:30:00.000Z"
   },
   {
@@ -308,7 +308,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "GPU Tier List: Where Your Graphics Card Sits by Generation",
     "description": "A GPU tier list built from published specs: see where your graphics card sits by generation and class, from GTX 10 to RTX 50, Radeon RX and Intel Arc.",
     "image": "https://inspectmypc.com/images/blog/gpu-tier-list-by-generation.webp?v=3",
-    "category": "Gaming",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-16T13:30:00.000Z"
   },
   {
@@ -344,7 +344,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "What Is a Good Ping for Gaming? Ping, Jitter and Packet Loss",
     "description": "What is a good ping for gaming? Under 50 ms is good, 100 ms is noticeable. See how jitter and packet loss matter, how to test them and what to fix first.",
     "image": "https://inspectmypc.com/images/blog/what-is-a-good-ping-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Troubleshooting",
     "publishAt": "2026-12-17T17:00:00.000Z"
   },
   {
@@ -362,7 +362,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Laptop GPU vs Desktop GPU: Why the Same Name Isn't the Same",
     "description": "Laptop GPU vs desktop GPU: a laptop RTX 4070 isn't a desktop RTX 4070. See NVIDIA's published cores, memory and power for same-name pairs and why power matters.",
     "image": "https://inspectmypc.com/images/blog/laptop-gpu-vs-desktop-gpu.webp?v=3",
-    "category": "Gaming",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-18T13:30:00.000Z"
   },
   {
@@ -398,7 +398,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Does My Monitor Support HDR? How to Check on Windows 11",
     "description": "Does my monitor support HDR? Check Windows 11 Settings, confirm with dxdiag, learn what HDR10 and DisplayHDR 400 mean, and fix HDR that looks washed out.",
     "image": "https://inspectmypc.com/images/blog/check-hdr-support-windows-11.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-19T17:00:00.000Z"
   },
   {
@@ -407,7 +407,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Keyboard Ghosting: Why Some Keys Don't Register Together",
     "description": "Keyboard ghosting explained: why keys don't register together, how rollover and anti-ghosting work, and a WASD, Shift and Space test you can run in a minute.",
     "image": "https://inspectmypc.com/images/blog/keyboard-ghosting-test.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-20T05:30:00.000Z"
   },
   {
@@ -416,7 +416,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Mouse Double-Clicking on One Click? How to Test and Fix It",
     "description": "Mouse double clicking when you click once? Run our mouse test, rule out Windows 11 settings and USB issues, then pick cleaning, warranty or a replacement.",
     "image": "https://inspectmypc.com/images/blog/mouse-double-clicking-fix.webp?v=3",
-    "category": "Troubleshooting",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-20T13:30:00.000Z"
   },
   {
@@ -425,7 +425,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Microphone Not Working on Windows 11? Step-by-Step Fix",
     "description": "Microphone not working on Windows 11? Use our mic test as a checkpoint, then fix privacy settings, the input device, drivers and Teams, one step at a time.",
     "image": "https://inspectmypc.com/images/blog/microphone-not-working-windows-11.webp?v=3",
-    "category": "Troubleshooting",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-20T17:00:00.000Z"
   },
   {
@@ -434,7 +434,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is 8GB RAM Enough for Windows 11 in 2027?",
     "description": "Is 8GB RAM enough for Windows 11? For browsing, Office and streaming, yes. See Microsoft's minimum, 2026 tests, where 8GB runs out, and who needs 16GB.",
     "image": "https://inspectmypc.com/images/blog/is-8gb-ram-enough-windows-11.webp?v=3",
-    "category": "Hardware explained",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-21T05:30:00.000Z"
   },
   {
@@ -443,7 +443,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Core i5 vs i7 for Gaming: Do You Need the i7?",
     "description": "Core i5 vs i7 for gaming: usually no, the graphics card matters more, and generation beats the badge. See cores, cache and review findings, plus Ryzen 5 vs 7.",
     "image": "https://inspectmypc.com/images/blog/core-i5-vs-i7-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-21T13:30:00.000Z"
   },
   {
@@ -488,7 +488,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Can a MacBook Play Games? What Apple Silicon Can Run",
     "description": "Can a MacBook play games? Yes, through native Mac games, Windows translation tools or cloud gaming. See what each route needs and where it falls short.",
     "image": "https://inspectmypc.com/images/blog/can-a-macbook-play-games.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-23T05:30:00.000Z"
   },
   {
@@ -497,7 +497,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Can My Chromebook Run Steam? Requirements Explained",
     "description": "Can a Chromebook run Steam? Google's Steam beta was set to end January 1, 2026. See the requirements it listed, why articles disagree, and what to use now.",
     "image": "https://inspectmypc.com/images/blog/steam-on-chromebook-requirements.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-23T13:30:00.000Z"
   },
   {
@@ -506,7 +506,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "What Generation Is My Intel CPU? How to Read the Model Number",
     "description": "How to check your Intel processor generation: read the digits after i3, i5, i7 or i9, decode Core Ultra series and suffixes, and see which gens run Windows 11.",
     "image": "https://inspectmypc.com/images/blog/intel-cpu-generation.webp?v=3",
-    "category": "How-to",
+    "category": "Hardware explained",
     "publishAt": "2026-12-23T17:00:00.000Z"
   },
   {
@@ -533,7 +533,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "What Power Supply Do I Have? Check Without Opening the PC",
     "description": "How to check what power supply you have: why Windows can't show PSU wattage, where to find it without opening the PC, and how to read it before a GPU upgrade.",
     "image": "https://inspectmypc.com/images/blog/check-power-supply-wattage.webp?v=3",
-    "category": "How-to",
+    "category": "Upgrades and buying",
     "publishAt": "2026-12-24T17:00:00.000Z"
   },
   {
@@ -542,7 +542,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Laptop GPU TGP Explained: How to Check Your GPU's Wattage",
     "description": "What laptop GPU TGP means, why two laptops with the same GPU name differ, and how to check your GPU's wattage on a spec sheet or in NVIDIA Control Panel.",
     "image": "https://inspectmypc.com/images/blog/laptop-gpu-tgp-explained.webp?v=3",
-    "category": "How-to",
+    "category": "Hardware explained",
     "publishAt": "2026-12-25T05:30:00.000Z"
   },
   {
@@ -560,7 +560,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How to Change Refresh Rate on a Mac (ProMotion and 120Hz)",
     "description": "How to change refresh rate on a Mac: the System Settings steps, ProMotion on MacBook Pro, external 144Hz monitors, and what to try when the option is missing.",
     "image": "https://inspectmypc.com/images/blog/change-refresh-rate-mac.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-25T17:00:00.000Z"
   },
   {
@@ -596,7 +596,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is Integrated Graphics Good Enough for Gaming?",
     "description": "Is integrated graphics good for gaming? Yes for esports and older games, no for ray-traced new releases. See publisher minimums and dual-channel RAM.",
     "image": "https://inspectmypc.com/images/blog/is-integrated-graphics-good-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-27T05:30:00.000Z"
   },
   {
@@ -605,7 +605,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "How to Increase FPS on a Low-End PC (Windows 11)",
     "description": "How to increase FPS on a low-end PC: find your real limit first, then fix in-game settings, render scale, background load, drivers and Windows 11 options.",
     "image": "https://inspectmypc.com/images/blog/how-to-increase-fps-low-end-pc.webp?v=3",
-    "category": "Gaming",
+    "category": "Troubleshooting",
     "publishAt": "2026-12-27T13:30:00.000Z"
   },
   {
@@ -614,7 +614,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Wi-Fi vs Ethernet for Gaming: Does a Cable Really Help?",
     "description": "Wi-Fi vs Ethernet for gaming: what HP, Xbox, NVIDIA and Microsoft say, why wired is steadier, and how to test both on your own PC with a speed and ping test.",
     "image": "https://inspectmypc.com/images/blog/wifi-vs-ethernet-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Troubleshooting",
     "publishAt": "2026-12-27T17:00:00.000Z"
   },
   {
@@ -623,7 +623,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "Is the GTX 1650 Still Good for Gaming? A Spec-Based Look",
     "description": "Is the GTX 1650 good for gaming in 2026? A spec check against Steam minimums: 4 GB VRAM, no ray tracing, which games fit, and how it compares with an RTX 3050.",
     "image": "https://inspectmypc.com/images/blog/is-gtx-1650-still-good-for-gaming.webp?v=3",
-    "category": "Gaming",
+    "category": "Can my PC run it",
     "publishAt": "2026-12-28T05:30:00.000Z"
   },
   {
@@ -641,7 +641,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "title": "What Is My Screen Resolution? Native vs Scaled Explained",
     "description": "What is my screen resolution? How to check it on Windows, Mac and phones, why browsers report a smaller scaled number, and native vs scaled resolution.",
     "image": "https://inspectmypc.com/images/blog/what-is-my-screen-resolution.webp?v=3",
-    "category": "How-to",
+    "category": "Displays and peripherals",
     "publishAt": "2026-12-28T17:00:00.000Z"
   }
 ];

@@ -13,7 +13,7 @@ export function HomeFeature({ posts }: { posts: HomeGuide[] }) {
   return (
     <div className="mt-8 grid gap-5 lg:grid-cols-12">
       {lead.map(({ item: p, attrs }) => (
-        <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:col-span-7" {...attrs}>
+        <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-md border border-line bg-surface lg:col-span-7" {...attrs}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full object-cover" />
           <div className="flex flex-1 flex-col p-5 sm:p-6">
@@ -25,7 +25,7 @@ export function HomeFeature({ posts }: { posts: HomeGuide[] }) {
       ))}
       <div className="grid gap-5 lg:col-span-5 lg:grid-rows-2">
         {side.map(({ item: p, attrs }) => (
-          <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface sm:flex-row lg:flex-col xl:flex-row" {...attrs}>
+          <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-md border border-line bg-surface sm:flex-row lg:flex-col xl:flex-row" {...attrs}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full object-cover sm:w-2/5 sm:aspect-auto lg:aspect-[16/9] lg:w-full xl:aspect-auto xl:w-2/5" />
             <div className="flex flex-1 flex-col justify-center p-5">
@@ -37,7 +37,7 @@ export function HomeFeature({ posts }: { posts: HomeGuide[] }) {
         ))}
       </div>
       {rest.map(({ item: p, attrs }) => (
-        <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:col-span-4" {...attrs}>
+        <Link key={p.slug} href={`/blog/${p.slug}/`} className="group flex flex-col overflow-hidden rounded-md border border-line bg-surface lg:col-span-4" {...attrs}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={p.image} alt="" width={1600} height={900} loading="lazy" className="aspect-[16/9] w-full object-cover" />
           <div className="flex flex-1 flex-col p-5">

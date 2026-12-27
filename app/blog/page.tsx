@@ -37,15 +37,16 @@ export default function Page() {
           <h1 className="text-4xl leading-[1.02] sm:text-6xl">Guides</h1>
           <p className="mt-3 max-w-2xl text-lg text-muted">How to find out what&apos;s inside your computer, test that it works, and decide what to upgrade or buy next.</p>
         </div>
-        <p className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold"><GuideCount items={posts.map((p) => ({ publishAt: p.publishAt }))} /> guides</p>
+        <p className="text-sm text-muted"><GuideCount items={posts.map((p) => ({ publishAt: p.publishAt }))} /> guides</p>
       </div>
 
-      <div className="mt-12">
+      <div className="mt-8">
         <BlogGrid
           cats={cats}
           posts={posts.map((p) => ({
             slug: p.slug, title: p.title, description: p.description, image: p.image, imageAlt: p.imageAlt,
             category: p.category, dateLabel: formatDate(p.date), date: p.date, minutes: Math.max(1, Math.round(p.words / 230)), publishAt: p.publishAt,
+            find: [p.title, ...p.searchNames, [p.title, p.category, ...p.searchNames, ...p.keywords, p.description].join(" ")],
           }))}
         />
         <AdSlot slot="listing" />

@@ -21,6 +21,9 @@ function fm(src) {
   return data;
 }
 
+// Same mapping as lib/blog.ts, so the edge counts the same categories as the page shows.
+const cats = JSON.parse(fs.readFileSync(path.join(root, "data", "guide-categories.json"), "utf8"));
+
 const rows = fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
   const slug = f.replace(/\.md$/, "");
   const d = fm(fs.readFileSync(path.join(dir, f), "utf8"));
@@ -34,7 +37,7 @@ const rows = fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
     title: String(d.title ?? slug),
     description: String(d.description ?? ""),
     image: image.startsWith("http") ? image : SITE + image,
-    category: String(d.category ?? "How-to"),
+    category: cats.bySlug[slug] ?? cats.byFrontmatter[d.category] ?? String(d.category ?? "How-to"),
     publishAt,
   };
 }).sort((a, b) => (a.publishAt < b.publishAt ? -1 : a.publishAt > b.publishAt ? 1 : a.slug.localeCompare(b.slug)));

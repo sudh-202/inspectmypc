@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { Marked } from "marked";
+import guideCategories from "@/data/guide-categories.json";
 
 export interface TocItem { id: string; text: string }
 
@@ -183,7 +184,7 @@ function loadAll(): Post[] {
         date,
         publishAt: publishAts.get(slug)!,
         updated: data.updated ? String(data.updated) : undefined,
-        category: String(data.category ?? "How-to"),
+        category: guideCategory(slug, String(data.category ?? "How-to")),
         tools: arr(data.tools),
         keywords: arr(data.keywords),
         related: arr(data.related),
@@ -238,7 +239,16 @@ export function relatedPosts(p: Post, n = 30) {
   return [...picked, ...rest].slice(0, n);
 }
 
-export const CATEGORIES = ["How-to", "Gaming", "Consoles", "Troubleshooting", "Hardware explained"];
+/** In the order the guides page shows them. */
+export const CATEGORIES: string[] = guideCategories.order;
+
+/** The category a guide is shown in: data/guide-categories.json first, then its frontmatter. */
+function guideCategory(slug: string, frontmatter: string): string {
+  const { bySlug, byFrontmatter } = guideCategories as { bySlug: Record<string, string>; byFrontmatter: Record<string, string> };
+  const c = bySlug[slug] ?? byFrontmatter[frontmatter] ?? frontmatter;
+  if (!CATEGORIES.includes(c)) throw new Error(`${slug}: unknown category "${c}" (see data/guide-categories.json)`);
+  return c;
+}
 
 export function formatDate(d: string) {
   return new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
