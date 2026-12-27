@@ -7,6 +7,7 @@ import { RAM_HISTORY_KEY, RamBenchStore, autoAllocCapMB, autoBufferMB, ramSummar
 import { useBenchStore, useHistory } from "@/lib/bench/store";
 import { fmt } from "@/lib/bench/util";
 import { CopyButton, HistoryPanel, RunStatus, ScoreBars, SelectField } from "./Shared";
+import { memoryCap } from "@/lib/detect";
 
 const BUFFERS = ["auto", "64", "128", "256", "512"] as const;
 const CAPS = ["auto", "1024", "2048", "4096"] as const;
@@ -133,7 +134,7 @@ export default function RamBenchmark() {
       <Note>
         This measures memory bandwidth as JavaScript sees it. It can&apos;t detect faulty RAM: for that, run MemTest86
         or Windows Memory Diagnostic, which test every address outside the operating system. It also can&apos;t read
-        how much RAM is installed{d?.memory ? ` (your browser only reports a rounded "${d.memory >= 8 ? "8 GB or more" : d.memory + " GB"}")` : ""}.
+        how much RAM is installed{d?.memory ? ` (your browser only reports a rounded "${d.memory + (d.memory >= memoryCap() ? " GB or more" : " GB")}")` : ""}.
       </Note>
 
       <HistoryPanel

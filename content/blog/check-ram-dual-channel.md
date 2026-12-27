@@ -69,7 +69,7 @@ If you have two sticks and CPU-Z reports one channel, Tom's Hardware's memory FA
 
 ## Why a website can't tell you
 
-Our [RAM checker](/ram-checker/) shows the browser's view of your memory, and that view is deliberately blurry. Chromium browsers cap the figure at 8 GB and round it down, so a 16 GB or 32 GB machine reads as 8 GB. Firefox and Safari don't report memory at all. Slots, channels and speed aren't exposed to any website.
+Our [RAM checker](/ram-checker/) shows the browser's view of your memory, and that view is deliberately blurry. Chromium browsers round the figure, and versions before 147 stop at 8 GB, so a 16 GB or 32 GB machine may read as 8 GB. Firefox and Safari don't report memory at all. Slots, channels and speed aren't exposed to any website.
 
 The [PC performance test](/check-my-pc-performance/) can help in one narrow way. It includes a memory copy test, and our own FAQ says results are only comparable between runs on the same machine, with a spread of around 5% between runs being normal. So you can run it before and after you move a stick, but treat it as a rough before-and-after, not proof. CPU-Z's channel readout is the proof.
 

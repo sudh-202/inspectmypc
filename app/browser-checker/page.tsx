@@ -29,8 +29,8 @@ export default function Page() {
           <h3>Name, version and engine</h3>
           <p>
             Support staff usually ask for the browser name and major version (the first number, like 131). The full
-            version adds the build and patch numbers, which matter when a bug was fixed in a specific release. The
-            <strong> version source</strong>{" "}line tells you how reliable it is: Client Hints come straight from the
+            version adds the build and patch numbers, which matter when a bug was fixed in a specific release. The{" "}
+            <strong>version source</strong>{" "}line tells you how reliable it is: Client Hints come straight from the
             browser; the user-agent string can be frozen or edited by extensions.
           </p>
           <h3>Feature support</h3>

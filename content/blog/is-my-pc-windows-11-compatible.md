@@ -69,7 +69,7 @@ Our [Windows 11 compatibility check](/windows-11-compatibility-check/) runs in y
 A browser **can** read:
 
 - The number of CPU threads
-- A rough, capped RAM figure (Chromium browsers report at most 8 GB, and Firefox and Safari report nothing)
+- A rounded RAM figure (Chromium browsers only; Firefox and Safari report nothing)
 - The GPU name through WebGL, which is a good hint about DirectX 12 support
 - Your screen resolution
 - In Chromium browsers, whether you're on a 64-bit system, and whether you're already on Windows 11 (both Windows 10 and 11 identify themselves as "Windows NT 10.0" in the basic user agent, so this relies on newer client hints)

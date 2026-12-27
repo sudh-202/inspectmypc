@@ -28,7 +28,7 @@ If it's something you recognize, like a browser, a game launcher or a sync app, 
 
 This tells you something Task Manager can't. If the hardware benchmarks fine but Windows feels slow, the cause is software, and the checks below will find it. If the scores are poor even with everything else closed, look at heat (check 9) and at the hardware itself.
 
-A browser has blind spots, so read the results with that in mind. It can't see your CPU's model name or any temperatures, and Chromium browsers report at most 8 GB of memory. An "8 GB" reading in the [RAM checker](/ram-checker/) means 8 GB or more.
+A browser has blind spots, so read the results with that in mind. It can't see your CPU's model name or any temperatures, and the memory figure in the [RAM checker](/ram-checker/) is rounded.
 
 ## If it's slow to start up
 

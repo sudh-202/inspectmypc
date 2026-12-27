@@ -420,6 +420,16 @@ export function formatDuration(sec: number | null): string {
   return h ? `${h} h ${m} min` : `${m} min`;
 }
 
+/**
+ * The most memory this browser will report, in GB. Chromium 147 raised it from 8 to 32, except on Android
+ * (https://developer.chrome.com/release-notes/147). A reading at the cap means "this much or more".
+ */
+export function memoryCap(): number {
+  const ua = nav().userAgent;
+  const version = Number(/Chrome\/(\d+)/.exec(ua)?.[1] ?? 0);
+  return version >= 147 && !/Android/.test(ua) ? 32 : 8;
+}
+
 export function deviceMemory(): number | null {
   const m = nav().deviceMemory;
   return typeof m === "number" ? m : null;

@@ -23,7 +23,7 @@ Run the game and watch the numbers for a few minutes. You have three free ways t
 
 Then read what you see. Intel defines a bottleneck as a component that limits the others. If the GPU is busy and the CPU isn't, the graphics chip is the limit. If memory is nearly full, you're short on RAM.
 
-Our own tools fill in the rest. The [GPU detector](/gpu-detector/) shows which graphics chip your browser reports, and the [RAM checker](/ram-checker/) shows your memory size, capped at 8 GB because browsers can't see more. Run the [PC performance test](/check-my-pc-performance/) now and write the score down. You'll repeat it after each change.
+Our own tools fill in the rest. The [GPU detector](/gpu-detector/) shows which graphics chip your browser reports, and the [RAM checker](/ram-checker/) shows your memory size, rounded by the browser. Run the [PC performance test](/check-my-pc-performance/) now and write the score down. You'll repeat it after each change.
 
 If the graphics chip is integrated, read our guide on [whether integrated graphics is good enough](/blog/is-integrated-graphics-good-for-gaming/) first. It explains why the memory setup matters so much.
 

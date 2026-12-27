@@ -34,7 +34,7 @@ Ask for the exact model number and look it up. Three things are worth knowing be
 
 Connect the laptop to your phone's hotspot and open [Check My PC](/check-my-pc/) for a one-page health report. Then open the [PC specs checker](/check-my-pc-specs/), which lists everything the browser can read: screen resolution, graphics chip, processor thread count and more.
 
-A browser can't read everything, and it's better you know that than trust a number that isn't there. It can't see the processor's model name, and Chromium browsers report at most 8 GB of memory even on a 32 GB machine. So confirm the processor and memory in Windows itself:
+A browser can't read everything, and it's better you know that than trust a number that isn't there. It can't see the processor's model name, and the memory figure is rounded (older browser versions stop at 8 GB even on a 32 GB machine). So confirm the processor and memory in Windows itself:
 
 1. Open **Settings** > **System** > **About**. Read **Processor** and **Installed RAM** and compare them with the listing.
 2. Press **Ctrl + Shift + Esc**, select **Performance**, and click **Disk** to see the drive's size and whether it's an SSD or HDD. Click **GPU** to see the graphics chip's name.

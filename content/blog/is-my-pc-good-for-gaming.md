@@ -18,7 +18,7 @@ Do this on the PC you want to judge, in Chrome or Edge.
 
 1. Open the [spec checker](/check-my-pc-specs/) and note three things: the **graphics card**, the number of **CPU threads** and the **screen resolution**.
 2. Open the [GPU detector](/gpu-detector/). If it recognizes your card, it shows the published specs, including how much video memory the card has.
-3. Press **Ctrl + Shift + Esc**, click **Performance**, and read the processor name under **CPU** and the total under **Memory**. A browser can't see your CPU model, and Chromium browsers cap the RAM they report at 8 GB, so Task Manager is the source of truth for those two.
+3. Press **Ctrl + Shift + Esc**, click **Performance**, and read the processor name under **CPU** and the total under **Memory**. A browser can't see your CPU model, and Chromium browsers round the RAM they report, so Task Manager is the source of truth for those two.
 4. Run the [performance test](/check-my-pc-performance/). It takes about 20 seconds and exercises the CPU, memory and GPU inside the browser. Treat it as a health check. The points don't line up with Geekbench or 3DMark, but a score that drops a lot between runs usually means a laptop is on battery or running hot.
 5. Pick a game on [Can my GPU run it](/can-my-gpu-run/). Each page compares your card with the minimum and recommended requirements the publisher lists on Steam.
 

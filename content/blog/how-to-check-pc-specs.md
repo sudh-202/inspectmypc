@@ -121,7 +121,7 @@ It's important to know what that means in practice, because browsers deliberatel
 | Spec | What a browser can see |
 |---|---|
 | CPU | Number of threads and often the architecture, but **not the exact model name** |
-| RAM | A rounded value capped at 8 GB in Chrome and Edge; Firefox and Safari don't report it |
+| RAM | A rounded value, up to 32 GB in Chrome and Edge 147 or later and 8 GB in older versions; Firefox and Safari don't report it |
 | GPU | Usually the model name via WebGL or WebGPU, though some browsers simplify it, and hybrid laptops often show the integrated GPU |
 | Screen | Resolution, pixel ratio, color depth and measured refresh rate |
 | OS and browser | Operating system, browser name and version |

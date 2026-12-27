@@ -8,6 +8,7 @@ import { classifyGpu } from "@/lib/detect";
 import { saveGpuChoice, useGpuChoice } from "@/lib/gpuChoice";
 import { judgeGame, type TierRefs, type TierVerdict, type Verdict } from "@/lib/gpuVerdict";
 import GpuPicker from "@/components/game/GpuPicker";
+import { memoryCap } from "@/lib/detect";
 
 /*
  * The main answer on a "Can I run" page: a graphics card against the game's minimum and recommended GPUs (the rule is
@@ -61,7 +62,7 @@ function ramLine(need: number, own: number | null, reported: number | null) {
   if (own != null) return own >= need ? `You have ${own} GB, which is enough.` : `You have ${own} GB, which is ${need - own} GB short.`;
   if (reported == null) return "Your browser doesn't say how much you have.";
   if (reported >= need) return "What your browser reports is enough.";
-  return reported >= 8 ? "Browsers never report more than 8 GB, so check Task Manager." : `Your browser reports about ${reported} GB.`;
+  return reported >= memoryCap() ? `Your browser never reports more than ${reported} GB, so check Task Manager.` : `Your browser reports about ${reported} GB.`;
 }
 
 function MacNote({ game, platforms, storeUrl }: { game: string; platforms: string[] | null; storeUrl: string }) {

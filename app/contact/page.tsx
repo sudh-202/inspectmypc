@@ -40,7 +40,7 @@ export default function Page() {
 
       <h2>Before you write</h2>
       <ul>
-        <li><strong>The tool shows 8 GB of memory but I have more.</strong> Browsers stop counting at 8 GB. See <Link href="/ram-checker/">RAM checker</Link>.</li>
+        <li><strong>The tool shows 8 GB of memory but I have more.</strong> Older browser versions and Android stop counting at 8 GB, so update Chrome or Edge. See <Link href="/ram-checker/">RAM checker</Link>.</li>
         <li><strong>It shows the wrong graphics card.</strong> Many laptops have two, and the browser often uses the slower one. The <Link href="/gpu-detector/">GPU detector</Link> explains how to change that.</li>
         <li><strong>My processor isn&apos;t named.</strong> No browser gives that name. <Link href="/blog/what-cpu-do-i-have/">This guide</Link> shows where to find it.</li>
         <li><strong>A game is missing.</strong> We only list games whose Steam page names a graphics card we have data for. You can still suggest one.</li>

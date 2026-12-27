@@ -70,8 +70,8 @@ export default function Page() {
         <h2>How to read these specs</h2>
         <p>
           <strong>Memory</strong>{" "}(VRAM) holds textures and frame data. Running out forces the card to borrow slower system
-          memory, which shows up as stutter, so it matters most at high resolutions and texture settings.
-          <strong> Bandwidth</strong> is how fast the GPU can read that memory. <strong>FP32</strong>{" "}is the card&apos;s
+          memory, which shows up as stutter, so it matters most at high resolutions and texture settings.{" "}
+          <strong>Bandwidth</strong> is how fast the GPU can read that memory. <strong>FP32</strong>{" "}is the card&apos;s
           peak single-precision compute at its boost clock; it&apos;s a reasonable way to rank cards within one brand
           and similar generations, but architectures differ in how much of that peak games actually use, so don&apos;t
           compare FP32 across brands or far-apart generations too literally.{" "}<strong>Power</strong>{" "}is the board power

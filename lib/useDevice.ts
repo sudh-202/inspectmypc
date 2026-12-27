@@ -112,8 +112,8 @@ function weighted(parts: [number | null, number][]) {
 
 export function computeScores(d: DeviceInfo): Scores {
   const cpu = d.cores ? Math.round(interp(d.cores, [[1, 10], [2, 25], [4, 50], [6, 65], [8, 78], [12, 88], [16, 94], [32, 98]])) : null;
-  // deviceMemory is rounded and capped at 8 by Chromium, so 8 means "8 GB or more".
-  const ram = d.memory ? Math.round(interp(d.memory, [[0.25, 5], [0.5, 10], [1, 18], [2, 32], [4, 58], [8, 85]])) : null;
+  // deviceMemory is rounded, and capped at 8 or 32 GB depending on the browser (see memoryCap).
+  const ram = d.memory ? Math.round(interp(d.memory, [[0.25, 5], [0.5, 10], [1, 18], [2, 32], [4, 58], [8, 85], [16, 92], [32, 97]])) : null;
   let gpu: number | null = null;
   let gpuBasis = "not detected";
   if (d.gpuMatch?.gpu.fp32Gflops) {

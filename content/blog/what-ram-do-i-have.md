@@ -1,6 +1,6 @@
 ---
 title: "What RAM Do I Have? How to Check Size, Type (DDR4/DDR5) and Speed"
-description: "Find out how much RAM you have, whether it's DDR4 or DDR5, and its speed on Windows, Mac and Linux, plus why browser RAM checks stop at 8 GB."
+description: "Find out how much RAM you have, whether it's DDR4 or DDR5, and its speed on Windows, Mac and Linux, plus why browser RAM checks are rounded."
 date: "2026-12-05"
 tools: ["/ram-checker/", "/check-my-pc-specs/", "/check-my-pc-performance/"]
 ---
@@ -77,15 +77,15 @@ Look for the **Memory Device** blocks. Each one shows **Size**, **Type** (DDR4, 
 
 ## Why browser RAM checkers show 8 GB (or 4, or 2)
 
-If you've tried a web-based RAM check and it said 8 GB on a 32 GB machine, the tool isn't broken. It's working exactly as browsers intend.
+If a web-based RAM check says 8 GB on a 32 GB machine, the tool isn't broken. The browser gave it a rounded answer.
 
 Websites can only read memory through a property called `navigator.deviceMemory`. To limit how useful it is for fingerprinting, the value is deliberately coarse:
 
-- It's rounded to a power of two, so the only possible answers are **0.25, 0.5, 1, 2, 4 or 8 GB**.
-- Chromium-based browsers (Chrome, Edge, Opera, Brave and others) cap it at **8**. A 16 GB, 32 GB or 64 GB PC all report 8.
+- It's rounded to a power of two. On computers, Chrome and Edge [from version 147](https://developer.chrome.com/release-notes/147) answer **2, 4, 8, 16 or 32 GB**.
+- Older versions, and Chrome on Android, stop at **8**. There a 16 GB, 32 GB or 64 GB device all report 8.
 - **Firefox and Safari don't expose it at all**, so a web tool simply can't see your RAM in those browsers.
 
-So a browser can tell you "this device has at least 8 GB" or "this device has about 4 GB", which is useful for spotting low-memory phones and laptops, but it can't give you the real figure on a well-equipped PC. Our [RAM checker](/ram-checker/) shows you exactly what your browser reports, so treat an "8 GB" reading there as "8 GB or more". Everything runs locally in your browser; nothing is sent anywhere. For the true number, use one of the OS methods above.
+So a browser can tell you "this device has at least 8 GB" or "this device has about 4 GB", which is useful for spotting low-memory phones and laptops, but it can't give you the real figure on a well-equipped PC. Our [RAM checker](/ram-checker/) shows you exactly what your browser reports, so treat an "8 GB or more" reading there as a minimum. Everything runs locally in your browser; nothing is sent anywhere. For the true number, use one of the OS methods above.
 
 ## How much RAM is enough?
 
@@ -112,7 +112,7 @@ Memory sold as 3600 or 6000 MT/s usually runs at a lower default speed until you
 
 ### Why does an online RAM test say I only have 8 GB?
 
-Browsers report memory through `navigator.deviceMemory`, which is rounded and capped at 8 GB in Chrome, Edge and other Chromium browsers. Firefox and Safari don't report it at all. Use Task Manager, About This Mac or `free -h` to see your real total.
+Browsers report memory through `navigator.deviceMemory`, which is rounded. Chrome and Edge from version 147 report up to 32 GB on computers; older versions and Android stop at 8 GB. Firefox and Safari don't report it at all. Use Task Manager, About This Mac or `free -h` to see your real total.
 
 ### Can I add more RAM to my laptop?
 

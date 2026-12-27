@@ -11,7 +11,7 @@ export default function SeeThrough() {
   const seen: [string, string, string, string][] = [
     ["box", "Graphics card", d ? gpuLabel(d) : "…", "Usually the real name. Laptops often show the weaker chip."],
     ["cpu", "CPU threads", d ? String(d.cores ?? "Hidden") : "…", "The count, for example 12 on a 6-core chip."],
-    ["memory-stick", "Memory", d ? ramLabel(d.memory, d.ua) : "…", "Rounded, and never above 8 GB. Firefox and Safari say nothing."],
+    ["memory-stick", "Memory", d ? ramLabel(d.memory, d.ua) : "…", "Rounded, and never above 32 GB. Firefox and Safari say nothing."],
     ["monitor", "Screen", d ? `${d.screen.physicalWidth} × ${d.screen.physicalHeight}` : "…", "Resolution, density and colour depth, exactly."],
   ];
   const hidden: [string, string, string][] = [

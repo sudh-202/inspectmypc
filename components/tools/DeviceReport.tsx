@@ -8,6 +8,7 @@ import { Panel, Stat, Row, Badge, Button, Meter, Note } from "@/components/ui";
 import { ReportActions } from "./ShareReport";
 import { IconValue } from "@/components/DeviceIcon";
 import { osIcon, browserIcon, chipIcon, archIcon, gpuIcon, flagFor } from "@/lib/deviceIcons";
+import { memoryCap } from "@/lib/detect";
 
 export function osLabel(d: DeviceInfo) {
   return [d.ua.os, d.ua.osVersion].filter(Boolean).join(" ");
@@ -15,7 +16,7 @@ export function osLabel(d: DeviceInfo) {
 
 export function ramLabel(m: number | null, ua?: DeviceInfo["ua"]) {
   if (m == null) return ua && (ua.browser === "Firefox" || ua.engine === "WebKit") ? "Hidden by browser" : "Not reported";
-  return m >= 8 ? "8 GB or more" : `${m} GB`;
+  return m >= memoryCap() ? `${m} GB or more` : `${m} GB`;
 }
 
 export function gpuLabel(d: DeviceInfo) {

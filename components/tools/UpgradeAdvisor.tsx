@@ -6,6 +6,7 @@ import { useDevice } from "@/lib/useDevice";
 import { classifyGpu } from "@/lib/detect";
 import { Panel, Badge, Note, Stat } from "@/components/ui";
 import { gpuLabel, ramLabel } from "./DeviceReport";
+import { memoryCap } from "@/lib/detect";
 
 type Goal = "everyday" | "gaming" | "creative" | "coding";
 type Form = "desktop" | "laptop";
@@ -44,7 +45,8 @@ export default function UpgradeAdvisor() {
   const guessLaptop = d.battery.supported && d.battery.level != null && !(d.battery.charging && d.battery.level === 1);
   const f: Form = form ?? (guessLaptop ? "laptop" : "desktop");
   const browserRam = d.memory;
-  const r = ram ?? (browserRam != null && browserRam < 8 ? Math.max(4, browserRam) : 8);
+  const seenRam = browserRam != null && (browserRam < memoryCap() || browserRam > 8) ? browserRam : null;
+  const r = ram ?? (seenRam != null ? Math.max(4, seenRam) : 8);
   const threads = d.cores ?? 0;
   const cls = classifyGpu(d.gpu.cleanName ?? d.gpu.renderer);
   const fp32 = d.gpuMatch?.gpu.fp32Gflops ?? null;
@@ -60,9 +62,9 @@ export default function UpgradeAdvisor() {
   else out.push({ part: "Storage", priority: "Fine as is", rank: 0, why: drive === "nvme" ? "An NVMe SSD is already the fast option. More capacity only helps if you're running out of space." : "A SATA SSD is quick enough that moving to NVMe changes little in everyday use or game frame rates.", how: <>Keep at least 10 to 15 percent free so the drive stays fast.</> });
 
   // RAM
-  const ramKnown = ram != null || (browserRam != null && browserRam < 8);
+  const ramKnown = ram != null || seenRam != null;
   if (!ramKnown)
-    out.push({ part: "Memory (RAM)", priority: "Next", rank: 50, why: "Browsers stop reporting memory at 8 GB, so we can't tell whether you have 8, 16 or 32 GB.", how: <>Pick your installed RAM in the form. On Windows it&apos;s in Task Manager, Performance, Memory; on a Mac, in About This Mac.</> });
+    out.push({ part: "Memory (RAM)", priority: "Next", rank: 50, why: "Your browser doesn't say whether you have 8, 16 or 32 GB.", how: <>Pick your installed RAM in the form. On Windows it&apos;s in Task Manager, Performance, Memory; on a Mac, in About This Mac.</> });
   else if (r < target) {
     const big = r <= target / 2;
     out.push({ part: "Memory (RAM)", priority: big ? "First" : "Next", rank: big ? 90 : 60, why: `You have ${r} GB and ${target} GB is a comfortable amount for ${GOALS.find((g) => g[0] === goal)![1].toLowerCase()}. When RAM runs out, the system swaps to disk and everything stutters.`, how: f === "laptop" ? <>Check whether your laptop has a free slot or soldered memory before buying: <Link className="underline" href="/blog/what-ram-do-i-have/">how to check your RAM and slots</Link>. If it&apos;s soldered, RAM can&apos;t be upgraded.</> : <>Add a matching pair of sticks so they run in dual channel. Check type and speed first with <Link className="underline" href="/blog/what-ram-do-i-have/">What RAM do I have</Link>.</> });
@@ -100,7 +102,7 @@ export default function UpgradeAdvisor() {
           <Select label="Installed RAM" value={r} onChange={(v) => setRam(v)} options={RAM_OPTIONS.map((x) => [x, `${x} GB`])} />
           <Select label="System drive" value={drive} onChange={setDrive} options={[["unknown", "I don't know"], ["hdd", "Hard disk (HDD)"], ["sata", "SATA SSD"], ["nvme", "NVMe SSD"]]} />
         </div>
-        <p className="mt-3 text-xs text-muted">Browsers cap the RAM they report at 8 GB and can&apos;t see drives, so set these yourself. Nothing you choose here leaves the page.</p>
+        <p className="mt-3 text-xs text-muted">Browsers round the RAM they report and can&apos;t see drives, so set these yourself. Nothing you choose here leaves the page.</p>
       </Panel>
       <div className="space-y-4">
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">

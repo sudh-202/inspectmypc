@@ -100,7 +100,7 @@ On a desktop, or a laptop with a free slot, you can add memory later. [Our RAM s
 1. Press **Ctrl + Shift + Esc** to open Task Manager, then open **Performance** > **Memory**.
 2. Work normally for an hour with your usual tabs and apps open. Note **In use**, **Available** and **Committed**.
 3. If **Available** drops to a few hundred MB while the disk is busy, that's the pressure Windows Central saw.
-4. For a quick look from the browser, the [RAM checker](/ram-checker/) shows what your browser reports. Chromium browsers cap that reading at 8 GB, so on a 16 GB PC it will still say 8. Use **Settings > System > About** for the installed amount.
+4. For a quick look from the browser, the [RAM checker](/ram-checker/) shows what your browser reports. The reading is rounded, and Chrome and Edge before version 147 stop at 8 GB even on a 16 GB PC. Use **Settings > System > About** for the installed amount.
 5. The [RAM benchmark](/ram-benchmark/) tests memory throughput and latency in the browser, and the [PC performance test](/check-my-pc-performance/) covers CPU and graphics as well.
 6. Not sure what to upgrade? The [upgrade advisor](/upgrade-advisor/) is built for that.
 

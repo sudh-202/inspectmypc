@@ -12,7 +12,7 @@ const FAQS = [
   { q: "Is it better to upgrade RAM or the SSD?", a: "If the system drive is a hard disk, the SSD comes first because it speeds up everything that loads from disk. If you already have an SSD and run out of memory with your normal apps open, RAM comes first." },
   { q: "Can I upgrade a laptop's graphics card or processor?", a: "Almost never. In laptops both are soldered to the motherboard. RAM and storage are often replaceable, but many thin laptops solder the RAM too, so check your model before buying parts." },
   { q: "How do I know which part is the bottleneck?", a: "Watch Task Manager's Performance tab while the PC feels slow. Whichever of CPU, memory, disk or GPU sits near 100 percent is the limit for that task. Our benchmarks help confirm it with measured numbers." },
-  { q: "Why does the advisor ask me for RAM and drive type?", a: "Browsers hide those details for privacy. Chromium reports at most 8 GB of RAM even if you have 32, and no browser can see whether you have a hard disk or an SSD, so you choose them yourself." },
+  { q: "Why does the advisor ask me for RAM and drive type?", a: "Browsers hide those details for privacy. Chromium gives only a rounded RAM figure, Firefox and Safari give none, and no browser can see whether you have a hard disk or an SSD, so you choose them yourself." },
 ];
 
 export default function Page() {
@@ -41,7 +41,7 @@ export default function Page() {
           <h2>What it can&apos;t know</h2>
           <ul>
             <li><strong>Your CPU model.</strong> Browsers reveal the thread count only. An eight-thread chip from 2014 and one from 2024 look the same here, so confirm with the <Link href="/cpu-benchmark/">CPU benchmark</Link>.</li>
-            <li><strong>Real RAM above 8 GB and drive type.</strong> You set those in the form.</li>
+            <li><strong>Exact RAM and drive type.</strong> You set those in the form.</li>
             <li><strong>Heat.</strong> A laptop that throttles from dust or dried thermal paste can feel slow with good parts. The <Link href="/cpu-stress-test/">CPU stress test</Link> shows whether speed drops as it warms up.</li>
             <li><strong>Your budget and prices.</strong> The advisor ranks by effect, not by cost.</li>
           </ul>

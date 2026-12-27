@@ -93,7 +93,7 @@ Intel's advice on balance is worth keeping in mind when you shop: pick parts tha
 Before you price an upgrade, get the basics written down.
 
 - The [GPU detector](/gpu-detector/) shows the graphics card your browser is using.
-- The [PC specs checker](/check-my-pc-specs/) puts everything a browser can read on one sheet. A browser can't see your CPU's model name, and Chromium browsers report at most 8 GB of RAM, so confirm those two in Task Manager.
+- The [PC specs checker](/check-my-pc-specs/) puts everything a browser can read on one sheet. A browser can't see your CPU's model name, and Chromium browsers give only a rounded RAM figure, so confirm those two in Task Manager.
 - The [PC performance test](/check-my-pc-performance/) runs a CPU and GPU benchmark in the browser. It won't predict FPS in a particular game, but run it before and after an upgrade and you have a simple record of what changed.
 
 Then run the two tests above in the one game you care about most. Whichever part they point to is the one worth spending on.

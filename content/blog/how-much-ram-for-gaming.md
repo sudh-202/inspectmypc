@@ -99,7 +99,7 @@ If you have an 8 GB graphics card and 16 GB of RAM, you're the person most likel
 
 Plenty of people shopping for RAM don't know what's in their PC, or whether it has a free slot. Two minutes of checking can save you a return.
 
-1. Open the [RAM checker](/ram-checker/) for a quick read. Browsers cap the figure at 8 GB, so "8 GB" there means "8 GB or more".
+1. Open the [RAM checker](/ram-checker/) for a quick read. The figure is rounded, and older browser versions stop at 8 GB.
 2. For the exact amount, press **Ctrl + Shift + Esc**, click **Performance**, then **Memory**. The total is at the top right. **Slots used** tells you whether there's room to add sticks, and **Form factor** tells you which kind to buy.
 3. Start the game that's giving you trouble, play for ten minutes, then look at **In use** on that same screen. If it's close to the total and the game hitches, RAM is your bottleneck. If there are several gigabytes spare, more RAM won't fix it.
 4. Look up the game on [Can my GPU run it](/can-my-gpu-run/) to see the publisher's memory figure next to the graphics card requirement.

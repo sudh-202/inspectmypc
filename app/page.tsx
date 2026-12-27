@@ -37,7 +37,7 @@ const FAQS = [
   },
   {
     q: "Why does my RAM show 8 GB when I have 16 GB or 32 GB?",
-    a: "Chrome, Edge and other Chromium browsers round the reported memory and cap it at 8 GB to make users harder to fingerprint, so 8 GB here means 8 GB or more. Firefox and Safari don't report memory at all. Task Manager (Windows) or About This Mac shows the exact figure.",
+    a: "Chrome, Edge and other Chromium browsers round the reported memory to make users harder to fingerprint. Current versions on computers go up to 32 GB; older versions and Android stop at 8 GB, so 8 GB there means 8 GB or more. Firefox and Safari don't report memory at all. Task Manager (Windows) or About This Mac shows the exact figure.",
   },
   {
     q: "Can a website see my exact CPU model?",

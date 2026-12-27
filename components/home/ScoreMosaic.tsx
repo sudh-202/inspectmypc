@@ -14,7 +14,7 @@ const USES = [
 
 const PARTS = [
   { key: "gpu", name: "Graphics", how: "Four times the compute adds 25 points", fill: "bg-signal text-signal-ink" },
-  { key: "ram", name: "Memory", how: "8 GB or more is the top value, at 85", fill: "bg-ink text-bg" },
+  { key: "ram", name: "Memory", how: "8 GB scores 85, 32 GB scores 97", fill: "bg-ink text-bg" },
   { key: "cpu", name: "CPU threads", how: "4 threads is 50, 16 threads is 94", fill: "bg-muted text-bg" },
 ] as const;
 

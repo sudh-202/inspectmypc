@@ -8,6 +8,7 @@ import { Panel, Stat, Row, Badge, Note, Meter } from "@/components/ui";
 import { CopyButton, gpuLabel, ramLabel } from "./DeviceReport";
 import { IconValue } from "@/components/DeviceIcon";
 import { osIcon, browserIcon, gpuIcon } from "@/lib/deviceIcons";
+import { memoryCap } from "@/lib/detect";
 
 function Skeleton({ h = 220 }: { h?: number }) {
   return <div className="animate-pulse rounded-xl border border-line bg-surface-2" style={{ height: h }} />;
@@ -77,7 +78,9 @@ export function GpuTool() {
 const RAM_TIERS = [
   { gb: 2, text: "Very limited. Expect slowdowns with more than a couple of browser tabs on a modern OS." },
   { gb: 4, text: "Enough for basic browsing, email and documents, one thing at a time." },
-  { gb: 8, text: "Comfortable everyday use. Chromium never reports more than 8, so you may have more." },
+  { gb: 8, text: "Comfortable for everyday use. Many newer games ask for 16 GB." },
+  { gb: 16, text: "A good amount for games, photo editing and lots of tabs." },
+  { gb: 32, text: "Plenty, also for video editing and virtual machines." },
 ];
 
 export function RamTool() {
@@ -86,7 +89,8 @@ export function RamTool() {
   // Only reached on the client (useDevice is null during SSR), so reading performance here is safe.
   const heap = (performance as Performance & { memory?: { jsHeapSizeLimit: number } }).memory?.jsHeapSizeLimit ?? null;
   const m = d.memory;
-  const tier = m == null ? null : RAM_TIERS.find((t) => m <= t.gb) ?? RAM_TIERS[2];
+  const cap = memoryCap();
+  const tier = m == null || (m === 8 && cap === 8) ? null : RAM_TIERS.find((t) => m <= t.gb) ?? RAM_TIERS[RAM_TIERS.length - 1];
   return (
     <div className="grid gap-4 lg:grid-cols-[1.3fr_1fr]">
       <Panel title="Reported memory">
@@ -94,14 +98,14 @@ export function RamTool() {
         {m != null ? (
           <>
             <div className="mt-4 flex gap-1.5" aria-hidden="true">
-              {[0.25, 0.5, 1, 2, 4, 8].map((v) => (
+              {(cap === 32 ? [2, 4, 8, 16, 32] : [0.25, 0.5, 1, 2, 4, 8]).map((v) => (
                 <div key={v} className={`flex-1 rounded-md py-1.5 text-center font-mono text-xs ${v === m ? "bg-accent text-on-accent" : "bg-surface-2 text-muted"}`}>
                   {v >= 1 ? v : v === 0.5 ? "½" : "¼"}
                 </div>
               ))}
             </div>
-            <p className="mt-2 text-xs text-muted">The only values a browser can report, in GB. Real amounts are rounded down to one of these.</p>
-            {tier && <p className="mt-4">{tier.text}</p>}
+            <p className="mt-2 text-xs text-muted">The only values this browser can report, in GB. Real amounts are rounded to one of these.</p>
+            {tier ? <p className="mt-4">{tier.text}</p> : <p className="mt-4">This browser stops counting at 8 GB, so you may have more. Current Chrome and Edge on a computer count up to 32 GB.</p>}
           </>
         ) : (
           <div className="mt-4">

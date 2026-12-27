@@ -19,7 +19,7 @@ Take that number as a strong hint and not a promise. It comes from your PC's fir
 2. Open the **Performance** tab and select **Memory**.
 3. Look under the graph for **Slots used** and **Form factor**.
 
-Memory speed sits alongside them. Our [RAM checker](/ram-checker/) page points to the same spot, because a browser can't see any of it. Chromium browsers report at most 8 GB and know nothing about slots, so Task Manager is the tool for this job.
+Memory speed sits alongside them. Our [RAM checker](/ram-checker/) page points to the same spot, because a browser can't see any of it. Chromium browsers report a rounded total and know nothing about slots, so Task Manager is the tool for this job.
 
 Here's how to read the common results:
 
@@ -112,7 +112,7 @@ Look up the laptop's spec sheet or service manual. Terms such as onboard memory,
 Only if it has a free SODIMM slot, or sticks you can swap for larger ones, and the model's maximum supported memory is higher than what you have. Soldered memory can't be upgraded. Check the manufacturer's documentation for your model first.
 
 ### Can a website show how many RAM slots I have?
-No. Browsers expose only a rounded total of memory, and Chromium caps it at 8 GB. Use Task Manager or PowerShell on the PC itself.
+No. Browsers expose only a rounded total of memory. Use Task Manager or PowerShell on the PC itself.
 
 ## Sources
 

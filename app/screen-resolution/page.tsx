@@ -29,8 +29,8 @@ export default function Page() {
           <h2>How to read your results</h2>
           <p>
             Browsers measure in <strong>CSS pixels</strong>, a unit that stays roughly the same physical size whatever
-            the screen. Your operating system decides how many real pixels make up one CSS pixel; that&apos;s the
-            <strong> pixel ratio</strong>. Multiply the two and you get the panel&apos;s actual resolution, which is
+            the screen. Your operating system decides how many real pixels make up one CSS pixel; that&apos;s the{" "}
+            <strong>pixel ratio</strong>. Multiply the two and you get the panel&apos;s actual resolution, which is
             the headline number.
           </p>
           <table>

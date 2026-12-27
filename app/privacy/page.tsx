@@ -42,6 +42,8 @@ export default function Page() {
         cookies and collects information such as pages viewed, approximate location, device type and how you arrived
         at the site. It does not receive the readings from our tools. Google&apos;s use of this data is described in{" "}
         <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites that use its services</a>.
+        In the European Economic Area, the United Kingdom and Switzerland it sets no cookies unless you agree in the
+        consent message; until then it only receives a cookieless signal that a page was viewed.
         You can block analytics with a browser extension or opt out with Google&apos;s{" "}
         <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>.
       </p>
@@ -59,7 +61,7 @@ export default function Page() {
       </p>
       <p>
         If you visit from the European Economic Area, the United Kingdom or Switzerland, Google shows its own consent
-        message (served by the AdSense tag, not by us) before it uses cookies for ads, and you can accept, decline or
+        message (served by the AdSense tag, not by us) before it uses cookies for ads, on the pages that can carry ads. You can accept, decline or
         manage your choices there. To change your choice later, clear this site&apos;s cookies and site data in your
         browser and Google will show the message again, or manage personalised ads in Google&apos;s{" "}
         <a href="https://adssettings.google.com/">Ads Settings</a>. More on how Google handles ads and your data:{" "}

@@ -44,7 +44,7 @@ export default function Page() {
           <h3>The three inputs</h3>
           <ul>
             <li><strong>CPU input</strong> comes from the logical processor count. A 4-thread laptop scores about 50, an 8-thread machine about 78, and 16 threads or more lands in the 90s. It can&apos;t account for clock speed or CPU generation, so an old 8-thread desktop and a new 8-thread laptop score the same here. The <Link href="/check-my-pc-performance/">performance test</Link> measures real speed.</li>
-            <li><strong>RAM input</strong> uses the browser&apos;s rounded figure. Because Chromium caps it at 8, everything from 8 GB to 128 GB gets the same 85. In Firefox and Safari this input is missing, and the scores are built from the other two.</li>
+            <li><strong>RAM input</strong> uses the browser&apos;s rounded figure. 8 GB scores 85, 16 GB scores 92 and 32 GB or more 97. Older Chromium versions and Android stop at 8 GB, so there more memory gets the same 85. In Firefox and Safari this input is missing, and the scores are built from the other two.</li>
             <li><strong>GPU input</strong> uses the graphics card&apos;s published FP32 compute from our <Link href="/gpu/">GPU database</Link> when the name matches, otherwise a family-level estimate (integrated Intel graphics, Apple M-series, RTX and so on). The basis is printed under the GPU tile.</li>
           </ul>
           <h3>Gaming vs Developer vs Productivity</h3>

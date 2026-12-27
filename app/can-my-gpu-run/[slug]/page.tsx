@@ -96,7 +96,7 @@ const TIPS: { title: string; body: ReactNode }[] = [
   },
   {
     title: "Memory",
-    body: <>Check installed RAM in Task Manager &gt; Performance &gt; Memory, because browsers can&apos;t report more than 8 GB.</>,
+    body: <>Check installed RAM in Task Manager &gt; Performance &gt; Memory, because browsers only give a rounded figure.</>,
   },
   {
     title: "Storage",

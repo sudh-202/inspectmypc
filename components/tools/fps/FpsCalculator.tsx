@@ -398,8 +398,8 @@ function Upscalers() {
       )}
 
       <Note>
-        These are the vendors&apos; preset ratios for the internal render size. Individual games can round the size or ship their own ratios, and some leave out modes (Ultra Performance is optional in FSR).
-        <strong> The page makes no FPS-gain claim:</strong>{" "}how much a smaller render resolution helps depends on whether the game is GPU-bound, and the upscaler itself costs GPU time.
+        These are the vendors&apos; preset ratios for the internal render size. Individual games can round the size or ship their own ratios, and some leave out modes (Ultra Performance is optional in FSR).{" "}
+        <strong>The page makes no FPS-gain claim:</strong>{" "}how much a smaller render resolution helps depends on whether the game is GPU-bound, and the upscaler itself costs GPU time.
         DLAA, FSR Native AA and XeSS Native AA render at 100% and are not listed.
       </Note>
 

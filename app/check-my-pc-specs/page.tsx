@@ -9,8 +9,8 @@ export const metadata = pageMeta({ title: "Check My PC Specs Online — Full Sys
 
 const FAQS = [
   { q: "How do I check my PC specs online?", a: "Open this page in Chrome, Edge or another Chromium browser. It lists your operating system, browser, logical CPU threads, approximate RAM, graphics card, display, network estimates, battery and storage quota. Press Copy report to save or share the full list." },
-  { q: "What PC specs can be checked in a browser?", a: "OS and version, architecture (in Chromium), CPU thread count, RAM rounded to at most 8 GB (Chromium only), the GPU name via WebGL, screen resolution and pixel ratio, color depth, touch support, connection estimates, battery level and the storage quota. The CPU model, RAM speed, motherboard and drives are not exposed." },
-  { q: "Why is my RAM showing as a round number?", a: "Browsers round device memory down to 0.25, 0.5, 1, 2, 4 or 8 GB and cap it at 8, so a 12 GB laptop shows 8 GB and a 6 GB one shows 4 GB. It's a privacy measure. Task Manager or About This Mac shows the exact amount." },
+  { q: "What PC specs can be checked in a browser?", a: "OS and version, architecture (in Chromium), CPU thread count, rounded RAM (Chromium only), the GPU name via WebGL, screen resolution and pixel ratio, color depth, touch support, connection estimates, battery level and the storage quota. The CPU model, RAM speed, motherboard and drives are not exposed." },
+  { q: "Why is my RAM showing as a round number?", a: "Browsers report memory only in steps. Chrome and Edge from version 147 use 2, 4, 8, 16 or 32 GB on computers; older versions and Android stop at 8. It's a privacy measure. Task Manager or About This Mac shows the exact amount." },
   { q: "How do I check my full PC specs in Windows?", a: "Press Win + R and run msinfo32 for the processor, RAM, BIOS and motherboard. Run dxdiag for the graphics card and DirectX version. Task Manager's Performance tab shows CPU, memory speed and slots, disks and GPU memory. Settings > System > About shows the processor, RAM and Windows edition." },
 ];
 

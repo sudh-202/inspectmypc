@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { useDevice } from "@/lib/useDevice";
 import { Panel, Stat, Row, Badge, Note } from "@/components/ui";
 import { CopyButton } from "./DeviceReport";
+import { memoryCap } from "@/lib/detect";
 
 function Skeleton({ h = 220 }: { h?: number }) {
   return <div className="animate-pulse rounded-xl border border-line bg-surface-2" style={{ height: h }} />;
@@ -34,7 +35,7 @@ export function Win11Tool() {
   const rows: { req: string; detail: string; status: Status; how?: string }[] = [
     { req: "64-bit processor", detail: d.ua.bitness ? `${d.ua.bitness}-bit ${d.ua.architecture ?? ""}`.trim() : "Not reported by this browser", status: arch64 },
     { req: "2 or more CPU cores", detail: d.cores ? `${d.cores} logical processors` : "Not reported", status: cores },
-    { req: "4 GB RAM or more", detail: d.memory != null ? (d.memory >= 8 ? "8 GB or more" : `${d.memory} GB reported`) : "Not reported by this browser", status: ram },
+    { req: "4 GB RAM or more", detail: d.memory != null ? (d.memory >= memoryCap() ? `${d.memory} GB or more` : `${d.memory} GB reported`) : "Not reported by this browser", status: ram },
     { req: "720p display", detail: `${d.screen.physicalWidth} × ${d.screen.physicalHeight} pixels`, status: res as Status },
     { req: "DirectX 12 / WDDM 2.0 graphics", detail: d.gpu.cleanName ?? "Unknown", status: gpu, how: "Run dxdiag; the System tab shows the DirectX version and the Display tab shows the driver model (WDDM)." },
     { req: "CPU on Microsoft's supported list", detail: "Browsers can't read the CPU model", status: "manual", how: "Find the model in Settings > System > About, then search Microsoft's supported Intel, AMD and Qualcomm processor lists." },

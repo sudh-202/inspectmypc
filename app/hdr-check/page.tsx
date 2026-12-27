@@ -40,9 +40,9 @@ export default function Page() {
           </p>
           <h3>Color gamut</h3>
           <p>
-            The widest gamut the display roughly covers. <strong>sRGB</strong>{" "}is the web standard most monitors target.
-            <strong> Display P3</strong>{" "}is about a quarter larger and common on Apple devices and newer laptops.
-            <strong> Rec. 2020</strong>{" "}is the much larger HDR video standard; displays reporting it cover a meaningful
+            The widest gamut the display roughly covers. <strong>sRGB</strong>{" "}is the web standard most monitors target.{" "}
+            <strong>Display P3</strong>{" "}is about a quarter larger and common on Apple devices and newer laptops.{" "}
+            <strong>Rec. 2020</strong>{" "}is the much larger HDR video standard; displays reporting it cover a meaningful
             part of it, not all of it. The red swatch test lets you see the difference with your own eyes.
           </p>
           <h3>Color depth</h3>

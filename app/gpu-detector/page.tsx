@@ -66,7 +66,7 @@ export default function Page() {
           </ul>
           <p>
             Step-by-step instructions are in <Link href="/blog/how-to-check-gpu-windows-11/">how to check
-            your GPU on Windows 11</Link>, and <Link href="/blog/how-much-vram-do-i-have/">how much VRAM do I have</Link>
+            your GPU on Windows 11</Link>, and <Link href="/blog/how-much-vram-do-i-have/">how much VRAM do I have</Link>{" "}
             covers video memory. To see whether your card is enough for a particular game, check <Link href="/can-my-gpu-run/">Can my GPU run it?</Link>
           </p>
         </>

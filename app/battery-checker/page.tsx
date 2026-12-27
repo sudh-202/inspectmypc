@@ -28,7 +28,7 @@ export default function Page() {
         <>
           <h2>How to read your results</h2>
           <p>
-            The percentage and charging badge update live as the OS reports changes. <strong>Time to full</strong>
+            The percentage and charging badge update live as the OS reports changes. <strong>Time to full</strong>{" "}
             appears while charging and <strong>time remaining</strong>{" "}while on battery, once the system has enough
             data, usually a few minutes after you plug in or unplug. Treat them as rough; they jump around when your
             workload changes.

@@ -20,7 +20,7 @@ Use the store or publisher page, not a number you remember from launch week. Req
 
 Now for your side of the comparison. The quickest route is a browser. Open the [spec checker](/check-my-pc-specs/) in Chrome or Edge for your graphics card, CPU thread count and screen resolution, or the [GPU detector](/gpu-detector/) if the graphics card is all you need.
 
-A browser has blind spots, and you should know them. It can't read your CPU model, and Chromium browsers round the RAM figure down and cap it at 8 GB. The [RAM checker](/ram-checker/) shows exactly what your browser reports, so read "8 GB" there as "8 GB or more".
+A browser has blind spots, and you should know them. It can't read your CPU model, and Chromium browsers round the RAM figure, and older versions stop at 8 GB. The [RAM checker](/ram-checker/) shows exactly what your browser reports, so read "8 GB or more" there as a minimum.
 
 For the exact numbers, use the tool game publishers send their own customers to. [Rockstar's support page](https://support.rockstargames.com/articles/4DDn008vZaqNq7z08ddKFf/how-can-i-check-my-pc-is-compatible-with-a-rockstar-game) walks through the DirectX Diagnostic Tool, which is built into Windows:
 

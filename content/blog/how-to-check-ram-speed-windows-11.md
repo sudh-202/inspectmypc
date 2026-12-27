@@ -104,7 +104,7 @@ You can measure the effect on your own machine instead of taking anyone's word f
 
 A spread of about 5% between runs is normal, so look for more than that.
 
-One limit to know about: no website can read your RAM speed. Browsers only expose a rounded memory total, capped at 8 GB in Chrome and Edge, which is what our [RAM checker](/ram-checker/) shows.
+One limit to know about: no website can read your RAM speed. Browsers only expose a rounded memory total, which is what our [RAM checker](/ram-checker/) shows.
 
 Speed, type and slot count always come from Windows itself. The [spec checker](/check-my-pc-specs/) covers the rest of what a browser can see, like your graphics card and display.
 

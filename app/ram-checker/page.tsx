@@ -8,7 +8,7 @@ const DESC = "Instantly check how much RAM your device has, your memory tier, an
 export const metadata = pageMeta({ title: "RAM Checker — How Much RAM Do I Have?", description: DESC, path: PATH });
 
 const FAQS = [
-  { q: "Why does it show 8 GB instead of my exact amount?", a: "Chromium browsers cap the reported memory at 8 GB and round down to 0.25, 0.5, 1, 2, 4 or 8 GB, so 16 GB, 32 GB and 64 GB all show as 8 GB. It's deliberate, to make you harder to fingerprint. Task Manager or About This Mac shows the exact figure." },
+  { q: "Why does it show 8 GB instead of my exact amount?", a: "Your browser is probably older than Chrome or Edge 147, or you're on Android. Those stop at 8 GB, so 16 GB and 32 GB also show as 8 GB. Newer versions on computers go up to 32 GB. The rounding is deliberate, to make you harder to fingerprint. Task Manager or About This Mac shows the exact figure." },
   { q: "How do I check exactly how much RAM I have on Windows?", a: "Press Ctrl + Shift + Esc to open Task Manager, go to Performance > Memory. The top right shows the total, and below it you'll see the speed, slots used and form factor. Settings > System > About also lists Installed RAM." },
   { q: "How much RAM do I need for gaming?", a: "Many current PC games list 16 GB as their recommended memory, and some newer releases list more. 8 GB will run older and lighter games. Check the publisher's requirements for the specific game; our Can my GPU run it pages show the official figures." },
   { q: "Can this tool see my RAM speed or how many slots I have?", a: "No. Browsers expose only a rounded total. Task Manager's Memory page shows speed and slots on Windows, and CPU-Z gives full details per stick." },
@@ -28,15 +28,18 @@ export default function Page() {
         <>
           <h2>How to read your result</h2>
           <p>
-            The browser&apos;s Device Memory API returns one of six values: 0.25, 0.5, 1, 2, 4 or 8 GB. Your real
-            memory is rounded{" "}<em>down</em>{" "}to the nearest of those, and anything above 8 GB reports as 8. So:
+            Browsers report memory only in steps. Chrome and Edge{" "}<a href="https://developer.chrome.com/release-notes/147">from version 147</a>{" "}say 2, 4, 8, 16 or 32 GB on
+            computers. Older versions stop at 8 GB, and Android still does. So:
           </p>
           <table>
             <thead><tr><th>Shows</th><th>You actually have</th><th>Typical for</th></tr></thead>
             <tbody>
-              <tr><td>8 GB</td><td>8 GB or more (could be 64 GB)</td><td>Most laptops and desktops sold in recent years</td></tr>
-              <tr><td>4 GB</td><td>4 GB up to just under 8 GB (e.g. 6 GB)</td><td>Budget laptops, older PCs, many phones</td></tr>
-              <tr><td>2 GB</td><td>2 GB to under 4 GB</td><td>Old or entry-level devices, some Chromebooks</td></tr>
+              <tr><td>32 GB or more</td><td>About 32 GB, 64 GB or beyond</td><td>High-end gaming and work PCs</td></tr>
+              <tr><td>16 GB</td><td>About 16 GB</td><td>Many current laptops and gaming PCs</td></tr>
+              <tr><td>8 GB</td><td>About 8 GB</td><td>Everyday laptops</td></tr>
+              <tr><td>8 GB or more</td><td>8 GB up to any amount, because this browser stops there</td><td>Older browser versions, Android phones</td></tr>
+              <tr><td>4 GB</td><td>About 4 GB, sometimes 6 GB</td><td>Budget laptops, older PCs, many phones</td></tr>
+              <tr><td>2 GB</td><td>About 2 GB</td><td>Old or entry-level devices, some Chromebooks</td></tr>
               <tr><td>1 GB or less</td><td>Under 2 GB</td><td>Very old or low-end phones and tablets</td></tr>
             </tbody>
           </table>

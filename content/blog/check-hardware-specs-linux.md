@@ -136,7 +136,7 @@ Last, the `lshw` man page lists gaps. Some CPU detection isn't fully supported o
 
 If you're new to Linux, or helping someone over the phone, you can skip the commands. The [Check my PC specs](/check-my-pc-specs/) page shows the operating system, CPU thread count, graphics, display and battery level from inside your browser, with a copy button for the results.
 
-Browsers see less than the terminal does. They don't report the CPU model, and Chromium-based browsers cap the memory figure at 8 GB, so a 16 GB machine will show 8. The [GPU detector](/gpu-detector/) reads your graphics through the browser, and the [browser checker](/browser-checker/) shows which browser and version you're on and which features it supports.
+Browsers see less than the terminal does. They don't report the CPU model, and Chromium-based browsers round the memory figure; versions before 147 stop at 8 GB, so a 16 GB machine may show 8. The [GPU detector](/gpu-detector/) reads your graphics through the browser, and the [browser checker](/browser-checker/) shows which browser and version you're on and which features it supports.
 
 Use the browser for a quick look and the commands for the real numbers. If you moved from Windows, our guide to [checking PC specs](/blog/how-to-check-pc-specs/) shows the equivalent steps there, and [what CPU do I have](/blog/what-cpu-do-i-have/) explains how to read the processor name.
 

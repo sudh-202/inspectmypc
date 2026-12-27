@@ -18,6 +18,13 @@ const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"], displ
 // Runs before paint so a saved light/dark choice never flashes the wrong theme.
 const THEME_BOOT = `try{var t=localStorage.getItem("imp-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
 
+// Where consent is required first (EEA, UK, Switzerland), Analytics starts without cookies on every page, also on those
+// that never load the AdSense script and so never show Google's consent message. That message raises it after a yes.
+const CONSENT_DEFAULT = JSON.stringify({
+  analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+  region: "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH".split(" "),
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
@@ -67,7 +74,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Pwa />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
         <Script id="ga" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',${CONSENT_DEFAULT});gtag('js',new Date());gtag('config','${GA_ID}');`}
         </Script>
       </body>
     </html>
