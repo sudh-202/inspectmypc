@@ -68,7 +68,7 @@ Applied to common PCs:
 - **Steam Deck:** the older Spider-Man games are Verified and Spider-Man 2 is Playable, so a port might have managed. That is as far as we'd go.
 - **16 GB laptop:** memory fine, graphics chip decides.
 
-None of this is a reason to buy hardware. Upgrading a PC for a game with no PC version is the one clear mistake here.
+None of this is a reason to buy hardware. Wait for a PC announcement before you spend anything.
 
 ## Three ways forward
 

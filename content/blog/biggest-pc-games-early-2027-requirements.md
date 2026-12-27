@@ -9,7 +9,7 @@ tools: ["/check-my-pc-specs/", "/gpu-detector/", "/ram-checker/", "/upgrade-advi
 keywords: ["pc games 2027", "new pc games 2027 system requirements", "upcoming pc games february 2027", "april 2027 pc games", "can my pc run 2027 games"]
 related: ["which-pc-part-to-upgrade-first-2027-games", "can-my-pc-run-fable", "can-my-pc-run-tomb-raider-legacy-of-atlantis", "pc-games-announced-game-awards-2026"]
 ---
-For the big PC games of January to May 2027, plan on an RTX 2060 or RX 6600, 16 GB of RAM, Windows 11 and an SSD. That meets the official minimum of most big releases dated so far. Tomb Raider: Legacy of Atlantis starts a step higher, at an RTX 2070, and so does January's TankRat.
+For the big PC games of January to May 2027, plan on an RTX 2060 or RX 6600, 16 GB of RAM, Windows 11 and an SSD. That meets the official minimum of most big releases dated so far. Tomb Raider: Legacy of Atlantis starts a step higher, at an RTX 2070. January's TankRat asks for a GTX 1070 Ti, Arc A750 or RX 5700 XT.
 
 Getting to *recommended* is a different story. Three of the six games with a full list name an RTX 3080.
 
@@ -41,7 +41,7 @@ A card name means little until you know what it was chosen for. Only two of thes
 
 **Final Fantasy VII Revelation** sets its RTX 2060 minimum at 1080p, 30 fps, Low, and its RTX 3060 at 1080p, 60 fps, Medium. It also needs a card with Shader Model 6.6 support.
 
-Fable, EXODUS, Spyro and Lords of the Fallen II don't publish a resolution or frame rate. Until they do, "minimum" might mean 30 fps or 60, and you can't tell.
+Fable's published minimum targets 1080p at 30 fps on Low ([KitGuru](https://www.kitguru.net/gaming/joao-silva/fable-pc-system-requirements-announced-for-1080p-qhd-and-4k/)). EXODUS, Spyro and Lords of the Fallen II don't publish a resolution or frame rate. Until they do, "minimum" might mean 30 fps or 60, and you can't tell.
 
 ## How common PCs line up
 

@@ -89,7 +89,7 @@ The safest test costs little. Steam refunds a game [within two weeks of purchase
 No. [Shadow of the Tomb Raider](/can-my-gpu-run/shadow-of-the-tomb-raider-definitive-edition/) is a 2018 game that starts at a GTX 660 and recommends a GTX 1060. A PC that runs it perfectly can still be several classes short of this one.
 
 ### Does Legacy of Atlantis use Denuvo?
-Reports disagree. Steam's page showed no copy protection notice on 27 December 2026, so check it again before you buy if this matters to you.
+We couldn't confirm it either way. Steam's page showed no copy protection notice on 27 December 2026, so check it again before you buy if this matters to you.
 
 ### Do I need a ray tracing card?
 The Steam page doesn't ask for one. The RX 5700 on the minimum line has no ray tracing hardware, which suggests it isn't required.

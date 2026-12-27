@@ -25,7 +25,7 @@ That order isn't a hunch. It comes from the Steam requirements of the six big ea
 | AMD card | RX 580 (Spyro) | RX 5700 or RX 6600 | RX 6700 to RX 6800 XT, RX 7600 XT to RX 7700 XT |
 | AMD processor | Ryzen 5 2600 | Ryzen 5 3600 | Ryzen 5 3600 to Ryzen 5 7600X |
 
-Look at the RAM row, then the graphics rows. Memory has one clear target that settles the question for good. Graphics keeps climbing from one column to the next. That difference decides the order.
+Look at the RAM row, then the graphics rows. Memory has one clear target that settles the question for good. Graphics keeps climbing from one column to the next.
 
 ## Start with this quick test
 
@@ -37,7 +37,7 @@ Go down the list and stop at the first "no". That's your next upgrade.
 4. **Is the graphics card an RTX 2060, RX 6600 or better?** The [GPU detector](/gpu-detector/) shows its name.
 5. **Is the processor a Ryzen 5 3600, Core i5-10400 or better?** Here is [how to find out](/blog/what-cpu-do-i-have/).
 
-Five times yes? Keep your money. You meet the minimum for at least five of the six games, and the last one, Tomb Raider, needs an 8 GB card.
+Five times yes? Keep your money. You meet the minimum for at least four of the six games. Check the other two before you buy: Tomb Raider needs an 8 GB card, and Final Fantasy VII Revelation asks for 250 GB of storage.
 
 ## 1. Windows 11: often free, sometimes the end of the road
 

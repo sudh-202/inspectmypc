@@ -104,7 +104,7 @@ Most do. Valve rates 11 of the 15 GTX 1650 games as Verified. ARC Raiders and He
 For most of it. Forza Horizon 6, Final Fantasy Resonance and Mixtape name the stronger GTX 1650. LEGO Batman's GTX 960 is also slightly ahead of a GTX 1050 Ti on paper.
 
 ### Can I play these with an RX 580?
-Check the AMD card on each page, but usually yes. The RX 580 has 8 GB of memory and also clears several near misses, The Blood of Dawnwalker among them.
+Check the AMD card on each page, but usually yes. The RX 580 has 8 GB of memory and also clears several near misses, The Blood of Dawnwalker among them. One exception: Forza Horizon 6 will not work on an RX 580 or other RX 400 and 500 cards.
 
 ## Sources
 

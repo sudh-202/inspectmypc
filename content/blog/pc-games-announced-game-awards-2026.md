@@ -9,7 +9,7 @@ tools: ["/upgrade-advisor/", "/gpu-detector/", "/check-my-pc-specs/", "/can-my-g
 keywords: ["game awards 2026 announcements pc", "games announced at game awards 2026", "injustice 3 pc requirements", "bioshock remake pc requirements", "resident evil veronica pc requirements"]
 related: ["biggest-pc-games-early-2027-requirements", "game-awards-2026-winners-on-pc", "can-my-pc-run-the-witcher-4", "which-pc-part-to-upgrade-first-2027-games"]
 ---
-Of the 24 new games announced around The Game Awards 2026, only nine have a real PC graphics requirement on Steam, and most of those are smaller titles. The big names, from BioShock to Resident Evil Veronica, still say "TBD".
+Of the 24 new games announced around The Game Awards 2026, only nine have a real PC graphics requirement on Steam, and most of those are smaller titles. The big names, BioShock among them, still say "TBD".
 
 That matters if you're thinking of buying hardware because of a trailer. Below, every game is sorted by what is actually known. Where a big one is blank, we give a rough estimate and label it as ours.
 
