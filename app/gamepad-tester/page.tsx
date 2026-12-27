@@ -12,7 +12,7 @@ const FAQS = [
   { q: "How do I check for stick drift?", a: "Let go of both sticks and read the offset under each one. A healthy stick rests very close to 0, usually under about 0.05. A value that stays well above that, or a dot that wanders on its own, is drift." },
   { q: "Why isn't my controller detected?", a: "Browsers only reveal a controller after you press a button on it, so press one with this tab in front. If it still doesn't show, check that Windows sees it (Settings > Bluetooth & devices), try another USB cable that carries data, and close apps like Steam that can take exclusive control." },
   { q: "Why are the button names wrong?", a: "When the browser recognises a controller it uses the 'standard' layout and we show Xbox and PlayStation names. Other controllers report a non-standard mapping with numbered buttons, which is still fine for checking every button works." },
-  { q: "Does the vibration test work in every browser?", a: "Vibration works in Chrome and Edge with most Xbox and PlayStation controllers. Firefox and Safari have limited support. If the button says No vibration API, the browser can't drive the motors." },
+  { q: "Does the vibration test work in every browser?", a: "Vibration works in Chrome and Edge with most Xbox and PlayStation controllers. Firefox does not offer it, and Safari's support varies. If the button says No vibration API, the browser can't drive the motors." },
 ];
 
 export default function Page() {
@@ -45,8 +45,8 @@ export default function Page() {
           </p>
           <h3>Vibration</h3>
           <p>
-            Test vibration plays a short dual-rumble on both motors. Xbox controllers also have trigger motors that
-            browsers don&apos;t control, so they won&apos;t buzz here.
+            Test vibration plays a short dual-rumble on both motors. Xbox controllers also have motors in the
+            triggers. This test doesn&apos;t use them, so they won&apos;t buzz here.
           </p>
           <h2>Dealing with stick drift</h2>
           <ol>

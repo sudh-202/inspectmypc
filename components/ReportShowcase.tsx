@@ -41,7 +41,7 @@ function facts(tab: Tab, d: DeviceInfo): Fact[] {
       return [
         ["CPU threads", v(d.cores)], ["Memory", ramLabel(d.memory, d.ua)], ["Graphics", <IconValue stack key="gpu" icons={[gpuIcon(gpuLabel(d))]}>{gpuLabel(d)}</IconValue>, true],
         ["Backend", v(d.gpu.backend)], ["WebGL", `${d.gpu.webgl2 ? "WebGL 2" : d.gpu.webgl1 ? "WebGL 1" : "None"}`],
-        ...(d.gpuMatch ? ([["Database",{" "}<Link key="g" className="text-accent underline" href={`/gpu/${d.gpuMatch.gpu.slug}/`}>{d.gpuMatch.gpu.name} specs</Link>, true]] as Fact[]) : []),
+        ...(d.gpuMatch ? ([["Database", <Link key="g" className="text-accent underline" href={`/gpu/${d.gpuMatch.gpu.slug}/`}>{d.gpuMatch.gpu.name} specs</Link>, true]] as Fact[]) : []),
       ];
     case "Network":
       return [
