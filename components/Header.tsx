@@ -141,7 +141,8 @@ export default function Header() {
           </nav>
 
           <div className="ml-auto flex items-center gap-2">
-            <ThemeToggle className="hidden sm:inline-flex" />
+            {/* The toggle sets its own display, so the hiding happens on a wrapper; on phones it is in the menu. */}
+            <span className="hidden sm:inline-flex"><ThemeToggle /></span>
             <Link
               href="/check-my-pc/"
               className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-bg transition-opacity hover:opacity-90 sm:inline-flex xl:px-5"
