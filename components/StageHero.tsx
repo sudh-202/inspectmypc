@@ -6,7 +6,7 @@ export default function StageHero({ crumbs, title, intro, img, alt, children, cl
   return (
     <section className={`stage relative -mt-[4.75rem] overflow-hidden pt-[4.75rem] ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={img} alt={alt} width={1600} height={900} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
+      <img src={img} alt={alt} width={1600} height={900} fetchPriority="high" className="absolute inset-y-0 right-0 h-full w-full object-cover lg:w-[76%]" />
       <span className="shade shade-page" aria-hidden="true" />
       <div className="relative mx-auto flex min-h-[26rem] max-w-7xl flex-col px-4 pb-28 pt-6 sm:min-h-[34rem] sm:px-6 sm:pt-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-muted">

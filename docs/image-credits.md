@@ -186,7 +186,7 @@ Other guide covers: `how-to-check-thermal-throttling`, `is-my-pc-windows-11-comp
 
 ## Generated pictures
 
-Made for this site with Gemini (Nano Banana) on 27 December 2026. They show an idea, never a real product, and carry no brand marks. Originals and prompts: `/Volumes/External Storage/Images/inspectmypc-visual/round-3/`. `use-game`, `use-call`, `versus` and `monitor` are stand-in photos (the test bench, webcam, versus and ultrawide pictures credited above) until their generated versions are ready.
+Made for this site with Gemini (Nano Banana) on 27 December 2026. They show an idea, never a real product, and carry no brand marks. Originals and prompts: `/Volumes/External Storage/Images/inspectmypc-visual/round-3/`.
 
 `images/home/`: `hero` (open PC in the home banner), `cansee` (board half behind frosted glass), `intab` (laptop under a glass jar), `use-game`, `use-used`, `use-call`, `use-remote` (who uses the check), `versus` (compare banner), `monitor` (screen test banner).
 
