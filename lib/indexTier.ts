@@ -1,12 +1,14 @@
 import curatedGames from "@/data/curated-games.json";
+import featuredPairs from "@/data/featured-pairs.json";
 import { GAMES, GPUS } from "@/lib/gpuData";
 import { CPUS, CPU_PAIRS, blenderCpu, gpuPairs } from "@/lib/cpuData";
 
 /**
  * Which template pages Google should index. Google refused the site for "low value content" because most
  * of its URLs are near-identical template pages, so the thin ones stay for visitors (and for Bing) but
- * are marked noindex for Googlebot only, left out of the sitemap and carry no manual ads.
- * Rules are objective (no traffic data): see each branch. Hubs, compare pairs, consoles and guides are always indexable.
+ * are marked noindex for Googlebot only, left out of the sitemap and carry no ads at all (components/Ads.tsx).
+ * Rules are objective (no traffic data): see each branch. Compare pairs are a hand-picked list with reasons
+ * (data/featured-pairs.json). Hubs, consoles and guides are always indexable.
  */
 export type TierKind = "game" | "gpu" | "cpu" | "compare" | "console";
 
@@ -40,7 +42,7 @@ const cpuIndexable = (() => {
   for (const p of CPU_PAIRS) { s.add(p.a); s.add(p.b); }
   const best = new Map<string, { slug: string; median: number }>();
   for (const c of CPUS) {
-    const b = blenderCpu(c.slug);
+    const b = blenderCpu(c.slug, undefined, 0); // any number of runs: this only sorts pages, it is not shown
     if (!b || c.segment === "soc") continue;
     if ((c.year ?? 0) >= CPU_RECENT_YEAR) s.add(c.slug);
     const key = `${c.vendor}|${c.family}`;
@@ -51,11 +53,20 @@ const cpuIndexable = (() => {
   return s;
 })();
 
+/** Both kinds in one set: a pair's address names its two chips, so CPU and GPU pairs never share one. */
+const pairIndexable = (() => {
+  const real = new Set([...CPU_PAIRS, ...gpuPairs(GPUS)].map((p) => p.slug));
+  const s = new Set([...featuredPairs.cpu, ...featuredPairs.gpu].map((p) => p.slug));
+  for (const slug of s) if (!real.has(slug)) throw new Error(`data/featured-pairs.json: no comparison page "${slug}"`);
+  return s;
+})();
+
 export function isIndexable(kind: TierKind, slug: string): boolean {
   switch (kind) {
     case "game": return CURATED.has(slug);
     case "gpu": return gpuIndexable.has(slug);
     case "cpu": return cpuIndexable.has(slug);
+    case "compare": return pairIndexable.has(slug);
     default: return true;
   }
 }

@@ -1,4 +1,5 @@
 import AdSlot from "@/components/AdSlot";
+import { PageAds } from "@/components/Ads";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -75,6 +76,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const meetsRec = games.filter((x) => x.rec);
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
+      <PageAds allowed={isIndexable("gpu", g.slug)} />
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "GPU database", path: "/gpu/" }, { name: g.name, path: `/gpu/${g.slug}/` }]), ...(analysis?.faqs.length ? [faqLd(analysis.faqs)] : [])]} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
         <Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span>

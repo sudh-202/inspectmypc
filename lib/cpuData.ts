@@ -126,18 +126,21 @@ export const BLENDER_INFO = {
   snapshotDate: /(\d{4}-\d{2}-\d{2})/.exec(B_CPU.snapshot)?.[1] ?? CPU_SOURCE.fetched,
 };
 
-function pick(file: BlenderFile, slug: string, version?: string): BlenderScore | null {
+/** With fewer runs than this a median is not a firm result, so it is not shown or used anywhere. */
+export const MIN_BLENDER_RUNS = 5;
+
+function pick(file: BlenderFile, slug: string, version?: string, minRuns = MIN_BLENDER_RUNS): BlenderScore | null {
   const e = file.scores[slug];
   if (!e) return null;
   for (const v of version ? [version] : file.versions) {
     const s = e[v];
-    if (s && typeof s !== "string") return { version: v, median: s.median, n: s.n, backend: typeof e.backend === "string" ? e.backend : undefined };
+    if (s && typeof s !== "string" && s.n >= minRuns) return { version: v, median: s.median, n: s.n, backend: typeof e.backend === "string" ? e.backend : undefined };
   }
   return null;
 }
 
-export function blenderCpu(slug: string, version?: string) {
-  return pick(B_CPU, slug, version);
+export function blenderCpu(slug: string, version?: string, minRuns?: number) {
+  return pick(B_CPU, slug, version, minRuns);
 }
 export function blenderGpu(slug: string, version?: string) {
   return pick(B_GPU, slug, version);
@@ -346,8 +349,15 @@ function gap(months: number) {
   return `about ${plural(y, "year")}`;
 }
 
-function ratio(hiV: number, loV: number) {
-  return (hiV / loV).toFixed(hiV / loV >= 10 ? 0 : 2).replace(/\.?0+$/, "");
+/** Two speeds this close (4%) are called the same everywhere: the figures are not exact enough to rank them. */
+export function sameSpeed(a: number, b: number) {
+  return Math.max(a, b) / Math.min(a, b) <= 1.04;
+}
+
+/** How much faster the first of two speeds is: "about 30% faster than", "about 2.1 times as fast as". Same words as the game pages. */
+function faster(hiV: number, loV: number) {
+  const r = hiV / loV;
+  return r < 1.9 ? `about ${Math.round((r - 1) * 100)}% faster than` : `about ${r < 10 ? r.toFixed(1).replace(/\.0$/, "") : Math.round(r)} times as fast as`;
 }
 
 /** Plain-English differences between two CPUs. Every sentence comes from a field in the data. */
@@ -409,9 +419,7 @@ export function cpuCompareSummary(a: Cpu, b: Cpu): string[] {
   if (bl) {
     const [w, l, ws, ls] = bl.a.median >= bl.b.median ? [A, B, bl.a, bl.b] : [B, A, bl.b, bl.a];
     out.push(
-      ws.median === ls.median
-        ? `In Blender Open Data (Blender ${bl.version}) both have a median Cycles score of ${ws.median}.`
-        : `In Blender Open Data (Blender ${bl.version}), the median Cycles render score is ${ws.median} for the ${w} (${ws.n} runs) and ${ls.median} for the ${l} (${ls.n} runs), about ${ratio(ws.median, ls.median)} times as many samples per minute. That measures all-core rendering, not games.`,
+      `In Blender ${bl.version}, a 3D rendering test, the median score is ${ws.median} for the ${w} (${ws.n} runs) and ${ls.median} for the ${l} (${ls.n} runs). ${sameSpeed(ws.median, ls.median) ? "At rendering they are about equally fast" : `At rendering the ${w} is ${faster(ws.median, ls.median)} the ${l}`}. That uses all cores and says little about games.`,
     );
   }
   return out;
@@ -434,7 +442,8 @@ export function gpuCompareSummary(a: Gpu, b: Gpu): string[] {
   }
   if (a.perf && b.perf) {
     const [w, l] = a.perf >= b.perf ? [a, b] : [b, a];
-    out.push(`In games we put the ${w.name} at about ${ratio(w.perf!, l.perf!)} times the speed of the ${l.name}, going by Tom's Hardware's 1080p results and, for untested cards, their specs. Peak FP32 compute (${tf(a)} for the ${A}, ${tf(b)} for the ${B}) doesn't rank different architectures.`);
+    out.push(`${sameSpeed(w.perf!, l.perf!) ? "By our estimate the two are about equally fast in games" : `By our estimate the ${w.name} is ${faster(w.perf!, l.perf!)} the ${l.name} in games`}. The estimate uses Tom's Hardware's 1080p test results, and the specs for cards they did not test.`);
+    if (tf(a) && tf(b) && a.architecture !== b.architecture) out.push(`Peak compute is ${tf(a)} for the ${A} and ${tf(b)} for the ${B}. The two designs turn that into frames differently, so it does not show which card is faster.`);
   }
   if (a.tdpW && b.tdpW) out.push(a.tdpW === b.tdpW ? `Both are rated at ${a.tdpW} W.` : `Rated board power is ${a.tdpW} W for the ${A} and ${b.tdpW} W for the ${B}, which affects the power supply and cooling you need.`);
   const m = monthsApart(a.launch, b.launch);
@@ -447,7 +456,7 @@ export function gpuCompareSummary(a: Gpu, b: Gpu): string[] {
   if (bl) {
     const [w, l, ws, ls] = bl.a.median >= bl.b.median ? [A, B, bl.a, bl.b] : [B, A, bl.b, bl.a];
     out.push(
-      `In Blender Open Data (Blender ${bl.version}), the median Cycles render score is ${ws.median} for the ${w} (${ws.n} runs, ${ws.backend}) and ${ls.median} for the ${l} (${ls.n} runs, ${ls.backend})${ws.median === ls.median ? "" : `, about ${ratio(ws.median, ls.median)} times as many samples per minute`}. That's a rendering result from real submissions, not a gaming benchmark.`,
+      `In Blender ${bl.version}, a 3D rendering test, the median score is ${ws.median} for the ${w} (${ws.n} runs, ${ws.backend}) and ${ls.median} for the ${l} (${ls.n} runs, ${ls.backend}). ${sameSpeed(ws.median, ls.median) ? "At rendering they are about equally fast" : `At rendering the ${w} is ${faster(ws.median, ls.median)} the ${l}`}. That is not a gaming result.`,
     );
   }
   return out;

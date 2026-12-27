@@ -16,6 +16,7 @@ import {
   type Cpu,
 } from "@/lib/cpuData";
 import { cpuPairVerdict } from "@/lib/analysis";
+import { isIndexable } from "@/lib/indexTier";
 import { pageMeta, breadcrumbLd } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -34,7 +35,7 @@ function load(slug: string) {
 export async function generateMetadata({ params }: { params: Promise<{ pair: string }> }) {
   const { pair } = await params;
   const { p, a, b } = load(pair)!;
-  return pageMeta({ title: pairMetaTitle(pairName(a), pairName(b)), description: cpuPairMetaDescription(a, b), path: `/compare/cpu/${p.slug}/` });
+  return pageMeta({ title: pairMetaTitle(pairName(a), pairName(b)), description: cpuPairMetaDescription(a, b), path: `/compare/cpu/${p.slug}/`, googlebotNoindex: !isIndexable("compare", p.slug) });
 }
 
 function intro(a: Cpu, b: Cpu) {
@@ -61,6 +62,7 @@ export default async function Page({ params }: { params: Promise<{ pair: string 
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Compare", path: "/compare/" }, { name: `${A} vs ${B}`, path }])]} />
       <PairPageBody
         kind="cpu"
+        ads={isIndexable("compare", p.slug)}
         a={{ name: A, full: a.fullName, href: `/cpu/${a.slug}/`, blurb: cpuSummary(a).slice(0, 4).join(" ") }}
         b={{ name: B, full: b.fullName, href: `/cpu/${b.slug}/`, blurb: cpuSummary(b).slice(0, 4).join(" ") }}
         intro={intro(a, b)}

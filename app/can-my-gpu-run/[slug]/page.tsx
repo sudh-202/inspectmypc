@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
+import { PageAds } from "@/components/Ads";
 import GameArt from "@/components/GameArt";
 import GameBackdrop from "@/components/game/GameBackdrop";
 import { BrandBadge } from "@/components/Explainers";
@@ -121,6 +122,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
   return (
     <div className="pb-16">
+      <PageAds allowed={isIndexable("game", g.slug)} />
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Can my GPU run it?", path: "/can-my-gpu-run/" }, { name: g.name, path: `/can-my-gpu-run/${g.slug}/` }]), faqLd(faqs)]} />
 
       {/* Banner: the game's own wide store art, the question over it, and the answer in short along its foot. */}

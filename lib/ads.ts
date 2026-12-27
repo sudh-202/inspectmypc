@@ -1,9 +1,15 @@
 /**
- * Google AdSense configuration. The loader script in app/layout.tsx turns on Auto ads for the whole site.
+ * Google AdSense configuration. The loader script (components/Ads.tsx) turns on Auto ads on the pages that load it.
  * Manual ad units only get slot IDs after AdSense approves the site: paste each ID below and the matching
  * <AdSlot slot="..."/> placements start rendering. While a value is empty, nothing renders and no space is reserved.
  */
 export const ADSENSE_CLIENT = "ca-pub-6831464091213653";
+
+/**
+ * Pages made from a template, one per game, chip or pair. Many are thin and must stay free of ads, so none of them gets
+ * the ad script from the layout: each page decides with <PageAds>. Their hubs (/cpu/, /compare/ ...) are not included.
+ */
+export const TEMPLATE_PAGE = /^\/(?:can-my-gpu-run|cpu|gpu|compare\/[cg]pu)\/[^/]+\/?$/;
 
 export type AdPlacement = "intro" | "inArticle" | "belowTool" | "endOfPage" | "listing";
 

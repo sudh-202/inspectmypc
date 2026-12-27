@@ -1,4 +1,5 @@
 import AdSlot from "@/components/AdSlot";
+import { PageAds } from "@/components/Ads";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -6,6 +7,8 @@ import {
   CPUS,
   CPU_PAIRS,
   CPU_SOURCE,
+  MIN_BLENDER_RUNS,
+  blenderCpu,
   blenderCpuStanding,
   comparePath,
   compareSuggestions,
@@ -49,6 +52,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const analysis = isIndexable("cpu", c.slug) ? cpuAnalysis(c) : null;
   const faqs = [...cpuFaqs(c), ...(analysis?.faqs ?? [])];
   const standing = blenderCpuStanding(c.slug);
+  const fewRuns = standing ? null : blenderCpu(c.slug, undefined, 0);
   const { sameGen, near } = similarCpus(c);
   const versus = compareSuggestions(c, 6);
   const rows: [string, string | null][] = [
@@ -75,6 +79,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
+      <PageAds allowed={isIndexable("cpu", c.slug)} />
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Home", path: "/" }, { name: "CPU database", path: "/cpu/" }, { name: c.name, path }]),
@@ -191,10 +196,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </div>
             ) : (
               <p className="max-w-3xl text-sm leading-relaxed text-muted">
-                There&apos;s no Blender median for the {c.name}. Fewer than three runs in the{" "}
-                <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> snapshot we use could be
-                matched to this chip on a supported Blender version, and we don&apos;t show a score from other
-                benchmarks or estimate one.
+                We show no Blender score for the {c.name}.{" "}
+                {fewRuns ? <>Only {fewRuns.n} results for it</> : <>Fewer than three results for it</>} are in the{" "}
+                <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> copy we use. We want at
+                least {MIN_BLENDER_RUNS} before we call a score reliable, and we don&apos;t estimate one or take it from
+                another benchmark.
               </p>
             )}
           </section>

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Archivo, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { SiteAds } from "@/components/Ads";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
@@ -37,10 +38,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
         <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
-        {/* Plain script on purpose: next/script adds a data-nscript attribute that AdSense warns about. */}
-        <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossOrigin="anonymous" />
       </head>
       <body className="min-h-screen flex flex-col">
+        <SiteAds />
         <JsonLd
           data={[
             {

@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
+import { needsFullLoad } from "@/components/Ads";
 import Link from "@/components/Link";
 import { findGames, gameIndex, type GameOption, type GuideOption, type Hit } from "@/lib/gameIndex";
 
@@ -26,7 +27,8 @@ export default function GameSearch({ games, guides = [], className = "", placeho
   const none = typed.length > 0 && hits.length === 0;
   const go = (h?: Hit) => {
     const target = h ?? hits[active];
-    if (target) router.push(target.href);
+    if (target && needsFullLoad(target.href)) window.location.assign(target.href);
+    else if (target) router.push(target.href);
     else if (!typed) router.push("/can-my-gpu-run/");
     else setOpen(true);
   };
