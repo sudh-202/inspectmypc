@@ -82,7 +82,8 @@ export function BlenderBars({ kind, aName, bName, a, b }: { kind: "cpu" | "gpu";
       <p className="mt-3 text-xs leading-relaxed text-muted">
         Median of runs submitted by Blender users to{" "}
         <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> (CC0). The score is Cycles{" "}
-        {kind === "cpu" ? "CPU" : "GPU"} render samples per minute, added up over three test scenes, so higher means faster
+        {kind === "cpu" ? "CPU" : "GPU"}{" "}
+        render samples per minute, added up over three test scenes, so higher means faster
         rendering. Both medians come from the same Blender version. It&apos;s a rendering result, not a gaming benchmark
         {kind === "gpu" ? ", and each card is measured on its own vendor's render backend" : ""}.
       </p>

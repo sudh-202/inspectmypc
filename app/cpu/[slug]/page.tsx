@@ -199,7 +199,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 We show no Blender score for the {c.name}.{" "}
                 {fewRuns ? <>Only {fewRuns.n} results for it</> : <>Fewer than three results for it</>} are in the{" "}
                 <a className="underline" href="https://opendata.blender.org/">Blender Open Data</a> copy we use. We want at
-                least {MIN_BLENDER_RUNS} before we call a score reliable, and we don&apos;t estimate one or take it from
+                least {MIN_BLENDER_RUNS}{" "}
+                before we call a score reliable, and we don&apos;t estimate one or take it from
                 another benchmark.
               </p>
             )}

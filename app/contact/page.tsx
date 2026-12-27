@@ -48,7 +48,8 @@ export default function Page() {
 
       <h2>Privacy</h2>
       <p>
-        Questions about your data go to the same address. The <Link href="/privacy/">privacy policy</Link> explains what is
+        Questions about your data go to the same address. The <Link href="/privacy/">privacy policy</Link>{" "}
+        explains what is
         stored and how to change your choice about ads. Please don&apos;t send passwords, product keys or other private
         information.
       </p>

@@ -119,14 +119,16 @@ export default function Page() {
             bandwidth, or a higher measured Blender score. Everything else is shown without a winner, on purpose.
           </p>
           <p>
-            <strong>Cores and threads</strong> tell you how much work a processor can do at once. They matter most for
+            <strong>Cores and threads</strong>{" "}
+            tell you how much work a processor can do at once. They matter most for
             rendering, video export, compiling and running many programs together, and much less for a typical game.
             Many Intel chips, and all Apple M-series chips, mix fast performance cores with smaller efficiency cores.
             The table shows that split, because 14 cores made of 6 fast and 8 small ones aren&apos;t the same as 14
             identical cores.
           </p>
           <p>
-            <strong>Clock speed</strong> is how fast a core ticks, not how much it gets done per tick. It&apos;s a fair
+            <strong>Clock speed</strong>{" "}
+            is how fast a core ticks, not how much it gets done per tick. It&apos;s a fair
             comparison between two chips of the same generation and a poor one across generations or brands.{" "}
             <strong>TDP and base power</strong> describe the heat a cooler has to handle. Lower is easier to cool and
             quieter; higher usually goes with more sustained speed. Neither direction is simply better, so check that
@@ -134,7 +136,8 @@ export default function Page() {
           </p>
           <p>
             For graphics cards, <strong>video memory</strong> decides whether high-resolution textures, 3D scenes or AI
-            models fit at all. <strong>FP32 compute</strong> is a theoretical peak that orders cards well within one
+            models fit at all. <strong>FP32 compute</strong>{" "}
+            is a theoretical peak that orders cards well within one
             brand and generation, but AMD, Nvidia and Intel turn it into frames differently, so the tool doesn&apos;t
             highlight it across brands.
           </p>
