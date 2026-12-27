@@ -4,7 +4,7 @@ import Link from "@/components/Link";
 import { useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import cpusLite from "@/data/cpus-lite.json";
 import gpusRaw from "@/data/gpus.json";
-import { BlenderBars, CompareTable, SummaryList } from "@/components/CompareTable";
+import { BlenderBars, CompareTable, SpeedNote, SummaryList } from "@/components/CompareTable";
 import { BrandBadge } from "@/components/Explainers";
 import { Badge, Button, Note, Panel } from "@/components/ui";
 import {
@@ -215,17 +215,14 @@ function Result({ kind, a, b }: { kind: Kind; a: string; b: string }) {
         <BlenderBars kind={kind} aName={A.name} bName={B.name} a={bl.a} b={bl.b} />
       ) : (
         <p className="text-sm text-muted">
-          No Blender benchmark bars here: Blender Open Data doesn&apos;t have enough runs for both on the same Blender
-          version, and we don&apos;t substitute other benchmarks.
+          No Blender benchmark bars here: Blender Open Data doesn&apos;t have at least five runs of each on the same
+          Blender version, and we don&apos;t use other benchmarks instead.
         </p>
       )}
       {summary.length > 0 && (
         <Panel title="What the numbers say">
           <SummaryList items={summary} />
-          <p className="mt-3 text-xs text-muted">
-            Written from the spec fields above. There are no game frame rates here because we have no licensed, measured
-            data for them.
-          </p>
+          <SpeedNote kind={kind} blender={!!bl} className="mt-3" />
         </Panel>
       )}
     </div>

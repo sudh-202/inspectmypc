@@ -15,12 +15,12 @@ export const metadata = pageMeta({ title: "Compare CPUs and GPUs Side by Side", 
 
 const FAQS = [
   {
-    q: "Why doesn't the tool just say which one is faster?",
-    a: "Because published specs can't settle that. Speed depends on the software, the rest of the PC and, in laptops, on power and cooling settings. The tool highlights only figures where more is plainly more, such as core count, cache or video memory, and shows a measured Blender rendering median where one exists. It doesn't turn those into a verdict or a percentage.",
+    q: "Does the tool say which one is faster?",
+    a: "For graphics cards, yes: it gives our estimate of the difference in games, based on Tom's Hardware's 1080p test results and, for cards they did not test, on the specs. For processors it gives the difference in 3D rendering when Blender users have tested both, but nothing for games, because we have no figure for that. Your own result also depends on the software, the rest of the PC and, in laptops, on power and cooling.",
   },
   {
     q: "Where do the benchmark numbers come from?",
-    a: "From Blender Open Data, the public results database of the Blender Benchmark, which is released as CC0. We take the median of submitted runs per chip and per Blender version and show how many runs it's based on. A chip with fewer than three matching runs gets no score. We don't use Geekbench, PassMark, Cinebench or UserBenchmark figures, because their terms don't allow republishing them.",
+    a: "From Blender Open Data, the public results database of the Blender Benchmark, which is released as CC0. We take the median of submitted runs per chip and per Blender version and show how many runs it's based on. A chip with fewer than five matching runs gets no score, because so few runs give no firm result. We don't use Geekbench, PassMark, Cinebench or UserBenchmark figures, because their terms don't allow republishing them.",
   },
   {
     q: "Can it detect my own CPU or graphics card?",
@@ -28,7 +28,7 @@ const FAQS = [
   },
   {
     q: "Why are there no FPS figures?",
-    a: "Frame rates depend on the game, its settings, the resolution, the driver version and the other parts in the PC, and we have no licensed, measured data set that covers the chips here. Showing estimated frame rates would mean inventing numbers, so the comparison sticks to specifications and one real rendering benchmark.",
+    a: "Frame rates depend on the game, its settings, the resolution, the driver version and the other parts in the PC, and we have no licensed, measured data set that covers the chips here. Showing frame rates would mean inventing numbers. The comparison sticks to specifications, one real rendering benchmark and, for graphics cards, an estimate of how much faster one card is on average.",
   },
   {
     q: "Is a higher clock speed or a lower TDP better?",
@@ -55,7 +55,7 @@ export default function Page() {
         title="Put two chips head to head"
         img="/images/home/versus.webp"
         alt="Two processors standing face to face, one lit amber and one lit blue"
-        intro={<>{CPUS.length} processors and {GPUS.length} graphics cards. Published specs and a measured Blender result. No made-up scores.</>}
+        intro={<>{CPUS.length} processors and {GPUS.length} graphics cards. Published specs, real Blender results and, for graphics cards, an estimate of the speed in games.</>}
       />
       <div className="relative z-10 mx-auto -mt-16 max-w-7xl px-4 sm:px-6">
         <section aria-label="Compare CPUs and GPUs"><Compare /></section>
@@ -145,7 +145,7 @@ export default function Page() {
             each. We add the three together and take the median across the runs people submitted for that chip on one
             Blender version, currently {BLENDER_INFO.versions.join(" or ")}. Two chips are only compared on the same
             version, and the number of runs is always shown, so you can tell a median built on 600 runs from one built
-            on 5.
+            on 5, the fewest we accept.
           </p>
           <p>
             It&apos;s a rendering test. It rewards many cores on a CPU and raw ray-tracing throughput on a GPU, so
