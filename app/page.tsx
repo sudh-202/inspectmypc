@@ -12,7 +12,8 @@ import ScoreMosaic from "@/components/home/ScoreMosaic";
 import UsedFor from "@/components/home/UsedFor";
 import QuestionSpread from "@/components/QuestionSpread";
 import GameSearch from "@/components/GameSearch";
-import GameArt from "@/components/GameArt";
+import PopularGames from "@/components/region/PopularGames";
+import { REGION_COUNTRIES } from "@/lib/regionCountries";
 import ToolShelf, { type ShelfTool, type ShelfGroup } from "@/components/ToolShelf";
 import { GAMES } from "@/lib/gpuData";
 import { CPUS } from "@/lib/cpuData";
@@ -55,7 +56,7 @@ const FAQS = [
 export default function Home() {
   const cats = Object.keys(CATEGORY_LABELS) as ToolCategory[];
   const stamps = getPosts().map((p) => ({ publishAt: p.publishAt }));
-  const allPosts = getPosts().map((p) => ({ slug: p.slug, title: p.title, description: p.description, image: p.image, category: p.category, publishAt: p.publishAt }));
+  const allPosts = getPosts().map((p) => ({ slug: p.slug, title: p.title, description: p.description, image: p.image, category: p.category, publishAt: p.publishAt, games: p.games }));
   const gameOptions = GAMES.map((g) => ({ slug: g.slug, name: g.name }));
   const POPULAR = ["Cyberpunk 2077", "Counter-Strike 2", "Baldur's Gate 3", "Elden Ring", "Fortnite", "Apex Legends", "Helldivers 2", "Forza Horizon 5", "Red Dead Redemption 2", "Grand Theft Auto V", "Valorant", "Palworld"];
   const benchTools = TOOLS.filter((t) => t.category === "benchmark").slice(0, 7);
@@ -129,18 +130,9 @@ export default function Home() {
           </div>
           <Link href="/can-my-gpu-run/" className="rounded-xl border border-line px-4 py-2 text-sm font-bold hover:border-ink">All {GAMES.length} games</Link>
         </div>
-        <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {wall.map((g) => (
-            <li key={g.slug}>
-              <Link href={`/can-my-gpu-run/${g.slug}/`} className="group block">
-                <div className="overflow-hidden rounded-md">
-                  <GameArt appId={g.steamAppId} slug={g.slug} title={g.name} />
-                </div>
-                <p className="mt-2.5 font-semibold leading-snug group-hover:text-accent">{g.name} system requirements</p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-6 sm:mt-8">
+          <PopularGames look="home" title="Games to start with" note="Or choose a country to see what sells best there." games={wall.map((g) => ({ slug: g.slug, name: g.name, steamAppId: g.steamAppId }))} countries={REGION_COUNTRIES} />
+        </div>
       </section>
 
       {/* Report. */}
