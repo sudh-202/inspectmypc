@@ -868,5 +868,284 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-phantom-blade-zero.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-05T17:00:00.000Z"
+  },
+  {
+    "slug": "keyboard-keys-not-working",
+    "path": "/blog/keyboard-keys-not-working/",
+    "title": "Some Keyboard Keys Not Working? Find the Cause First",
+    "description": "Some keyboard keys not working? A one-minute key test tells you whether to look at Windows settings, the driver, dirt under the key or a failed keyboard.",
+    "image": "https://inspectmypc.com/images/blog/keyboard-keys-not-working.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-06T05:30:00.000Z"
+  },
+  {
+    "slug": "webcam-not-working-windows-11",
+    "path": "/blog/webcam-not-working-windows-11/",
+    "title": "Webcam Not Working on Windows 11: Find the Cause and Fix It",
+    "description": "Webcam not working on Windows 11? Read the message our webcam test shows, then fix the shutter, privacy setting, busy app or driver that is blocking it.",
+    "image": "https://inspectmypc.com/images/blog/webcam-not-working-windows-11.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-06T13:30:00.000Z"
+  },
+  {
+    "slug": "how-much-ram-pc-games-ask-for",
+    "path": "/blog/how-much-ram-pc-games-ask-for/",
+    "title": "How Much RAM Do PC Games Ask For? 412 Games Counted",
+    "description": "We counted the memory lines of 412 PC games on Steam: 52% ask for 8 GB at minimum, 55% recommend 16 GB. See the figures by release year and the limits.",
+    "image": "https://inspectmypc.com/images/blog/how-much-ram-pc-games-ask-for.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-07T05:30:00.000Z"
+  },
+  {
+    "slug": "keyboard-typing-double-letters",
+    "path": "/blog/keyboard-typing-double-letters/",
+    "title": "Keyboard Typing Double Letters? How to Find Out Why",
+    "description": "Keyboard typing double letters from one press? Read the key events to tell a repeat setting from a bouncing switch, then apply the fix that matches yours.",
+    "image": "https://inspectmypc.com/images/blog/keyboard-typing-double-letters.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-07T13:30:00.000Z"
+  },
+  {
+    "slug": "valorant-system-requirements-vanguard",
+    "path": "/blog/valorant-system-requirements-vanguard/",
+    "title": "VALORANT System Requirements, TPM 2.0 and Secure Boot",
+    "description": "VALORANT runs on very weak PCs, but Windows 11 also needs TPM 2.0 and Secure Boot. Riot's official specs, and how to check both settings in two minutes.",
+    "image": "https://inspectmypc.com/images/blog/valorant-system-requirements-vanguard.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-08T05:30:00.000Z"
+  },
+  {
+    "slug": "website-cannot-access-camera-or-microphone",
+    "path": "/blog/website-cannot-access-camera-or-microphone/",
+    "title": "Website Can't Access Your Camera or Mic? Undo the Block",
+    "description": "Clicked Block by mistake? Let a website use your camera or microphone again in Chrome, Edge, Firefox and Safari, and see what to check if it still fails.",
+    "image": "https://inspectmypc.com/images/blog/website-cannot-access-camera-or-microphone.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-08T13:30:00.000Z"
+  },
+  {
+    "slug": "headset-mic-not-detected",
+    "path": "/blog/headset-mic-not-detected/",
+    "title": "Headset Mic Not Detected on a PC: Check the Plug First",
+    "description": "Headset mic not detected, but the sound works? Check if you need one plug or two, then the USB or Bluetooth setup, and confirm the fix with our mic test.",
+    "image": "https://inspectmypc.com/images/blog/headset-mic-not-detected.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-09T05:30:00.000Z"
+  },
+  {
+    "slug": "test-laptop-keyboard-before-buying",
+    "path": "/blog/test-laptop-keyboard-before-buying/",
+    "title": "Test a Laptop Keyboard Before Buying in Two Minutes",
+    "description": "Test a laptop keyboard before buying it: a two-minute route, what stays grey on a healthy laptop, and how UK, German or Japanese layouts show up.",
+    "image": "https://inspectmypc.com/images/blog/test-laptop-keyboard-before-buying.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-09T13:30:00.000Z"
+  },
+  {
+    "slug": "counter-strike-2-on-integrated-graphics",
+    "path": "/blog/counter-strike-2-on-integrated-graphics/",
+    "title": "Can Counter-Strike 2 Run on Integrated Graphics?",
+    "description": "Counter-Strike 2 starts on most integrated graphics, but speed varies fourfold. Steam's minimum, published frame rates by chip, and what to change.",
+    "image": "https://inspectmypc.com/images/blog/counter-strike-2-on-integrated-graphics.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-10T05:30:00.000Z"
+  },
+  {
+    "slug": "numpad-not-working-windows-11",
+    "path": "/blog/numpad-not-working-windows-11/",
+    "title": "Numpad Not Working on Windows 11? Check These in Order",
+    "description": "Numpad not working on Windows 11? Press Num Lock, turn off Mouse keys, then use a key test to see which fault you have. Covers compact laptops too.",
+    "image": "https://inspectmypc.com/images/blog/numpad-not-working-windows-11.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-10T13:30:00.000Z"
+  },
+  {
+    "slug": "mic-too-quiet-windows-11",
+    "path": "/blog/mic-too-quiet-windows-11/",
+    "title": "Mic Too Quiet on Windows 11? Raise It Without the Hiss",
+    "description": "Mic too quiet on Windows 11? Read your level in our mic test, then fix distance, input volume, boost and enhancements in the order that adds least noise.",
+    "image": "https://inspectmypc.com/images/blog/mic-too-quiet-windows-11.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-11T05:30:00.000Z"
+  },
+  {
+    "slug": "minecraft-java-vs-bedrock-requirements",
+    "path": "/blog/minecraft-java-vs-bedrock-requirements/",
+    "title": "Minecraft Java vs Bedrock: Which Runs on a Weak PC?",
+    "description": "Bedrock is the safer pick for a weak PC: 4 GB of RAM and Intel HD 4000 are enough. Java now asks for a Vulkan 1.3 chip and 8 to 12 GB. Compare both lists.",
+    "image": "https://inspectmypc.com/images/blog/minecraft-java-vs-bedrock-requirements.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-11T13:30:00.000Z"
+  },
+  {
+    "slug": "keyboard-typing-wrong-characters",
+    "path": "/blog/keyboard-typing-wrong-characters/",
+    "title": "Keyboard Typing Wrong Characters? Match It to the Cause",
+    "description": "Keyboard typing wrong characters? Find your symptom, such as swapped Z and Y or letters turning into numbers, and undo the setting that causes it.",
+    "image": "https://inspectmypc.com/images/blog/keyboard-typing-wrong-characters.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-12T05:30:00.000Z"
+  },
+  {
+    "slug": "sound-only-from-one-side",
+    "path": "/blog/sound-only-from-one-side/",
+    "title": "Sound Only From One Side? How to Find the Fault",
+    "description": "Sound only from one side of your headphones or speakers? Swap sides, run a left and right test, then check balance, mono audio and the plug before you buy.",
+    "image": "https://inspectmypc.com/images/blog/sound-only-from-one-side.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-12T13:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-stranger-than-heaven",
+    "path": "/blog/can-my-pc-run-stranger-than-heaven/",
+    "title": "Can My PC Run Stranger Than Heaven? Specs Explained",
+    "description": "Stranger Than Heaven needs Windows 11, an RTX 2060 or RX 5600 XT and 10 GB of RAM. The official list, what it promises, and where common cards land.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-stranger-than-heaven.webp?v=4",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-13T05:30:00.000Z"
+  },
+  {
+    "slug": "mac-keyboard-not-working",
+    "path": "/blog/mac-keyboard-not-working/",
+    "title": "Mac Keyboard Not Working? Checks for MacBook and External",
+    "description": "Mac keyboard not working? Start with Slow Keys and Mouse Keys, then clean the keys, check the cable or Bluetooth, and run Apple's own keyboard diagnostic.",
+    "image": "https://inspectmypc.com/images/blog/mac-keyboard-not-working.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-13T13:30:00.000Z"
+  },
+  {
+    "slug": "dead-pixel-warranty",
+    "path": "/blog/dead-pixel-warranty/",
+    "title": "Dead Pixel Warranty: What LG, Samsung, ASUS and Apple Say",
+    "description": "Is one dead pixel covered by warranty? The limits LG, Samsung, ASUS and Apple publish, why the return window matters more, and how to document the fault.",
+    "image": "https://inspectmypc.com/images/blog/dead-pixel-warranty.webp?v=4",
+    "category": "Displays and peripherals",
+    "publishAt": "2027-01-14T05:30:00.000Z"
+  },
+  {
+    "slug": "fortnite-pc-requirements",
+    "path": "/blog/fortnite-pc-requirements/",
+    "title": "Fortnite PC Requirements: Minimum, Recommended and Epic",
+    "description": "Epic lists three Fortnite PC levels, from Intel HD 4000 to an RTX 3070. See which one fits your PC, and when you need TPM 2.0, Secure Boot and IOMMU.",
+    "image": "https://inspectmypc.com/images/blog/fortnite-pc-requirements.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-14T13:30:00.000Z"
+  },
+  {
+    "slug": "lines-on-laptop-screen",
+    "path": "/blog/lines-on-laptop-screen/",
+    "title": "Lines on Your Laptop Screen: Panel, Cable or Graphics?",
+    "description": "Lines on your laptop screen? A screenshot and an external monitor show if the panel, the display cable or the graphics chip is at fault, before you pay.",
+    "image": "https://inspectmypc.com/images/blog/lines-on-laptop-screen.webp?v=4",
+    "category": "Displays and peripherals",
+    "publishAt": "2027-01-15T05:30:00.000Z"
+  },
+  {
+    "slug": "mouse-scroll-wheel-jumping",
+    "path": "/blog/mouse-scroll-wheel-jumping/",
+    "title": "Mouse Scroll Wheel Jumping or Going the Wrong Way? Fixes",
+    "description": "Mouse scroll wheel jumping up when you scroll down? A one-direction test separates a dirty or worn wheel from a scroll setting, with a fix for each.",
+    "image": "https://inspectmypc.com/images/blog/mouse-scroll-wheel-jumping.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-15T13:30:00.000Z"
+  },
+  {
+    "slug": "roblox-pc-requirements",
+    "path": "/blog/roblox-pc-requirements/",
+    "title": "Roblox Requirements for PC, Mac and Chromebook",
+    "description": "Roblox needs 64-bit Windows 10 or 11, macOS 10.13 or a Chromebook with Google Play. See the official list, what Studio needs, and the new browser version.",
+    "image": "https://inspectmypc.com/images/blog/roblox-pc-requirements.webp?v=4",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-16T05:30:00.000Z"
+  },
+  {
+    "slug": "what-is-a-good-cps",
+    "path": "/blog/what-is-a-good-cps/",
+    "title": "What Is a Good CPS? How to Read Your Click Speed",
+    "description": "What is a good CPS? Finger-tapping studies give a fair yardstick of about 5 a second. See why short tests flatter you and which number to compare.",
+    "image": "https://inspectmypc.com/images/blog/what-is-a-good-cps.webp?v=4",
+    "category": "Displays and peripherals",
+    "publishAt": "2027-01-16T13:30:00.000Z"
+  },
+  {
+    "slug": "backlight-bleed-vs-ips-glow",
+    "path": "/blog/backlight-bleed-vs-ips-glow/",
+    "title": "Backlight Bleed vs IPS Glow: Which Do You Have?",
+    "description": "Backlight bleed vs IPS glow: move your head and watch the light. How to check it in five minutes, photograph it fairly and decide on a return.",
+    "image": "https://inspectmypc.com/images/blog/backlight-bleed-vs-ips-glow.webp?v=4",
+    "category": "Displays and peripherals",
+    "publishAt": "2027-01-17T05:30:00.000Z"
+  },
+  {
+    "slug": "how-to-check-secure-boot",
+    "path": "/blog/how-to-check-secure-boot/",
+    "title": "How to Check Secure Boot, and When to Turn It On",
+    "description": "Check Secure Boot in Windows with msinfo32, see which games require it, and learn why switching it on with an old MBR drive can stop Windows from starting.",
+    "image": "https://inspectmypc.com/images/blog/how-to-check-secure-boot.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-17T13:30:00.000Z"
+  },
+  {
+    "slug": "check-used-monitor-before-buying",
+    "path": "/blog/check-used-monitor-before-buying/",
+    "title": "How to Check a Used Monitor in 10 Minutes Before You Buy",
+    "description": "Check a used monitor before you pay: a ten-minute order of screen tests for dead pixels, burn-in, bleed, tint and refresh rate, and when to walk away.",
+    "image": "https://inspectmypc.com/images/blog/check-used-monitor-before-buying.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-18T05:30:00.000Z"
+  },
+  {
+    "slug": "controller-vibration-not-working-pc",
+    "path": "/blog/controller-vibration-not-working-pc/",
+    "title": "Controller Vibration Not Working on PC? Find the Weak Link",
+    "description": "Controller vibration not working on PC? Test the motors in a browser that supports it, then check the game, Steam, the cable and the Xbox Accessories app.",
+    "image": "https://inspectmypc.com/images/blog/controller-vibration-not-working-pc.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-18T13:30:00.000Z"
+  },
+  {
+    "slug": "gaming-pc-electricity-cost",
+    "path": "/blog/gaming-pc-electricity-cost/",
+    "title": "How Much Electricity Does a Gaming PC Use? Cost Per Year",
+    "description": "A gaming PC drawing 456 W for 3 hours a day costs about $93 a year in the US, £163 in the UK or €186 in Germany. The formula, card table and price sources.",
+    "image": "https://inspectmypc.com/images/blog/gaming-pc-electricity-cost.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-19T05:30:00.000Z"
+  },
+  {
+    "slug": "xbox-controller-not-detected-on-pc",
+    "path": "/blog/xbox-controller-not-detected-on-pc/",
+    "title": "Xbox Controller Not Detected on PC? Fix Each Connection",
+    "description": "Xbox controller not detected on PC? Find out whether Windows, the browser or one game misses it, and fix the cable, Bluetooth, adapter or Steam Input.",
+    "image": "https://inspectmypc.com/images/blog/xbox-controller-not-detected-on-pc.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-19T13:30:00.000Z"
+  },
+  {
+    "slug": "test-used-graphics-card-before-buying",
+    "path": "/blog/test-used-graphics-card-before-buying/",
+    "title": "How to Test a Used Graphics Card Before You Buy It",
+    "description": "Test a used graphics card in 20 minutes: what to ask first, what to look at, how to spot a fake with GPU-Z, and how to run a stress test in the browser.",
+    "image": "https://inspectmypc.com/images/blog/test-used-graphics-card-before-buying.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2027-01-20T05:30:00.000Z"
+  },
+  {
+    "slug": "touch-screen-not-working-windows-11",
+    "path": "/blog/touch-screen-not-working-windows-11/",
+    "title": "Touch Screen Not Working on Windows 11: What to Try",
+    "description": "Touch screen not working on Windows 11? See if Windows detects it at all, then switch it back on, reinstall the driver or rule out a hardware fault.",
+    "image": "https://inspectmypc.com/images/blog/touch-screen-not-working-windows-11.webp?v=4",
+    "category": "Troubleshooting",
+    "publishAt": "2027-01-20T13:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-dark-heresy",
+    "path": "/blog/can-my-pc-run-dark-heresy/",
+    "title": "Can My PC Run Warhammer 40,000: Dark Heresy?",
+    "description": "Dark Heresy asks for a GTX 1060 or RX 580, 8 GB of RAM and 100 GB of space. See the official PC and Mac lists, and our estimate for common graphics cards.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-dark-heresy.webp?v=4",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-21T05:30:00.000Z"
   }
 ];
