@@ -2,7 +2,9 @@
 //   1. minimum never lists fewer cards than recommended, per brand and in total; game pages and GPU pages agree
 //   2. the browser verdict is never better for recommended than for minimum, for every card and game
 //   3. slugs in the alias list and the "Popular right now" row exist
-//   4. example searches find what they should, and nothing when they shouldn't
+//   4. every game in data/popular-by-country.json exists, without doubles
+//   5. example searches find what they should, and nothing when they shouldn't
+import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
@@ -55,6 +57,12 @@ for (const card of m.GPUS.filter((x) => x.fp32Gflops)) {
 }
 
 for (const s of [...Object.keys(m.GAME_ALIASES), ...m.POPULAR_GAMES]) if (!m.gameBySlug(s)) errors.push(`unknown game slug: ${s}`);
+
+const popular = JSON.parse(fs.readFileSync(path.join(root, "data", "popular-by-country.json"), "utf8"));
+for (const [code, { games }] of [["worldwide", { games: popular.worldwide }], ...Object.entries(popular.countries)]) {
+  if (games.length < 4 || new Set(games).size !== games.length) errors.push(`popular-by-country ${code}: too few games or doubles`);
+  for (const s of games) if (!m.gameBySlug(s) || !popular.games[s]) errors.push(`popular-by-country ${code}: unknown game slug ${s}`);
+}
 
 // Ray tracing: the flag finds the games that require it, and the listed cards of those games have it.
 for (const s of ["doom-the-dark-ages", "indiana-jones-and-the-great-circle", "gears-of-war-e-day"]) if (!m.needsRt(m.gameBySlug(s))) errors.push(`${s}: ray tracing requirement not found`);
