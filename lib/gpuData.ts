@@ -59,6 +59,30 @@ export function needsRt(game: Game) {
   return game.minimum.text.some((l) => /ray.?tracing.?capable|ray.?tracing required|ray.?tracing capable gpu is required/i.test(l));
 }
 
+/**
+ * Card families a publisher officially says are not supported, however fast. Forza Horizon 6: Playground's post after
+ * launch: NVIDIA needs Turing or newer (Pascal and older "not guaranteed to work"), AMD Polaris, Vega and older will
+ * not work. https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318572053
+ */
+export const UNSUPPORTED: Record<string, { architectures: string[]; rtxOnly?: boolean; note: string }> = {
+  // Steam requirements: "RTX series required" and "RX 6600 or above required" (GTX 16 cards are Turing but not RTX).
+  "final-fantasy-vii-rebirth": {
+    architectures: [],
+    rtxOnly: true,
+    note: "The publisher requires a GeForce RTX card or a Radeon RX 6600 or above, so GTX and older Radeon cards are not supported.",
+  },
+  "forza-horizon-6": {
+    architectures: ["Fermi", "Kepler", "Maxwell", "Pascal", "GCN 1", "GCN 2", "GCN 3", "GCN 4", "GCN 5"],
+    note: "The studio supports GeForce GTX 16 and RTX cards and Radeon RX 5000 and later. It says GTX 10 and older GeForce cards are not guaranteed to work, and that Radeon RX 400, RX 500, Vega and older cards will not work.",
+  },
+};
+
+/** True when the publisher rules this card out regardless of its speed. */
+export function isRuledOut(game: Game, g: { rt: boolean; architecture: string | null }) {
+  const u = UNSUPPORTED[game.slug];
+  return ((needsRt(game) || !!u?.rtxOnly) && !g.rt) || !!u?.architectures.includes(g.architecture ?? "");
+}
+
 export function launchYear(g: Gpu) {
   return g.launch ? g.launch.slice(0, 4) : null;
 }
@@ -80,14 +104,14 @@ export function resolvedReqGpus(tier: ReqTier | null) {
  * against a listed card from the same vendor (cross-vendor FP32 comparisons
  * are unreliable, so we don't make them here).
  */
-export function gpusMeeting(tier: ReqTier | null, rt = false) {
+export function gpusMeeting(tier: ReqTier | null, ruledOut: (g: Gpu) => boolean = () => false) {
   const out: Record<string, { reference: Gpu; gpus: Gpu[] }> = {};
   for (const r of resolvedReqGpus(tier)) {
     const ref = r.gpu;
     if (out[ref.vendor] && (out[ref.vendor].reference.perf ?? 0) <= (ref.perf ?? 0)) continue;
     out[ref.vendor] = {
       reference: ref,
-      gpus: GPUS.filter((g) => g.vendor === ref.vendor && (!rt || g.rt) && (g.perf ?? 0) >= (ref.perf ?? Infinity) && (!ref.memoryGB || !g.memoryGB || g.memoryGB >= ref.memoryGB))
+      gpus: GPUS.filter((g) => g.vendor === ref.vendor && !ruledOut(g) && (g.perf ?? 0) >= (ref.perf ?? Infinity) && (!ref.memoryGB || !g.memoryGB || g.memoryGB >= ref.memoryGB))
         .sort((a, b) => (a.perf ?? 0) - (b.perf ?? 0)),
     };
   }
@@ -121,8 +145,8 @@ const meetingCache = new Map<string, GameMeeting>();
 export function gameMeeting(game: Game): GameMeeting {
   const cached = meetingCache.get(game.slug);
   if (cached) return cached;
-  const rt = needsRt(game);
-  const m = gpusMeeting(game.minimum, rt), r = gpusMeeting(game.recommended, rt);
+  const out_ = (g: Gpu) => isRuledOut(game, g);
+  const m = gpusMeeting(game.minimum, out_), r = gpusMeeting(game.recommended, out_);
   const rec = Object.entries(r).map(([vendor, x]) => ({ vendor, ...x })).sort(byVendor);
   const min: MeetGroup[] = Object.entries(m).map(([vendor, x]) => {
     const more = (r[vendor]?.gpus ?? []).filter((g) => !x.gpus.includes(g));
@@ -145,7 +169,7 @@ export function gamesForGpu(g: Gpu): { game: Game; min: boolean | null; rec: boo
   if (!g.fp32Gflops) return [];
   return GAMES.flatMap((game) => {
     const { min, rec } = gameMeeting(game);
-    if (needsRt(game) && !g.rt) return [{ game, min: false, rec: game.recommended ? false : null }];
+    if (isRuledOut(game, g)) return [{ game, min: false, rec: game.recommended ? false : null }];
     const a = min.find((x) => x.vendor === g.vendor), b = rec.find((x) => x.vendor === g.vendor);
     if (!a) return [];
     const inMin = a.gpus.includes(g);

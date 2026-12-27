@@ -40,14 +40,14 @@ for (const g of m.GAMES) {
 // The unadjusted lists are known to have the problem, so a check that finds nothing there is broken.
 if (!rawBad) errors.push("self-test: the count check finds no problem in the unadjusted lists");
 
-const ref = (t, label, rt) => t && { needsRt: rt, label, ramGB: t.ramGB, vramGB: t.vramGB, refs: m.resolvedReqGpus(t).map((r) => r.gpu) };
+const ref = (t, label, rt, slug) => t && { needsRt: rt, unsupported: m.UNSUPPORTED[slug]?.architectures ?? [], rtxOnly: !!m.UNSUPPORTED[slug]?.rtxOnly, label, ramGB: t.ramGB, vramGB: t.vramGB, refs: m.resolvedReqGpus(t).map((r) => r.gpu) };
 const RANK = { unknown: -1, below: 0, borderline: 1, meets: 2 };
 let verdicts = 0;
 for (const card of m.GPUS.filter((x) => x.fp32Gflops)) {
   if (!card.rt) for (const x of m.gamesForGpu(card)) if (m.needsRt(x.game) && (x.min || x.rec)) errors.push(`${card.slug} / ${x.game.slug}: passes without ray tracing`);
   for (const x of m.gamesForGpu(card)) if (x.rec && !x.min) errors.push(`${card.slug} / ${x.game.slug}: meets recommended but not minimum`);
   for (const g of m.GAMES) {
-    const v = m.judgeGame(card, { min: ref(g.minimum, "Minimum", m.needsRt(g)), rec: ref(g.recommended, "Recommended", m.needsRt(g)) });
+    const v = m.judgeGame(card, { min: ref(g.minimum, "Minimum", m.needsRt(g), g.slug), rec: ref(g.recommended, "Recommended", m.needsRt(g), g.slug) });
     verdicts++;
     if (m.needsRt(g) && !card.rt && (!v.min?.noRt || v.min.verdict !== "below")) errors.push(`${card.slug} / ${g.slug}: needs ray tracing, got ${v.min?.verdict}`);
     if (v.min && v.rec && RANK[v.rec.verdict] > RANK[v.min.verdict]) errors.push(`${card.slug} / ${g.slug}: verdict ${v.min.verdict} minimum, ${v.rec.verdict} recommended`);
@@ -60,6 +60,17 @@ for (const s of [...Object.keys(m.GAME_ALIASES), ...m.POPULAR_GAMES]) if (!m.gam
 for (const s of ["doom-the-dark-ages", "indiana-jones-and-the-great-circle", "gears-of-war-e-day"]) if (!m.needsRt(m.gameBySlug(s))) errors.push(`${s}: ray tracing requirement not found`);
 for (const g of m.GAMES.filter(m.needsRt)) for (const x of [...m.gameMeeting(g).min, ...m.gameMeeting(g).rec]) if (x.gpus.some((c) => !c.rt)) errors.push(`${g.slug}: lists a card without ray tracing`);
 for (const [s, want] of Object.entries({ "geforce-gtx-1080-ti": false, "geforce-gtx-1660-super": false, "radeon-rx-5700-xt": false, "radeon-rx-vega-64": false, "geforce-rtx-2060": true, "radeon-rx-6600": true })) if (m.gpuBySlug(s).rt !== want) errors.push(`${s}: rt should be ${want}`);
+
+// Officially unsupported card families (Forza Horizon 6).
+for (const [s, want] of Object.entries({ "geforce-gtx-970": true, "geforce-gtx-1070": true, "geforce-gtx-1080-ti": true, "radeon-rx-580": true, "radeon-rx-vega-56": true, "geforce-gtx-1650": false, "radeon-rx-5700-xt": false, "radeon-rx-6600": false })) {
+  const x = m.gamesForGpu(m.gpuBySlug(s)).find((y) => y.game.slug === "forza-horizon-6");
+  if (!x || (x.min === false) !== want) errors.push(`forza-horizon-6 / ${s}: ${want ? "should be ruled out" : "should pass the minimum"}`);
+}
+
+for (const s of ["geforce-gtx-1660-super", "geforce-gtx-1080-ti", "radeon-rx-5700-xt"]) {
+  const x = m.gamesForGpu(m.gpuBySlug(s)).find((y) => y.game.slug === "final-fantasy-vii-rebirth");
+  if (!x || x.min !== false) errors.push(`final-fantasy-vii-rebirth / ${s}: should be ruled out`);
+}
 
 // Known orderings of real gaming speed. ">" is faster, "~" is within 10%.
 for (const line of [

@@ -137,13 +137,14 @@ export default function GameVerdict({ game, min, rec, platforms, storeUrl, deckT
 
   const laptop = choice ? choice.laptop : !!found?.laptopVariant;
   const own = choice?.ramGB ?? null;
-  const verdicts = judgeGame({ vendor: card.vendor, perf: card.perf!, rt: card.rt, memoryGB: card.memoryGB }, { min, rec });
+  const verdicts = judgeGame({ vendor: card.vendor, perf: card.perf!, rt: card.rt, architecture: card.architecture, memoryGB: card.memoryGB }, { min, rec });
   const results = ([[min, verdicts.min], [rec, verdicts.rec]] as [TierRefs | null, TierVerdict | null][]).filter((x): x is [TierRefs, TierVerdict] => !!x[0] && !!x[1]);
   const m = verdicts.min?.verdict ?? "unknown", r = verdicts.rec?.verdict;
   const ramShort = own != null && min?.ramGB != null && own < min.ramGB;
   const ramLow = own != null && rec?.ramGB != null && own < rec.ramGB;
   const [tone, title]: [Tone, string] =
     verdicts.min?.noRt ? ["bad", "No: needs ray tracing hardware"]
+    : verdicts.min?.noFamily ? ["bad", "No: this card family isn't supported"]
     : ramShort && m === "meets" ? ["warn", "The graphics card is fine, the RAM is short"]
       : r === "meets" ? (ramLow ? ["ok", "Yes, though more RAM is recommended"] : ["ok", "Yes, at recommended settings"])
         : m === "meets" ? ["ok", "Yes, at minimum settings"]
@@ -182,6 +183,8 @@ export default function GameVerdict({ game, min, rec, platforms, storeUrl, deckT
               </div>
               {v.noRt ? (
                 <p className="mt-3 text-sm leading-relaxed text-muted">{game} requires a graphics card with ray tracing hardware, and the {card.name} has none. Lower settings do not change that.</p>
+              ) : v.noFamily ? (
+                <p className="mt-3 text-sm leading-relaxed text-muted">The publisher does not support the {card.name}&apos;s card family for {game}, however fast the card is.</p>
               ) : v.viaRecommended && v.verdict === "meets" ? (
                 <p className="mt-3 text-sm leading-relaxed text-muted">Your card meets the recommended requirement, so it meets this one too.</p>
               ) : v.ref && pct != null ? (

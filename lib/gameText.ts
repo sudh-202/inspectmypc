@@ -1,5 +1,5 @@
 import factsRaw from "@/data/game-facts.json";
-import { gameMeeting, gpuBySlug, launchYear, needsRt, resolvedReqGpus, tflops, type Game, type Gpu, type ReqGpu, type ReqTier } from "@/lib/gpuData";
+import { UNSUPPORTED, gameMeeting, gpuBySlug, isRuledOut, launchYear, needsRt, resolvedReqGpus, tflops, type Game, type Gpu, type ReqGpu, type ReqTier } from "@/lib/gpuData";
 import { NEWER, an, classOf, list, real, short, type Class } from "@/lib/cardText";
 import { CONSOLES } from "@/lib/consoleData";
 import type { Analysis, Block, Rich } from "@/lib/analysis";
@@ -151,6 +151,7 @@ export function gameAnalysis(g: Game): Analysis {
   const c = cpu(min);
   const text = [...min.text, ...(rec?.text ?? [])].join(" ");
   const rayTracing = needsRt(g);
+  const family = UNSUPPORTED[g.slug];
   const secure = /secure boot/i.test(text);
   const vram = min.vramGB ?? low?.gpu?.memoryGB ?? null;
   const tMin = target(min), tRec = target(rec);
@@ -168,6 +169,7 @@ export function gameAnalysis(g: Game): Analysis {
   const beside = [c.names.length ? `${an(c.names[0])} ${list(c.names, "or")} processor` : null, ram ? `${ram} GB of RAM` : null].filter(Boolean) as string[];
   if (low) {
     const opener = rayTracing ? `Only with a fairly new graphics card. ${name} refuses cards without ray tracing hardware, and starts at the `
+      : family ? `Only with a supported graphics card, whatever its speed. The bar for ${name} is the `
       : level === 0 ? `Very likely, if the PC has any gaming graphics card at all. ${name} starts at the `
         : level === 1 ? `Yes on most gaming PCs, including older ones. The bar for ${name} is the `
           : level === 2 ? `Yes on a decent gaming PC, no on an office machine or an old budget build. ${name} wants at least the `
@@ -193,6 +195,7 @@ export function gameAnalysis(g: Game): Analysis {
 
   // ---- 2. The lines that decide it besides the card
   const checks: Rich[] = [];
+  if (family) checks.push([`Check the card family first. ${family.note}`]);
   if (rayTracing) checks.push(["The graphics card comes first. A ray tracing requirement rules out every GTX card and every Radeon before the RX 6000 series, however fast, and no setting gets around it."]);
   if (secure) checks.push(["Before the hardware, look at Windows: TPM 2.0 and Secure Boot must be switched on, or the game won't start on a PC that is otherwise fast enough. Both are settings in the PC's firmware menu."]);
   if (min.vramGB && min.vramGB >= 8 || (!min.vramGB && vram && vram >= 8 && level >= 2)) checks.push([`Video memory is the line that catches fast older cards here: ${name} starts at ${vram} GB${rec?.vramGB && rec.vramGB > vram! ? ` and recommends ${rec.vramGB} GB` : ""}, and a 6 GB card can miss that however quick it is.`]);
@@ -218,6 +221,7 @@ export function gameAnalysis(g: Game): Analysis {
   else if (pMin.length) fix.push([level >= 2 ? "If the graphics card is what fails, the smallest newer cards that pass are the " : "Almost any gaming card sold today will do. Even the ", ...linkList(pMin.map(link), level >= 2 ? "and" : "or"), level >= 2 ? "." : ` clears the minimum of ${name}.`, ...(pRec.length ? [" For the recommended level, start at the ", ...linkList(pRec.map(link)), "."] as Rich : [])]);
   if (ram && ram >= 16) fix.push([`Short on RAM only? In a desktop that is the cheapest thing to fix, usually by adding a matching stick. Many thin laptops have it soldered in, so check before you buy.`]);
   if (rayTracing) fix.push(["Lower settings won't rescue a card without ray tracing hardware. A streaming service that carries the game is the way to play it on that PC."]);
+  else if (family) fix.push(["Lower settings are no fix for an unsupported card family."]);
   else if (level >= 2) fix.push([`Just under the line? Drop the resolution first${/upscal|DLSS|FSR|TSR/i.test(text) ? ` and turn on upscaling, which ${name} supports` : ""}: that takes the most work off the card. It does nothing for missing ${vram && vram >= 6 ? "video memory or " : ""}RAM.`]);
   else if (level === 1) fix.push([`A card slightly below the ${low?.name ?? "listed one"} is worth a try at 720p or 900p with everything on low.`]);
   else fix.push([`A PC that fails here most likely has no separate graphics card, or one from before ${low?.year && low.year < 2016 ? low.year : 2014}.`]);
@@ -255,8 +259,8 @@ export function gameAnalysis(g: Game): Analysis {
   if (ram && ram > 8) faqs.push({ q: `Is 8 GB of RAM enough for ${name}?`, a: `No. The publisher asks for at least ${ram} GB${ramRec && ramRec > ram ? ` and recommends ${ramRec} GB` : ""}. With 8 GB, expect stutter or a game that won't start.` });
   else if (ram && ramRec && ramRec > ram && ramRec > 8) faqs.push({ q: `Is ${Math.max(ram, 8)} GB of RAM enough for ${name}?`, a: `Yes to get in: the minimum is ${ram} GB. The recommended figure is ${ramRec} GB.` });
   const edge = edgeCards(g);
-  if (edge.fail && !(rayTracing && !edge.fail.rt)) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `Not by the official numbers. The ${short(edge.fail.name)} is below the ${low?.name ?? cardNames} on ${real(edge.fail) < real(edge.bar!) ? "speed" : "video memory"}${level >= 2 && !rayTracing ? ", so at best you get low settings at a reduced resolution" : ""}.` });
-  else if (edge.fail) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `No. ${name} requires ray tracing hardware, and the ${short(edge.fail.name)} has none.` });
+  if (edge.fail && !isRuledOut(g, edge.fail)) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: `Not by the official numbers. The ${short(edge.fail.name)} is below the ${low?.name ?? cardNames} on ${real(edge.fail) < real(edge.bar!) ? "speed" : "video memory"}${level >= 2 && !rayTracing ? ", so at best you get low settings at a reduced resolution" : ""}.` });
+  else if (edge.fail) faqs.push({ q: `Can ${an(short(edge.fail.name))} ${short(edge.fail.name)} run ${name}?`, a: rayTracing && !edge.fail.rt ? `No. ${name} requires ray tracing hardware, and the ${short(edge.fail.name)} has none.` : `Not officially. ${family!.note}` });
   if (edge.pass) faqs.push({ q: `Is the ${short(edge.pass.name)} good enough for ${name}?`, a: edge.full ? `Yes. It clears the recommended ${high?.name}, so you can start from the settings the publisher recommends.` : `Yes, for the minimum. It passes the ${low?.name} but not the recommended ${high?.name ?? "card"}, so start with low or medium settings and work up.` });
   if (f) faqs.push(f.platforms.includes("mac")
     ? { q: `Is there a Mac version of ${name}?`, a: `Yes, Steam lists macOS${f.platforms.includes("linux") ? ", Linux" : ""} and Windows. The check on this page is for Windows PCs; the Mac requirements are on the store page.` }
