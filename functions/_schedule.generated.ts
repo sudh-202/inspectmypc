@@ -99,7 +99,7 @@ export const SCHEDULE: ScheduledGuide[] = [
     "slug": "what-ram-do-i-have",
     "path": "/blog/what-ram-do-i-have/",
     "title": "What RAM Do I Have? How to Check Size, Type (DDR4/DDR5) and Speed",
-    "description": "Find out how much RAM you have, whether it's DDR4 or DDR5, and its speed on Windows, Mac and Linux, plus why browser RAM checks stop at 8 GB.",
+    "description": "Find out how much RAM you have, whether it's DDR4 or DDR5, and its speed on Windows, Mac and Linux, plus why browser RAM checks are rounded.",
     "image": "https://inspectmypc.com/images/blog/what-ram-do-i-have.webp?v=4",
     "category": "How-to",
     "publishAt": "2026-12-05T00:00:00.000Z"
