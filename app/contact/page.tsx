@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <SimplePage title="Contact" path="/contact/">
       <p>
-        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. A reply can take a few days. Please write in English.
+        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. A reply can take a few days.
       </p>
 
       <h2>A number is wrong</h2>
