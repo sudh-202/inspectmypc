@@ -8,10 +8,9 @@ import { getPosts } from "@/lib/blog";
 import { GuideCount } from "@/components/Scheduled";
 import { HomeFeature, HomeAside } from "@/components/HomeGuides";
 import LiveBento from "@/components/LiveBento";
-import HeroDevice from "@/components/HeroDevice";
+import HeroChip from "@/components/HeroChip";
+import QuestionSpread from "@/components/QuestionSpread";
 import GameSearch from "@/components/GameSearch";
-import Pip from "@/components/art/Pip";
-import SpotArt, { type SpotName } from "@/components/art/SpotArt";
 import GameArt from "@/components/GameArt";
 import ToolShelf, { type ShelfTool, type ShelfGroup } from "@/components/ToolShelf";
 import { GAMES } from "@/lib/gpuData";
@@ -61,23 +60,25 @@ export default function Home() {
   const benchTools = TOOLS.filter((t) => t.category === "benchmark").slice(0, 7);
   const picked = POPULAR.map((n) => GAMES.find((g) => g.name.toLowerCase().includes(n.toLowerCase()))).filter(Boolean) as typeof GAMES;
   const wall = [...picked, ...GAMES.filter((g) => !picked.includes(g))].slice(0, 12);
+  const SPREAD = ["Hogwarts Legacy", "Witcher 3", "Black Myth", "DOOM: The Dark Ages", "Hollow Knight", "Stardew"];
+  const spread = SPREAD.map((n) => GAMES.find((g) => g.name.toLowerCase().includes(n.toLowerCase()))).filter((g) => g && !wall.includes(g)) as typeof GAMES;
   const shelf: ShelfTool[] = [
-    ...TOOLS.map((t) => ({ path: t.path, name: t.name, blurb: t.blurb, icon: t.icon, group: CATEGORY_LABELS[t.category] })),
-    { path: "/compare/", name: "Compare CPUs & GPUs", blurb: "Two chips side by side with specs and scores.", icon: "scale", group: "Hardware data" },
-    { path: "/cpu/", name: "CPU database", blurb: `${CPUS.length} processors with specs and benchmark scores.`, icon: "cpu", group: "Hardware data" },
-    { path: "/gpu/", name: "GPU database", blurb: `${GPUS.length} graphics cards with specs and scores.`, icon: "layers", group: "Hardware data" },
-    { path: "/consoles/", name: "Console specs", blurb: "PS5, Xbox, Switch 2 and more, against PC parts.", icon: "gamepad", group: "Hardware data" },
-    { path: "/can-my-gpu-run/", name: "Can my GPU run it?", blurb: `${GAMES.length} games checked against official requirements.`, icon: "zap", group: "Hardware data" },
+    ...TOOLS.map((t) => ({ path: t.path, name: t.name, blurb: t.blurb, group: CATEGORY_LABELS[t.category] })),
+    { path: "/compare/", name: "Compare CPUs & GPUs", blurb: "Two chips side by side with specs and scores.", group: "Hardware data" },
+    { path: "/cpu/", name: "CPU database", blurb: `${CPUS.length} processors with specs and benchmark scores.`, group: "Hardware data" },
+    { path: "/gpu/", name: "GPU database", blurb: `${GPUS.length} graphics cards with specs and scores.`, group: "Hardware data" },
+    { path: "/consoles/", name: "Console specs", blurb: "PS5, Xbox, Switch 2 and more, against PC parts.", group: "Hardware data" },
+    { path: "/can-my-gpu-run/", name: "Can my GPU run it?", blurb: `${GAMES.length} games checked against official requirements.`, group: "Hardware data" },
   ];
   const shelfGroups: ShelfGroup[] = [
-    { name: CATEGORY_LABELS.system, short: "System", tagline: "Start here. One scan, a plain-English report and a score for how your PC suits the way you use it.", art: "chip", tone: "signal", icon: "activity" },
-    { name: CATEGORY_LABELS.benchmark, short: "Benchmarks", tagline: "Real workloads, stress tests and live graphs, so you see throttling instead of guessing.", art: "dial", tone: "ink", icon: "gauge" },
-    { name: CATEGORY_LABELS.hardware, short: "Hardware", tagline: "Find out exactly what is inside: graphics card, WebGPU, memory, battery and sensors.", art: "gpu", tone: "surface", icon: "cpu" },
-    { name: CATEGORY_LABELS.display, short: "Display", tagline: "Dead pixels, yellow tint, backlight bleed, ghosting and burn-in, checked full screen.", art: "pixels", tone: "warn", icon: "monitor" },
-    { name: CATEGORY_LABELS.input, short: "Audio & input", tagline: "Webcam, microphone, speakers, keyboard, mouse and gamepad, tested before it matters.", art: "keys", tone: "ok", icon: "keyboard" },
-    { name: CATEGORY_LABELS.network, short: "Network", tagline: "Speed, ping and jitter, measured from this tab.", art: "wifi", tone: "accent", icon: "wifi" },
-    { name: CATEGORY_LABELS.privacy, short: "Privacy", tagline: "See what your browser tells every website, and how unique it makes you.", art: "pip", tone: "surface", icon: "fingerprint" },
-    { name: "Hardware data", short: "Data", tagline: "Databases, comparisons, consoles and game requirements, all searchable.", art: "versus", tone: "signal", icon: "scale" },
+    { name: CATEGORY_LABELS.system, short: "System", tagline: "Start here. One scan, a plain-English report and a score for how your PC suits the way you use it.", shots: [["/check-my-pc/", 486, "The report naming the operating system and drawing the live frame time"], ["/windows-11-compatibility-check/", 486, "The Windows 11 requirement checklist with four items marked Looks OK"]] },
+    { name: CATEGORY_LABELS.benchmark, short: "Benchmarks", tagline: "Real workloads, stress tests and live graphs, so you see throttling instead of guessing.", shots: [["/gpu-stress-test/", 504, "The 3D scene the GPU stress test draws: ringed spheres and cubes on a checkered floor"], ["/cpu-stress-test/", 486, "Throughput graph and one yellow bar per CPU thread"], ["/storage-speed-test/", 486, "Read and write results from the disk speed test"]] },
+    { name: CATEGORY_LABELS.hardware, short: "Hardware", tagline: "Find out exactly what is inside: graphics card, WebGPU, memory, battery and sensors.", shots: [["/battery-checker/", 410, "Battery at 80 percent and charging"], ["/gpu-detector/", 246, "The detector naming an Apple M4 graphics chip"]] },
+    { name: CATEGORY_LABELS.display, short: "Display", tagline: "Dead pixels, yellow tint, backlight bleed, ghosting and burn-in, checked full screen.", shots: [["/ghosting-test/", 637, "Black and white blocks moving across five grey levels"], ["/dead-pixel-test/", 307, "Nine solid colours to fill the screen with"], ["/refresh-rate-test/", 486, "A screen measured at 120 Hz"]] },
+    { name: CATEGORY_LABELS.input, short: "Audio & input", tagline: "Webcam, microphone, speakers, keyboard, mouse and gamepad, tested before it matters.", shots: [["/keyboard-tester/", 382, "On-screen keyboard with the pressed keys lit green"], ["/speaker-test/", 312, "Volume control of the speaker test"]] },
+    { name: CATEGORY_LABELS.network, short: "Network", tagline: "Speed, ping and jitter, measured from this tab.", shots: [["/network-latency-test/", 486, "Graph of 50 response times with one tall spike"]] },
+    { name: CATEGORY_LABELS.privacy, short: "Privacy", tagline: "See what your browser tells every website, and how unique it makes you.", shots: [["/browser-checker/", 448, "The browser checker reading the browser version and engine"]] },
+    { name: "Hardware data", short: "Data", tagline: "Databases, comparisons, consoles and game requirements, all searchable.", shots: [["/compare/", 593, "Ryzen 7 9800X3D and Core Ultra 9 285K compared line by line"]] },
   ];
   return (
     <>
@@ -88,15 +89,11 @@ export default function Home() {
         ]}
       />
 
-      {/* Hero: headline and game search on the left, one calm illustration on the right. */}
-      <section className="border-b border-line">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:py-20">
+      {/* Hero: headline and game search on the left, a photographed chip engraved with this machine on the right. */}
+      <section className="overflow-hidden border-b border-line">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:gap-12 lg:py-16">
           <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium">
-              <span className="size-2 rounded-full bg-ok" />
-              {TOOLS.length} free tools, all running in your browser
-            </p>
-            <h1 className="mt-5 text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-[4.25rem]">
+            <h1 className="text-[2.6rem] leading-[1.0] sm:text-6xl lg:text-[4.25rem]">
               Put your PC on the&nbsp;bench.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
@@ -108,8 +105,9 @@ export default function Home() {
               <Link href="/check-my-pc/" className="btn-signal inline-flex items-center rounded-xl px-5 py-3 text-base font-bold">Scan this PC</Link>
               <Link href="/benchmarks/" className="inline-flex items-center rounded-xl border border-line bg-surface px-5 py-3 text-base font-semibold hover:border-ink">Run a benchmark</Link>
             </div>
+            <p className="mt-4 text-sm text-muted">{TOOLS.length} free tools, all running in your browser</p>
           </div>
-          <HeroDevice />
+          <HeroChip />
         </div>
       </section>
 
@@ -127,82 +125,12 @@ export default function Home() {
         />
       </section>
 
-      {/* What do you want to know. Desktop: colourful bento. Phones and tablets: stacked cards. */}
+      {/* What do you want to know. Seven photographs, each leading to the tool that answers it. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
         <h2 className="text-3xl sm:text-4xl">What do you want to find out?</h2>
         <p className="mt-3 max-w-xl text-muted">Pick a question. Each one opens a tool that answers it in your browser.</p>
 
-        <div className="mt-8 hidden gap-4 lg:grid lg:grid-cols-6">
-          <Link href="/benchmarks/" className="group relative flex flex-row items-end gap-4 overflow-hidden rounded-3xl bg-signal p-6 text-signal-ink lg:col-span-4">
-            <div className="flex-1">
-              <h3 className="text-4xl font-extrabold">How fast is it, really?</h3>
-              <p className="mt-2 max-w-md text-base/relaxed opacity-90">CPU, GPU, RAM and disk benchmarks plus stress tests that show throttling. Real workloads, honest caveats.</p>
-              <ul className="mt-5 flex max-w-lg flex-wrap gap-2">
-                {benchTools.map((t) => (
-                  <li key={t.path} className="rounded-full border-2 border-signal-ink/80 px-3 py-1 text-sm font-semibold">{t.name}</li>
-                ))}
-              </ul>
-            </div>
-            <SpotArt name="dial" className="pointer-events-none -mb-6 -mr-6 w-64 shrink-0 self-end transition-transform duration-300 group-hover:-rotate-3" />
-          </Link>
-          <Link href="/screen-test/" className="group relative flex flex-col overflow-hidden rounded-3xl border border-line bg-surface p-6 lg:col-span-2">
-            <h3 className="text-2xl font-extrabold">Is my screen OK?</h3>
-            <p className="mt-1 text-sm text-muted">Dead pixels, yellow tint, backlight bleed, ghosting, banding and burn-in.</p>
-            <SpotArt name="pixels" className="pointer-events-none -mb-3 -mr-3 mt-4 w-44 self-end transition-transform duration-300 group-hover:scale-105" />
-          </Link>
-          <Link href="/compare/" className="group relative flex flex-col overflow-hidden rounded-3xl bg-ink p-6 text-bg lg:col-span-2">
-            <h3 className="text-2xl font-extrabold">Which chip wins?</h3>
-            <p className="mt-1 text-sm opacity-75">{CPUS.length} CPUs and {GPUS.length} GPUs, side by side.</p>
-            <SpotArt name="versus" className="pointer-events-none -mb-3 -mr-3 mt-4 w-40 self-end" />
-          </Link>
-          <Link href="/consoles/" className="group relative flex flex-col overflow-hidden rounded-3xl bg-ok-soft p-6 text-ink lg:col-span-2">
-            <h3 className="text-2xl font-extrabold">Console vs PC</h3>
-            <p className="mt-1 text-sm text-muted">PS5, Xbox, Switch 2 and more, against your hardware.</p>
-            <SpotArt name="console" className="pointer-events-none -mb-3 -mr-3 mt-4 w-40 self-end" />
-          </Link>
-          <Link href="/fps-calculator/" className="group relative flex flex-col overflow-hidden rounded-3xl border border-line bg-surface-2 p-6 lg:col-span-2">
-            <h3 className="text-2xl font-extrabold">FPS calculator</h3>
-            <p className="mt-1 text-sm text-muted">Frame times, 1% lows and what a new resolution does to your frame rate.</p>
-            <SpotArt name="calculator" className="pointer-events-none -mb-3 -mr-3 mt-4 w-40 self-end" />
-          </Link>
-          <Link href="/upgrade-advisor/" className="group relative flex flex-row items-end overflow-hidden rounded-3xl border border-line bg-surface p-6 lg:col-span-3">
-            <div className="flex-1">
-              <h3 className="text-2xl font-extrabold">What should I upgrade?</h3>
-              <p className="mt-1 max-w-xs text-sm text-muted">Tell it your goal and it ranks storage, RAM, graphics and CPU.</p>
-            </div>
-            <SpotArt name="chip" className="pointer-events-none -mb-3 -mr-3 mt-4 w-40 shrink-0 self-end" />
-          </Link>
-          <Link href="/can-my-gpu-run/" className="group relative flex flex-row items-end overflow-hidden rounded-3xl bg-warn-soft p-6 text-ink lg:col-span-3">
-            <div className="flex-1">
-              <h3 className="text-2xl font-extrabold">Can it run this game?</h3>
-              <p className="mt-1 max-w-xs text-sm text-muted">Your graphics card against official requirements.</p>
-            </div>
-            <SpotArt name="gpu" className="pointer-events-none -mb-3 -mr-3 mt-4 w-40 shrink-0 self-end" />
-          </Link>
-        </div>
-
-        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:hidden">
-          {[
-            { href: "/benchmarks/", art: "dial", title: "How fast is it, really?", text: "CPU, GPU, RAM and disk benchmarks, plus stress tests that show throttling." },
-            { href: "/screen-test/", art: "pixels", title: "Is my screen OK?", text: "Dead pixels, yellow tint, backlight bleed, ghosting, banding and burn-in." },
-            { href: "/compare/", art: "versus", title: "Which chip wins?", text: `${CPUS.length} CPUs and ${GPUS.length} GPUs side by side, plus ${CONSOLES.length} consoles.` },
-            { href: "/fps-calculator/", art: "calculator", title: "What FPS will I get?", text: "Frame times, 1% lows and what a new resolution does to your frame rate." },
-            { href: "/upgrade-advisor/", art: "chip", title: "What should I upgrade?", text: "Tell it your goal and it ranks storage, RAM, graphics and CPU." },
-            { href: "/can-my-gpu-run/", art: "gpu", title: "Can it run this game?", text: "Your graphics card against each game's official requirements." },
-          ].map((c) => (
-            <li key={c.href}>
-              <Link href={c.href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface transition hover:-translate-y-0.5 hover:border-ink">
-                <div className="grid h-44 place-items-center bg-surface-2 px-6">
-                  <SpotArt name={c.art as SpotName} className="h-36 w-auto max-w-full" />
-                </div>
-                <div className="p-5">
-                  <h3 className="text-xl font-bold group-hover:text-accent">{c.title}</h3>
-                  <p className="mt-1.5 text-[0.95rem] leading-relaxed text-muted">{c.text}</p>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <QuestionSpread benchTools={benchTools} cpus={CPUS.length} gpus={GPUS.length} consoles={CONSOLES.length} games={spread.slice(0, 4)} />
       </section>
 
       {/* Game wall. */}
@@ -237,10 +165,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Every tool: filterable grid. */}
+      {/* Every tool, one family at a time. */}
       <section id="tools" className="mx-auto max-w-7xl scroll-mt-20 px-4 pt-20 sm:px-6">
-        <h2 className="text-center text-3xl sm:text-5xl">Explore every tool.</h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-muted">{TOOLS.length} tools in {cats.length + 1} families, all running in your browser. A few ask for camera, microphone or full-screen permission first.</p>
+        <h2 className="text-3xl sm:text-5xl">Explore every tool.</h2>
+        <p className="mt-3 max-w-2xl text-muted">{TOOLS.length} tools in {cats.length + 1} families, all running in your browser. A few ask for camera, microphone or full-screen permission first.</p>
         <div className="mt-8">
           <ToolShelf tools={shelf} groups={shelfGroups} />
         </div>
@@ -341,8 +269,7 @@ export default function Home() {
 
       {/* Privacy band. */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
-        <div className="grid items-center gap-6 rounded-3xl bg-signal p-6 text-signal-ink sm:p-10 md:grid-cols-[auto_minmax(0,1fr)]">
-          <Pip mood="wow" className="w-24 sm:w-32" />
+        <div className="rounded-md bg-signal p-6 text-signal-ink sm:p-10">
           <div>
             <h2 className="text-3xl sm:text-4xl">Your readings stay in your tab.</h2>
             <p className="mt-3 max-w-3xl leading-relaxed opacity-90">
@@ -374,7 +301,6 @@ export default function Home() {
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
             <div className="rounded-3xl border border-line bg-surface p-5">
               <div className="flex items-center gap-3">
-                <Pip mood="happy" className="size-14 shrink-0" />
                 <div>
                   <p className="font-display text-lg font-bold leading-tight">Ready to look?</p>
                   <p className="text-sm text-muted">Takes about five seconds.</p>

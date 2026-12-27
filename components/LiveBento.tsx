@@ -9,28 +9,24 @@ import { osIcon, browserIcon, gpuIcon } from "@/lib/deviceIcons";
 import Icon from "@/components/Icon";
 
 function Tile({ className = "", children }: { className?: string; children: ReactNode }) {
-  return <div className={`min-w-0 rounded-3xl border border-line bg-surface/70 p-4 backdrop-blur-xl sm:p-5 ${className}`}>{children}</div>;
+  return <div className={`min-w-0 rounded-xl border border-line bg-surface p-4 sm:p-5 ${className}`}>{children}</div>;
 }
 
 function Label({ icon, children }: { icon: string; children: ReactNode }) {
   return (
-    <p className="flex items-center gap-2 text-xs font-medium text-muted">
-      <span className="grid size-7 place-items-center rounded-lg bg-surface-2 text-accent"><Icon name={icon} className="size-3.5" /></span>
+    <p className="flex items-center gap-2 text-sm text-muted">
+      <Icon name={icon} className="size-4 text-accent" />
       {children}
     </p>
   );
 }
 
-/** Live readout of this device as a glassy bento grid, with the site's numbers underneath. */
+/** Live readout of this device as a grid, with the site's numbers underneath. */
 export default function LiveBento({ stats }: { stats?: [ReactNode, string][] }) {
   const d = useDevice();
   const dash = "…";
   return (
     <div className="relative">
-      <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden rounded-[2.5rem]" aria-hidden="true">
-        <div className="absolute -left-10 top-0 size-72 rounded-full bg-signal/20 blur-3xl" />
-        <div className="absolute -right-10 bottom-0 size-72 rounded-full bg-warn/15 blur-3xl" />
-      </div>
       <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-6">
         <Tile className="col-span-2 flex flex-col lg:col-span-3 lg:row-span-2">
           <div className="flex items-start justify-between gap-3">

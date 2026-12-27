@@ -196,3 +196,9 @@ html, body { overflow-x: clip; }
    than display:none, because the unit needs its width to be measured and filled. */
 .ad-wrap { margin: 2rem 0; }
 .ad-wrap:not(:has(ins[data-ad-status="filled"])) { height: 0; margin: 0; overflow: hidden; }
+
+/* Home hero: contact shadow under the photographed chip, and the one-time engraving of the visitor's machine. */
+.hero-chip { filter: drop-shadow(0 26px 22px rgba(21, 22, 27, 0.28)); }
+.engrave { animation: engrave 1.1s cubic-bezier(0.3, 0.7, 0.2, 1) both; }
+@keyframes engrave { from { clip-path: inset(-10% 100% -10% -2%); } to { clip-path: inset(-10% -10% -10% -2%); } }
+@media (prefers-reduced-motion: reduce) { .engrave { animation: none; } }

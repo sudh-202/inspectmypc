@@ -54,3 +54,14 @@ The `library_600x900` posters in the winter sale cover come from the store pages
 | File | Photo | Author | Licence | Source |
 |---|---|---|---|---|
 | images/blog/which-pc-part-to-upgrade-first-2027-games.webp | Ryzen processor with a bare silicon chip lying on its lid | FritzchensFritz | CC0 | https://commons.wikimedia.org/wiki/File:AMD@5nmCCD(6nmIOD)@Zen4@Raphael@Ryzen_5_7600@100-000001015_BQ_2246SUY_9LS4795W20142_DSC04997-DSC04997-DSC04997-DSC04997.jpg |
+| images/home/chip.webp | Ryzen 3 1200 with its lid off, cut out, print removed from the lid | Fritzchens Fritz from Berlin | CC0 | https://commons.wikimedia.org/wiki/File:AMD@14nm@Zen(Zeppelin)@Summit_Ridge@Ryzen_3_1200@YD1200BBM4KAE_UA_1724PGT_9GW9105S70241_DSC01421_(36260250762).jpg |
+| images/home/chip-900.webp | Smaller copy of chip.webp | Fritzchens Fritz from Berlin | CC0 | https://commons.wikimedia.org/wiki/File:AMD@14nm@Zen(Zeppelin)@Summit_Ridge@Ryzen_3_1200@YD1200BBM4KAE_UA_1724PGT_9GW9105S70241_DSC01421_(36260250762).jpg |
+| images/home/how-fast.webp | Graphics card on an open test bench | ZMASLO | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:RTX_5060_Ti_16GB_-_czy_ta_karta_ma_sens%EF%BC%9F-00.14.38.460.png |
+| images/home/screen.webp | Close-up of screen pixels | PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Pixel_Nintendo_3DS_(azurblau)_A016_-_20220620_210316.png |
+| images/home/chips.webp | Three bare NVIDIA Turing chips | Fritzchens Fritz from Berlin | CC0 | https://commons.wikimedia.org/wiki/File:Turing_Chips_TU104_TU106_TU116_DSC08376-DSC08460_-_ZS-DMap_(50914796021).jpg |
+| images/home/console.webp | PlayStation 5 chip on a controller | FritzchensFritz | CC0 | https://commons.wikimedia.org/wiki/File:AMD@7nm@Zen2_RDNA_APU@Oberon@PlayStation5@CXD90060GG_100-000000189_WM33440U00089_S_DSC04599-DSC04599.jpg |
+| images/home/upgrade.webp | Ryzen processor with a bare chip on its lid | FritzchensFritz | CC0 | https://commons.wikimedia.org/wiki/File:AMD@5nmCCD(6nmIOD)@Zen4@Raphael@Ryzen_5_7600@100-000001015_BQ_2246SUY_9LS4795W20142_DSC04997-DSC04997-DSC04997-DSC04997.jpg |
+
+## Our own captures
+
+`images/tools/*.webp` and `images/home/frame-time.webp` are screenshots of our own tools, taken on 27 December 2026.
