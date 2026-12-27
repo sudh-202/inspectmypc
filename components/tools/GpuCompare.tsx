@@ -18,9 +18,9 @@ export function GpuVsYours({ gpu }: { gpu: RefGpu }) {
         <Stat label="Your GPU" value={m ? `${m.gpu.vendor} ${m.gpu.name}` : gpuLabel(d)} mono={false} />
         <Stat label="Your raw speed (FP32)" value={m?.gpu.fp32Gflops ? `${(m.gpu.fp32Gflops / 1000).toFixed(1)} TFLOPS` : "—"} />
         <Stat
-          label={`Relative to ${gpu.name}`}
-          value={m?.gpu.fp32Gflops ? `${Math.round((m.gpu.fp32Gflops / gpu.fp32Gflops) * 100)}%` : "—"}
-          sub={m && m.gpu.vendor !== gpu.vendor ? "Different brand: rough guide" : undefined}
+          label={`Gaming speed vs ${gpu.name}`}
+          value={m?.gpu.perf ? `${Math.round((m.gpu.perf / gpu.perf) * 100)}%` : "—"}
+          sub="An estimate, not a frame rate"
         />
       </div>
       {!m && <p className="mt-3 text-sm text-muted">Your GPU isn&apos;t in our database (or the browser hides its name), so we can&apos;t compare automatically.</p>}

@@ -88,7 +88,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         {g.memoryGB ? ` with ${g.memoryGB} GB of ${g.memoryType ?? "video memory"}` : ""}
         {g.fp32Gflops ? ` and ${tflops(g)} TFLOPS of peak FP32 compute` : ""}.
       </p>
-      <div className="mt-6"><GpuVsYours gpu={{ slug: g.slug, name: g.name, vendor: g.vendor, fp32Gflops: g.fp32Gflops ?? 1, memoryGB: g.memoryGB }} /></div>
+      <div className="mt-6"><GpuVsYours gpu={{ slug: g.slug, name: g.name, vendor: g.vendor, perf: g.perf ?? 1, memoryGB: g.memoryGB }} /></div>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="min-w-0 space-y-10">
@@ -168,7 +168,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
           {similar.length > 0 && (
             <div>
-              <p className="mb-2 text-xs font-medium text-muted">Similar speed (TFLOPS)</p>
+              <p className="mb-2 text-xs font-medium text-muted">Similar gaming speed (TFLOPS listed)</p>
               <ul className="space-y-1.5 text-sm">
                 {similar.map((s) => (
                   <li key={s.slug} className="flex justify-between gap-3">

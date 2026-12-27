@@ -9,7 +9,7 @@ import GameVerdict from "@/components/game/GameVerdict";
 import HeroBackdrop from "@/components/game/HeroBackdrop";
 import RequirementsTable, { parseTier } from "@/components/game/RequirementsTable";
 import CompatibleGpus from "@/components/game/CompatibleGpus";
-import { GAMES, gameMeeting, resolvedReqGpus, type ReqTier } from "@/lib/gpuData";
+import { GAMES, UNSUPPORTED, gameMeeting, needsRt, resolvedReqGpus, type Game, type ReqTier } from "@/lib/gpuData";
 import AnalysisSection from "@/components/AnalysisSection";
 import { gameAnalysis, deckTimes, gamePlatforms } from "@/lib/gameText";
 import { postsForGame } from "@/lib/blog";
@@ -42,13 +42,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   });
 }
 
-function tierRefs(label: string, t: ReqTier | null): TierRefs | null {
+function tierRefs(label: string, t: ReqTier | null, game: Game): TierRefs | null {
   if (!t) return null;
   return {
     label,
+    needsRt: needsRt(game),
+    unsupported: UNSUPPORTED[game.slug]?.architectures ?? [],
+    rtxOnly: !!UNSUPPORTED[game.slug]?.rtxOnly,
     ramGB: t.ramGB,
     vramGB: t.vramGB,
-    refs: resolvedReqGpus(t).map((r) => ({ slug: r.gpu.slug, name: r.gpu.name, vendor: r.gpu.vendor, fp32Gflops: r.gpu.fp32Gflops!, memoryGB: r.gpu.memoryGB })),
+    refs: resolvedReqGpus(t).map((r) => ({ slug: r.gpu.slug, name: r.gpu.name, vendor: r.gpu.vendor, perf: r.gpu.perf!, memoryGB: r.gpu.memoryGB })),
   };
 }
 
@@ -169,8 +172,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <section id="verdict" aria-label={`Can your PC run ${g.name}?`} className="scroll-mt-24">
           <GameVerdict
             game={g.name}
-            min={tierRefs("Minimum", g.minimum)}
-            rec={tierRefs("Recommended", g.recommended)}
+            min={tierRefs("Minimum", g.minimum, g)}
+            rec={tierRefs("Recommended", g.recommended, g)}
             platforms={gamePlatforms(g)}
             storeUrl={g.sourceUrl}
             deckTimes={deckTimes(g)}
@@ -204,7 +207,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <section>
             <h2 className="text-2xl leading-tight sm:text-3xl">Which graphics cards can run {g.name}?</h2>
             <p className="mt-1 max-w-3xl text-sm text-muted">
-              At least as fast on paper as the publisher&apos;s card of the same brand, with as much video memory.
+              At least as fast in games as the publisher&apos;s card of the same brand, with as much video memory.{needsRt(g) ? " Cards without ray tracing hardware are left out: this game requires it." : ""}{UNSUPPORTED[g.slug] ? ` ${UNSUPPORTED[g.slug].note}` : ""}
             </p>
             <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
               <CompatibleGpus groups={meeting.min} tier={g.minimum} label="Minimum" compact={!!analysis} />

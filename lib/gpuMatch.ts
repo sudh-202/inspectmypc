@@ -5,6 +5,9 @@ export interface LiteGpu {
   name: string;
   vendor: string;
   fp32Gflops: number | null;
+  perf: number | null;
+  rt: boolean;
+  architecture: string | null;
   memoryGB: number | null;
   aliases: string[];
 }

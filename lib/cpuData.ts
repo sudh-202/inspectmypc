@@ -300,7 +300,6 @@ function tf(g: Gpu) {
 }
 
 export function gpuCompareRows(a: Gpu, b: Gpu): CompareRow[] {
-  const sameVendor = a.vendor === b.vendor;
   const bl = blenderPair("gpu", a.slug, b.slug);
   const rows: CompareRow[] = [
     { label: "Manufacturer", a: a.vendor, b: b.vendor, more: null },
@@ -315,8 +314,8 @@ export function gpuCompareRows(a: Gpu, b: Gpu): CompareRow[] {
       label: "FP32 compute (boost)",
       a: tf(a),
       b: tf(b),
-      more: sameVendor ? hi(a.fp32Gflops, b.fp32Gflops) : null,
-      note: sameVendor ? undefined : "Different brands: FP32 isn't directly comparable",
+      more: a.architecture === b.architecture ? hi(a.fp32Gflops, b.fp32Gflops) : null,
+      note: a.architecture === b.architecture ? undefined : "Different architectures: FP32 isn't directly comparable",
     },
     { label: "Board power / TDP", a: a.tdpW ? `${a.tdpW} W` : null, b: b.tdpW ? `${b.tdpW} W` : null, more: null },
     { label: "Launch price", a: a.msrpUsd ? `$${a.msrpUsd}` : null, b: b.msrpUsd ? `$${b.msrpUsd}` : null, more: null },
@@ -433,13 +432,9 @@ export function gpuCompareSummary(a: Gpu, b: Gpu): string[] {
     const [w, l] = a.bandwidthGBs > b.bandwidthGBs ? [a, b] : [b, a];
     out.push(`Memory bandwidth is ${w.bandwidthGBs} GB/s on the ${w.name} and ${l.bandwidthGBs} GB/s on the ${l.name}.`);
   }
-  if (a.fp32Gflops && b.fp32Gflops) {
-    if (a.vendor === b.vendor) {
-      const [w, l] = a.fp32Gflops >= b.fp32Gflops ? [a, b] : [b, a];
-      out.push(`On paper the ${w.name} has ${tf(w)} of peak FP32 compute against ${tf(l)} for the ${l.name}, about ${ratio(w.fp32Gflops!, l.fp32Gflops!)} times as much. Within one brand that's a fair guide to their order, not a frame-rate figure.`);
-    } else {
-      out.push(`Published FP32 compute is ${tf(a)} for the ${A} and ${tf(b)} for the ${B}, but ${a.vendor} and ${b.vendor} architectures turn that into frames differently, so don't rank them by it.`);
-    }
+  if (a.perf && b.perf) {
+    const [w, l] = a.perf >= b.perf ? [a, b] : [b, a];
+    out.push(`In games we put the ${w.name} at about ${ratio(w.perf!, l.perf!)} times the speed of the ${l.name}, going by Tom's Hardware's 1080p results and, for untested cards, their specs. Peak FP32 compute (${tf(a)} for the ${A}, ${tf(b)} for the ${B}) doesn't rank different architectures.`);
   }
   if (a.tdpW && b.tdpW) out.push(a.tdpW === b.tdpW ? `Both are rated at ${a.tdpW} W.` : `Rated board power is ${a.tdpW} W for the ${A} and ${b.tdpW} W for the ${B}, which affects the power supply and cooling you need.`);
   const m = monthsApart(a.launch, b.launch);

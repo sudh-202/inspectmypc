@@ -643,5 +643,230 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/what-is-my-screen-resolution.webp?v=3",
     "category": "Displays and peripherals",
     "publishAt": "2026-12-28T17:00:00.000Z"
+  },
+  {
+    "slug": "will-gta-6-come-to-pc",
+    "path": "/blog/will-gta-6-come-to-pc/",
+    "title": "Will GTA 6 Come to PC? Expected Date and Specs",
+    "description": "GTA 6 has no official PC version yet. See Rockstar's own console-to-PC gaps, our estimated release window, and the PC specs we would plan for right now.",
+    "image": "https://inspectmypc.com/images/blog/will-gta-6-come-to-pc.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2026-12-29T05:30:00.000Z"
+  },
+  {
+    "slug": "steam-winter-sale-2026-games-your-pc-can-run",
+    "path": "/blog/steam-winter-sale-2026-games-your-pc-can-run/",
+    "title": "Steam Winter Sale 2026: Best Deals Your PC Can Actually Run",
+    "description": "20 Steam Winter Sale 2026 deals sorted by PC: integrated graphics, GTX 1650, RTX 3060 and above. US prices, official minimum cards and what to check first.",
+    "image": "https://inspectmypc.com/images/blog/steam-winter-sale-2026-games-your-pc-can-run.webp?v=3",
+    "category": "Deals and sales",
+    "publishAt": "2026-12-29T09:00:00.000Z"
+  },
+  {
+    "slug": "game-awards-2026-winners-on-pc",
+    "path": "/blog/game-awards-2026-winners-on-pc/",
+    "title": "Game Awards 2026 Winners You Can Play on PC",
+    "description": "Twelve Game Awards 2026 winners run on PC, but Game of the Year GTA 6 does not. See the graphics card and RAM each one needs, from old laptops to an RTX 4060.",
+    "image": "https://inspectmypc.com/images/blog/game-awards-2026-winners-on-pc.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2026-12-29T13:30:00.000Z"
+  },
+  {
+    "slug": "which-pc-part-to-upgrade-first-2027-games",
+    "path": "/blog/which-pc-part-to-upgrade-first-2027-games/",
+    "title": "Which PC Part to Upgrade First for 2027 Games",
+    "description": "Windows 11, SSD, 16 GB of RAM, then the graphics card: what to upgrade first for 2027 PC games, worked out from the official requirements of six big releases.",
+    "image": "https://inspectmypc.com/images/blog/which-pc-part-to-upgrade-first-2027-games.webp?v=3",
+    "category": "Upgrades and buying",
+    "publishAt": "2026-12-29T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-metro-2039",
+    "path": "/blog/can-my-pc-run-metro-2039/",
+    "title": "Can My PC Run Metro 2039? Ray Tracing and Expected Specs",
+    "description": "Metro 2039 needs a ray tracing capable card, so most GTX PCs are out. Which cards qualify, plus our estimate of the PC specs until 4A Games publishes them.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-metro-2039.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2026-12-30T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-modern-warfare-4",
+    "path": "/blog/can-my-pc-run-modern-warfare-4/",
+    "title": "Can My PC Run Modern Warfare 4? Secure Boot Explained",
+    "description": "Modern Warfare 4 runs on cards as old as a GTX 970, but your PC also needs TPM 2.0 and Secure Boot. Check both in two minutes, then compare your specs.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-modern-warfare-4.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "slug": "pc-games-announced-game-awards-2026",
+    "path": "/blog/pc-games-announced-game-awards-2026/",
+    "title": "PC Games Announced at The Game Awards 2026: Dates, Specs",
+    "description": "24 new games were announced around The Game Awards 2026. See which have real PC specs on Steam, which are still blank, and our estimates for the big names.",
+    "image": "https://inspectmypc.com/images/blog/pc-games-announced-game-awards-2026.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2026-12-30T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-fable",
+    "path": "/blog/can-my-pc-run-fable/",
+    "title": "Can My PC Run Fable (2027)? Specs for Every Tier",
+    "description": "Fable needs an RTX 2060 or RX 6600, 12 GB of RAM and 135 GB of SSD space at minimum. See which cards reach 60 fps, and where common gaming PCs stand.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-fable.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2026-12-31T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-resident-evil-requiem",
+    "path": "/blog/can-my-pc-run-resident-evil-requiem/",
+    "title": "Can My PC Run Resident Evil Requiem? 30 vs 60 FPS",
+    "description": "Resident Evil Requiem needs a GTX 1660 for 30 fps or an RTX 2060 Super for 60 fps, and both targets use upscaling. See what that means for your own PC.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-resident-evil-requiem.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2026-12-31T13:30:00.000Z"
+  },
+  {
+    "slug": "game-awards-nominees-low-end-pc",
+    "path": "/blog/game-awards-nominees-low-end-pc/",
+    "title": "Game Awards 2026 Nominees for a Low-End PC or GTX 1650",
+    "description": "25 Game Awards 2026 nominees a weak PC can play: ten for integrated graphics and basic laptops, fifteen for a GTX 1650, with the RAM and disk space each needs.",
+    "image": "https://inspectmypc.com/images/blog/game-awards-nominees-low-end-pc.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2026-12-31T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-the-witcher-4",
+    "path": "/blog/can-my-pc-run-the-witcher-4/",
+    "title": "Can My PC Run The Witcher 4? Expected Specs and Date",
+    "description": "The Witcher 4 is due in 2028 and its PC requirements still say TBA. Our estimate of the specs, the reasoning behind it, and when an upgrade makes sense.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-witcher-4.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-01T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-crimson-desert",
+    "path": "/blog/can-my-pc-run-crimson-desert/",
+    "title": "Can My PC Run Crimson Desert? Intel Arc and Storage",
+    "description": "Crimson Desert runs from a GTX 1060 up and has worked on Intel Arc since April 2026. The surprise is storage: 180 GB on an SSD. See which tier your PC fits.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-crimson-desert.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-01T13:30:00.000Z"
+  },
+  {
+    "slug": "biggest-pc-games-early-2027-requirements",
+    "path": "/blog/biggest-pc-games-early-2027-requirements/",
+    "title": "Biggest PC Games of Early 2027 and What They Need",
+    "description": "PC games due January to May 2027 with official specs in one table: Tomb Raider, Fable, Exodus, Final Fantasy VII and more, plus estimates where none exist.",
+    "image": "https://inspectmypc.com/images/blog/biggest-pc-games-early-2027-requirements.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-01T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-marvels-iron-man",
+    "path": "/blog/can-my-pc-run-marvels-iron-man/",
+    "title": "Can My PC Run Marvel's Iron Man? Expected Specs",
+    "description": "Marvel's Iron Man is coming to PC in 2027, but its Steam specs still say TBD. Here is our estimate of the requirements and release window, with the reasons.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-marvels-iron-man.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-02T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-007-first-light",
+    "path": "/blog/can-my-pc-run-007-first-light/",
+    "title": "Can My PC Run 007 First Light? Every Tier, by Card",
+    "description": "007 First Light starts at a GTX 1660 for 1080p at 30 fps and an RTX 3060 Ti for 60 fps. Find your card in one table, and see what path tracing really costs.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-007-first-light.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-02T13:30:00.000Z"
+  },
+  {
+    "slug": "pc-games-that-require-ray-tracing",
+    "path": "/blog/pc-games-that-require-ray-tracing/",
+    "title": "PC Games That Require a Ray Tracing Graphics Card",
+    "description": "Six PC games won't accept a GTX card because they need ray tracing hardware. See the list, which graphics cards qualify, and where ray tracing stays optional.",
+    "image": "https://inspectmypc.com/images/blog/pc-games-that-require-ray-tracing.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-02T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-tomb-raider-legacy-of-atlantis",
+    "path": "/blog/can-my-pc-run-tomb-raider-legacy-of-atlantis/",
+    "title": "Can My PC Run Tomb Raider: Legacy of Atlantis?",
+    "description": "Tomb Raider: Legacy of Atlantis raised its PC specs. It now needs an RTX 2070 or RX 5700, Windows 11 and an SSD. See what changed and if your PC still fits.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-tomb-raider-legacy-of-atlantis.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-03T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-control-resonant",
+    "path": "/blog/can-my-pc-run-control-resonant/",
+    "title": "Can My PC Run Control Resonant? RT and Path Tracing Too",
+    "description": "Control Resonant needs a GTX 1070 for 1080p at 30 fps, and that already includes upscaling. See what each ray tracing tier needs and which cards miss out.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-control-resonant.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-03T13:30:00.000Z"
+  },
+  {
+    "slug": "will-ghost-of-yotei-come-to-pc",
+    "path": "/blog/will-ghost-of-yotei-come-to-pc/",
+    "title": "Will Ghost of Yōtei Come to PC? Our Estimate",
+    "description": "Ghost of Yōtei has no PC version, and Bloomberg reports Sony dropped it. See our estimated date and specs if that changes, and whether you can run Tsushima.",
+    "image": "https://inspectmypc.com/images/blog/will-ghost-of-yotei-come-to-pc.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-03T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-the-blood-of-dawnwalker",
+    "path": "/blog/can-my-pc-run-the-blood-of-dawnwalker/",
+    "title": "The Blood of Dawnwalker PC: Is a GTX 1060 Enough?",
+    "description": "A 6 GB GTX 1060 meets Dawnwalker's minimum, but only for 1080p Low at 30 fps with upscaling. See what each tier needs and which settings to lower first.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-the-blood-of-dawnwalker.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-04T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-forza-horizon-6",
+    "path": "/blog/can-my-pc-run-forza-horizon-6/",
+    "title": "Can My PC Run Forza Horizon 6? Why a GTX 1080 May Not",
+    "description": "Forza Horizon 6 lists a GTX 1650 as its minimum, yet a faster GTX 1080 isn't supported. See which cards are cut off and what Horizon 5 players should check.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-forza-horizon-6.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-04T13:30:00.000Z"
+  },
+  {
+    "slug": "will-marvels-wolverine-come-to-pc",
+    "path": "/blog/will-marvels-wolverine-come-to-pc/",
+    "title": "Will Marvel's Wolverine Come to PC? Our Estimate",
+    "description": "Marvel's Wolverine is PS5 only, and reports say Sony has stopped such PC ports. See the odds, our estimated date and specs if that changes, and what to play.",
+    "image": "https://inspectmypc.com/images/blog/will-marvels-wolverine-come-to-pc.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-04T17:00:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-final-fantasy-vii-revelation",
+    "path": "/blog/can-my-pc-run-final-fantasy-vii-revelation/",
+    "title": "Can My PC Run Final Fantasy VII Revelation?",
+    "description": "FF7 Revelation needs Windows 11, 250 GB of SSD space and an RTX 2060 or RX 6600. A checklist to see if your PC is ready before 8 April 2027.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-final-fantasy-vii-revelation.webp?v=3",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-05T05:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-gears-of-war-e-day",
+    "path": "/blog/can-my-pc-run-gears-of-war-e-day/",
+    "title": "Can My PC Run Gears of War: E-Day? Check Ray Tracing",
+    "description": "Gears of War: E-Day won't accept a graphics card without ray tracing hardware, so even a GTX 1080 Ti is out. Find your card on the yes and no list here.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-gears-of-war-e-day.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-05T13:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-phantom-blade-zero",
+    "path": "/blog/can-my-pc-run-phantom-blade-zero/",
+    "title": "Can My PC Run Phantom Blade Zero? Specs Explained",
+    "description": "Phantom Blade Zero needs a GTX 1660 or RX 5500 XT, 16 GB of RAM and an SSD. Ray tracing is optional. See how common graphics cards measure up to the list.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-phantom-blade-zero.webp?v=3",
+    "category": "Can my PC run it",
+    "publishAt": "2027-01-05T17:00:00.000Z"
   }
 ];
