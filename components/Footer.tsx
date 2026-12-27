@@ -32,6 +32,7 @@ const SITE: Section = {
   links: [
     { href: "/blog/", label: "Guides" },
     { href: "/about/", label: "About" },
+    { href: "/editorial-policy/", label: "Editorial policy" },
     { href: "/contact/", label: "Contact" },
     { href: "/privacy/", label: "Privacy" },
     { href: "/terms/", label: "Terms" },

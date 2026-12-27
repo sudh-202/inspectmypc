@@ -1,11 +1,14 @@
 import Link from "@/components/Link";
 import SimplePage from "@/components/SimplePage";
+import { CONSOLES } from "@/lib/consoleData";
+import { CPUS } from "@/lib/cpuData";
+import { GAMES, GPUS } from "@/lib/gpuData";
 import { pageMeta } from "@/lib/seo";
 import { TOOLS } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About InspectMyPC — Browser-Based Device Checks",
-  description: "InspectMyPC is a free set of browser-based tools for checking your PC's specs and testing hardware, built to be honest about what a browser can and can't see.",
+  title: "About InspectMyPC: What It Does and How",
+  description: "InspectMyPC shows what is in your PC and tests it in the browser, without a download. What the site offers, where its data comes from and who pays for it.",
   path: "/about/",
 });
 
@@ -13,26 +16,62 @@ export default function Page() {
   return (
     <SimplePage title="About InspectMyPC" path="/about/">
       <p>
-        InspectMyPC started as a quick way to answer &quot;what&apos;s in this computer?&quot; without installing
-        anything. It has grown into {TOOLS.length} free tools that run in your browser: a full device report, a real
-        CPU and GPU benchmark, hardware tests for cameras, microphones, keyboards, mice, controllers and monitors, a GPU
-        database, and game requirement checks.
+        InspectMyPC answers one question: what is in this computer, and is it good enough? You open a page and it tells
+        you. There is nothing to install and no account to make.
       </p>
-      <h2>How we work</h2>
+
+      <h2>What you can do here</h2>
       <ul>
-        <li><strong>Local first.</strong> Every reading is taken and processed in your browser tab. We don&apos;t run servers that receive your device data. The one exception is the speed test, which has to send data to measure your connection.</li>
-        <li><strong>Honest about limits.</strong> Browsers hide some details on purpose. When a value is hidden or rounded, we say so and point you to the built-in tool that shows the exact figure, rather than guessing.</li>
-        <li><strong>Sourced data.</strong> GPU specs come from Wikipedia&apos;s comparison tables via an open dataset, and game requirements come from official Steam store pages, with sources linked on each page.</li>
-        <li><strong>No accounts.</strong> Nothing to sign up for.</li>
+        <li><strong>See your specs.</strong> <Link href="/check-my-pc/">Check My PC</Link> reads what your browser can see: graphics card, processor threads, screen, memory and system.</li>
+        <li><strong>Test your hardware.</strong> There are {TOOLS.length} free tools, from <Link href="/benchmarks/">benchmarks</Link> to tests for the screen, keyboard, mouse, controller, webcam and microphone.</li>
+        <li><strong>Check a game.</strong> For {GAMES.length} games you can see <Link href="/can-my-gpu-run/">whether your graphics card can run them</Link>, going by the publisher&apos;s requirements on Steam.</li>
+        <li><strong>Look up and compare chips.</strong> We list {CPUS.length} <Link href="/cpu/">processors</Link>, {GPUS.length} <Link href="/gpu/">graphics cards</Link> and {CONSOLES.length} <Link href="/consoles/">consoles</Link>. You can <Link href="/compare/">compare two chips side by side</Link>.</li>
+        <li><strong>Read a guide.</strong> Our <Link href="/blog/">guides</Link> explain how to find a part in your PC, fix a common problem or decide what to upgrade.</li>
       </ul>
-      <h2>Who it&apos;s for</h2>
+
+      <h2>What happens to your data</h2>
       <p>
-        People checking a PC before buying a game or software, anyone testing a used laptop or a new monitor, students
-        and remote workers checking a camera and mic before a call, and helpers who&apos;d rather send a link than walk
-        someone through dxdiag over the phone.
+        The tools run in your browser tab, and your readings stay there. We have no server that receives them. The speed
+        and ping tests are the exception: they have to send data to Cloudflare to measure your connection. The{" "}
+        <Link href="/privacy/">privacy policy</Link> has the details, including the cookies used for visitor counts and ads.
       </p>
-      <h2>Get in touch</h2>
-      <p>Found a bug, a wrong spec, or have an idea for a tool? <Link href="/contact/">Contact us</Link>. We read everything.</p>
+
+      <h2>What a browser can&apos;t see</h2>
+      <p>
+        Browsers hide or round some values on purpose. They never give the name of your processor, and they report at most
+        8 GB of memory even if you have more. When a value is hidden, we say so and show you where Windows, macOS or Linux
+        lists the exact one.
+      </p>
+
+      <h2>Where the data comes from</h2>
+      <ul>
+        <li><strong>Processors and graphics cards:</strong> Wikipedia&apos;s specification tables.</li>
+        <li><strong>Game requirements:</strong> each game&apos;s page on Steam, with a link and the date we read it.</li>
+        <li><strong>Rendering scores:</strong> results that Blender users sent to Blender Open Data.</li>
+        <li><strong>Consoles:</strong> the makers&apos; own pages first, then Wikipedia for what they don&apos;t publish.</li>
+      </ul>
+      <p>
+        If a source has no value, we write &quot;Not listed&quot;. How we check the data, estimate gaming speed and use AI is
+        in our <Link href="/editorial-policy/">editorial policy</Link>.
+      </p>
+
+      <h2>Who writes the guides</h2>
+      <p>
+        The InspectMyPC team writes and checks the guides, with help from AI. The{" "}
+        <Link href="/editorial-policy/#ai">editorial policy</Link> says what we use AI for.
+      </p>
+
+      <h2>Who pays for the site</h2>
+      <p>
+        Ads from Google pay for it, and everything on the site is free to use. Ads don&apos;t change a result: every chip
+        goes through the same calculation, whoever makes it.
+      </p>
+
+      <h2>Mistakes and questions</h2>
+      <p>
+        Did you find a wrong number, or does a tool not work on your PC? <Link href="/contact/">Tell us</Link>. That page
+        lists what helps us find the problem.
+      </p>
     </SimplePage>
   );
 }

@@ -6,7 +6,7 @@ import Icon from "@/components/Icon";
 import GuideGames from "@/components/game/GuideGames";
 import { getPosts, getPost, relatedPosts, formatDate } from "@/lib/blog";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
-import { TOOLS, SITE_URL, abs } from "@/lib/site";
+import { AUTHOR_NAME, TOOLS, SITE_URL, abs } from "@/lib/site";
 import { GuideLinks } from "@/components/Scheduled";
 
 export const dynamicParams = false;
@@ -51,7 +51,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             mainEntityOfPage: abs(`/blog/${p.slug}/`),
             articleSection: p.category,
             wordCount: p.words,
-            author: { "@type": "Organization", name: "InspectMyPC", url: SITE_URL + "/" },
+            author: { "@type": "Organization", name: AUTHOR_NAME, url: SITE_URL + "/about/" },
             publisher: { "@id": SITE_URL + "/#organization" },
             image: { "@type": "ImageObject", url: SITE_URL + p.image, width: 1600, height: 900 },
           },
@@ -69,7 +69,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <h1 className="text-[2rem] leading-[1.05] sm:text-5xl">{p.title}</h1>
           <p className="mt-3 text-lg text-muted">{p.description}</p>
           <p className="mt-4 text-sm text-muted">
-            By InspectMyPC <span className="mx-1.5">/</span> <time dateTime={p.date}>{formatDate(p.date)}</time>
+            By <Link href="/about/" className="underline hover:text-ink">{AUTHOR_NAME}</Link> <span className="mx-1.5">/</span> <time dateTime={p.date}>{formatDate(p.date)}</time>
             {p.updated && p.updated !== p.date && <> <span className="mx-1.5">/</span> updated <time dateTime={p.updated}>{formatDate(p.updated)}</time></>}
             <span className="mx-1.5">/</span> {mins} min read
           </p>
