@@ -27,6 +27,14 @@ export default function AnalysisSection({ analysis, title, showFaq = true }: { a
           {b.paras.map((p, i) => (
             <Para key={i} r={p} />
           ))}
+          {b.table && (
+            <div className="table-wrap">
+              <table>
+                <thead><tr>{b.table.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
+                <tbody>{b.table.rows.map((r, i) => <tr key={i}>{r.map((c, k) => <td key={k}>{c}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          )}
         </Fragment>
       ))}
       {showFaq && analysis.faqs.length > 0 && (

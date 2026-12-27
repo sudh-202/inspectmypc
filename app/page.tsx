@@ -4,7 +4,7 @@ import Icon from "@/components/Icon";
 import ReportShowcase from "@/components/ReportShowcase";
 import { pageMeta, faqLd, webAppLd } from "@/lib/seo";
 import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
-import { getPosts } from "@/lib/blog";
+import { getPosts, searchableGuides } from "@/lib/blog";
 import { GuideCount } from "@/components/Scheduled";
 import { HomeFeature, HomeAside } from "@/components/HomeGuides";
 import LiveBento from "@/components/LiveBento";
@@ -91,7 +91,7 @@ export default function Home() {
 
       {/* Hero: headline and game search on the left, a photographed chip engraved with this machine on the right. */}
       <section className="overflow-hidden border-b border-line">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:gap-12 lg:py-16">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:gap-12 lg:py-16">
           <div>
             <h1 className="text-[2.6rem] leading-[1.0] sm:text-6xl lg:text-[4.25rem]">
               Put your PC on the&nbsp;bench.
@@ -100,7 +100,7 @@ export default function Home() {
               See what your computer is made of, run benchmarks and stress tests, check your screen for dead pixels, and
               find out which games it can run. Nothing to install. Nothing uploaded.
             </p>
-            <GameSearch games={gameOptions} className="mt-7 max-w-xl" />
+            <GameSearch games={gameOptions} guides={searchableGuides()} className="mt-7 max-w-xl" />
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link href="/check-my-pc/" className="btn-signal inline-flex items-center rounded-xl px-5 py-3 text-base font-bold">Scan this PC</Link>
               <Link href="/benchmarks/" className="inline-flex items-center rounded-xl border border-line bg-surface px-5 py-3 text-base font-semibold hover:border-ink">Run a benchmark</Link>

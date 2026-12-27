@@ -15,12 +15,12 @@
     "When a model has several memory-size rows, the earliest-launched (then largest) is the unsuffixed slug; other sizes get a '-<n>gb' slug.",
     "memoryOptionsGB lists sizes the source gives for a single row (e.g. RX 480 4/8 GB); memoryGB is the largest and bandwidthGBs is the matching (last) figure.",
     "Architecture is from the source's architecture column (AMD) or derived from the codename prefix; null when not determinable (e.g. Intel BMG).",
-    "Not present in the source dataset at generation time: Radeon RX Vega 56/64, Radeon VII, RX 5000 series, RX 9000 series."
+    "scripts/add-gpus.py adds older GeForce cards from the same dataset and Radeon HD 7000, R9, Vega, VII, RX 5000 and RX 9000 desktop cards from Wikipedia's AMD comparison table templates."
   ],
   "counts": {
-    "total": 95,
-    "NVIDIA": 58,
-    "AMD": 29,
+    "total": 129,
+    "NVIDIA": 68,
+    "AMD": 53,
     "Intel": 8
   },
   "sourceRows": {

@@ -17,6 +17,10 @@ export interface Post {
   tools: string[];
   keywords: string[];
   related: string[];
+  /** Game names this guide answers a search for, e.g. ["GTA 6", "Grand Theft Auto VI"]. Optional. */
+  searchNames: string[];
+  /** Slugs of the /can-my-gpu-run/ pages this guide belongs to; the two then link to each other. Optional. */
+  games: string[];
   image: string;
   imageAlt: string;
   body: string; // markdown
@@ -183,6 +187,8 @@ function loadAll(): Post[] {
         tools: arr(data.tools),
         keywords: arr(data.keywords),
         related: arr(data.related),
+        searchNames: arr(data.searchNames),
+        games: arr(data.games),
         image: String(data.image ?? cover),
         imageAlt: String(data.imageAlt ?? `${data.title ?? slug}: InspectMyPC guide cover`),
         body,
@@ -203,6 +209,17 @@ export function getPosts(): Post[] {
 
 export function getPost(slug: string) {
   return getPosts().find((p) => p.slug === slug);
+}
+
+/** Guides that answer a game search, for GameSearch and the "Coming soon" row. Filter them by publishAt on the client. */
+export function searchableGuides() {
+  return getPosts()
+    .filter((p) => p.searchNames.length)
+    .map((p) => ({ slug: p.slug, title: p.title, names: p.searchNames, publishAt: p.publishAt, image: p.image }));
+}
+
+export function postsForGame(gameSlug: string) {
+  return getPosts().filter((p) => p.games.includes(gameSlug));
 }
 
 export function postsForTool(toolPath: string) {
