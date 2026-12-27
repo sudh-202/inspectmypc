@@ -43,6 +43,11 @@ export function gpuBySlug(slug: string | null | undefined) {
   return slug ? GPUS.find((g) => g.slug === slug) : undefined;
 }
 
+const GAME_BY_SLUG = new Map(GAMES.map((g) => [g.slug, g]));
+export function gameBySlug(slug: string) {
+  return GAME_BY_SLUG.get(slug);
+}
+
 export const VENDOR_ORDER = ["NVIDIA", "AMD", "Intel"];
 
 export function launchYear(g: Gpu) {
@@ -80,16 +85,61 @@ export function gpusMeeting(tier: ReqTier | null) {
   return out;
 }
 
-/** Games whose minimum (and recommended) GPU this card meets, same-vendor comparison only. */
-export function gamesForGpu(g: Gpu) {
-  const meets = (tier: ReqTier | null) => {
-    const refs = resolvedReqGpus(tier).filter((r) => r.gpu.vendor === g.vendor);
-    if (!refs.length || !g.fp32Gflops) return null;
-    const ref = refs.reduce((a, b) => ((a.gpu.fp32Gflops ?? 0) <= (b.gpu.fp32Gflops ?? 0) ? a : b));
-    const vramOk = !ref.gpu.memoryGB || !g.memoryGB || g.memoryGB >= ref.gpu.memoryGB;
-    return g.fp32Gflops >= (ref.gpu.fp32Gflops ?? Infinity) && vramOk;
-  };
-  return GAMES.map((game) => ({ game, min: meets(game.minimum), rec: meets(game.recommended) })).filter((x) => x.min !== null);
+export interface MeetGroup {
+  vendor: string;
+  /** The weakest listed card of this brand that is in our data: the bar the cards below clear. */
+  reference: Gpu;
+  gpus: Gpu[];
+  /**
+   * Minimum only. We have no data for the minimum card of this brand (or none is named), so the count holds the cards
+   * that reach the recommended one. Those certainly meet the minimum; weaker ones may too, and we can't tell which.
+   */
+  fromRecommended?: { listed: string[] };
+}
+export interface GameMeeting { min: MeetGroup[]; rec: MeetGroup[] }
+
+const byVendor = (a: { vendor: string }, b: { vendor: string }) => {
+  const at = (v: string) => (VENDOR_ORDER.indexOf(v) + 1 || 99);
+  return at(a.vendor) - at(b.vendor);
+};
+const meetingCache = new Map<string, GameMeeting>();
+
+/**
+ * Cards that meet the minimum and the recommended requirement of a game, per brand. A card that meets the recommended
+ * requirement always meets the minimum, so the minimum list is never the shorter one, for a brand or in total.
+ * scripts/check-games.mjs checks that for every game.
+ */
+export function gameMeeting(game: Game): GameMeeting {
+  const cached = meetingCache.get(game.slug);
+  if (cached) return cached;
+  const m = gpusMeeting(game.minimum), r = gpusMeeting(game.recommended);
+  const rec = Object.entries(r).map(([vendor, x]) => ({ vendor, ...x })).sort(byVendor);
+  const min: MeetGroup[] = Object.entries(m).map(([vendor, x]) => {
+    const more = (r[vendor]?.gpus ?? []).filter((g) => !x.gpus.includes(g));
+    return { vendor, reference: x.reference, gpus: more.length ? [...x.gpus, ...more].sort((a, b) => (a.fp32Gflops ?? 0) - (b.fp32Gflops ?? 0)) : x.gpus };
+  });
+  for (const x of rec) {
+    if (m[x.vendor]) continue;
+    min.push({ ...x, fromRecommended: { listed: game.minimum.gpus.filter((g) => g.vendor === x.vendor).map((g) => g.name) } });
+  }
+  const out = { min: min.sort(byVendor), rec };
+  meetingCache.set(game.slug, out);
+  return out;
+}
+
+/**
+ * Games this card can be judged against, same-brand comparison only. `min` is null when the card misses the
+ * recommended requirement and we have no data for the minimum card of its brand.
+ */
+export function gamesForGpu(g: Gpu): { game: Game; min: boolean | null; rec: boolean | null }[] {
+  if (!g.fp32Gflops) return [];
+  return GAMES.flatMap((game) => {
+    const { min, rec } = gameMeeting(game);
+    const a = min.find((x) => x.vendor === g.vendor), b = rec.find((x) => x.vendor === g.vendor);
+    if (!a) return [];
+    const inMin = a.gpus.includes(g);
+    return [{ game, min: inMin ? true : a.fromRecommended ? null : false, rec: b ? b.gpus.includes(g) : null }];
+  });
 }
 
 export function similarGpus(g: Gpu, n = 6) {
