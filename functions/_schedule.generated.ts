@@ -627,6 +627,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "publishAt": "2026-12-28T05:30:00.000Z"
   },
   {
+    "slug": "test-used-controller-before-buying",
+    "path": "/blog/test-used-controller-before-buying/",
+    "title": "How to Test a Used Controller Before You Buy It",
+    "description": "Check a used Xbox, PlayStation or USB controller in a few minutes with a browser gamepad tester: sticks, buttons, triggers, vibration, and what it can't see.",
+    "image": "https://inspectmypc.com/images/blog/test-used-controller-before-buying.webp?v=4",
+    "category": "How-to",
+    "publishAt": "2026-12-28T05:30:00.000Z"
+  },
+  {
     "slug": "teraflops-explained-consoles",
     "path": "/blog/teraflops-explained-consoles/",
     "title": "What Are Teraflops and Do They Matter for Consoles?",
