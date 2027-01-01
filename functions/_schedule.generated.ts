@@ -780,6 +780,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "publishAt": "2027-01-02T05:30:00.000Z"
   },
   {
+    "slug": "ces-2027-pc-announcements",
+    "path": "/blog/ces-2027-pc-announcements/",
+    "title": "CES 2027 for PC Owners: Schedule and What to Wait For",
+    "description": "When AMD, Intel, Lenovo and others were due to speak at CES 2027, what was confirmed beforehand, what was rumour, and which PC purchases were worth holding.",
+    "image": "https://inspectmypc.com/images/blog/ces-2027-pc-announcements.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-02T09:30:00.000Z"
+  },
+  {
     "slug": "can-my-pc-run-007-first-light",
     "path": "/blog/can-my-pc-run-007-first-light/",
     "title": "Can My PC Run 007 First Light? Every Tier, by Card",
@@ -787,6 +796,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-007-first-light.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-02T13:30:00.000Z"
+  },
+  {
+    "slug": "wait-for-rtx-50-super-or-buy-now",
+    "path": "/blog/wait-for-rtx-50-super-or-buy-now/",
+    "title": "RTX 50 Super: Should You Wait or Buy a Graphics Card Now?",
+    "description": "As of 1 January 2027 Nvidia had not announced an RTX 50 Super. What the reports say, why memory prices matter, and which graphics card owners should buy, wait or keep what they have.",
+    "image": "https://inspectmypc.com/images/blog/wait-for-rtx-50-super-or-buy-now.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-02T15:30:00.000Z"
   },
   {
     "slug": "pc-games-that-require-ray-tracing",
@@ -807,6 +825,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "publishAt": "2027-01-03T05:30:00.000Z"
   },
   {
+    "slug": "buy-laptop-now-or-after-ces-2027",
+    "path": "/blog/buy-laptop-now-or-after-ces-2027/",
+    "title": "Buy a Laptop Now or After CES 2027? A Guide by Buyer",
+    "description": "Current Intel, AMD and Arm laptop chips, what was expected from CES 2027, and whether students, gamers, travellers and office users should buy now or hold on.",
+    "image": "https://inspectmypc.com/images/blog/buy-laptop-now-or-after-ces-2027.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-03T09:30:00.000Z"
+  },
+  {
     "slug": "can-my-pc-run-control-resonant",
     "path": "/blog/can-my-pc-run-control-resonant/",
     "title": "Can My PC Run Control Resonant? RT and Path Tracing Too",
@@ -814,6 +841,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-control-resonant.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-03T13:30:00.000Z"
+  },
+  {
+    "slug": "wait-for-nova-lake-or-upgrade-cpu-now",
+    "path": "/blog/wait-for-nova-lake-or-upgrade-cpu-now/",
+    "title": "Wait for Nova Lake or Upgrade Your CPU Now?",
+    "description": "Intel's next desktop chips need a new platform by most accounts. Who should wait for Nova Lake or Zen 6, who should upgrade now, and who needs no new CPU.",
+    "image": "https://inspectmypc.com/images/blog/wait-for-nova-lake-or-upgrade-cpu-now.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-03T15:30:00.000Z"
   },
   {
     "slug": "will-ghost-of-yotei-come-to-pc",
@@ -834,6 +870,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "publishAt": "2027-01-04T05:30:00.000Z"
   },
   {
+    "slug": "buy-ram-or-ssd-now-or-wait-2027",
+    "path": "/blog/buy-ram-or-ssd-now-or-wait-2027/",
+    "title": "Buy RAM or an SSD Now, or Wait? The Early 2027 Outlook",
+    "description": "TrendForce forecast cheaper PC SSD contracts for early 2027, but no clear fall for memory. What that means for your upgrade, and how to check what you need.",
+    "image": "https://inspectmypc.com/images/blog/buy-ram-or-ssd-now-or-wait-2027.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-04T09:30:00.000Z"
+  },
+  {
     "slug": "can-my-pc-run-forza-horizon-6",
     "path": "/blog/can-my-pc-run-forza-horizon-6/",
     "title": "Can My PC Run Forza Horizon 6? Why a GTX 1080 May Not",
@@ -841,6 +886,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-forza-horizon-6.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-04T13:30:00.000Z"
+  },
+  {
+    "slug": "is-the-steam-machine-worth-it",
+    "path": "/blog/is-the-steam-machine-worth-it/",
+    "title": "Is the Steam Machine Worth It? Who Should Buy One",
+    "description": "The Steam Machine launched at $1,049. How it performed in reviews, what can't be upgraded, and whether a living room player should buy it, build a PC or skip it.",
+    "image": "https://inspectmypc.com/images/blog/is-the-steam-machine-worth-it.webp?v=4",
+    "category": "Upgrades and buying",
+    "publishAt": "2027-01-04T15:30:00.000Z"
   },
   {
     "slug": "will-marvels-wolverine-come-to-pc",
@@ -861,6 +915,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "publishAt": "2027-01-05T05:30:00.000Z"
   },
   {
+    "slug": "can-my-pc-run-exodus",
+    "path": "/blog/can-my-pc-run-exodus/",
+    "title": "Can My PC Run EXODUS? Official Requirements Explained",
+    "description": "EXODUS is dated 7 April 2027 and asks for an RTX 2060 or RX 6600, 16 GB of RAM and 110 GB of space. See where common PCs stand and whether to pre-order.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-exodus.webp?v=4",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-05T09:30:00.000Z"
+  },
+  {
     "slug": "can-my-pc-run-gears-of-war-e-day",
     "path": "/blog/can-my-pc-run-gears-of-war-e-day/",
     "title": "Can My PC Run Gears of War: E-Day? Check Ray Tracing",
@@ -868,6 +931,15 @@ export const SCHEDULE: ScheduledGuide[] = [
     "image": "https://inspectmypc.com/images/blog/can-my-pc-run-gears-of-war-e-day.webp?v=4",
     "category": "Can my PC run it",
     "publishAt": "2027-01-05T13:30:00.000Z"
+  },
+  {
+    "slug": "can-my-pc-run-persona-4-revival",
+    "path": "/blog/can-my-pc-run-persona-4-revival/",
+    "title": "Can My PC Run Persona 4 Revival? Windows 11 Only",
+    "description": "Persona 4 Revival on PC needs Windows 11, a GTX 1070 or RX 590, 16 GB of RAM and 65 GB. The 30 FPS and 60 FPS targets, plus what older PCs are missing.",
+    "image": "https://inspectmypc.com/images/blog/can-my-pc-run-persona-4-revival.webp?v=4",
+    "category": "Upcoming games",
+    "publishAt": "2027-01-05T15:30:00.000Z"
   },
   {
     "slug": "can-my-pc-run-phantom-blade-zero",
