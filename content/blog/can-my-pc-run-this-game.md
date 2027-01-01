@@ -6,7 +6,7 @@ order: 4
 category: "Gaming"
 tools: ["/can-my-gpu-run/", "/check-my-pc-specs/", "/gpu-detector/", "/ram-checker/"]
 keywords: ["how to check if my pc can run a game", "can my pc run this game", "can my laptop run this game", "minimum vs recommended requirements", "can i run it", "how to compare pc specs to game requirements"]
-related: ["is-my-pc-good-for-gaming", "how-much-vram-do-i-have", "how-much-ram-for-gaming"]
+related: ["is-my-pc-good-for-gaming", "how-much-vram-do-i-have", "how-much-ram-for-gaming", "steam-winter-sale-2026-games-your-pc-can-run"]
 ---
 To check if your PC can run a game, find four lines in the game's system requirements (Graphics, Memory, Processor and Storage), get the same four facts about your PC, and compare them in that order. The graphics card is the line that says no most often, so start there.
 

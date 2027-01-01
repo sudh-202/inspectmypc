@@ -7,7 +7,7 @@ order: 55
 category: "Gaming"
 tools: ["/gpu-detector/", "/can-my-gpu-run/", "/check-my-pc-performance/", "/ram-checker/"]
 keywords: ["is integrated graphics good for gaming", "intel iris xe gaming", "radeon integrated graphics games", "can i game without a graphics card", "games for integrated graphics"]
-related: ["integrated-vs-dedicated-graphics-laptop", "check-ram-dual-channel", "how-to-increase-fps-low-end-pc"]
+related: ["integrated-vs-dedicated-graphics-laptop", "check-ram-dual-channel", "how-to-increase-fps-low-end-pc", "steam-winter-sale-2026-games-your-pc-can-run"]
 ---
 Yes, for a lot of games. Integrated graphics handles esports titles, indie games and older releases at modest settings, and it runs out of room on the newest big-budget games. Two things decide which side of that line you land on: which integrated chip you actually have, and whether your RAM runs in dual channel.
 
