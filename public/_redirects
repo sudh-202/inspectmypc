@@ -15,3 +15,5 @@
 /device-report/                   /check-my-pc-specs/                301
 /internet-connection-check        /internet-speed-analysis/          301
 /internet-connection-check/       /internet-speed-analysis/          301
+# The old site's logo file, still requested by Google.
+/logo.svg                         /favicon.svg                       301

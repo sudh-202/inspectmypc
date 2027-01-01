@@ -2,14 +2,14 @@
 // request is served as a plain file, which is free and unlimited; each listed one counts against the 100,000 Pages
 // Functions requests a day that the whole Cloudflare account shares. Runs in `postbuild`, on the finished output:
 //
-//   - every guide still scheduled now: its page, its RSC files and its cover (404 until its time)
+//   - every guide still scheduled now: its page and its RSC files (404 until its time; covers are always public)
 //   - every page whose HTML still carries a schedule marker (see components/Scheduled.tsx)
 //   - sitemap.xml and feed.xml while any guide is scheduled
 //   - /feed/latest-guides.json, which is a function
 //   - any address with a %-escape or a double slash, so an odd spelling of a listed address is not a way around it
 //
-// Cloudflare allows 100 rules of 100 characters each. When the exact list is too long, covers and then guides are
-// collapsed into one rule each. The build fails if it still does not fit, or if a hidden guide could be seen.
+// Cloudflare allows 100 rules of 100 characters each. When the exact list is too long, guides are collapsed into
+// one rule. The build fails if it still does not fit, or if a hidden guide could be seen.
 // If out/_routes.json is missing, Cloudflare runs the middleware for everything: safe, but costly.
 import fs from "node:fs";
 import path from "node:path";
@@ -52,7 +52,6 @@ for (const file of fs.readdirSync(out, { recursive: true }).map(String)) {
 
 const isGuide = (p) => /^\/blog\/./.test(p);
 const guides = [...scheduled.map((s) => `/blog/${s}*`), ...pages.filter((p) => isGuide(p) && !hidden.has(p.split("/")[2]))];
-const covers = scheduled.map((s) => `/images/blog/${s}.*`);
 const base = [
   "/feed/latest-guides.json",
   ...(scheduled.length ? ["/sitemap.xml", "/feed.xml"] : []),
@@ -63,10 +62,9 @@ const exclude = ["/_next/*"];
 const fits = (include) => include.length + exclude.length <= MAX_RULES;
 
 const include = [
-  [...base, ...guides, ...covers],
-  [...base, ...guides, "/images/blog/*"],
-  [...base.filter((p) => p !== "/blog/"), "/blog/*", "/images/blog/*"],
-].find(fits) ?? fail(`more than ${MAX_RULES} rules even with guides and covers collapsed (${base.length} other addresses)`);
+  [...base, ...guides],
+  [...base.filter((p) => p !== "/blog/"), "/blog/*"],
+].find(fits) ?? fail(`more than ${MAX_RULES} rules even with guides collapsed (${base.length} other addresses)`);
 
 const long = include.find((r) => r.length > MAX_LENGTH);
 if (long) fail(`rule longer than ${MAX_LENGTH} characters, shorten the slug: ${long}`);

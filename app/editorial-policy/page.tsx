@@ -2,7 +2,7 @@ import Link from "@/components/Link";
 import SimplePage from "@/components/SimplePage";
 import { CPU_SOURCE, MIN_BLENDER_RUNS, fmtIsoDate } from "@/lib/cpuData";
 import { pageMeta } from "@/lib/seo";
-import { CONTACT_EMAIL } from "@/lib/site";
+import EmailLink from "@/components/EmailLink";
 
 export const metadata = pageMeta({
   title: "Editorial Policy: Sources, Checks and AI",
@@ -68,7 +68,7 @@ export default function Page() {
 
       <h2 id="corrections">How we correct mistakes</h2>
       <p>
-        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>{" "}with the page and, if you can, a link to the right
+        Email <EmailLink />{" "}with the page and, if you can, a link to the right
         value. We compare it with the source. If we are wrong, we correct the data itself, so every page that uses it is
         corrected too. The{" "}<Link href="/contact/">contact page</Link>{" "}lists what to send.
       </p>

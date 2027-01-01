@@ -1,6 +1,6 @@
 import SimplePage from "@/components/SimplePage";
 import { pageMeta } from "@/lib/seo";
-import { CONTACT_EMAIL } from "@/lib/site";
+import EmailLink from "@/components/EmailLink";
 
 export const metadata = pageMeta({
   title: "Privacy Policy",
@@ -87,7 +87,7 @@ export default function Page() {
       <h2>Children</h2>
       <p>The site isn&apos;t directed at children under 13 and we don&apos;t knowingly collect their personal information.</p>
       <h2>Contact</h2>
-      <p>Questions about this policy: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+      <p>Questions about this policy: <EmailLink />.</p>
     </SimplePage>
   );
 }

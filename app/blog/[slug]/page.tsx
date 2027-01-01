@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
 import GuideGames from "@/components/game/GuideGames";
-import { getPosts, getPost, relatedPosts, formatDate } from "@/lib/blog";
+import { getPosts, getPost, relatedPosts, categoryNeighbours, formatDate } from "@/lib/blog";
 import { pageMeta, breadcrumbLd, faqLd } from "@/lib/seo";
 import { AUTHOR_NAME, TOOLS, SITE_URL, abs } from "@/lib/site";
 import { GuideLinks } from "@/components/Scheduled";
@@ -36,6 +36,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!p) notFound();
   const tools = p.tools.map((t) => TOOLS.find((x) => x.path === t)).filter(Boolean) as typeof TOOLS;
   const more = relatedPosts(p).map((m) => ({ slug: m.slug, title: m.title, publishAt: m.publishAt }));
+  const next = categoryNeighbours(p).map((m) => ({ slug: m.slug, title: m.title, publishAt: m.publishAt }));
   const credits = p.imageCredits ?? [];
   const mins = Math.max(1, Math.round(p.words / 230));
   return (
@@ -132,6 +133,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </ul>
             </div>
           )}
+          <GuideLinks as="section" items={next} max={3} group="category-next" heading={`More guides: ${p.category}`} wrapperClass="mt-10" headingClass="mb-3 text-[0.95rem] font-semibold" ulClass="space-y-2.5" linkClass="text-[0.95rem] hover:text-accent" />
         </article>
         <aside className="hidden space-y-8 lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:self-start lg:overflow-y-auto">
           {p.toc.length >= 3 && (

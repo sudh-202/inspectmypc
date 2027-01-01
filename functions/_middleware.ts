@@ -3,8 +3,9 @@
  * makes the ones whose publishAt is still in the future invisible, and they appear by themselves when the
  * time passes. No rebuild or deploy is involved.
  *
- *  1. Requests for a scheduled guide (/blog/<slug>/..., incl. RSC .txt and __next* files, and its cover
- *     /images/blog/<slug>.*) get a real 404 with Cache-Control: no-store.
+ *  1. Requests for a scheduled guide (/blog/<slug>/..., incl. RSC .txt and __next* files) get a real 404 with
+ *     Cache-Control: no-store. Cover images are NOT hidden: their addresses are in the page data of every list that
+ *     will show them, Googlebot requests what it reads there, and the 404s made up most of its crawl errors.
  *  2. HTML pages are streamed through HTMLRewriter:
  *       [data-publish-at]       removed while in the future. Optional list window on top of that:
  *                                 data-publish-group="g"  items of one list (released ones are counted in order)
@@ -31,7 +32,8 @@ for (const g of SCHEDULE) {
   CATEGORY_TOTALS.set(g.category, arr);
 }
 
-/** Slug of the guide a path belongs to (page, RSC payload, prefetch segment or cover image), if any. */
+/** Slug of the guide a path belongs to (page, RSC payload, prefetch segment or cover image), if any. The cover
+ *  case is for preload links in rewritten HTML. */
 function guideSlug(pathname: string): string | null {
   let p = pathname;
   try { p = decodeURIComponent(p); } catch { /* keep raw */ }
@@ -116,7 +118,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env, next }) => {
   // Private build artefacts are never public, even if one ended up in the output by mistake.
   if (/^\/(schedule\.json|_schedule\.generated)/i.test(url.pathname)) return notFound(env, url, request);
 
-  const slug = guideSlug(url.pathname);
+  const slug = /^\/+images\//i.test(url.pathname) ? null : guideSlug(url.pathname);
   if (slug && isScheduled(slug, now)) return notFound(env, url, request);
 
   if (request.method !== "GET" && request.method !== "HEAD") return next();

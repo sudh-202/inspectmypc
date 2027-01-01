@@ -246,6 +246,16 @@ export function relatedPosts(p: Post, n = 30) {
   return [...picked, ...rest].slice(0, n);
 }
 
+/**
+ * The other guides of p's category, starting with the next older one and wrapping round. The first few released ones
+ * are shown under the guide, so every guide is linked from its neighbours, not only from /blog/.
+ */
+export function categoryNeighbours(p: Post) {
+  const same = getPosts().filter((x) => x.category === p.category);
+  const i = same.findIndex((x) => x.slug === p.slug);
+  return [...same.slice(i + 1), ...same.slice(0, i)].filter((x) => !p.related.includes(x.slug));
+}
+
 /** In the order the guides page shows them. */
 export const CATEGORIES: string[] = guideCategories.order;
 

@@ -15,7 +15,7 @@ for visitors or search engines; at that time it appears by itself. Nothing rebui
 - `scripts/gen-routes.mjs` runs at the end of `npm run build` and writes `out/_routes.json`: the addresses for which
   Cloudflare runs the middleware (see "Which requests run a function" below).
 - `functions/_middleware.ts` runs on those requests with the current time. For guides whose time has not come
-  it returns a real 404 (page, RSC payload and cover image), removes their cards and links from listings,
+  it returns a real 404 (page and RSC payload), removes their cards and links from listings,
   home, related lists and tool pages, and drops them from `/sitemap.xml` and `/feed.xml`. After the time it does
   nothing, so the guide is simply there.
 - `functions/feed/latest-guides.json.ts` serves `/feed/latest-guides.json?limit=6` (released guides only).
@@ -32,15 +32,18 @@ links to a guide that is still scheduled.
 Plain files are free and unlimited. Requests that run a Pages Function count against 100,000 a day, shared by every
 site and Worker in the Cloudflare account. So the middleware must only see the addresses that need it:
 
-- the page, RSC files and cover of each guide that was still scheduled when the site was built
+- the page and RSC files of each guide that was still scheduled when the site was built
 - pages whose HTML has a schedule marker (home, `/blog/`, and the tool pages and guides that will list or link to a
   scheduled guide)
 - `/sitemap.xml` and `/feed.xml` while any guide is scheduled, and `/feed/latest-guides.json`
 - addresses with a `%` escape or a double slash, so an odd spelling cannot get around the list
 
 `npm run build` prints how many rules that takes. Cloudflare allows 100 rules of 100 characters. If the exact list is
-longer, the script uses one rule for all covers, then one for all of `/blog/`; that is still correct, but guide
-requests then count. The build fails if even that does not fit.
+longer, the script uses one rule for all of `/blog/`; that is still correct, but guide requests then count. The
+build fails if even that does not fit.
+
+Cover images are public before their guide is. Their addresses are in the page data of every list that will show
+them, and Googlebot requested them and got 404s.
 
 The list is fixed when the site is built. Guides still appear by themselves, but the pages they touched keep running
 the middleware until the next deploy. Once a batch of guides is out, build and deploy once more: with nothing

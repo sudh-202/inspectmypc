@@ -1,7 +1,7 @@
 import Link from "@/components/Link";
 import SimplePage from "@/components/SimplePage";
 import { pageMeta } from "@/lib/seo";
-import { CONTACT_EMAIL } from "@/lib/site";
+import EmailLink from "@/components/EmailLink";
 
 export const metadata = pageMeta({
   title: "Contact Us and Report a Mistake",
@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <SimplePage title="Contact" path="/contact/">
       <p>
-        Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. A reply can take a few days.
+        Email <EmailLink />. A reply can take a few days.
       </p>
 
       <h2>A number is wrong</h2>

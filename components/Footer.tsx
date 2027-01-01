@@ -2,8 +2,9 @@ import Link from "@/components/Link";
 import { ChevronDown, ScanSearch } from "lucide-react";
 import BackToTop from "./BackToTop";
 import Logo from "./Logo";
+import EmailLink from "./EmailLink";
 import ThemeToggle from "./ThemeToggle";
-import { TOOLS, CATEGORY_LABELS, CONTACT_EMAIL, type ToolCategory } from "@/lib/site";
+import { TOOLS, CATEGORY_LABELS, type ToolCategory } from "@/lib/site";
 
 type FooterLink = { href: string; label: string };
 type Section = { key: string; title: string; links: FooterLink[] };
@@ -140,7 +141,7 @@ export default function Footer() {
         </p>
         <div className="flex items-center justify-between gap-4 md:justify-end">
           <ThemeToggle />
-          <a className="min-w-0 truncate hover:text-ink" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          <EmailLink className="min-w-0 truncate hover:text-ink" />
         </div>
       </div>
       <BackToTop />
