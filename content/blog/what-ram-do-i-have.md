@@ -6,7 +6,7 @@ tools: ["/ram-checker/", "/check-my-pc-specs/", "/check-my-pc-performance/"]
 ---
 On Windows, the quickest way to see your RAM is Task Manager: press **Ctrl + Shift + Esc**, click **Performance**, then **Memory**. The total is in the top-right, and the panel below shows the speed, how many slots are used and the form factor. On a Mac, click the **Apple menu** > **About This Mac** and look at the **Memory** line.
 
-That gets you the size. If you also need the exact type, speed and part number, say for an upgrade, keep reading. This guide covers Windows, macOS and Linux, explains why online RAM checkers top out at 8 GB, and gives honest guidance on how much memory is enough.
+That gets you the size. If you also need the exact type, speed and part number, say for an upgrade, keep reading. This guide covers Windows, macOS and Linux, explains why online RAM checkers only show a rounded figure, and gives honest guidance on how much memory is enough.
 
 ## Windows: Task Manager
 

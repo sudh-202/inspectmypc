@@ -110,7 +110,7 @@ Sometimes you want specs without touching system menus, for example when you're 
 A browser sees less on a Mac than you might expect, and Safari sees the least:
 
 - Safari reports the graphics chip only as "Apple GPU" and doesn't report memory at all.
-- Chrome usually names the actual chip in the [GPU detector](/gpu-detector/), but caps the memory figure at 8 GB. A 16 GB or 32 GB Mac shows 8 GB in the [RAM checker](/ram-checker/).
+- Chrome usually names the actual chip in the [GPU detector](/gpu-detector/), but rounds and caps the memory figure: at 32 GB from version 147, at 8 GB before that. The [RAM checker](/ram-checker/) shows that rounded figure.
 - No browser can read the chip model, the model year or the serial number.
 
 Where the browser is useful is the display. A Retina screen has two resolutions, the physical pixel count and the smaller "looks like" size that macOS uses to draw the interface.
@@ -125,7 +125,7 @@ Before you sell a Mac or ask for help online, copy three things from About This 
 Choose Apple menu > About This Mac. The model name usually includes the year, for example MacBook Air (M1, 2020). For an exact match, open System Information, note the Model Identifier and look it up in Apple's Identify your Mac articles.
 
 ### How much RAM does my Mac have?
-Choose Apple menu > About This Mac and read the Memory line. On Apple silicon Macs this is unified memory shared by the processor and graphics. Websites can't show the real figure because Safari doesn't report memory and Chrome caps it at 8 GB.
+Choose Apple menu > About This Mac and read the Memory line. On Apple silicon Macs this is unified memory shared by the processor and graphics. Websites can't show the real figure because Safari doesn't report memory and Chrome rounds and caps it.
 
 ### What graphics card does my Mac have?
 On an Apple silicon Mac the graphics processor is part of the chip, so the answer is the chip name shown in About This Mac. On an Intel Mac, About This Mac has a Graphics line that names the GPU. System Report lists more detail under Graphics/Displays.

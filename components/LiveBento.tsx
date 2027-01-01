@@ -32,7 +32,7 @@ export default function LiveBento({ stats }: { stats?: [ReactNode, string][] }) 
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="font-display text-lg font-bold leading-tight">This device, read just now</p>
-              <p className="mt-0.5 text-sm text-muted">It never leaves this tab.</p>
+              <p className="mt-0.5 text-sm text-muted">It is not uploaded.</p>
             </div>
             <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-ok-soft px-3 py-1 text-xs font-semibold text-ok"><span className="size-1.5 animate-pulse rounded-full bg-ok" />live</span>
           </div>

@@ -947,5 +947,71 @@
     "page": "https://commons.wikimedia.org/wiki/File:Xbox_One_Controller_Clear.jpg"
    }
   ]
+ },
+ "ces-2027-pc-announcements": {
+  "alt": "CES banner on the Las Vegas Convention Center in 2025",
+  "credits": [
+   {
+    "author": "Xuthoria",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CES_2025_-_LVCC_01.jpg"
+   }
+  ]
+ },
+ "wait-for-rtx-50-super-or-buy-now": {
+  "alt": "GeForce RTX 5060 Ti graphics card with two fans",
+  "credits": [
+   {
+    "author": "FreeMediaKid!",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg"
+   }
+  ]
+ },
+ "buy-laptop-now-or-after-ces-2027": {
+  "alt": "Laptops on display in a shop",
+  "credits": [
+   {
+    "author": "Santeri Viinamäki",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laptops_in_store_20170514.jpg"
+   }
+  ]
+ },
+ "wait-for-nova-lake-or-upgrade-cpu-now": {
+  "alt": "Intel Core i7 processor installed on a motherboard",
+  "credits": [
+   {
+    "author": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Core_i7-12700K_installed_in_a_computer.jpg"
+   }
+  ]
+ },
+ "buy-ram-or-ssd-now-or-wait-2027": {
+  "alt": "Laptop memory module in its packaging",
+  "credits": [
+   {
+    "author": "VincentLR",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RAM_DDR4_SO-DIMM_da_4_giga.jpg"
+   }
+  ]
+ },
+ "is-the-steam-machine-worth-it": {
+  "alt": "Valve Steam Machine, a small black cube",
+  "credits": [
+   {
+    "author": "Masem",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steam_machine_front.jpg"
+   }
+  ]
+ },
+ "can-my-pc-run-exodus": {
+  "alt": "EXODUS: a squad fighting a large robot, official screenshot"
+ },
+ "can-my-pc-run-persona-4-revival": {
+  "alt": "Persona 4 Revival: students in a classroom, official screenshot"
  }
 }

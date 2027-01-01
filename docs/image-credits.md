@@ -47,6 +47,8 @@ Store screenshots and press images published by the game's own publisher, croppe
 | will-gta-6-come-to-pc | Grand Theft Auto VI | Rockstar Games | https://www.rockstargames.com/VI/media/screenshots |
 | will-marvels-wolverine-come-to-pc | Marvel's Wolverine | Sony Interactive Entertainment | https://www.playstation.com/en-us/games/marvels-wolverine/ |
 | can-my-pc-run-dark-heresy | Warhammer 40,000: Dark Heresy | Owlcat Games | https://store.steampowered.com/app/3710600/ |
+| can-my-pc-run-exodus | EXODUS | Wizards of the Coast | https://store.steampowered.com/app/3230960/ |
+| can-my-pc-run-persona-4-revival | Persona 4 Revival | SEGA | https://store.steampowered.com/app/2963950/ |
 | can-my-pc-run-stranger-than-heaven | STRANGER THAN HEAVEN | SEGA | https://store.steampowered.com/app/4260840/ |
 | counter-strike-2-on-integrated-graphics | Counter-Strike 2 | Valve | https://store.steampowered.com/app/730/ |
 
@@ -210,6 +212,19 @@ Cropped to size from Wikimedia Commons. The site names the photographer under ea
 | images/hero/keys.webp | Black laptop keys | cogdogblog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:US_QWERTY_keyboard_of_a_MacBook_(4747609195).jpg |
 
 Other guide covers: `how-to-check-thermal-throttling`, `is-my-pc-windows-11-compatible`, `refresh-rate-test-explained` and `what-is-a-good-ping-for-gaming` are screenshots of our own tools (27 December 2026). `steam-on-chromebook-requirements` is a store screenshot of Hollow Knight, Team Cherry, https://store.steampowered.com/app/367520/.
+
+## Guide covers added for 2 to 5 January 2027
+
+Wikimedia Commons photos, cropped to 16:9 (`data/cover-photos.json` names the photographers under each cover). Originals: `/Volumes/External Storage/Images/inspectmypc-visual/guides-2027-01/`.
+
+| Cover | Author | Licence | Source |
+|---|---|---|---|
+| ces-2027-pc-announcements | Xuthoria | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:CES_2025_-_LVCC_01.jpg |
+| wait-for-rtx-50-super-or-buy-now | FreeMediaKid! | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg |
+| buy-laptop-now-or-after-ces-2027 | Santeri Viinamäki | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Laptops_in_store_20170514.jpg |
+| wait-for-nova-lake-or-upgrade-cpu-now | 4300streetcar | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Intel_Core_i7-12700K_installed_in_a_computer.jpg |
+| buy-ram-or-ssd-now-or-wait-2027 | VincentLR | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:RAM_DDR4_SO-DIMM_da_4_giga.jpg |
+| is-the-steam-machine-worth-it | Masem | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Steam_machine_front.jpg |
 
 ## Generated pictures
 

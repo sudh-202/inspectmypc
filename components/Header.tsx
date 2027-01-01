@@ -169,7 +169,7 @@ export default function Header() {
           <div className="menu-pop grid grid-cols-[16rem_13rem_minmax(0,1fr)] gap-2 rounded-[1.75rem] border border-line bg-surface p-2 shadow-[0_30px_60px_-25px_rgba(0,0,0,0.45)]">
             <div className="flex flex-col rounded-xl bg-ink p-5 text-bg">
               <p className="font-display text-2xl font-extrabold leading-tight">Not sure where to start?</p>
-              <p className="mt-2 text-sm leading-relaxed opacity-75">Scan this PC for a plain-English report in about ten seconds. Nothing leaves your browser.</p>
+              <p className="mt-2 text-sm leading-relaxed opacity-75">Scan this PC for a plain-English report in about ten seconds. Your readings are not uploaded.</p>
               <Link href="/check-my-pc/" className="btn-signal mt-auto inline-flex items-center justify-center rounded-full px-4 py-2.5 text-sm font-bold">
                 Open the scanner
               </Link>

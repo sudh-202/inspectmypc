@@ -74,7 +74,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Pwa />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
         <Script id="ga" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',${CONSENT_DEFAULT});gtag('js',new Date());gtag('config','${GA_ID}');`}
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',${CONSENT_DEFAULT});gtag('js',new Date());gtag('config','${GA_ID}',location.hash.indexOf('#r=')===0?{page_location:location.origin+location.pathname}:{});`}
         </Script>
       </body>
     </html>

@@ -69,9 +69,9 @@ If you'd like that in plain English, our [GPU detector](/gpu-detector/) reads th
 
 Since a Chromebook is mostly a browser anyway, a browser-based check works well on one. The [spec checker](/check-my-pc-specs/) puts your operating system, CPU thread count, approximate RAM, graphics chip, display resolution and battery level on one page, with a button to copy the whole report. That's handy when you're selling the machine or asking someone for help.
 
-Be clear on its limits, though. A browser can't read the CPU model name, and it only gets a rounded memory figure that's capped at 8 GB.
+Be clear on its limits, though. A browser can't read the CPU model name, and it only gets a rounded, capped memory figure.
 
-Every Chromebook with 8 GB or more reports 8 GB, so the [RAM checker](/ram-checker/) can confirm "at least 8 GB" but can't tell an 8 GB model from a 16 GB one. For exact values, go back to Diagnostics or `chrome://system`.
+From Chrome 147 the [RAM checker](/ram-checker/) can show 2, 4, 8, 16 or 32 GB; older versions stop at 8 GB, where an 8 GB and a 16 GB model look the same. For exact values, go back to Diagnostics or `chrome://system`.
 
 The [browser checker](/browser-checker/) is useful for one specific thing: it shows your exact Chrome version, which is the first thing a support forum will ask for.
 
@@ -82,7 +82,7 @@ A dash means that method isn't the place to look.
 | Spec | Diagnostics app | chrome:// pages | Settings | Browser check |
 |---|---|---|---|---|
 | CPU model | Yes | Yes (cpuinfo) | - | Thread count only |
-| RAM | Yes | Yes (meminfo, memory_spd_info) | - | Rounded, max 8 GB |
+| RAM | Yes | Yes (meminfo, memory_spd_info) | - | Rounded, max 32 GB (8 GB before Chrome 147) |
 | Storage | - | Yes (disk_usage) | Yes (Storage management) | - |
 | Graphics chip | - | Yes (chrome://gpu) | - | Yes |
 | Battery health | Yes | - | - | Charge level only |
@@ -111,7 +111,7 @@ For other computers in the house, [how to check your PC specs](/blog/how-to-chec
 ## FAQ
 
 ### How much RAM does my Chromebook have?
-Press Ctrl + Search + Esc to open Diagnostics and look at the Memory section. For the installed module size, open chrome://system, expand memory_spd_info and read the Size_MB line. Websites can only see a rounded figure capped at 8 GB.
+Press Ctrl + Search + Esc to open Diagnostics and look at the Memory section. For the installed module size, open chrome://system, expand memory_spd_info and read the Size_MB line. Websites can only see a rounded, capped figure.
 
 ### What is chrome://system on a Chromebook?
 It's a built-in page that lists detailed system information as plain text, including the processor under cpuinfo, memory under meminfo and storage under disk_usage. Type chrome://system into the address bar, click Expand all and use Ctrl + F to find the entry you need.

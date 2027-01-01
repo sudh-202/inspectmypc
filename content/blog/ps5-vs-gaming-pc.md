@@ -83,7 +83,7 @@ This step changes the math more than any other, and it takes about five minutes.
 3. Run the [PC performance test](/check-my-pc-performance/) for a quick in-browser CPU and GPU benchmark. Treat it as a health check, not a frame-rate prediction.
 4. Look up two or three games you'd actually buy in [Can my GPU run it?](/can-my-gpu-run/), which compares your card with the requirements publishers list on Steam.
 
-A browser can't read your exact CPU model, and Chromium browsers report at most 8 GB of RAM even if you have 32. For those, follow the steps in [how to check your PC specs](/blog/how-to-check-pc-specs/).
+A browser can't read your exact CPU model, and Chromium browsers only report a rounded RAM figure, capped at 8 GB in versions before 147. For those, follow the steps in [how to check your PC specs](/blog/how-to-check-pc-specs/).
 
 If the result is a desktop with a recent processor, 16 GB of RAM and weak graphics, your PC hardware line is a single graphics card. If it's an older laptop with integrated graphics, you're pricing a whole new machine, and the PS5 looks much better.
 

@@ -55,7 +55,7 @@ This is useful if you're curious or buying a used model that came with Steam lis
 
 1. Press **Ctrl + Search + Esc** and note the CPU model and memory. Our guide on [checking specs on a Chromebook](/blog/how-to-check-specs-on-chromebook/) covers storage and `chrome://system` too.
 2. Open the [spec checker](/check-my-pc-specs/) for a quick summary page you can copy. A browser can't read your exact CPU model, so use it as a second opinion rather than the answer.
-3. Use the [RAM checker](/ram-checker/), but know its limit. Chromium caps the memory figure at 8 GB, so a 16 GB Chromebook shows 8. It can tell you a Chromebook has less than 8 GB, never that it has more.
+3. Use the [RAM checker](/ram-checker/), but know its limit. Chromium rounds the memory figure, and versions before 147 stop at 8 GB, so on those a 16 GB Chromebook shows 8. Newer versions report up to 32 GB.
 4. Open the [GPU detector](/gpu-detector/) to see which graphics chip the browser reports. Google's page didn't set a graphics requirement, but it's useful to know what's in there.
 
 Even a perfect match to the old minimums no longer gets you the official Steam client.

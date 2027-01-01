@@ -76,7 +76,7 @@ Many budget laptops ship with one stick. Our guide on [checking dual-channel RAM
 ## Check what your PC has
 
 1. Open the [GPU detector](/gpu-detector/) to see which graphics chip your browser reports. A name like Intel UHD Graphics or AMD Radeon Graphics means integrated.
-2. Open the [RAM checker](/ram-checker/) for your memory size. Browsers cap that reading at 8 GB, so "8 GB" means 8 GB or more. It can't tell you whether the RAM is dual channel.
+2. Open the [RAM checker](/ram-checker/) for your memory size. Browsers round and cap that reading (older versions and Android stop at 8 GB), so treat a reading at the cap as "this much or more". It can't tell you whether the RAM is dual channel.
 3. Run the [PC performance test](/check-my-pc-performance/) for a CPU and GPU benchmark you can repeat after a change.
 4. Pick the games you care about in [Can my GPU run it?](/can-my-gpu-run/) and read each publisher's minimum line.
 
